@@ -1,0 +1,854 @@
+{
+  "id": "m7",
+  "order": 7,
+  "week": "Week 13",
+  "title": "7. Cancer Progression, Metastasis & Immune Paradigm",
+  "shortTitle": "Metastasis & Paradigm",
+  "professor": "Prof. WonJae Lee",
+  "sourceFile": "w13 Molecular and Cellular approaches to human Cancer Class (12.09.2026).pdf",
+  "themeColor": "#059669",
+  "overview": "This module traces the major paradigm shift in cancer biology from a cell-autonomous, mutation-centered view to a systemic, ecological understanding of tumor progression and metastasis. First, we review classical concepts including tumor versus cancer, oncogenes, tumor suppressors, clonal expansion, the Hallmarks of Cancer, oncogene addiction, and targeted therapy. Next, we examine why targeted therapies fail through genetic and non-genetic heterogeneity, branching evolution, and drug-tolerant persister cells. We then explore the tumor microenvironment, the five-step metastasis cascade, Paget's Seed and Soil hypothesis, immune editing, pre-metastatic niche conditioning, and Prof. WonJae Lee's discovery of Neutrophil Extracellular Traps (NETs) in omental milky spots (FALCs). Finally, we cover non-genetic plasticity, single-cell and spatial multi-omics, immune education failure, and adaptive therapy.",
+  "bigPictureFlow": [
+    {
+      "step": 1,
+      "title": "Classical Mutation Paradigm",
+      "description": "Cancer starts from accumulated driver mutations in proto-oncogenes and tumor suppressors, causing clonal expansion and oncogene addiction.",
+      "slides": "1–17"
+    },
+    {
+      "step": 2,
+      "title": "Cracks in Genomic Determinism",
+      "description": "Identical driver mutations yield different clinical outcomes across tissues due to co-mutations, branching evolution, and non-genetic heterogeneity.",
+      "slides": "18–25"
+    },
+    {
+      "step": 3,
+      "title": "Tumor Microenvironment & Metastasis Cascade",
+      "description": "Cancer cells interact with stromal, endothelial, and immune cells to complete invasion, intravasation, circulation, extravasation, and colonization.",
+      "slides": "26–33"
+    },
+    {
+      "step": 4,
+      "title": "Immune Editing & Pre-Metastatic Niche",
+      "description": "Tumor-derived factors and myeloid cells reshape distant organs before tumor arrival, while neutrophils release NETs in omental FALCs to trap cancer cells and expand Tregs.",
+      "slides": "34–46"
+    },
+    {
+      "step": 5,
+      "title": "Space, Time, Plasticity & Multi-Omics",
+      "description": "Epigenetic reprogramming and stress create reversible cell states without new DNA mutations; single-cell and spatial omics map this ecosystem.",
+      "slides": "47–55"
+    },
+    {
+      "step": 6,
+      "title": "Systemic Oncology & Adaptive Therapy",
+      "description": "Cancer behaves like a chronic wound and failed immune education at the whole-organism level; lowering drug doses to control evolution improves quality of life.",
+      "slides": "56–66"
+    }
+  ],
+  "sections": [
+    {
+      "id": "m7-s1",
+      "title": "1. What Is Cancer? Tumor vs Cancer & Classification Models",
+      "slideRange": "Slides 1–6",
+      "summary": "Cancer is not a single disease; it is a group of diseases defined by uncontrolled cell proliferation, local tissue invasion, and distant spread. While 'tumor' refers to any abnormal tissue mass (neoplasm), only malignant neoplasms are called cancer.",
+      "keyPoints": [
+        "Normal cell division stops or triggers apoptosis after irreparable DNA damage, whereas cancer cells accumulate multiple mutations and lose growth control (Slide 3).",
+        "Historical and modern definitions (1828–2023; NCI, AACR) highlight autonomous growth, abnormal tissue architecture, invasion, and metastasis; blood cancers crowd out normal cells in blood and bone marrow (Slides 3–4).",
+        "The word 'cancer' comes from the ancient Greek and Latin words for 'crab' (Hippocrates), reflecting invasive projections into surrounding tissue and blood vessels (Slide 5).",
+        "Canonical cancer biology concepts (invasion, tumor microenvironment, immune evasion) were mostly built using epithelial carcinoma models, which represent 80–90% of human cancers (Slide 6).",
+        "Non-epithelial cancers use distinct classification approaches: sarcomas follow a tissue-based approach (soft tissue vs hard tissue/bone), hematolymphoid cancers follow a lineage-based approach (myeloid vs lymphoid), and germ cell tumors are grouped as differentiated vs undifferentiated (Slide 6)."
+      ],
+      "comparisonTables": [
+        {
+          "title": "Tumor (Neoplasm) vs Cancer (Malignant Neoplasm)",
+          "headers": ["Feature", "Benign Tumor (Benign Neoplasm)", "Cancer (Malignant Neoplasm)"],
+          "rows": [
+            ["Proliferation", "Abnormal mass from uncontrolled proliferation", "Uncontrolled cell growth ignoring stop signals"],
+            ["Local Invasion", "Does NOT invade adjacent normal tissues", "Invades adjacent tissues and blood vessels"],
+            ["Metastasis (Spread)", "Does NOT spread to distant organs", "Spreads to distant tissues via blood, lymph, or body cavities"],
+            ["Clinical Meaning", "Non-cancerous neoplasm", "Cancerous ('crab' appearance, often fatal if uncontrolled)"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "id": "m7-fig-1",
+          "slideNumber": 5,
+          "title": "Tumor vs Cancer: Benign vs Malignant Neoplasm",
+          "src": "assets/figures/m7/slide_05.jpg",
+          "caption": "Distinction between neoplasm/tumor and malignant cancer, highlighting Hippocrates' crab metaphor and the three defining properties of cancer.",
+          "highYieldPoints": [
+            "Neoplasm splits into benign neoplasm (non-cancerous) and malignant neoplasm (cancer).",
+            "Cancer requires three traits: uncontrolled cell growth, invasion of adjacent tissue, and spread to distant tissue."
+          ]
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "80–90% Carcinoma Bias in Classical Models",
+          "detail": "Classical concepts (invasion, TME, immune evasion) come mainly from epithelial carcinomas (80–90% of human cancers), whereas sarcomas use tissue-based, leukemias/lymphomas use myeloid vs lymphoid lineage-based, and germ cell tumors use differentiation-based frameworks."
+        },
+        {
+          "type": "trap",
+          "title": "Tumor Does Not Always Equal Cancer",
+          "detail": "A 'tumor' (neoplasia) includes both benign and malignant growths. Only a malignant neoplasm with invasion and metastatic potential is cancer."
+        }
+      ]
+    },
+    {
+      "id": "m7-s2",
+      "title": "2. Classical Paradigm: Mutation Theory, Hallmarks & Targeted Therapy",
+      "slideRange": "Slides 7–17",
+      "summary": "The classical paradigm views cancer as a cell-autonomous genetic disease driven by mutations in oncogenes and tumor suppressors. Cancer cells depend on specific driver pathways (oncogene addiction), which enabled precision targeted therapies—yet resistance and relapse remain major limits.",
+      "keyPoints": [
+        "Mutation Theory distinguishes sporadic cancer (somatic mutations) from hereditary cancer (germline loss of function in a tumor suppressor gene, followed by somatic second-hit loss) (Slide 8).",
+        "Tumor suppressor genes normally restrain cell division and prevent uncontrolled growth (examples: RB, p53, APC, BRCA2). Oncogenes arise from mutated proto-oncogenes and promote cancer (examples: KRAS in lung/colon/pancreas; MYC in lymphomas/leukemias; HER2/neu in breast/gastric; BRAF in melanoma) (Slide 9).",
+        "Clonal expansion normally characterizes adaptive immunity, but in cancer a single mutated cell gains a survival or growth advantage under positive selection and forms a uniform clonal population (Slide 10).",
+        "Linear progression vs Parallel progression metastasis: metastasis is not strictly linear after large primary growth; tumor cells can disseminate early and evolve in parallel at distant sites ('Metastasis is not linear; it is evolutionary') (Slide 11).",
+        "Hanahan & Weinberg's Hallmarks of Cancer expanded from 6 core traits in 2000 (self-sufficiency in growth signals, insensitivity to anti-growth signals, evading apoptosis, limitless replicative potential, sustained angiogenesis, tissue invasion & metastasis) to 10 traits in 2011 by adding deregulating cellular energetics, avoiding immune destruction, genome instability & mutation, and tumor-promoting inflammation—each paired with targeted drug classes such as EGFR inhibitors, CDK inhibitors, anti-CTLA4 mAb, telomerase inhibitors, selective anti-inflammatory drugs, HGF/c-Met inhibitors, VEGF inhibitors, PARP inhibitors, proapoptotic BH3 mimetics, and aerobic glycolysis inhibitors (Slide 12).",
+        "The cell-autonomous view assumes malignancy comes solely from intrinsic genetic/epigenetic changes: self-made growth factors (TGF, PDGF), constitutively active oncogenes (KRAS), intrinsic survival/resistance, and cell-autonomous metabolic reprogramming (Slide 13).",
+        "Driver mutations promote cancer growth and are often actionable; passenger mutations confer no selective advantage and are generally not actionable (Slide 14).",
+        "Precision oncology exploits oncogene addiction—the dependence of cancer cells on a specific activated oncogene or pathway. Key examples include Trastuzumab (HER-2, breast), Imatinib (BCR/ABL in CML; C-KIT in GIST), Gefitinib/Erlotinib (EGFR in NSCLC/pancreas), Cetuximab (EGFR in head & neck/colorectal), Bevacizumab (VEGF), Sorafenib (VEGFR/RAF in kidney), plus newer breast cancer therapies like CDK4/6 inhibitors (abemaciclib, palbociclib, ribociclib), PI3K inhibitor (alpelisib), PARP inhibitors (olaparib, talazoparib), tucatinib, atezolizumab, and ADCs (T-DM1, trastuzumab deruxtecan, sacituzumab govitecan) (Slides 15–16).",
+        "Targeted therapy fails via two main routes in KRAS G12C tumors treated with Sotorasib or Adagrasib: intrinsic resistance (pre-existing resistant subclones with additional mutations survive and expand) and acquired resistance (homogeneous cells first enter a drug-tolerant state via non-genetic upregulation of ITGB4, CTNNB1, MET, and PXN, then acquire secondary genetic mutations in KRAS, EGFR/RTKs, IDH, PI3K, CTNNB1, or KEAP1) (Slide 17)."
+      ],
+      "figures": [
+        {
+          "id": "m7-fig-2",
+          "slideNumber": 12,
+          "title": "Hallmarks of Cancer (2000 & 2011) and Therapeutic Targets",
+          "src": "assets/figures/m7/slide_12.jpg",
+          "caption": "Comparison of the 6 original hallmarks (Cell 2000) and the expanded 10 hallmarks/enabling characteristics with matched drug classes (Cell 2011).",
+          "highYieldPoints": [
+            "2011 additions: two emerging hallmarks (deregulating cellular energetics, avoiding immune destruction) and two enabling characteristics (genome instability & mutation, tumor-promoting inflammation).",
+            "Therapeutic links: PARP inhibitors target genome instability; anti-CTLA4 mAb restores immune destruction; VEGF inhibitors block angiogenesis; BH3 mimetics restore apoptosis."
+          ]
+        },
+        {
+          "id": "m7-fig-3",
+          "slideNumber": 17,
+          "title": "Intrinsic vs Acquired Drug Resistance under Targeted Therapy",
+          "src": "assets/figures/m7/slide_17.jpg",
+          "caption": "Clonal selection of pre-existing resistant cells (intrinsic) vs non-genetic drug-tolerant persisters acquiring secondary mutations (acquired) during KRAS G12C inhibitor therapy.",
+          "highYieldPoints": [
+            "Drugs shown: Sotorasib and Adagrasib (KRAS G12C inhibitors).",
+            "Intrinsic resistance selects pre-existing resistant cells; acquired resistance passes through a non-genetic tolerant phase (ITGB4, CTNNB1, MET, PXN upregulation) before secondary genetic mutations appear."
+          ]
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Driver vs Passenger Mutations & Oncogene Addiction",
+          "detail": "Driver mutations give a selective growth advantage and are actionable targets; passenger mutations do not confer selective advantage. Oncogene addiction is the dependency on one activated oncogene/pathway that makes tumors vulnerable to targeted drugs."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Intrinsic vs Acquired Resistance in KRAS G12C Tumors",
+          "detail": "Expect questions distinguishing immediate selection of pre-existing mutant subclones (intrinsic) from drug-tolerant persister cells using non-genetic upregulation (ITGB4, CTNNB1, MET, PXN) as a bridge to acquired genetic resistance."
+        }
+      ]
+    },
+    {
+      "id": "m7-s3",
+      "title": "3. Cracks in the Classical Paradigm: Heterogeneity & Evolution",
+      "slideRange": "Slides 18–25",
+      "summary": "Clinical reality broke the simple 'one mutation, one drug' model. Even when patients share the exact same driver mutation, lineage context, co-mutations, genetic and transcriptional heterogeneity, and the surrounding microenvironment produce very different outcomes.",
+      "keyPoints": [
+        "Same driver mutation, different clinical outcomes: (1) BRAF V600E tumors respond well to BRAF inhibition in melanoma, but colorectal cancer shows primary unresponsiveness due to feedback activation of EGFR; (2) EGFR-mutant NSCLC outcomes change with co-mutations (such as TP53) and histological transformation (SCC/SCLC transformation); (3) BRCA1/2-mutant tumors can show primary resistance or reversion mutations to PARP inhibitors (Slide 19).",
+        "Cancer genetic heterogeneity occurs at three levels: inter-patient variation, intra-patient variation (primary vs metastatic lesions), and intra-tumor variation (cell-to-cell within one tumor), directly challenging genomic determinism (Slide 20).",
+        "Not all heterogeneity is genetic: Genetic heterogeneity involves DNA-level changes (distinct subclones, copy number variation, additional mutations), whereas non-genetic (cell state) heterogeneity involves transcriptional differences such as highly proliferative, EMT-like, stem-like, and drug-tolerant persister states (Slide 21).",
+        "Four evolutionary dynamics shape genetic heterogeneity: (A) Linear evolution (stepwise clonal sweeps), (B) Branching evolution (phylogenetic tree of coexisting subclones), (C) Neutral evolution (minimal selective pressure), and (D) Punctuated evolution (rapid bursts rather than gradual change) (Slide 22).",
+        "In EGFR-mutant lung cancer (PC9 models and patients), targeted therapy resistance arises either from outgrowth of pre-existing EGFR T790M subclones or through surviving persister cells that later diversify into EGFR T790M, MET amplification, or other resistance mechanisms (Slide 23).",
+        "Six mechanisms explain why drug resistance recurs: (1) secondary genetic alterations (e.g., BCR-ABL kinase mutations causing imatinib resistance), (2) drug efflux/inactivation via ABC transporters, (3) enhanced DNA repair and apoptosis escape, (4) tumor microenvironment survival signals from stroma/cytokines, (5) epigenetic changes and phenotypic plasticity, and (6) expansion of pre-existing resistant subclones (Slide 24).",
+        "Four questions cannot be answered by cancer cells alone: drug resistance without new mutations, different behavior of the same clone in vivo, metastatic organotropism, and immune escape through stromal interactions (Slide 25)."
+      ],
+      "comparisonTables": [
+        {
+          "title": "Genetic Heterogeneity vs Non-Genetic (Cell State) Heterogeneity",
+          "headers": ["Dimension", "Genetic Heterogeneity", "Non-Genetic (Cell State) Heterogeneity"],
+          "rows": [
+            ["Molecular Level", "DNA-level alterations", "Transcriptional / gene expression differences"],
+            ["Key Examples", "Different subclones, copy number variation (CNV), secondary mutations", "Proliferative, EMT-like, stem-like, and drug-tolerant persister states"],
+            ["Evolutionary Speed", "Requires cell division and mutation/selection", "Rapid, reversible switching triggered by stress, hypoxia, or cytokines"],
+            ["Implication for Therapy", "Selects pre-existing or newly mutated resistant clones", "Allows persistence and drug tolerance without new DNA mutations"]
+          ]
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "trap",
+          "title": "BRAF V600E in Melanoma vs Colorectal Cancer",
+          "detail": "Colorectal cancers with BRAF V600E fail to respond to single-agent BRAF inhibitors because of rapid feedback activation of EGFR—a classic exam example showing that lineage context overrides the same driver mutation."
+        },
+        {
+          "type": "must-know",
+          "title": "Four Evolutionary Models of Tumors",
+          "detail": "Know the hallmarks of Linear (stepwise progression), Branching (phylogenetic tree), Neutral (minimal selective pressure), and Punctuated (bursts, not gradual) evolution."
+        }
+      ]
+    },
+    {
+      "id": "m7-s4",
+      "title": "4. Paradigm Shift I: Tumor Microenvironment, Metastasis & Ecosystem View",
+      "slideRange": "Slides 26–33",
+      "summary": "Cancer is not an isolated ball of mutant cells; it is a dynamic ecosystem. Tumor cells recruit fibroblasts, endothelial cells, and immune cells, exploit inflammation, execute a five-step metastatic cascade into permissive 'soil,' and reprogram whole-host physiology.",
+      "keyPoints": [
+        "The Tumor Microenvironment (TME) is a complex ecosystem with four component layers: cellular (immune and non-immune cells), physical niche (ECM and vasculature), molecular (cytokines and exosomes), and metabolic (ROS and pH) (Slide 26).",
+        "Stromal cells (from Greek strôma, 'bed') build the tissue framework and ECM. Four key cellular types shape the TME: (1) fibroblastic/stromal cells (ECM remodeling, TGF-beta signaling, physical barrier), (2) endothelial cells (angiogenesis, hypoxia gradients), (3) immune cells (surveillance vs suppression, cytokines), and (4) organ-specific resident cells such as mesothelial cells (adhesion, recruitment) (Slide 27).",
+        "Immune cells are active players, not bystanders: they perform anti-tumor surveillance early on, but can be reprogrammed to remodel a pro-tumorigenic niche (Slide 28).",
+        "Inflammation is an evolutionarily conserved response to physical, ischemic, infectious, or toxic injury involving innate and adaptive immunity; chronic inflammation profoundly alters TME composition and tumor/stromal plasticity (Slide 29).",
+        "Metastasis proceeds through 5 sequential steps where an intrinsic program meets a permissive niche: (1) Invasion (EMT, ECM remodeling at invasive edge), (2) Intravasation (entering blood/lymph vessels aided by macrophages), (3) Circulation (platelets shield CTCs from NK cells), (4) Extravasation (ATP/P2Y2-mediated endothelial crossing), and (5) Colonization (MET and growth in pre-metastatic niche conditioned by systemic exosomes and BM-derived VEGFR1+ cells) (Slide 30).",
+        "Stephen Paget's 'Seed and Soil' hypothesis (1889) proposed that metastatic cancer cells ('seeds') only colonize organs with a compatible microenvironment ('soil')—now explained by molecular niche mechanisms (Slide 31).",
+        "Cancer acts as a systemic ecosystem ('onco-sphere') spanning primary, regional, and distal sites via systemic metabolism, immune redistribution, exosome communications, and organ-specific conditioning (Slide 32).",
+        "Tumor–host interaction is bidirectional: peripheral tumors can disrupt host physiology, such as disturbing sleep-wake states and circadian rhythms in mice ('Cancer reprograms the host') (Slide 33)."
+      ],
+      "comparisonTables": [
+        {
+          "title": "Classical Mutation Theory vs Modern Ecological / Systemic Cancer Biology",
+          "headers": ["Feature", "Classical Mutation Paradigm", "Modern Ecological / Systemic Paradigm"],
+          "rows": [
+            ["Core Driver", "Cell-autonomous DNA mutations (oncogenes & TSGs)", "Cancer ecosystem: mutations + TME + immune/stromal crosstalk + host state"],
+            ["View of Heterogeneity", "Uniform clonal expansion from one dominant clone", "Genetic subclones plus reversible non-genetic transcriptional cell states"],
+            ["Metastasis Model", "Late, linear spillover of mutated cells", "Evolutionary parallel spread; intrinsic program (EMT) meets permissive pre-metastatic niche (Seed & Soil)"],
+            ["Drug Resistance", "Purely new or pre-existing DNA mutations", "Genetic clones + drug-tolerant persisters + stromal shielding + spatial hypoxia gradients"],
+            ["Research & Therapy Strategy", "Hypothesis-driven single-target blockade ('kill every cell')", "Multi-omics data-driven modeling & adaptive ecosystem/immune modulation"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "id": "m7-fig-4",
+          "slideNumber": 30,
+          "title": "Five-Step Metastasis Cascade and Permissive Niche",
+          "src": "assets/figures/m7/slide_30.jpg",
+          "caption": "Integration of tumor-intrinsic programs (EMT/MET) and extrinsic stromal/immune factors (CAFs, TAMs, platelets, systemic exosomes) across the 5 metastatic steps.",
+          "highYieldPoints": [
+            "Exact order: 1) Invasion -> 2) Intravasation -> 3) Circulation -> 4) Extravasation -> 5) Colonization.",
+            "Systemic exosomes and bone marrow-derived VEGFR1+ cells prepare the pre-metastatic niche before colonization."
+          ]
+        },
+        {
+          "id": "m7-fig-5",
+          "slideNumber": 32,
+          "title": "Paradigm Shift: Cancer as a Systemic Ecosystem",
+          "src": "assets/figures/m7/slide_32.jpg",
+          "caption": "The systemic onco-sphere linking primary, regional, and distal lesions through metabolism, immune redistribution, exosomes, and organ conditioning.",
+          "highYieldPoints": [
+            "Four systemic pillars: systemic metabolism, immune redistribution, exosome communications, and organ-specific conditioning.",
+            "Host inputs such as diet, radiation, and microbiota interact with primary, regional, and distal onco-spheres."
+          ]
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Order of the 5-Step Metastasis Cascade",
+          "detail": "Memorize the exact sequence: Invasion -> Intravasation -> Circulation -> Extravasation -> Colonization. EMT drives early invasion, while MET supports colonization."
+        },
+        {
+          "type": "must-know",
+          "title": "Stephen Paget (1889) & Greek Meaning of Stroma",
+          "detail": "Paget proposed the 'Seed and Soil' hypothesis for organ-specific metastasis. 'Stroma' comes from Greek strôma meaning 'bed' (supportive connective tissue framework)."
+        }
+      ]
+    },
+    {
+      "id": "m7-s5",
+      "title": "5. Paradigm Shift II: Immune Editing, Myeloid Niche & Omental NETs",
+      "slideRange": "Slides 34–46",
+      "summary": "The immune system is not a simple defense wall; it is a dominant systemic partner that shapes cancer evolution through immune editing, myeloid pre-metastatic niche conditioning, organ-specific resident macrophages, and Neutrophil Extracellular Traps (NETs).",
+      "keyPoints": [
+        "Cancer–immune crosstalk turns immunity from a simple defense system into a systemic partner for progression (Slide 34).",
+        "Immune editing occurs in three phases—Elimination (CD8+ T, NK, NKT cells, IFN-gamma, IL-12 kill immunogenic tumor cells), Equilibrium (tumor dormancy under IL-12/IFN-gamma vs IL-23 balance), and Escape (tumor progression via TAMs, MDSCs, Tregs, PD-L1/CD47/HLA-G upregulation, and metabolic suppression via adenosine↑/tryptophan↓). Immune-mediated selective pressure drives Killing -> Selection -> Survival (Slide 35).",
+        "Cold tumors (immune-desert with low chemokines/antigens, or immune-excluded where immune cells stay trapped at the stromal border) vs Hot tumors (immune-inflamed with active CD8+ T cell infiltration and killing) are dynamic phases, not fixed states, varying spatially and temporally (Slide 36).",
+        "Myeloid cells (macrophages, neutrophils, MDSCs, dendritic cells) act as master regulators of the cancer ecosystem; neutrophils and macrophages have dual, context-dependent anti-tumor or pro-tumor roles (Slides 37–38).",
+        "Innate immunity is not merely an inflammatory response—it functions as (1) a signaling hub, (2) a gatekeeper of immune escape, and (3) a determinant of tumor progression and metastasis (Slide 39).",
+        "Primary tumor-derived factors (TDSFs, EVs/exosomes) build a pre-metastatic niche before tumor cells arrive via 6 processes: inflammation (S100A8/9, SAAs, TNF-alpha, IL-6, TLR4), angiogenesis & vascular permeability (VEGFs, ANG-2, MMPs), lymphangiogenesis (SDF-1, CXCL1), immunosuppression (MDSC, TAM, TAN, Treg via IL-10, ARG-1), organotropism (exosomes, PGE2, SDF-1alpha), and stromal reprogramming (CAFs, Kupffer cells via PDK1, Ezh2) (Slide 40).",
+        "Temporal evolution of the metastatic ecosystem follows 4 stages: (A) Priming -> (B) Licensing -> (C) Initiation -> (D) Progression. Crucially, myeloid-driven reshaping precedes tumor cell colonization (Slide 41).",
+        "Organotropism reflects tissue-specific immune ecosystems: e.g., ER+ breast cancer favors bone; HER2+ breast favors liver/lung; TNBC favors lung/brain; prostate favors bone/lymph nodes; pancreatic favors liver/peritoneum; ovarian favors peritoneum/pleura/lymph nodes. Resident immune cells shape each organ: alveolar macrophages (lung), microglia (brain), Kupffer cells (liver), and bone marrow-derived myeloid cells/osteoclasts (bone) (Slides 42–43).",
+        "Omentum milky spots—fat-associated lymphoid clusters (FALCs)—serve as gateways for peritoneal metastasis of ovarian cancer. FALCs are enriched in T cells, B cells, and macrophages and contain PNAd+ high-endothelial venules (HEVs) through which neutrophils enter the peritoneal cavity (Slides 44–45).",
+        "Prof. WonJae Lee's research (J Exp Med 2019; Cancer Cell 2025): Ovarian tumor cytokines (IL-8, GROalpha/beta, G-CSF, MCP-1) recruit neutrophils into omental FALCs. Activation generates ROS -> activates PAD4 (peptidyl arginine deiminase 4), converting arginine to citrulline on histones -> chromatin decondensation -> release of Neutrophil Extracellular Traps (NETs: DNA + citrullinated histones). NETs physically trap circulating tumor cells to form metastatic implants (blocked by PAD4 inhibitors or DNase). Furthermore, NETs induce CXCL13 in mesothelial cells to recruit innate-like B cells, and trigger IL-10 production via CD22 clustering and ROS-mediated SHP-1 S-nitrosylation (SHP-1-SNO), driving Treg expansion and cancer implantation (Slide 46)."
+      ],
+      "figures": [
+        {
+          "id": "m7-fig-6",
+          "slideNumber": 35,
+          "title": "From Immune Surveillance to Cancer Immune Editing",
+          "src": "assets/figures/m7/slide_35.jpg",
+          "caption": "The three E's of immune editing (Elimination, Equilibrium, Escape) showing how immune selective pressure kills immunogenic clones and selects immune-evasive variants.",
+          "highYieldPoints": [
+            "Three phases: Elimination -> Equilibrium (dormancy) -> Escape (TAM, MDSC, Treg, PD-L1, CD47, adenosine↑, tryptophan↓).",
+            "Selective pressure pathway: Killing -> Selection -> Survival."
+          ]
+        },
+        {
+          "id": "m7-fig-7",
+          "slideNumber": 46,
+          "title": "Neutrophil Extracellular Traps (NETs) in Omental Metastasis",
+          "src": "assets/figures/m7/slide_46.jpg",
+          "caption": "Mechanism of PAD4-mediated NET formation and how NETs trap ovarian cancer cells and induce CXCL13/IL-10/Treg immunosuppression in omental FALCs (Lee et al., 2019 & 2025).",
+          "highYieldPoints": [
+            "Biochemical cascade: ROS -> PAD4 activation -> Arginine to Citrulline -> Histone citrullination -> Chromatin decondensation -> NET release (DNA + citrullinated histones).",
+            "Experimental inhibition: PAD4 inhibitor or DNase blocks NET-mediated entrapment and reduces metastatic implants.",
+            "2025 immunosuppressive axis: NETs -> CXCL13 in mesothelial cells -> innate-like B cells -> CD22 clustering + ROS -> SHP-1-SNO -> IL-10 -> Treg expansion."
+          ]
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Prof. WonJae Lee's NETs Mechanism (PAD4 & Omental FALCs)",
+          "detail": "Know every step of NETosis: ROS -> PAD4 (Peptidyl arginine deiminase 4) converts Arginine to Citrulline on histones -> chromatin decondensation -> DNA + citrullinated histones released. Know that PAD4 inhibitors and DNase block metastasis, and know the omental FALC pathway (PNAd+ HEVs, CXCL13, innate-like B cells, IL-10, Treg expansion)."
+        },
+        {
+          "type": "must-know",
+          "title": "Tissue-Resident Immune Cells by Organ",
+          "detail": "Match organs to resident macrophages: Lung = Alveolar macrophage; Brain = Microglia; Liver = Kupffer cell; Bone = Bone marrow-derived myeloid cells/osteoclasts."
+        },
+        {
+          "type": "trap",
+          "title": "Hot vs Cold Tumors Are Dynamic, Not Fixed",
+          "detail": "Cold tumors include both immune-desert (no T cells/low chemokines) and immune-excluded (T cells stuck outside stroma). Hot and cold phenotypes are dynamic phases that shift across space and time within the same patient."
+        }
+      ]
+    },
+    {
+      "id": "m7-s6",
+      "title": "6. Current Landscape: Plasticity, Epigenetics & Spatial Multi-Omics",
+      "slideRange": "Slides 47–55",
+      "summary": "Modern cancer biology integrates Space, Time, and Plasticity. Cancer cells adapt to therapy and stress through reversible epigenetic reprogramming without new mutations, and single-cell plus spatial transcriptomics reveal these hidden neighborhoods.",
+      "keyPoints": [
+        "Three axes define current cancer research: Space (tissue-specific ecosystems, organotropism, myeloid niche conditioning), Time (immune editing, hot-cold transitions, priming/licensing/initiation/progression), and Plasticity (myeloid reprogramming, tumor cell state switching, immune remodeling) (Slide 48).",
+        "Therapy acts as an evolutionary and ecological force, driving Darwinian selection of resistant clones as well as migration, dormancy, transdifferentiation, and tissue normalization (Slide 49).",
+        "Non-genetic plasticity allows tumor cell state transitions (multistability) without new genetic mutations, triggered by inflammatory signals, hypoxia, and therapy-induced stress ('Evolution can occur without new genetic mutation') (Slide 50).",
+        "Epigenetic reprogramming drives transcriptional state changes via three mechanisms: (1) chromatin remodeling (KDM6/4 UTX/JMJD3 removes repressive H3K27me3 while HATs CBP/p300 add activating H3K27ac/H4K16ac on MYC or Cyclin D1), (2) DNA methylation (hypomethylation reactivates MAGE-A1; hypermethylation silences tumor suppressors CDKN2A and MLH1), and (3) non-coding RNAs (downregulation of p53-target miR-34a increases MET; excess lncRNA HOTAIR recruits PRC2 to silence HOXD10) (Slide 51).",
+        "Chronic psychological and physiological stress (neuroendocrine signals, metabolic alteration, ER stress/UPR) induces cancer cell fate changes, autophagy, and therapy resistance, increasing tumor heterogeneity (Slide 52).",
+        "Single-cell sequencing replaced bulk sequencing (averaged signal, one dominant mutation) with single-cell resolution revealing four insights: (1) intratumoral heterogeneity of subtypes, (2) cell state != mutation, (3) stromal and immune TME composition, and (4) lineage trajectory and state transitions (Slide 53).",
+        "Limitation of single-cell sequencing: dissociating tissue resolves cell states but loses spatial context. Spatial transcriptomics preserves tissue coordinates to map cellular neighborhoods, immune infiltration patterns, and spatially restricted signaling (Slides 54–55)."
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Single-Cell Sequencing vs Spatial Transcriptomics",
+          "detail": "Single-cell RNA-seq proves that cell state does not equal DNA mutation and reconstructs lineage trajectories, but it loses spatial architecture. Spatial transcriptomics restores cellular neighborhoods and immune infiltration patterns."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Key Epigenetic Marks & Non-Coding RNAs",
+          "detail": "Loss of H3K27me3 + gain of H3K27ac activates MYC/Cyclin D1; hypermethylation silences CDKN2A/MLH1; loss of miR-34a boosts MET; lncRNA HOTAIR + PRC2 represses HOXD10."
+        }
+      ]
+    },
+    {
+      "id": "m7-s7",
+      "title": "7. Future Perspective: Data-Driven Oncology, Immune Education & Adaptive Therapy",
+      "slideRange": "Slides 56–66",
+      "summary": "Technology shifted cancer biology from hypothesis-driven single-gene tests to multi-omics data-driven discovery. Five core questions define the future: cancer as an unhealed chronic wound, a systemic organ-level disease, a failure of immune education, real-time viral-like evolution, and adaptive therapy to preserve quality of life.",
+      "keyPoints": [
+        "Multi-omics integration combines mutation, transcriptome, proteome, and spatial context to reveal dynamic tumor evolution (Slide 57).",
+        "Technological revolutions drove paradigm shifts: 1990s Sanger sequencing (driver mutations) -> 2000s NGS (cancer genome) -> 2010s Single-cell (intratumoral heterogeneity) -> 2020s Spatial multi-omics (tumor ecosystem) -> Now AI/ML (pattern discovery beyond human intuition) (Slide 58).",
+        "Data-based oncology moves from hypothesis-driven biology ('Is KRAS important? Test specific mechanism') to discovery-driven biology ('Data first -> hypothesis generation' from multi-omics and immune neighborhood modeling) (Slide 59).",
+        "Patient-level systems oncology integrates intratumoral heterogeneity, systemic-immune interactions, and therapy-driven evolution (Slide 60).",
+        "Question 1 — Chronic wound that never heals (Dvorak, The Lancet 1986): Tumors share persistent inflammation, angiogenesis, and fibroblast activation/ECM remodeling, but unlike normal wounds they never resolve and instead chronically remodel tissue abnormally (Slides 61–62).",
+        "Question 2 — Systemic, organ-level disease (Cell 2024): Microenvironment, macroenvironment (thromboinflammation, cachexia), and external environment (diet, stress, circadian rhythms, pollution, aging, microbiome, infections, tissue injury) interact through metabolic state, neuroendocrine signaling, and microbiome-driven inflammation (Slide 63).",
+        "Question 3 — Failure of immune education: Normal immune education follows Antigen -> APC -> Activated T cell -> Memory -> Resolution. Cancer causes abnormal immune education: Antigen -> Chronic stimulation -> Exhausted T cell (PD-1↑) -> Persistent suppression and Tolerance (Slide 64).",
+        "Question 4 — Why cancer is so difficult to cure: Intratumoral heterogeneity -> Drug pressure -> Clonal selection -> Resistant expansion. Four barriers drive this: (1) genetic heterogeneity (pre-existing resistant clones), (2) cellular plasticity (drug-tolerant persisters), (3) spatial protection (drug gradients, hypoxia, stromal shielding), and (4) immune adaptation (checkpoint upregulation, T-cell exhaustion). Like viral evolution, cancer combines high mutation rate, selective pressure, and rapid adaptation in real time (Slide 65).",
+        "Question 5 — Next paradigm (Robert Gatenby, M.D.): Adaptive therapy reduces drug doses rather than aiming for toxic maximum eradication, maintaining sensitive competitors to restrain resistant clones and turning cancer into a manageable chronic disease that preserves high quality of life (Slide 66)."
+      ],
+      "comparisonTables": [
+        {
+          "title": "Normal Immune Education vs Cancer Abnormal Immune Education (Slide 64)",
+          "headers": ["Stage / Feature", "Normal Immune Education", "Abnormal Immune Education (Cancer)"],
+          "rows": [
+            ["Trigger & Activation", "Controlled activation by APC after antigen encounter", "Chronic, unresolved antigen stimulation"],
+            ["T-Cell Fate", "Activated effector T cell -> Memory formation", "Exhausted T cell with elevated PD-1 (PD-1↑)"],
+            ["Inflammation Outcome", "Inflammation resolution and tissue repair", "Persistent immune suppression"],
+            ["Final Result", "Elimination of threat and restored homeostasis", "Immune tolerance allowing tumor survival"]
+          ]
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Dvorak (1986) & Resistance Evolution Formula",
+          "detail": "Know Dvorak's famous quote: 'Tumors: wounds that do not heal' (1986) — persistent inflammation, angiogenesis, and ECM remodeling without resolution. Also memorize Slide 65's chain: Intratumoral heterogeneity -> Drug pressure -> Clonal selection -> Resistant expansion."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Immune Education Failure & Adaptive Therapy (Gatenby)",
+          "detail": "Chronic stimulation drives exhausted PD-1↑ T cells and tolerance instead of memory and resolution. Adaptive therapy (Robert Gatenby) lowers drug doses to manage cancer as a chronic disease and protect patient quality of life."
+        }
+      ]
+    }
+  ],
+  "fillInTheBlank": [
+    {
+      "id": "m7-fib-1",
+      "question": "The term 'cancer' comes from the ancient Greek and Latin words for ______, first used by Hippocrates to describe invasive malignant tumors.",
+      "answer": "crab",
+      "acceptableAnswers": ["crab", "Crab"],
+      "hint": "Think of an animal with claws spreading outward into tissue (Slide 5).",
+      "explanation": "Hippocrates compared the finger-like invasive projections and swollen blood vessels of a malignant tumor to the legs and claws of a crab.",
+      "slideRef": "Slide 5"
+    },
+    {
+      "id": "m7-fib-2",
+      "question": "Colorectal cancers carrying the BRAF V600E mutation often resist single-agent BRAF inhibitors due to rapid feedback activation of ______.",
+      "answer": "EGFR",
+      "acceptableAnswers": ["EGFR", "epidermal growth factor receptor"],
+      "hint": "A receptor tyrosine kinase on epithelial cell membranes (Slide 19).",
+      "explanation": "In colorectal cancer (unlike melanoma), blocking BRAF V600E triggers feedback activation of EGFR, illustrating how tissue lineage alters response to the same driver mutation.",
+      "slideRef": "Slide 19"
+    },
+    {
+      "id": "m7-fib-3",
+      "question": "In the five-step metastasis cascade, tumor cells enter the bloodstream or lymphatics during ______, and later exit vessels into distant organs during extravasation.",
+      "answer": "intravasation",
+      "acceptableAnswers": ["intravasation", "Intravasation"],
+      "hint": "Step 2 of the cascade: Invasion -> ______ -> Circulation -> Extravasation -> Colonization.",
+      "explanation": "The five sequential steps of metastasis are Invasion, Intravasation, Circulation, Extravasation, and Colonization.",
+      "slideRef": "Slide 30"
+    },
+    {
+      "id": "m7-fib-4",
+      "question": "Stephen Paget (1889) proposed the ______ hypothesis to explain why metastatic tumor cells only colonize organs with a supportive microenvironment.",
+      "answer": "Seed and Soil",
+      "acceptableAnswers": ["Seed and Soil", "seed and soil", "seed-and-soil"],
+      "hint": "An agricultural metaphor comparing tumor cells to seeds and distant organs to soil (Slide 31).",
+      "explanation": "Paget's Seed and Soil hypothesis states that metastasis depends on compatibility between disseminating tumor cells ('seeds') and the host organ niche ('soil').",
+      "slideRef": "Slide 31"
+    },
+    {
+      "id": "m7-fib-5",
+      "question": "The three sequential phases of cancer immune editing are Elimination, ______, and Escape.",
+      "answer": "Equilibrium",
+      "acceptableAnswers": ["Equilibrium", "equilibrium"],
+      "hint": "The middle dormancy phase between immune killing and tumor escape (Slide 35).",
+      "explanation": "During Equilibrium, adaptive immunity (IL-12, IFN-gamma) keeps residual tumor cells in dormancy while selecting poorly immunogenic variants that later Escape.",
+      "slideRef": "Slide 35"
+    },
+    {
+      "id": "m7-fib-6",
+      "question": "During Neutrophil Extracellular Trap (NET) formation, ROS activates the enzyme ______, which converts histone arginine residues into citrulline to trigger chromatin decondensation.",
+      "answer": "PAD4",
+      "acceptableAnswers": ["PAD4", "peptidyl arginine deiminase 4", "Peptidyl arginine deiminase 4"],
+      "hint": "Abbreviation for peptidyl arginine deiminase 4 (Slide 46).",
+      "explanation": "PAD4 catalyzes histone citrullination (Arginine -> Citrulline), causing chromatin decondensation and NET release; PAD4 inhibitors or DNase block NET-driven metastasis.",
+      "slideRef": "Slide 46"
+    },
+    {
+      "id": "m7-fib-7",
+      "question": "Omental milky spots, also known as ______ (fat-associated lymphoid clusters), contain PNAd+ high-endothelial venules and act as gateways for ovarian cancer peritoneal metastasis.",
+      "answer": "FALCs",
+      "acceptableAnswers": ["FALCs", "FALC", "fat-associated lymphoid clusters"],
+      "hint": "5-letter acronym for fat-associated lymphoid clusters (Slide 45).",
+      "explanation": "Omental FALCs are rich in T cells, B cells, macrophages, and PNAd+ HEVs through which neutrophils enter and form pre-metastatic NETs.",
+      "slideRef": "Slide 45"
+    },
+    {
+      "id": "m7-fib-8",
+      "question": "While single-cell RNA sequencing resolves diverse transcriptional cell states, tissue dissociation causes it to lose ______, which spatial transcriptomics restores.",
+      "answer": "spatial context",
+      "acceptableAnswers": ["spatial context", "spatial information", "spatial organization"],
+      "hint": "Two words describing where cells sit relative to each other in tissue (Slide 54).",
+      "explanation": "Single-cell sequencing separates cells from their native architecture; spatial transcriptomics preserves tissue coordinates to reveal cellular neighborhoods and immune infiltration patterns.",
+      "slideRef": "Slides 54–55"
+    },
+    {
+      "id": "m7-fib-9",
+      "question": "In abnormal immune education within cancer, chronic antigen stimulation drives T cells into exhaustion marked by increased expression of the inhibitory receptor ______.",
+      "answer": "PD-1",
+      "acceptableAnswers": ["PD-1", "PD1"],
+      "hint": "An immune checkpoint receptor shown with an upward arrow (↑) on Slide 64.",
+      "explanation": "Normal immune education produces memory T cells and resolution, whereas chronic tumor stimulation yields exhausted PD-1↑ T cells and immune tolerance.",
+      "slideRef": "Slide 64"
+    },
+    {
+      "id": "m7-fib-10",
+      "question": "According to Slide 65, cancer becomes incurable through a real-time evolutionary chain: Intratumoral heterogeneity -> Drug pressure -> ______ -> Resistant expansion.",
+      "answer": "Clonal selection",
+      "acceptableAnswers": ["Clonal selection", "clonal selection"],
+      "hint": "The Darwinian step in which therapy favors survival of resistant subclones (Slide 65).",
+      "explanation": "Therapeutic drug pressure eliminates sensitive cells and drives clonal selection of genetic or plastic resistant subpopulations, leading to resistant expansion.",
+      "slideRef": "Slide 65"
+    }
+  ],
+  "mcq": [
+    {
+      "id": "m7-mcq-1",
+      "question": "Why were canonical cancer biology concepts—such as invasion, tumor microenvironment, and immune evasion—historically built around epithelial carcinoma models?",
+      "options": [
+        "Epithelial carcinomas account for 80–90% of all human cancers",
+        "Epithelial carcinomas are the only tumors that undergo clonal expansion",
+        "Sarcomas and leukemias lack any interaction with stromal or immune cells",
+        "Epithelial cells cannot form benign neoplasms before becoming malignant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 6 notes that epithelial carcinomas make up 80–90% of human cancers, so canonical models were largely built on them, whereas sarcomas use tissue-based, hematolymphoid cancers use lineage-based, and germ cell tumors use differentiation-based approaches.",
+      "slideRef": "Slide 6"
+    },
+    {
+      "id": "m7-mcq-2",
+      "question": "Which statement best reflects the comparison between the Linear Progression and Parallel Progression models of metastasis?",
+      "options": [
+        "Metastasis is not strictly linear; tumor cells can disseminate early and evolve in parallel at distant sites",
+        "Metastasis only begins after the primary tumor reaches its maximum genetic stability",
+        "Parallel progression means primary and metastatic lesions remain genetically identical forever",
+        "Linear progression proves that passenger mutations drive distant organ colonization"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 11 emphasizes 'Metastasis is not linear; it is evolutionary,' contrasting late linear dissemination with parallel progression in which disseminated cells evolve independently at secondary sites.",
+      "slideRef": "Slide 11"
+    },
+    {
+      "id": "m7-mcq-3",
+      "question": "In KRAS G12C-mutant tumors treated with Sotorasib or Adagrasib, how does acquired drug resistance differ from intrinsic drug resistance?",
+      "options": [
+        "Acquired resistance passes through a non-genetic tolerant cell state (e.g., ITGB4, CTNNB1, MET, PXN upregulation) before new secondary mutations emerge",
+        "Acquired resistance only occurs when pre-existing mutant subclones immediately dominate on day one without a tolerant intermediate",
+        "Intrinsic resistance is exclusively driven by reversible epigenetic plasticity in a genetically uniform tumor",
+        "Neither intrinsic nor acquired resistance involves secondary mutations in EGFR, PI3K, or KEAP1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 17 shows that intrinsic resistance selects pre-existing resistant cells from a heterogeneous tumor, whereas acquired resistance in a homogeneous population first generates tolerant cells via non-genetic mechanisms (ITGB4, CTNNB1, MET, PXN upregulation) followed by acquired genetic mutations.",
+      "slideRef": "Slide 17"
+    },
+    {
+      "id": "m7-mcq-4",
+      "question": "Which of the following is an example of NON-GENETIC (cell state) heterogeneity rather than DNA-level genetic heterogeneity?",
+      "options": [
+        "Switching into a reversible drug-tolerant persister or EMT-like transcriptional state",
+        "Accumulating copy number variations across different subclones",
+        "Acquiring a secondary BCR-ABL kinase domain point mutation during imatinib therapy",
+        "Inheriting a germline BRCA2 loss-of-function mutation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 21 distinguishes DNA-level genetic heterogeneity (subclones, CNVs, additional mutations) from transcriptional non-genetic cell state heterogeneity (proliferative, EMT-like, stem-like, and drug-tolerant persister states).",
+      "slideRef": "Slide 21"
+    },
+    {
+      "id": "m7-mcq-5",
+      "question": "Which tumor evolution model describes genetic heterogeneity arising in sudden, rapid bursts rather than gradually over time?",
+      "options": [
+        "Punctuated evolution",
+        "Linear evolution",
+        "Neutral evolution",
+        "Stepwise clonal sweep"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 22 contrasts four models: Linear (stepwise progression), Branching (phylogenetic tree), Neutral (minimal selective pressure), and Punctuated evolution ('Not gradually, but in bursts').",
+      "slideRef": "Slide 22"
+    },
+    {
+      "id": "m7-mcq-6",
+      "question": "Which description accurately distinguishes an 'immune-excluded' cold tumor from an 'immune-desert' cold tumor and a 'hot' tumor?",
+      "options": [
+        "Immune cells are present at the tumor margin but fail to infiltrate the tumor core due to stromal barriers",
+        "CD8+ T cells heavily infiltrate the tumor core and cause widespread tumor cell death",
+        "Immune-excluded tumors are permanently fixed in that state and can never transition into hot tumors",
+        "Immune-excluded tumors completely lack fibroblasts, cytokines, and peripheral immune cells"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 36 illustrates two cold phenotypes—immune-desert (low chemokines/antigens, absent T cells) and immune-excluded (low infiltration into the core)—and an immune-inflamed hot tumor, emphasizing that hot and cold tumors are dynamic phases rather than fixed states.",
+      "slideRef": "Slide 36"
+    },
+    {
+      "id": "m7-mcq-7",
+      "question": "In the temporal evolution of the metastatic ecosystem (Slide 41), what is the correct sequence of stages and key biological rule?",
+      "options": [
+        "Priming -> Licensing -> Initiation -> Progression, where myeloid-driven reshaping precedes tumor cell colonization",
+        "Initiation -> Priming -> Progression -> Licensing, where tumor cells arrive before any bone marrow signals",
+        "Licensing -> Progression -> Priming -> Initiation, driven solely by tumor-intrinsic mutations",
+        "Priming -> Initiation -> Licensing -> Progression, where hypoxia occurs only after macrometastasis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 41 defines four stages—(A) Priming, (B) Licensing, (C) Initiation, (D) Progression—and states that myeloid-driven reshaping of the pre-metastatic niche precedes tumor cell colonization.",
+      "slideRef": "Slide 41"
+    },
+    {
+      "id": "m7-mcq-8",
+      "question": "In Prof. WonJae Lee's studies of ovarian cancer peritoneal metastasis (2019, 2025), how do Neutrophil Extracellular Traps (NETs) promote metastatic implantation in the omentum?",
+      "options": [
+        "They physically trap circulating tumor cells and induce mesothelial CXCL13 and innate-like B-cell IL-10 to expand Tregs",
+        "They directly kill all ovarian cancer cells in peritoneal fluid through perforin and granzyme B",
+        "They block high-endothelial venules (PNAd+ HEVs) so that neutrophils can never enter omental FALCs",
+        "They require inhibition of PAD4 and treatment with DNase in order to stabilize chromatin strands"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 46 shows that PAD4-dependent NETs trap circulating tumor cells in the pre-metastatic omental niche and activate a CXCL13 -> innate-like B cell -> CD22/ROS/SHP-1-SNO -> IL-10 -> Treg expansion cascade; PAD4 inhibitors or DNase prevent this implantation.",
+      "slideRef": "Slide 46"
+    },
+    {
+      "id": "m7-mcq-9",
+      "question": "Which epigenetic mechanism correctly matches the deregulation patterns shown on Slide 51?",
+      "options": [
+        "Loss of repressive H3K27me3 and gain of activating H3K27ac/H4K16ac increase transcription of MYC or Cyclin D1",
+        "Hypermethylation of the MAGE-A1 promoter reactivates normally silent oncogenes",
+        "Upregulation of p53-target miR-34a drives overexpression of MET in glioblastoma",
+        "Excess lncRNA HOTAIR recruits HATs to activate the tumor suppressor HOXD10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 51 shows that KDM6/4 (UTX/JMJD3) removes H3K27me3 and HATs add H3K27ac/H4K16ac to activate MYC or Cyclin D1; conversely, MAGE-A1 is hypomethylated, CDKN2A/MLH1 are hypermethylated, miR-34a is downregulated (raising MET), and HOTAIR recruits PRC2 to silence HOXD10.",
+      "slideRef": "Slide 51"
+    },
+    {
+      "id": "m7-mcq-10",
+      "question": "What is the central clinical goal of the next-paradigm adaptive therapy approach quoted from Dr. Robert Gatenby on Slide 66?",
+      "options": [
+        "Reducing drug doses to turn cancer into a controlled chronic disease while preserving high patient quality of life",
+        "Administering the highest tolerable toxic chemotherapy dose continuously to eradicate every cell immediately",
+        "Replacing all molecular diagnostics with classical Sanger sequencing of a single biopsy",
+        "Eliminating all normal stromal and immune cells from healthy organs prior to treatment"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 66 quotes Robert Gatenby, M.D.: focusing on reducing drug doses gives patients a better quality of life with the goal of turning cancer into a chronic disease that stays controlled without bothering the patient.",
+      "slideRef": "Slide 66"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "m7-fc-1",
+      "frontEn": "Neoplasm (Tumor) vs Cancer",
+      "frontVi": "Tân sinh (Khối u) vs Ung thư",
+      "backEn": "A tumor (neoplasm) is any abnormal mass of tissue from uncontrolled cell proliferation and may be benign or malignant. Cancer specifically refers to a malignant neoplasm with uncontrolled growth, local tissue invasion, and distant spread.",
+      "backVi": "Khối u (tân sinh) là khối mô bất thường do tăng sinh tế bào mất kiểm soát, có thể lành tính hoặc ác tính. Ung thư chỉ riêng khối u ác tính có tăng sinh mất kiểm soát, xâm lấn mô lân cận và di căn xa.",
+      "exampleEn": "A benign lipoma is a tumor, but only an invasive carcinoma that spreads is cancer.",
+      "exampleVi": "U mỡ lành tính là một khối u (tumor), nhưng chỉ ung thư biểu mô xâm lấn và di căn mới là ung thư (cancer).",
+      "memoryTipVi": "Tumor = lành hoặc ác; Cancer = ác tính (chữ C như Crab - con cua bám rễ).",
+      "slideRef": "Slide 5"
+    },
+    {
+      "id": "m7-fc-2",
+      "frontEn": "Oncogene vs Tumor Suppressor Gene",
+      "frontVi": "Gen sinh ung (Oncogene) vs Gen đè nén bướu (Tumor Suppressor)",
+      "backEn": "A proto-oncogene mutates into an oncogene that actively drives growth (e.g., KRAS, MYC, HER2/neu, BRAF). A tumor suppressor gene encodes a brake protein that regulates cell division and prevents uncontrolled growth (e.g., RB, p53, APC, BRCA2).",
+      "backVi": "Tiền gen sinh ung đột biến thành oncogene thúc đẩy tăng trưởng (KRAS, MYC, HER2/neu, BRAF). Gen đè nén bướu mã hóa protein kiểm soát phân bào và ngăn tăng sinh mất kiểm soát (RB, p53, APC, BRCA2).",
+      "exampleEn": "Hereditary cancers often involve germline loss of function in a tumor suppressor gene like BRCA2.",
+      "exampleVi": "Ung thư di truyền thường liên quan đến mất chức năng dòng mầm của gen đè nén bướu như BRCA2.",
+      "memoryTipVi": "Oncogene = bàn đạp ga (gain-of-function); Tumor suppressor = bàn đạp phanh (loss-of-function).",
+      "slideRef": "Slides 8–9"
+    },
+    {
+      "id": "m7-fc-3",
+      "frontEn": "Clonal Expansion",
+      "frontVi": "Tăng sinh dòng (Clonal expansion)",
+      "backEn": "Normally a hallmark of adaptive immunity, in cancer it is the process where one mutated cell gains a survival or growth advantage and divides rapidly to form a genetically uniform clonal population.",
+      "backVi": "Vốn là đặc trưng của miễn dịch thích nghi, nhưng trong ung thư đây là quá trình một tế bào đột biến có lợi thế sống sót/tăng trưởng phân chia nhanh tạo thành quần thể đơn dòng đồng nhất.",
+      "exampleEn": "Positive selection of a functional driver mutation triggers a clonal sweep.",
+      "exampleVi": "Chọn lọc dương tính một đột biến dẫn đường (driver) kích hoạt sự bành trướng toàn dòng.",
+      "memoryTipVi": "1 tế bào mang driver có lợi -> thắng thế các tế bào xung quanh -> tạo 1 dòng tế bào (clone).",
+      "slideRef": "Slide 10"
+    },
+    {
+      "id": "m7-fc-4",
+      "frontEn": "Linear vs Parallel Progression Metastasis",
+      "frontVi": "Di căn tiến triển tuyến tính vs tiến triển song song",
+      "backEn": "Linear progression assumes metastasis happens late after full primary tumor maturation. Parallel progression shows that tumor cells can disseminate early and evolve independently at distant sites ('Metastasis is not linear; it is evolutionary').",
+      "backVi": "Tiến triển tuyến tính cho rằng di căn xảy ra muộn sau khi u nguyên phát hoàn chỉnh. Tiến triển song song cho thấy tế bào u phát tán sớm và tiến hóa độc lập tại cơ quan đích.",
+      "exampleEn": "Primary and metastatic tumors in the same patient often carry divergent branch mutations.",
+      "exampleVi": "U nguyên phát và ổ di căn ở cùng một bệnh nhân thường mang các đột biến nhánh khác nhau.",
+      "memoryTipVi": "Slide 11 chốt: Di căn không đi theo đường thẳng, mà là quá trình tiến hóa song song.",
+      "slideRef": "Slide 11"
+    },
+    {
+      "id": "m7-fc-5",
+      "frontEn": "Driver Mutation vs Passenger Mutation",
+      "frontVi": "Đột biến dẫn đường (Driver) vs Đột biến hành khách (Passenger)",
+      "backEn": "Driver mutations promote cancer growth, give a selective advantage, and are often actionable drug targets. Passenger mutations accumulate randomly, confer no selective advantage, and are generally not actionable.",
+      "backVi": "Đột biến dẫn đường thúc đẩy ung thư phát triển, tạo lợi thế chọn lọc và thường nhắm trúng đích được. Đột biến hành khách không tạo lợi thế chọn lọc và thường không điều trị nhắm đích được.",
+      "exampleEn": "BRAF V600E is an actionable driver mutation, whereas neutral background SNVs are passengers.",
+      "exampleVi": "BRAF V600E là đột biến driver nhắm đích được, còn các biến thể trung tính đi kèm là passenger.",
+      "memoryTipVi": "Driver = người lái xe gây ung thư; Passenger = người đi nhờ không quyết định hướng đi.",
+      "slideRef": "Slide 14"
+    },
+    {
+      "id": "m7-fc-6",
+      "frontEn": "Oncogene Addiction",
+      "frontVi": "Nghiện gen sinh ung (Oncogene addiction)",
+      "backEn": "A phenomenon in which cancer cells rely heavily on a single activated oncogene or signaling pathway for survival and proliferation, making them uniquely vulnerable to targeted therapies.",
+      "backVi": "Hiện tượng tế bào ung thư phụ thuộc sống còn vào một gen sinh ung hoặc con đường tín hiệu bị hoạt hóa đặc hiệu, khiến chúng rất nhạy cảm với thuốc nhắm trúng đích.",
+      "exampleEn": "CML cells addicted to BCR-ABL undergo apoptosis when treated with Imatinib.",
+      "exampleVi": "Tế bào CML phụ thuộc BCR-ABL sẽ chết theo chương trình khi điều trị bằng Imatinib.",
+      "memoryTipVi": "Càng phụ thuộc 1 con đường -> càng dễ bị đánh sập bởi thuốc ức chế đúng con đường đó.",
+      "slideRef": "Slide 16"
+    },
+    {
+      "id": "m7-fc-7",
+      "frontEn": "Intrinsic vs Acquired Drug Resistance",
+      "frontVi": "Kháng thuốc nội tại vs Kháng thuốc mắc phải",
+      "backEn": "Intrinsic resistance selects pre-existing mutant subclones immediately under therapy. Acquired resistance starts from a homogeneous population that survives via non-genetic drug-tolerant states (e.g., ITGB4, CTNNB1, MET, PXN) and then acquires secondary mutations.",
+      "backVi": "Kháng nội tại chọn lọc ngay các tiểu dòng mang đột biến sẵn có. Kháng mắc phải xuất phát từ quần thể đồng nhất sống sót qua trạng thái dung nạp phi di truyền (tăng ITGB4, CTNNB1, MET, PXN) rồi mới tích lũy đột biến thứ phát.",
+      "exampleEn": "KRAS G12C tumors treated with Sotorasib or Adagrasib can relapse via either route.",
+      "exampleVi": "U mang KRAS G12C điều trị bằng Sotorasib hoặc Adagrasib có thể tái phát theo một trong hai cơ chế.",
+      "memoryTipVi": "Nội tại = đã có sẵn quân kháng; Mắc phải = ẩn nấp dung nạp trước rồi mới đột biến sau.",
+      "slideRef": "Slide 17"
+    },
+    {
+      "id": "m7-fc-8",
+      "frontEn": "Lineage-Dependent Outcome (BRAF V600E Paradox)",
+      "frontVi": "Đáp ứng phụ thuộc dòng tế bào (Nghịch lý BRAF V600E)",
+      "backEn": "Having the same driver mutation does not guarantee the same clinical response: BRAF V600E melanoma responds to BRAF inhibitors, whereas BRAF V600E colorectal cancer resists them via feedback activation of EGFR.",
+      "backVi": "Cùng một đột biến driver không cho kết quả lâm sàng giống nhau: u hắc tố BRAF V600E đáp ứng thuốc ức chế BRAF, nhưng ung thư đại trực tràng mang BRAF V600E lại kháng thuốc do hoạt hóa ngược EGFR.",
+      "exampleEn": "EGFR co-inhibition is needed in BRAF V600E colorectal cancer to block feedback escape.",
+      "exampleVi": "Cần ức chế phối hợp EGFR ở ung thư đại trực tràng BRAF V600E để chặn đường thoát phản hồi.",
+      "memoryTipVi": "Cùng 1 chìa khóa BRAF V600E, nhưng ở đại tràng có sẵn cửa thoát hiểm EGFR!",
+      "slideRef": "Slide 19"
+    },
+    {
+      "id": "m7-fc-9",
+      "frontEn": "Genetic vs Non-Genetic Heterogeneity",
+      "frontVi": "Tính không đồng nhất di truyền vs phi di truyền",
+      "backEn": "Genetic heterogeneity stems from DNA-level changes (subclones, CNVs, mutations). Non-genetic (cell state) heterogeneity stems from differences in gene expression creating proliferative, EMT-like, stem-like, or drug-tolerant persister states.",
+      "backVi": "Không đồng nhất di truyền do biến đổi mức DNA (tiểu dòng, CNV, đột biến mới). Không đồng nhất phi di truyền do khác biệt biểu hiện gen tạo trạng thái tăng sinh, giống EMT, giống tế bào gốc hoặc dung nạp thuốc.",
+      "exampleEn": "Persister cells survive EGFR TKI therapy temporarily without a new DNA mutation.",
+      "exampleVi": "Tế bào bền bỉ (persister) sống sót tạm thời qua thuốc ức chế EGFR mà không cần đột biến DNA mới.",
+      "memoryTipVi": "Di truyền = thay đổi trình tự DNA; Phi di truyền = cùng DNA nhưng đổi 'trạng thái phiên mã'.",
+      "slideRef": "Slide 21"
+    },
+    {
+      "id": "m7-fc-10",
+      "frontEn": "Branching vs Punctuated Evolution",
+      "frontVi": "Tiến hóa phân nhánh vs Tiến hóa ngắt quãng",
+      "backEn": "Branching evolution forms a phylogenetic tree of coexisting subclones over time. Punctuated evolution produces massive genomic diversity in sudden bursts at tumor initiation rather than gradually.",
+      "backVi": "Tiến hóa phân nhánh tạo cây phát sinh gồm nhiều tiểu dòng cùng tồn tại. Tiến hóa ngắt quãng tạo biến động hệ gen đột ngột theo từng đợt bùng phát chứ không từ từ.",
+      "exampleEn": "Multi-region sequencing reveals branched phylogenetic trees within a single tumor.",
+      "exampleVi": "Giải trình tự đa vùng cho thấy cây tiến hóa phân nhánh ngay trong một khối u duy nhất.",
+      "memoryTipVi": "Branching = cành cây (phylogenetic tree); Punctuated = bùng nổ đột ngột (bursts).",
+      "slideRef": "Slide 22"
+    },
+    {
+      "id": "m7-fc-11",
+      "frontEn": "Tumor Microenvironment (TME) & Stromal Cells",
+      "frontVi": "Vi môi trường khối u (TME) & Tế bào đệm (Stromal cells)",
+      "backEn": "The TME is the dynamic ecosystem surrounding cancer cells—containing cellular (immune, fibroblasts, endothelial, resident cells), physical (ECM, blood vessels), molecular (cytokines, exosomes), and metabolic (ROS, pH) components. 'Stroma' comes from Greek strôma ('bed').",
+      "backVi": "TME là hệ sinh thái động quanh tế bào ung thư gồm thành phần tế bào (miễn dịch, nguyên bào sợi, nội mô, tế bào cư trú), cấu trúc vật lý (ECM, mạch máu), phân tử (cytokine, exosome) và chuyển hóa (ROS, pH). 'Stroma' tiếng Hy Lạp nghĩa là 'giường/nền'.",
+      "exampleEn": "Fibroblasts in the stroma remodel the ECM and secrete TGF-beta to shield cancer cells.",
+      "exampleVi": "Nguyên bào sợi trong mô đệm tái cấu trúc ECM và tiết TGF-beta bảo vệ tế bào ung thư.",
+      "memoryTipVi": "TME = 4 lớp: Tế bào + Vật lý (ECM/mạch) + Phân tử (cytokine/exosome) + Chuyển hóa (ROS/pH).",
+      "slideRef": "Slides 26–27"
+    },
+    {
+      "id": "m7-fc-12",
+      "frontEn": "Five-Step Metastasis Cascade",
+      "frontVi": "Thác di căn 5 bước",
+      "backEn": "Metastasis requires five sequential steps where an intrinsic program meets a permissive niche: (1) Invasion, (2) Intravasation, (3) Circulation, (4) Extravasation, and (5) Colonization.",
+      "backVi": "Di căn gồm 5 bước nối tiếp nơi chương trình nội tại gặp ổ mô thuận lợi: (1) Xâm lấn, (2) Xâm nhập mạch, (3) Tuần hoàn trong máu/bạch huyết, (4) Thoát mạch, và (5) Định cư tạo ổ di căn.",
+      "exampleEn": "Platelets protect circulating tumor cells during circulation, while ATP/P2Y2 aids extravasation.",
+      "exampleVi": "Tiểu cầu che chở tế bào u khi tuần hoàn, còn ATP/P2Y2 hỗ trợ thoát mạch.",
+      "memoryTipVi": "Nhớ thứ tự: Inva -> Intra -> Circu -> Extra -> Colon (Xâm -> Vào mạch -> Trôi -> Ra mạch -> Đóng đô).",
+      "slideRef": "Slide 30"
+    },
+    {
+      "id": "m7-fc-13",
+      "frontEn": "Seed and Soil Hypothesis (Stephen Paget, 1889)",
+      "frontVi": "Giả thuyết Hạt giống và Đất trồng (Stephen Paget, 1889)",
+      "backEn": "Proposed by Stephen Paget in 1889, it states that disseminating cancer cells ('seeds') only grow into metastases when they land in a compatible organ microenvironment ('soil').",
+      "backVi": "Do Stephen Paget đề xuất năm 1889: tế bào ung thư phát tán ('hạt giống') chỉ phát triển thành ổ di căn khi gặp vi môi trường cơ quan đích tương thích ('đất trồng').",
+      "exampleEn": "Organotropism—such as prostate cancer favoring bone—reflects tissue-specific soil ecosystems.",
+      "exampleVi": "Tính hướng cơ quan—như ung thư tuyến tiền liệt hay di căn xương—phản ánh hệ sinh thái 'đất' đặc hiệu mô.",
+      "memoryTipVi": "Seed = tế bào u (intrinsic); Soil = vi môi trường cơ quan đích (extrinsic niche).",
+      "slideRef": "Slides 31, 42"
+    },
+    {
+      "id": "m7-fc-14",
+      "frontEn": "Cancer as a Systemic Ecosystem (Onco-Sphere)",
+      "frontVi": "Ung thư như một hệ sinh thái toàn thân",
+      "backEn": "A modern paradigm viewing cancer across primary, regional, and distal scales connected by systemic metabolism, immune redistribution, exosome communications, and organ-specific conditioning; peripheral tumors can even disrupt host sleep-wake states.",
+      "backVi": "Hệ hình hiện đại nhìn nhận ung thư xuyên suốt từ u nguyên phát, vùng đến toàn thân qua chuyển hóa hệ thống, tái phân bố miễn dịch, tín hiệu exosome và điều hòa cơ quan đích; u ngoại vi thậm chí làm rối loạn chu kỳ ngủ-thức.",
+      "exampleEn": "Primary tumors release exosomes into blood to condition distant lungs or liver before metastasis.",
+      "exampleVi": "U nguyên phát phóng thích exosome vào máu để chuẩn bị phổi hoặc gan trước khi di căn tới.",
+      "memoryTipVi": "Ung thư tái lập trình cả vật chủ (Cancer reprograms the host), không chỉ nằm gọn trong khối u.",
+      "slideRef": "Slides 32–33"
+    },
+    {
+      "id": "m7-fc-15",
+      "frontEn": "Cancer Immune Editing (3 E's)",
+      "frontVi": "Chỉnh sửa miễn dịch ung thư (3 pha chữ E)",
+      "backEn": "Immune surveillance evolves into immune editing across three phases: Elimination (killing of immunogenic cells), Equilibrium (tumor dormancy under immune pressure), and Escape (survival and growth of immune-evasive variants via TAMs, MDSCs, Tregs, and PD-L1).",
+      "backVi": "Giám sát miễn dịch chuyển thành chỉnh sửa miễn dịch qua 3 pha: Loại bỏ (Elimination), Cân bằng/ngủ yên (Equilibrium), và Thoát miễn dịch (Escape nhờ TAM, MDSC, Treg, PD-L1).",
+      "exampleEn": "Immune-mediated selective pressure follows the sequence: Killing -> Selection -> Survival.",
+      "exampleVi": "Áp lực chọn lọc miễn dịch đi theo trình tự: Tiêu diệt -> Chọn lọc -> Sống sót.",
+      "memoryTipVi": "3 chữ E: Elimination -> Equilibrium -> Escape (Giết -> Kìm -> Thoát).",
+      "slideRef": "Slide 35"
+    },
+    {
+      "id": "m7-fc-16",
+      "frontEn": "Hot Tumor vs Cold Tumor",
+      "frontVi": "Khối u 'Nóng' vs Khối u 'Lạnh'",
+      "backEn": "Hot tumors are immune-inflamed with abundant T-cell infiltration and better immunotherapy response. Cold tumors include immune-desert (few antigens/chemokines) and immune-excluded (T cells blocked outside stroma). Hot and cold are dynamic phases, not fixed states.",
+      "backVi": "U 'nóng' (immune-inflamed) giàu tế bào T xâm nhập và đáp ứng tốt với miễn dịch trị liệu. U 'lạnh' gồm sa mạc miễn dịch (immune-desert) và loại trừ miễn dịch (immune-excluded). Đây là các pha động, không cố định.",
+      "exampleEn": "Spatial and temporal shifts can turn a hot region into an immune-excluded cold niche.",
+      "exampleVi": "Biến đổi theo không gian và thời gian có thể khiến vùng u nóng chuyển sang trạng thái lạnh.",
+      "memoryTipVi": "Cold có 2 kiểu: Desert (vắng bóng T cell) & Excluded (T cell kẹt ngoài hàng rào mô đệm).",
+      "slideRef": "Slide 36"
+    },
+    {
+      "id": "m7-fc-17",
+      "frontEn": "Pre-Metastatic Niche (PMN) & Temporal Stages",
+      "frontVi": "Ổ tiền di căn (PMN) & 4 giai đoạn thời gian",
+      "backEn": "Primary tumor-derived factors (TDSFs, EVs) remodel distant tissue before tumor cells arrive via inflammation, vascular permeability, lymphangiogenesis, immunosuppression, organotropism, and stromal reprogramming across 4 stages: Priming -> Licensing -> Initiation -> Progression.",
+      "backVi": "Các yếu tố từ u nguyên phát (TDSFs, EVs) tái cấu trúc mô xa trước khi tế bào u đến thông qua 6 cơ chế và 4 giai đoạn: Khởi mồi (Priming) -> Cấp phép (Licensing) -> Khởi phát (Initiation) -> Tiến triển (Progression).",
+      "exampleEn": "Myeloid-driven reshaping precedes tumor cell colonization.",
+      "exampleVi": "Quá trình tái cấu trúc do tế bào dòng tủy dẫn dắt diễn ra trước khi tế bào u đến định cư.",
+      "memoryTipVi": "Nhớ câu chốt Slide 41: Dòng tủy dọn ổ trước, tế bào u mới đến sau (Priming -> Licensing -> Initiation -> Progression).",
+      "slideRef": "Slides 40–41"
+    },
+    {
+      "id": "m7-fc-18",
+      "frontEn": "Tissue-Resident Macrophages in Organotropism",
+      "frontVi": "Đại thực bào cư trú mô trong di căn hướng cơ quan",
+      "backEn": "Organ-specific metastasis reflects tissue-resident immune ecosystems: alveolar macrophages in the lung, microglia in the brain, Kupffer cells in the liver, and bone marrow-derived myeloid cells/osteoclasts in bone.",
+      "backVi": "Di căn đặc hiệu cơ quan phản ánh hệ sinh thái miễn dịch cư trú tại mô: đại thực bào phế nang (phổi), vi bào đệm/microglia (não), tế bào Kupffer (gan), và tế bào tủy xương/hủy cốt bào (xương).",
+      "exampleEn": "Kupffer cells interact with incoming tumor cells via Gal-9/Tim-3 and PD-L1 in liver metastasis.",
+      "exampleVi": "Tế bào Kupffer tương tác với tế bào u qua Gal-9/Tim-3 và PD-L1 trong di căn gan.",
+      "memoryTipVi": "Phổi = Alveolar; Não = Microglia; Gan = Kupffer; Xương = BM-derived myeloid.",
+      "slideRef": "Slides 42–43"
+    },
+    {
+      "id": "m7-fc-19",
+      "frontEn": "Omental Milky Spots (FALCs) & NETs",
+      "frontVi": "Đốm sữa mạc nối lớn (FALCs) & Bẫy ngoại bào bạch cầu trung tính (NETs)",
+      "backEn": "Omental FALCs contain T/B cells, macrophages, and PNAd+ HEVs. Ovarian tumors attract neutrophils that activate ROS and PAD4 (arginine -> citrulline on histones) to release chromatin NETs, trapping tumor cells and inducing CXCL13/IL-10/Tregs; PAD4 inhibitors or DNase block this.",
+      "backVi": "FALCs mạc nối lớn chứa tế bào T/B, đại thực bào và tĩnh mạch nội mô cao PNAd+ HEVs. U buồng trứng gọi bạch cầu trung tính hoạt hóa ROS và PAD4 (chuyển arginine -> citrulline trên histone) phóng thích mạng DNA NETs bẫy tế bào u và kích hoạt trục CXCL13/IL-10/Treg; thuốc ức chế PAD4 hoặc DNase chặn được quá trình này.",
+      "exampleEn": "NETs activate mesothelial CXCL13 and CD22/ROS/SHP-1-SNO signaling in innate-like B cells to expand Tregs.",
+      "exampleVi": "NETs kích thích tế bào trung biểu mô tiết CXCL13 và hoạt hóa CD22/ROS/SHP-1-SNO ở tế bào B bẩm sinh để tăng sinh Treg.",
+      "memoryTipVi": "Nghiên cứu chủ chốt của GS. WonJae Lee (2019, 2025): ROS -> PAD4 -> Citrulline -> NETs -> Bẫy CTC + Treg!",
+      "slideRef": "Slides 45–46"
+    },
+    {
+      "id": "m7-fc-20",
+      "frontEn": "Non-Genetic Plasticity & Epigenetic Reprogramming",
+      "frontVi": "Tính dẻo phi di truyền & Tái lập trình biểu sinh",
+      "backEn": "Inflammation, hypoxia, and therapy stress trigger reversible cell state transitions without new DNA mutations via chromatin remodeling (H3K27me3 loss / H3K27ac gain), DNA methylation shifts (MAGE-A1 hypomethylation; CDKN2A/MLH1 hypermethylation), and ncRNAs (miR-34a loss; HOTAIR/PRC2).",
+      "backVi": "Viêm, thiếu oxy và stress điều trị gây chuyển đổi trạng thái tế bào đảo ngược được mà không cần đột biến DNA mới, thông qua tái cấu trúc nhiễm sắc chất, methyl hóa DNA và RNA không mã hóa (mất miR-34a, tăng HOTAIR/PRC2).",
+      "exampleEn": "Downregulation of p53-target miR-34a raises MET expression and promotes tumor growth.",
+      "exampleVi": "Giảm miR-34a (đích của p53) làm tăng biểu hiện MET và thúc đẩy tăng trưởng khối u.",
+      "memoryTipVi": "Evolution can occur without new genetic mutation — tế bào đổi 'phần mềm' biểu sinh để sống sót.",
+      "slideRef": "Slides 50–51"
+    },
+    {
+      "id": "m7-fc-21",
+      "frontEn": "Single-Cell Sequencing vs Spatial Transcriptomics",
+      "frontVi": "Giải trình tự đơn bào vs Phiên mã học không gian",
+      "backEn": "Single-cell sequencing replaces bulk averages to reveal intratumoral subtypes, state-vs-mutation differences, TME composition, and lineage trajectories—but loses tissue geometry. Spatial transcriptomics preserves spatial coordinates to map cellular neighborhoods and restricted signaling.",
+      "backVi": "Giải trình tự đơn bào thay thế tín hiệu trung bình của mẫu gộp để thấy rõ tiểu nhóm, trạng thái tế bào khác biệt đột biến, TME và quỹ đạo dòng—nhưng mất vị trí không gian. Phiên mã học không gian giữ lại tọa độ mô để lập bản đồ vùng lân cận tế bào.",
+      "exampleEn": "Spatial transcriptomics shows whether CD8+ T cells are excluded at the stroma or infiltrating tumor nests.",
+      "exampleVi": "Phiên mã học không gian cho thấy tế bào T CD8+ bị chặn ở mô đệm hay đã xâm nhập vào ổ tế bào u.",
+      "memoryTipVi": "Single-cell = biết 'ai là ai' nhưng mất bản đồ; Spatial = giữ nguyên bản đồ vị trí trong mô.",
+      "slideRef": "Slides 53–55"
+    },
+    {
+      "id": "m7-fc-22",
+      "frontEn": "Immune Education Failure & Adaptive Therapy",
+      "frontVi": "Thất bại giáo dục miễn dịch & Liệu pháp thích nghi",
+      "backEn": "Unlike normal immune education (Antigen -> APC -> Activated T cell -> Memory -> Resolution), cancer drives chronic stimulation -> Exhausted T cell (PD-1↑) -> Tolerance. To counter real-time resistance evolution, Robert Gatenby's adaptive therapy reduces drug doses to control cancer as a chronic disease and preserve quality of life.",
+      "backVi": "Khác với giáo dục miễn dịch bình thường (Kháng nguyên -> APC -> T hoạt hóa -> Trí nhớ -> Kết thúc viêm), ung thư gây kích thích mạn tính -> T cạn kiệt (PD-1↑) -> Dung nạp miễn dịch. Liệu pháp thích nghi của Robert Gatenby giảm liều thuốc để kiểm soát ung thư như bệnh mạn tính và giữ chất lượng sống.",
+      "exampleEn": "Tumors also behave like 'wounds that do not heal' (Dvorak, 1986) with persistent inflammation and ECM remodeling.",
+      "exampleVi": "Khối u cũng giống 'vết thương không bao giờ lành' (Dvorak, 1986) với viêm kéo dài và tái cấu trúc ECM.",
+      "memoryTipVi": "Thay vì đánh liều tối đa gây chọn lọc dòng kháng, Gatenby dùng liều thấp để chung sống ổn định.",
+      "slideRef": "Slides 62, 64–66"
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+  "id": "m5",
+  "order": 5,
+  "week": "Week 11",
+  "title": "5. Genomic Instability & DNA Damage Response",
+  "shortTitle": "DNA Damage & Repair",
+  "professor": "Prof. Kyung Yong Lee",
+  "sourceFile": "w11 Genomic_Instability_and_DNA_Damage_Repair_11252026.pdf",
+  "themeColor": "#b45309",
+  "overview": "Every human cell suffers 10^4 to 10^5 DNA lesions per day from endogenous and exogenous sources. Normal cells use specialized repair pathways and DNA damage response (DDR) checkpoints to protect genome integrity. When repair fails, mutations accumulate and drive genomic instability, a core hallmark of cancer. Importantly, losing one repair pathway forces cancer cells to rely on a backup pathway, creating druggable synthetic lethality targets such as PARP inhibitors in BRCA1/2-mutant tumors, WRN inhibitors in MSI-high tumors, and ATR/PKMYT1 inhibitors in replication-stressed cancers.",
+  "bigPictureFlow": [
+    {
+      "step": 1,
+      "label": "DNA Damage",
+      "detail": "Cells face 10^4–10^5 daily lesions from ROS, deamination, depurination, UV, radiation, and crosslinkers."
+    },
+    {
+      "step": 2,
+      "label": "Lesion-Specific Repair",
+      "detail": "Small base lesions use Direct Reversal or BER; bulky adducts use NER; replication errors use MMR; ICLs use Fanconi Anemia + TLS + HR."
+    },
+    {
+      "step": 3,
+      "label": "DDR Signaling",
+      "detail": "Sensors (MRN for DSBs; RPA-ATRIP for ssDNA) activate ATM-CHK2 and ATR-CHK1 kinases to trigger p53/WEE1 arrest or apoptosis."
+    },
+    {
+      "step": 4,
+      "label": "DSB Repair Choice",
+      "detail": "NHEJ dominates in G0/G1 (error-prone); HR dominates in S/G2 (error-free); Alt-EJ (Pol theta) and SSA (RAD52) act as mutagenic backups."
+    },
+    {
+      "step": 5,
+      "label": "Genomic Instability & Cancer",
+      "detail": "Unrepaired or misrepaired lesions accumulate 2–8 driver mutations with age and accelerate tumorigenesis."
+    },
+    {
+      "step": 6,
+      "label": "Synthetic Lethality & Resistance",
+      "detail": "HR-deficient cancers die from PARP trapping and fork collapse, while TLK1/2 or LC8-53BP1 loss restores HR and drives PARPi resistance."
+    }
+  ],
+  "sections": [
+    {
+      "id": "m5-s1",
+      "title": "Genomic Instability, Peto's Paradox & Chemical DNA Lesions",
+      "slideRange": "Slides 1–16",
+      "summary": "Cancer is a disease of the genome driven by accumulating DNA mutations over time. Cells suffer 10^4 to 10^5 spontaneous lesions every day, including hydrolytic depurination and cytosine deamination, which convert epigenetic 5-methylcytosine marks into permanent C-to-T mutation hotspots.",
+      "keyPoints": [
+        "Edwin Smith Papyrus (c. 1600 BCE) recorded breast cancer as untreatable; today, BRCA1/2-mutant cancers receive PARP inhibitors and MSI-high cancers receive immune checkpoint blockade.",
+        "Peto's Paradox: Large, long-lived animals do not get more cancer. Elephants (~5,000 kg, cancer mortality <5%) carry ~20 copies of TP53 to eliminate damaged cells by apoptosis.",
+        "Bowhead whales (>80,000 kg, >200 years) express ~100x higher CIRBP, enabling faster and more accurate DSB repair (NHEJ and HR) and lower mutation rates.",
+        "Typical solid tumors carry 2–8 driver mutations. Age is the strongest risk factor because mutations accumulate with cell divisions.",
+        "Intracellular DNA decay targets bases and the backbone via hydrolytic attack, oxidative damage (ROS), and nonenzymatic methylation by S-adenosylmethionine (SAM).",
+        "Depurination removes adenine or guanine by hydrolyzing the beta-N-glycosidic bond, leaving an apurinic (AP) site with a -OH on deoxyribose; replication across an AP site often causes a deletion.",
+        "Spontaneous deamination converts Cytosine to Uracil (releasing NH3), Adenine to Hypoxanthine, and Guanine to Xanthine. Thymine has no amino group, so it undergoes NO deamination.",
+        "Cytosine methylation (5mC) by DNMTs (using SAM) is oxidized by TET dioxygenases into 5hmC, 5fC, and 5caC for demethylation.",
+        "5-methylcytosine (5mC) at CpG islands is a major mutational hotspot. Spontaneous deamination turns 5mC directly into Thymine (a normal DNA base), creating hard-to-fix G:T mismatches and C:G -> T:A transitions.",
+        "Bisulfite sequencing is the gold standard for single-nucleotide methylation mapping: bisulfite converts unmethylated C to U, whereas 5mC is protected and remains C."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m5/slide_05.jpg",
+          "slide": 5,
+          "caption": "Cancer Is a Disease of the Genome (Slide 5)",
+          "explanation": "Shows the five-step cascade from daily DNA damage (10^4–10^5 lesions/cell/day) through incomplete repair, permanent mutations, age-dependent accumulation, and cancer (2–8 driver mutations). Genomic instability accelerates this entire process."
+        },
+        {
+          "src": "assets/figures/m5/slide_12.jpg",
+          "slide": 12,
+          "caption": "How Deamination and Depurination Produce Mutations (Slide 12)",
+          "explanation": "Left: Deaminated cytosine becomes uracil, pairs with adenine during DNA replication, and changes a G-C pair into an A-T pair in one daughter duplex. Right: Depurinated adenine leaves an empty site on the template strand, deleting an A-T base pair after replication."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Deamination Products & 5mC Hotspot",
+          "content": "Cytosine deaminates to Uracil, Adenine to Hypoxanthine, Guanine to Xanthine, and 5-methylcytosine (5mC) directly to Thymine. Thymine does NOT undergo deamination. Because T is a normal DNA base, 5mC deamination at CpG islands is the top source of C->T transition mutations."
+        },
+        {
+          "type": "trap",
+          "title": "Bisulfite Sequencing Specificity",
+          "content": "Bisulfite chemically converts unmethylated cytosine to uracil, NOT 5-methylcytosine. Students often reverse this rule on MCQs."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Peto's Paradox Two Strategies",
+          "content": "Elephants suppress cancer by extra TP53 copies (~20) triggering apoptosis (eliminate damaged cells), whereas Bowhead whales suppress cancer via ~100x higher CIRBP boosting NHEJ/HR fidelity (repair damage better)."
+        }
+      ]
+    },
+    {
+      "id": "m5-s2",
+      "title": "Repair Pathway Overview, Direct Reversal & Base Excision Repair (BER)",
+      "slideRange": "Slides 17–20",
+      "summary": "Cells match each lesion type to a dedicated repair pathway. Small base modifications are fixed either by single-enzyme Direct Reversal (MGMT, AlkBH) without DNA synthesis, or by Base Excision Repair (BER), which removes damaged bases via DNA glycosylases and APE1.",
+      "keyPoints": [
+        "Lesion severity increases from small base damage (BER, Direct Reversal) to SSBs, bulky adducts (NER), replication mismatches (MMR), fork-blocking lesions (TLS), interstrand crosslinks (FA), and double-strand breaks (NHEJ, HR, Alt-EJ, SSA).",
+        "Direct Reversal requires NO DNA synthesis and NO strand excision. MGMT (O6-methylguanine-DNA methyltransferase) transfers the methyl group from O6-methylguanine onto itself in a suicide reaction, forming a dead methylated MGMT enzyme.",
+        "AlkBH dioxygenases (ALKBH2, ALKBH3) repair 1-methyladenine (1-meA) and 3-methylcytosine (3-meC) by oxidative demethylation. This cycling reaction requires Fe2+, alpha-ketoglutarate (alpha-KG), and O2 (releasing HCHO and CO2).",
+        "7-methylguanine and 3-methyladenine are NOT repaired by direct reversal; instead, they are removed by excision repair (BER/NER).",
+        "BER fixes small, non-bulky lesions such as 8-oxoG, deaminated bases (C->U), alkylated bases, and spontaneous AP sites in 4 steps: (1) DNA glycosylase flips out the damaged base and cleaves the N-glycosidic bond to make an AP site; (2) APE1 cuts the sugar-phosphate backbone to leave 3'-OH and 5'-phosphate ends; (3) Gap filling via Short-patch BER (Pol beta inserts 1 nt) or Long-patch BER (Pol delta/epsilon + PCNA + FEN1 replace 2–10 nt); (4) DNA ligase I or III seals the nick.",
+        "Key DNA glycosylases: UNG (removes uracil), OGG1 (removes 8-oxoG), MUTYH (removes A mispaired opposite 8-oxoG), NTH1/NEIL1–3 (oxidized pyrimidines), AAG/MPG (alkylated 3-meA, 7-meG), and TDG/MBD4 (T or U mispaired with G after 5mC/C deamination).",
+        "Trapped Topoisomerase I (TOP1) creates a single-strand break with a 3'-tyrosyl end. PARP1 senses the SSB and recruits XRCC1, TDP1 (removes 3'-TOP1), PNKP (restores 3'-OH and 5'-P), Pol beta, and DNA ligase III-XRCC1."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m5/slide_19.jpg",
+          "slide": 19,
+          "caption": "Base Excision Repair (BER) & Top1-SSB Repair (Slide 19)",
+          "explanation": "Compares classical BER (left: OGG1/APE1, PARP1-XRCC1-Pol beta-LIG3 for Short-patch BER) with Long-patch BER and TOP1-induced SSB repair (right: PARP1, XRCC1, TDP1, PNKP, Pol delta/epsilon + PCNA, FEN1, LIG1)."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "MGMT Suicide vs AlkBH Cycling",
+          "content": "MGMT is a stoichiometric suicide enzyme (one MGMT repairs one O6-meG and is degraded). In contrast, ALKBH2/3 are Fe2+/alpha-KG/O2-dependent dioxygenases that cycle catalytically to fix 1-meA and 3-meC."
+        },
+        {
+          "type": "trap",
+          "title": "OGG1 vs MUTYH on 8-oxoG Lesions",
+          "content": "OGG1 removes the damaged 8-oxoG base itself, whereas MUTYH removes the undamaged Adenine mispaired opposite 8-oxoG. Germline MUTYH deficiency causes MUTYH-associated polyposis."
+        },
+        {
+          "type": "must-know",
+          "title": "Short-Patch vs Long-Patch BER & TOP1-SSB",
+          "content": "Short-patch BER replaces 1 nucleotide using Pol beta and Ligase III. Long-patch BER replaces 2–10 nucleotides using Pol delta/epsilon, PCNA, FEN1, and Ligase I. Trapped TOP1 requires TDP1 + PNKP + PARP1."
+        }
+      ]
+    },
+    {
+      "id": "m5-s3",
+      "title": "UV Damage, Nucleotide Excision Repair (NER) & XP vs Cockayne Syndrome",
+      "slideRange": "Slides 21–26",
+      "summary": "Nucleotide Excision Repair (NER) removes bulky, helix-distorting lesions such as UV-induced cyclobutane pyrimidine dimers (CPDs), 6-4 photoproducts, and large chemical adducts. Defects in NER genes cause distinct clinical syndromes: cancer-prone Xeroderma Pigmentosum (XP) or growth-defective Cockayne Syndrome (CS).",
+      "keyPoints": [
+        "UVB (280–320 nm) directly induces CPDs and 6-4 photoproducts (thymine dimers) that block both DNA replication and transcription. UVA (320–400 nm) generates ROS and peroxynitrite causing melanin oxidation and chemiexcitation.",
+        "Direct reversal of UV dimers via DNA photolyase (320–500 nm light) occurs in many non-placental organisms, whereas humans rely on NER.",
+        "NER has two recognition branches that converge on one core machinery: Global Genome NER (GG-NER) uses XPC–RAD23B and DDB1–DDB2 (XPE) to scan the entire genome; Transcription-Coupled NER (TC-NER) detects stalled RNA Polymerase II on transcribed strands and recruits CSA (ERCC8) and CSB (ERCC6).",
+        "Step 2 (Opening & Verification): The TFIIH complex (containing XPB and XPD helicases) unwinds the DNA bubble around the lesion, while XPA and RPA verify the lesion and stabilize ssDNA.",
+        "Step 3 (Dual Incision): Two structure-specific endonucleases cut the damaged strand—XPF–ERCC1 cuts on the 5' side and XPG cuts on the 3' side—releasing a ~24–32 nucleotide fragment.",
+        "Steps 4–5 (Resynthesis & Ligation): DNA polymerase delta or epsilon with PCNA and RFC fills the gap using the intact strand as template, and DNA ligase I seals the nick.",
+        "Xeroderma Pigmentosum (XP): Defects in XPA–XPG cause extreme UV sensitivity, early freckling, solar keratoses, corneal ulcerations, and early/multiple skin and eye cancers.",
+        "Cockayne Syndrome (CS): Defects mostly in CSA (ERCC8) or CSB (ERCC6) block TC-NER. Persistent transcription-blocking lesions stall RNA Pol II, causing apoptosis, severe growth failure, neurodevelopmental delay, and premature aging (progeroid features), but minimal skin cancer risk."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m5/slide_24.jpg",
+          "slide": 24,
+          "caption": "Nucleotide Excision Repair (NER) Stepwise Pathway (Slide 24)",
+          "explanation": "Illustrates bulky lesion recognition by XPC/23B, DNA unwinding by TFIIH (XPB/XPD), RPA/XPA verification, dual incision by XPF-ERCC1 (5' side) and XPG (3' side) releasing a 24–32 nt oligomer, gap filling by Pol delta/RFC/PCNA, and ligation."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "NER Cut Sides & Fragment Size",
+          "content": "In NER dual incision, XPF–ERCC1 cuts the 5' side of the lesion and XPG cuts the 3' side, excising an oligonucleotide of ~24–32 nucleotides."
+        },
+        {
+          "type": "clinical-link",
+          "title": "XP vs Cockayne Syndrome Distinction",
+          "content": "XP patients (GG-NER/core NER defects) have extreme skin cancer risk at an early age. Cockayne Syndrome patients (TC-NER defects in CSA/CSB) have severe growth failure, neurodegeneration, and premature aging due to stalled RNA Pol II, with NO strong skin-cancer predisposition."
+        }
+      ]
+    },
+    {
+      "id": "m5-s4",
+      "title": "Mismatch Repair (MMR), Lynch Syndrome, TLS & Fanconi Anemia (ICL)",
+      "slideRange": "Slides 27–33",
+      "summary": "Post-replicative Mismatch Repair (MMR) corrects base-base mismatches and small insertion-deletion loops (IDLs) to prevent microsatellite instability (MSI). When replication forks stall at unremoved lesions or interstrand crosslinks (ICLs), cells use error-prone Translesion Synthesis (TLS) and the Fanconi Anemia pathway.",
+      "keyPoints": [
+        "MMR acts after replication in dividing cells. MutSalpha (MSH2–MSH6) recognizes base-base mismatches and small IDLs, while MutSbeta (MSH2–MSH3) recognizes larger IDLs.",
+        "MutS recruits MutLalpha (MLH1–PMS2), which discriminates the newly synthesized strand (via nicks/PCNA signals). EXO1 excises past the mismatch, RPA coats ssDNA, Pol delta (+ PCNA/RFC) resynthesizes, and DNA ligase I seals the nick.",
+        "Germline mutations in MLH1, MSH2, MSH6, or PMS2 cause Lynch syndrome (hereditary, early-onset colorectal cancer) with MSI-high (MSI-H / dMMR) tumors. Many DDR genes (MRE11, RAD50, ATR, BLM) carry coding microsatellites mutated in MSI-H tumors.",
+        "Temozolomide (TMZ) cytotoxicity depends on both MGMT and MMR: MGMT+ tumors remove O6-Me-G and survive; MGMT-/MMR+ tumors enter futile MMR cycles on the new strand, causing DSBs and ATR–CHK1 apoptosis; MGMT-/MMR- tumors tolerate O6-Me-G and resist TMZ and platinum drugs.",
+        "Translesion Synthesis (TLS) is a DNA damage tolerance mechanism, not true repair. When Pol delta/epsilon stalls at a bulky lesion, Rad6 (E2)–Rad18 (E3) monoubiquitinates PCNA, recruiting low-fidelity inserter TLS Pols (Pol eta, iota, kappa, REV1) and extender Pol zeta to bypass the lesion at the cost of increased mutagenesis. POLH (Pol eta) loss causes XP variant.",
+        "Interstrand Crosslinks (ICLs) covalently link both DNA strands and block replication. The Fanconi Anemia (FA) pathway operates in S phase: FANCM/FAAP24 senses stalled forks and activates the FA core complex to monoubiquitinate FANCI–FANCD2 (reversed by USP1–UAF1).",
+        "Monoubiquitinated FANCI–FANCD2 recruits nucleases (SLX4/FANCP, XPF/FANCQ, MUS81–EME1, SLX1) for dual incisions ('unhooking'), followed by TLS (Pol zeta/REV1), NER removal of the remnant, and Homologous Recombination (BRCA1/FANCS, BRCA2/FANCD1, PALB2/FANCN, RAD51/FANCR) to fix the DSB.",
+        "Loss of the FA pathway causes Fanconi Anemia (autosomal recessive): chromosomal breakage, bone-marrow failure (aplastic/macrocytic anemia), developmental anomalies (absent/hypoplastic thumb, short stature), and predisposition to AML and solid tumors."
+      ],
+      "tables": [
+        {
+          "title": "Comparison of Major DNA Repair & Tolerance Pathways (BER vs NER vs MMR vs TLS vs FA vs NHEJ vs HR)",
+          "headers": ["Pathway", "Target DNA Lesion", "Key Sensors / Recognition", "Core Processing / Synthesis Factors", "Cell Cycle & Fidelity", "Human Disease / Clinical Link"],
+          "rows": [
+            ["Direct Reversal", "O6-meG; 1-meA, 3-meC", "MGMT; ALKBH2/3", "MGMT (suicide methyl transfer); ALKBH (Fe2+, alpha-KG, O2 cycling)", "All phases; High (no DNA synthesis)", "MGMT silencing predicts TMZ sensitivity"],
+            ["BER", "Oxidized (8-oxoG), deaminated (U), alkylated bases, AP sites", "DNA glycosylases (UNG, OGG1, MUTYH, TDG); PARP1 (SSBs)", "APE1, TDP1/PNKP (TOP1), Pol beta (short 1 nt) or Pol delta/epsilon + PCNA + FEN1 (long 2–10 nt), Ligase I/III", "All phases; High fidelity", "MUTYH polyposis; PARP1 target for PARPi"],
+            ["NER", "Bulky adducts, UV dimers (CPD, 6-4PP)", "GG-NER: XPC-RAD23B, DDB1/2; TC-NER: stalled RNA Pol II, CSA, CSB", "TFIIH (XPB, XPD), XPA, RPA, XPF-ERCC1 (5' cut), XPG (3' cut), ~24–32 nt excised, Pol delta/epsilon, Ligase I", "All phases; High fidelity", "Xeroderma Pigmentosum (skin cancer); Cockayne Syndrome (growth/neuro)"],
+            ["MMR", "Replication mismatches, small IDLs", "MutSalpha (MSH2-MSH6), MutSbeta (MSH2-MSH3)", "MutLalpha (MLH1-PMS2), EXO1, RPA, Pol delta/epsilon + PCNA/RFC, Ligase I", "Post-replication (S phase); High fidelity", "Lynch syndrome, MSI-H; immunotherapy response; TMZ resistance if lost"],
+            ["TLS", "Fork-blocking lesions (UV, adducts, AP sites)", "Stalled Pol delta/epsilon; Rad6-Rad18 mono-Ub PCNA", "Inserters (Pol eta, iota, kappa, REV1) + Extender (Pol zeta)", "S phase; Low fidelity (error-prone tolerance)", "XP variant (POLH mutation); mutagenesis"],
+            ["FA / ICL Repair", "Interstrand crosslinks (ICLs)", "FANCM/FAAP24, FA core complex -> mono-Ub FANCI-FANCD2", "SLX4, XPF, MUS81 (unhooking) + TLS (Pol zeta) + NER + HR (BRCA1/2, RAD51)", "Mostly S phase (also G0/G1); Moderate/High", "Fanconi anemia (bone-marrow failure, AML, radial/thumb defects)"],
+            ["NHEJ", "Double-strand breaks (DSBs)", "Ku70/Ku80 heterodimer", "DNA-PKcs, Artemis, PNKP, Pol mu/lambda, XRCC4-Ligase IV, XLF, PAXX", "G0/G1 dominant (all phases); Low-moderate (small indels)", "Radiosensitivity, immunodeficiency"],
+            ["HR", "DSBs & collapsed replication forks", "MRN complex (MRE11-RAD50-NBS1) + CtIP", "EXO1/DNA2-BLM, RPA, BRCA1-PALB2-BRCA2, RAD51, Pol delta/epsilon, SDSA/DSBR", "S/G2 (needs sister chromatid); High fidelity", "HBOC (BRCA1/2); synthetic lethality with PARPi"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m5/slide_27.jpg",
+          "slide": 27,
+          "caption": "Eukaryotic Mismatch Repair (MMR) Pathway (Slide 27)",
+          "explanation": "Shows MutSalpha (MSH2-MSH6) recognizing base mismatches and MutSbeta (MSH2-MSH3) recognizing insertion/deletion loops, followed by MutLalpha (MLH1-PMS2) recruitment, EXO1 excision of the newly synthesized strand, RPA stabilization, Pol delta/epsilon resynthesis, and LIG1 sealing."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "trap",
+          "title": "Why MMR Inhibitors Fail with TMZ",
+          "content": "In MGMT-deficient tumors, intact MMR is REQUIRED for Temozolomide (TMZ) to kill cells via futile repair loops and ATR-CHK1 apoptosis. Losing MMR makes tumors tolerant/resistant to TMZ and platinum drugs, so adding an MMR inhibitor would be counterproductive."
+        },
+        {
+          "type": "must-know",
+          "title": "MutSalpha vs MutSbeta & MutLalpha",
+          "content": "MutSalpha = MSH2–MSH6 (base mismatches and small IDLs); MutSbeta = MSH2–MSH3 (larger IDLs); MutLalpha = MLH1–PMS2 (strand discrimination and EXO1 recruitment)."
+        }
+      ]
+    },
+    {
+      "id": "m5-s5",
+      "title": "DDR Signaling Cascade & Double-Strand Break (DSB) Repair Pathways",
+      "slideRange": "Slides 34–44",
+      "summary": "Double-strand breaks are the most dangerous DNA lesions. Cells sense DSBs and stalled forks through MRN-ATM-CHK2 and RPA-ATRIP-ATR-CHK1 cascades, then choose among four DSB repair pathways—NHEJ, HR, Alt-EJ/MMEJ, and SSA—depending on cell-cycle phase and end resection.",
+      "keyPoints": [
+        "DDR follows a Sensors -> Transducers -> Effectors hierarchy. For DSBs: MRN (MRE11–RAD50–NBS1) activates ATM -> CHK2. For ssDNA/stalled forks: RPA–ATRIP (+ 9-1-1, TOPBP1/ETAA1) activates ATR -> CHK1.",
+        "Effectors include cell-cycle arrest (p53–p21, CDC25 inhibition, WEE1), DNA repair, and apoptosis/senescence (p53). TP53-mutant cancers lack the G1 checkpoint and depend heavily on ATR–CHK1–WEE1/PKMYT1.",
+        "NHEJ (Non-Homologous End Joining) is fast 'cut-and-paste' repair dominant in G0/G1 (active all phases) without a template. Ku70/Ku80 rings bind and protect ends, recruit DNA-PKcs, use Artemis/PNKP/Pol mu/Pol lambda to process ends, and ligate via XRCC4–DNA ligase IV + XLF + PAXX (leaving small indels).",
+        "HR (Homologous Recombination) is high-fidelity repair restricted to S/G2 when a sister chromatid is available and CDK activity promotes resection.",
+        "HR steps: (1) MRN + CtIP initiate 5'-end resection; (2) EXO1 or DNA2 + BLM helicase perform long-range resection to make long 3' ssDNA tails coated by RPA; (3) BRCA1–PALB2–BRCA2 replace RPA with RAD51; (4) RAD51 filament invades the sister chromatid forming a D-loop extended by Pol delta/epsilon; (5) Resolution via SDSA (non-crossover) or DSBR (Holliday junctions resolved by GEN1, MUS81–EME1, BLM–TOP3alpha–RMI1/2).",
+        "Alt-EJ / MMEJ (Microhomology-Mediated End Joining / TMEJ) is a mutagenic backup when NHEJ is impaired or Ku is absent. Limited MRN/CtIP resection exposes 2–20 bp microhomologies; PARP1 and central polymerase Pol theta (POLQ) align and fill gaps, and XRCC1–Ligase III seals the junction, causing deletions and translocations.",
+        "SSA (Single-Strand Annealing) operates at DSBs between direct repeats. Extensive MRN/CtIP/EXO1/DNA2-BLM resection exposes repeats; RAD52 anneals them, XPF–ERCC1 trims non-homologous 3' flaps, and Pol delta + Ligase I/III seal the break, deleting the intervening DNA and one repeat.",
+        "Cell-cycle regulation: NHEJ dominates in G1, HR peaks in S phase, NHEJ and HR compete in G2, and both pathways are downregulated during M phase."
+      ],
+      "tables": [
+        {
+          "title": "Comparison of the Four Double-Strand Break (DSB) Repair Pathways",
+          "headers": ["Pathway", "Template Needed?", "End Resection Extent", "Fidelity", "Major Proteins", "Cell-Cycle Bias"],
+          "rows": [
+            ["NHEJ", "No", "None / minimal", "Low–moderate (small indels)", "Ku70/80, DNA-PKcs, Artemis, Pol mu/lambda, XRCC4–Lig4, XLF/PAXX", "G0/G1 dominant (active all phases except M)"],
+            ["HR", "Sister chromatid", "Extensive (long 3' ssDNA)", "High (error-free)", "MRN, CtIP, EXO1/DNA2–BLM, RPA, BRCA1–PALB2–BRCA2, RAD51, Pol delta/epsilon", "S / G2 (requires CDK & sister chromatid)"],
+            ["Alt-EJ / MMEJ (TMEJ)", "Microhomology (2–20 bp)", "Limited (MRN + CtIP)", "Very low (deletions, translocations)", "MRN/CtIP, PARP1, Pol theta (POLQ), XRCC1–Ligase III", "S / G2, especially when NHEJ or HR is impaired"],
+            ["SSA", "Direct repeats only", "Extensive (long 3' ssDNA)", "Very low (deletes sequence between repeats)", "MRN, CtIP, EXO1/DNA2–BLM, RAD52, XPF–ERCC1, Pol delta, Ligase I/III", "S / G2"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m5/slide_36.jpg",
+          "slide": 36,
+          "caption": "Four DSB Repair Pathways and DDR Drug Targets (Slide 36)",
+          "explanation": "Integrates NHEJ (Ku70/80, DNA-PKcs, XLF/XRCC4/Artemis) versus end-resection-dependent pathways HR (MRN, CtIP, EXO1/BLM-DNA2, PALB2/BRCA1/2, RAD51), TMEJ (Pol theta), and SSA (RAD52), together with clinical inhibitors targeting DNA-PKcs (M3814/AZD7648), ATM (AZD1390/M4076), ATR (Ceralasertib/Camonsertib/Berzosertib), RAD51 (CYT0851), and Pol theta (ART4215)."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Signature Proteins of Each DSB Pathway",
+          "content": "Memorize the signature enzyme for each DSB pathway: NHEJ = Ku70/80 + DNA-PKcs + XRCC4-Lig4; HR = BRCA1/2-PALB2 + RAD51; Alt-EJ/MMEJ = PARP1 + Pol theta (POLQ); SSA = RAD52 + XPF-ERCC1."
+        },
+        {
+          "type": "trap",
+          "title": "M-Phase Suppression & G1 Checkpoint Vulnerability",
+          "content": "Both NHEJ and HR are downregulated during M phase (not only HR). Also, TP53-mutant cancers lose the G1 checkpoint, making them selectively dependent on the ATR–CHK1–WEE1/PKMYT1 S/G2 checkpoint."
+        }
+      ]
+    },
+    {
+      "id": "m5-s6",
+      "title": "TNBC/HGSOC Clinical Context, PARP Inhibitor MOA & Resistance Mechanisms",
+      "slideRange": "Slides 45–51",
+      "summary": "Triple-negative breast cancer (TNBC) and high-grade serous ovarian cancer (HGSOC) frequently carry HR deficiency (BRCA1/2 loss or BRCAness), making them vulnerable to PARP inhibitors via synthetic lethality, PARP trapping, fork instability, ssDNA gaps, and transcription-replication conflicts.",
+      "keyPoints": [
+        "Clinical unmet need: TNBC lacks ER/PR/HER2 (~11% 5-year metastatic survival, ~75% relapse within 3 years, ~50% distant metastasis). HGSOC is diagnosed >70% at advanced stage (~75% relapse after 1st-line therapy, ~40% 5-yr OS; platinum-resistant median survival only 7–12 months).",
+        "NCCN HGSOC Guidelines: Feasible -> Primary Debulking Surgery (0 mm target) + Paclitaxel/Carboplatin x6; Not feasible -> Neoadjuvant Chemo x3 -> Interval Debulking Surgery -> Chemo x3. Maintenance depends on biomarkers: BRCA+ -> Olaparib (2 yrs); HRD+/BRCA- -> Niraparib or Olaparib + Bevacizumab; HRD-/BRCA- -> Niraparib or Bevacizumab alone.",
+        "PARP catalytic cycle: PARP1/2 bind DNA breaks, use NAD+ to attach PAR chains (PARylation) onto targets and themselves; auto-PARylation triggers electrostatic release of PARP1 from DNA so repair can proceed.",
+        "PARPi Mechanism 1 (Classical Synthetic Lethality): Inhibiting PARP1 blocks SSBR/BER; in BRCA1/2-mutant (HRD) cells, both SSBR and HR are lost, causing lethal DSB accumulation.",
+        "PARPi Mechanism 2 (PARP Trapping): PARPi locks PARP1 onto DNA as a physical roadblock that collides with replication forks and blocks fork reversal. Trapping potency rank: Talazoparib > Niraparib > Olaparib > Veliparib.",
+        "PARPi Mechanism 3 (Replication Fork Instability): Normally PARP1 slows forks, promotes fork reversal, and shields nascent strands. PARPi accelerates forks and triggers MRE11-dependent nascent-strand degradation and collapsed forks.",
+        "PARPi Mechanism 4 & 5: Replication Gap Model (53BP1 blocks backup ssDNA gap filling in BRCA1-deficient cells -> unresolved toxic gaps) and Transcription–Replication Conflict (TRC: PARP1 signals TIMELESS to pause forks; PARPi causes lethal unresolved TRCs).",
+        "Clinical efficacy & resistance: In the NEJM 2018 EMBRACA trial (germline BRCA+ advanced breast cancer), Talazoparib achieved 62.6% ORR vs 27.2% standard therapy. However, de novo and acquired resistance limit durability.",
+        "Four main PARPi resistance mechanisms (Zou et al. 2025): (1) HR restoration (BRCA1/2 reversion mutations or promoter demethylation; or restored DNA end resection via loss of 53BP1/RIF1/Shieldin/CST or DYNLL1/LC8); (2) Decreased PARP trapping (PARP1 mutation/downregulation or PARG loss); (3) Increased drug efflux (P-glycoprotein pumps ABCB1, ABCC1, ABCG2); (4) Replication fork stabilization (RADX loss, EZH2/MLL3-4/PTIP/CHD4/SMARCAL1 loss blocking MRE11/MUS81) & cell-cycle/SLFN11 alterations."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m5/slide_49.jpg",
+          "slide": 49,
+          "caption": "PARP Inhibitor Mechanisms: Synthetic Lethality & PARP Trapping (Slide 49)",
+          "explanation": "Left/Center: Normal cells survive PARP inhibition because BRCA1/2-mediated HR remains intact, whereas BRCA1/2-mutant cancer cells lose both BER/SSBR and HR and die. Right: Trapped PARPi-PARP1 complex forms a physical roadblock that suppresses replication fork reversal (potency: Talazoparib > Niraparib > Olaparib > Veliparib)."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "PARP Trapping Potency Ranking",
+          "content": "PARP trapping potency is NOT identical across clinical drugs: Talazoparib > Niraparib > Olaparib > Veliparib. Saruparib (AZD5305) selectively traps PARP1 while sparing PARP2."
+        },
+        {
+          "type": "clinical-link",
+          "title": "NCCN HGSOC Biomarker-Guided Maintenance",
+          "content": "BRCA+ HGSOC receives Olaparib maintenance for 2 years; HRD+/BRCA- receives Niraparib or Olaparib + Bevacizumab; HRD-/BRCA- receives Niraparib or Bevacizumab alone."
+        },
+        {
+          "type": "trap",
+          "title": "PARG Loss Causes PARPi Resistance",
+          "content": "PARG degrades PAR chains. Losing PARG preserves auto-PARylation on PARP1, allowing PARP1 to release from DNA and thereby DECREASING PARP trapping and causing PARPi resistance."
+        }
+      ]
+    },
+    {
+      "id": "m5-s7",
+      "title": "TLK1/2–LC8–53BP1 Axis in PARPi Resistance & Next-Wave Synthetic Lethality",
+      "slideRange": "Slides 52–63",
+      "summary": "Recent research reveals that the TLK1/2–LC8 (DYNLL1)–53BP1 pathway controls the NHEJ-versus-HR balance at DSBs. Loss of TLK1 or TLK2 in BRCA1-deficient tumors abolishes 53BP1 localization, restores MRE11-mediated end resection and HR, and drives PARP inhibitor resistance—while next-wave drugs target PARP1 selectively, Pol theta, WRN, and ATR+PKMYT1.",
+      "keyPoints": [
+        "LC8 (DYNLL1) is an 89-amino-acid homodimer that determines PARPi sensitivity in BRCA1-deficient cells by (1) promoting 53BP1 multimerization for NHEJ and (2) suppressing MRE11 dimerization to block HR resection. Low DYNLL1 predicts worse survival in BRCA1-mutant patients.",
+        "TLK1 and TLK2 (Tousled-Like Kinases) are conserved Ser/Thr kinases peaking in S phase whose canonical substrates are histone chaperones ASF1a/ASF1b for replication-coupled nucleosome assembly.",
+        "Prognostic & DepMap paradox: In TCGA BRCA, OVCA, and UCEC cohorts, low TLK1/2 expression predicts WORSE prognosis in BRCA1-mutant tumors (and lower PARP1 dependency in DepMap), but BETTER prognosis in BRCA1 wild-type tumors.",
+        "Clinical proteomics in TNBC and HGSOC patient cohorts shows lower TLK1 and TLK2 protein abundance in chemoresistant tumors compared with chemosensitive tumors.",
+        "Mechanism (Howe et al. 2025 & Prof. Lee's data): TLK1/2 promotes LC8–53BP1 oligomerization (dimer-of-trimers binding histones bivalently) and is required for 53BP1 recruitment to DSBs (shown by laser microirradiation and FokI-DD assays) and NHEJ efficiency (EJ5-GFP).",
+        "Loss of TLK1 or TLK2 in BRCA1-deficient cells prevents 53BP1 accumulation at DSBs, restores end resection (pRPA32 foci) and RAD51 loading (HR reporter recovery), and induces resistance to Olaparib, Niraparib, and Veliparib in MDA-MB-436 and UWB1.289 cells.",
+        "Next Wave of Synthetic Lethality (Slide 62): (1) PARP1-selective Saruparib (AZD5305, spares PARP2 -> wider therapeutic window, EvoPAR Phase 3 for BRCA1/2, PALB2, HRR); (2) Pol theta (POLQ) inhibitors (RP-3467, GSK4524101, AZD4956 for HRD & PARPi resistance); (3) WRN helicase inhibitors (HRO761, VVD-133214, RO7589831 for dMMR/MSI-H tumors with expanded TA repeats); (4) ATR + PKMYT1 combination (Camonsertib + Lunresertib, MYTHIC Phase 1 ORR ~26% endometrial, ~38% platinum-resistant ovarian with CCNE1 amp, FBXW7, or PPP2R1A)."
+      ],
+      "tables": [
+        {
+          "title": "PARP Inhibitor Sensitivity vs Resistance Mechanisms & Next-Wave Synthetic Lethality",
+          "headers": ["Biological State / Target", "Molecular Mechanism", "DSB / Fork Outcome", "Drug Response / Clinical Biomarker"],
+          "rows": [
+            ["BRCA1-deficient + TLK1/2 & LC8 (DYNLL1) intact", "TLK1/2 supports LC8–53BP1 oligomerization at DSBs; LC8 suppresses MRE11 dimerization", "53BP1 blocks end resection; HR stays OFF, NHEJ stays ON", "PARPi sensitivity (synthetic lethality)"],
+            ["BRCA1-deficient + TLK1/2 or LC8/53BP1 loss", "53BP1 fails to localize to DSBs; MRE11–CtIP resection and RAD51 loading recover", "HR restored without BRCA1 reversion", "PARPi resistance (worse survival in BRCA1-mut cohorts)"],
+            ["BRCA1/2 reversion or demethylation", "Secondary frameshift/promoter demethylation restores functional BRCA1/2 ORF", "True BRCA1/2-dependent HR restored", "Acquired PARPi & platinum resistance"],
+            ["Decreased PARP trapping (PARP1 mut / PARG loss)", "Mutated PARP1 cannot trap on DNA, or PARG loss preserves PARylation -> PARP1 release", "Fewer trapped replication roadblocks", "PARPi resistance"],
+            ["Fork protection & drug efflux", "RADX/EZH2/PTIP/SMARCAL1 loss blocks MRE11 fork degradation; ABCB1/ABCG2 pumps out PARPi", "Protected stalled forks or lowered intracellular drug", "PARPi resistance"],
+            ["Next-Wave: PARP1-selective (Saruparib)", "Traps PARP1 selectively while sparing PARP2", "Reduces hematologic toxicity, wider window", "Phase 3 EvoPAR (BRCA1/2, PALB2, HRR)"],
+            ["Next-Wave: Pol theta (POLQ) inhibitors", "Blocks Alt-EJ/TMEJ backup repair (RP-3467, GSK4524101, AZD4956)", "Synthetic lethality in HRD & PARPi-resistant cells", "HRD, overcoming PARPi resistance"],
+            ["Next-Wave: WRN helicase inhibitors", "Blocks WRN unwinding of expanded TA repeats (HRO761, VVD-133214, RO7589831)", "Chromosome shattering in MSI-H cells", "dMMR / MSI-H (including post-immunotherapy)"],
+            ["Next-Wave: ATR + PKMYT1 inhibitors", "Camonsertib + Lunresertib exacerbate unscheduled CDK1/replication stress", "Mitotic catastrophe / fork collapse", "CCNE1 amp, FBXW7, PPP2R1A (MYTHIC Phase 1)"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m5/slide_61.jpg",
+          "slide": 61,
+          "caption": "Loss of TLK1/2 Drives PARPi Resistance by Restoring HR (Slide 61)",
+          "explanation": "Summarizes Prof. Lee's model in BRCA1-deficient (HRD) tumors: when TLK1/2 is proficient, 53BP1 stays at DSBs, blocks CtIP/MRE11 resection, keeps NHEJ intact, and preserves PARPi sensitivity; when TLK1/2 is lost, 53BP1 fails to localize, MRE11/CtIP resection and HR are restored, and tumors become PARPi resistant."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "TLK1/2 Opposite Prognosis in BRCA1-Mutant vs Wild-Type",
+          "content": "Low TLK1/2 means WORSE survival in BRCA1-mutant tumors (because it restores HR and causes chemo/PARPi resistance), but BETTER survival in BRCA1 wild-type tumors (reduced ASF1-driven proliferation and NHEJ)."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Matching Biomarkers to Next-Wave Synthetic Lethality",
+          "content": "Match each new drug class to its biomarker: Saruparib -> BRCA1/2, PALB2, HRR; Pol theta inhibitor -> HRD / PARPi resistance; WRN inhibitor (HRO761, VVD-133214) -> dMMR / MSI-H; ATR + PKMYT1 (Camonsertib + Lunresertib) -> CCNE1 amp, FBXW7, PPP2R1A."
+        }
+      ]
+    }
+  ],
+  "fillInTheBlank": [
+    {
+      "id": "m5-fib-1",
+      "sectionId": "m5-s1",
+      "prompt": "Spontaneous hydrolytic deamination of 5-methylcytosine (5mC) directly produces ______, creating a C:G to T:A transition hotspot at CpG islands.",
+      "answer": "thymine",
+      "acceptableAnswers": ["thymine", "Thymine", "T"],
+      "hint": "This is a normal DNA pyrimidine base that has a 5-methyl group.",
+      "explanation": "While unmethylated cytosine deaminates to uracil (easily removed by UNG), 5-methylcytosine deaminates directly to thymine, which is harder to recognize and fix."
+    },
+    {
+      "id": "m5-fib-2",
+      "sectionId": "m5-s2",
+      "prompt": "In Base Excision Repair (BER), ______ endonuclease cleaves the sugar-phosphate backbone at an abasic (AP) site to generate 3'-OH and 5'-phosphate ends.",
+      "answer": "APE1",
+      "acceptableAnswers": ["APE1", "AP", "AP endonuclease 1", "apurinic/apyrimidinic"],
+      "hint": "Abbreviation for apurinic/apyrimidinic endonuclease 1.",
+      "explanation": "After a DNA glycosylase flips out the damaged base to create an AP site, APE1 cuts the backbone before Pol beta (short-patch) or Pol delta/epsilon (long-patch) fills the gap."
+    },
+    {
+      "id": "m5-fib-3",
+      "sectionId": "m5-s3",
+      "prompt": "During the dual incision step of Nucleotide Excision Repair (NER), XPF–ERCC1 cuts the ______ side of the lesion while XPG cuts the opposite side, releasing a ~24–32 nt fragment.",
+      "answer": "5'",
+      "acceptableAnswers": ["5'", "5 prime", "5′"],
+      "hint": "Think 5' vs 3' directionality on the damaged strand.",
+      "explanation": "In NER, XPF–ERCC1 makes the 5' incision and XPG makes the 3' incision around the helix-distorting lesion."
+    },
+    {
+      "id": "m5-fib-4",
+      "sectionId": "m5-s3",
+      "prompt": "Cockayne Syndrome is primarily caused by defects in the transcription-coupled NER factors ______ and CSB (ERCC6), leading to stalled RNA Polymerase II and severe growth/neurologic defects.",
+      "answer": "CSA",
+      "acceptableAnswers": ["CSA", "ERCC8", "CSA (ERCC8)"],
+      "hint": "Partner of CSB in TC-NER.",
+      "explanation": "CSA (ERCC8) and CSB (ERCC6) are recruited to stalled RNA Pol II in TC-NER; their loss causes Cockayne Syndrome with premature aging and minimal skin cancer."
+    },
+    {
+      "id": "m5-fib-5",
+      "sectionId": "m5-s4",
+      "prompt": "In eukaryotic Mismatch Repair, the MutSalpha heterodimer consists of MSH2 and ______ to recognize base-base mismatches and small insertion/deletion loops.",
+      "answer": "MSH6",
+      "acceptableAnswers": ["MSH6"],
+      "hint": "MutSbeta uses MSH3, whereas MutSalpha uses this MSH subunit.",
+      "explanation": "MutSalpha (MSH2–MSH6) detects base-base mismatches and small IDLs, whereas MutSbeta (MSH2–MSH3) detects larger IDLs; both recruit MutLalpha (MLH1–PMS2)."
+    },
+    {
+      "id": "m5-fib-6",
+      "sectionId": "m5-s4",
+      "prompt": "During Translesion Synthesis (TLS), the Rad6–Rad18 complex attaches a single ubiquitin (monoubiquitination) to ______ to trigger polymerase switching from Pol delta/epsilon to TLS polymerases.",
+      "answer": "PCNA",
+      "acceptableAnswers": ["PCNA", "proliferating cell nuclear antigen"],
+      "hint": "The ring-shaped sliding clamp at the replication fork.",
+      "explanation": "Rad6 (E2)–Rad18 (E3) monoubiquitinates PCNA when replicative polymerases stall, allowing error-prone TLS polymerases (Pol eta, iota, kappa, REV1, Pol zeta) to bind."
+    },
+    {
+      "id": "m5-fib-7",
+      "sectionId": "m5-s5",
+      "prompt": "In Alt-EJ / MMEJ (microhomology-mediated end joining), DNA polymerase ______ (POLQ) is the central enzyme that anneals 2–20 bp microhomologies and fills the gaps.",
+      "answer": "theta",
+      "acceptableAnswers": ["theta", "θ", "Pol theta", "Pol θ", "POLQ"],
+      "hint": "Greek letter corresponding to the gene symbol POLQ.",
+      "explanation": "Pol theta (POLQ) drives Alt-EJ/TMEJ when NHEJ or HR is compromised, producing microhomology-flanked deletions and chromosomal rearrangements."
+    },
+    {
+      "id": "m5-fib-8",
+      "sectionId": "m5-s5",
+      "prompt": "Single-Strand Annealing (SSA) repairs DSBs between direct repeats using ______ to anneal complementary repeat sequences after extensive end resection.",
+      "answer": "RAD52",
+      "acceptableAnswers": ["RAD52"],
+      "hint": "Compare with RAD51 in HR; this protein acts in SSA.",
+      "explanation": "Unlike HR (which uses RAD51 for sister-chromatid strand invasion), SSA uses RAD52 to anneal direct repeats and XPF–ERCC1 to trim 3' flaps."
+    },
+    {
+      "id": "m5-fib-9",
+      "sectionId": "m5-s6",
+      "prompt": "Among clinical PARP inhibitors, ______ has the strongest PARP1 trapping potency (stronger than niraparib, olaparib, and veliparib).",
+      "answer": "talazoparib",
+      "acceptableAnswers": ["talazoparib", "Talazoparib"],
+      "hint": "Tested in the NEJM 2018 EMBRACA breast cancer trial.",
+      "explanation": "PARP trapping potency follows the order Talazoparib > Niraparib > Olaparib > Veliparib."
+    },
+    {
+      "id": "m5-fib-10",
+      "sectionId": "m5-s7",
+      "prompt": "Small-molecule ______ helicase inhibitors (such as HRO761 and VVD-133214) show synthetic lethality specifically in dMMR / MSI-high tumors that depend on unwinding expanded TA repeats.",
+      "answer": "WRN",
+      "acceptableAnswers": ["WRN", "Werner", "Werner syndrome"],
+      "hint": "Three-letter helicase gene mutated in Werner syndrome.",
+      "explanation": "MSI-high cancers accumulate expanded TA-dinucleotide repeats that form secondary structures requiring WRN helicase for survival."
+    }
+  ],
+  "mcq": [
+    {
+      "id": "m5-mcq-1",
+      "sectionId": "m5-s1",
+      "question": "Which comparison accurately explains how large, long-lived animals solve Peto's Paradox?",
+      "options": [
+        "Elephants carry ~20 copies of TP53 to eliminate damaged cells by apoptosis, whereas bowhead whales express ~100x higher CIRBP for faster, more accurate DSB repair.",
+        "Elephants express ~100x higher CIRBP to stimulate HR, whereas bowhead whales carry ~20 copies of BRCA1 to induce senescence.",
+        "Both elephants and bowhead whales completely prevent spontaneous DNA depurination and cytosine deamination.",
+        "Bowhead whales eliminate damaged cells via hyperactive MMR, whereas elephants rely on error-prone Alt-EJ to tolerate DSBs."
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 3 shows two strategies: Strategy 1 in elephants (~20 TP53 copies -> apoptosis) and Strategy 2 in bowhead whales (~100x higher CIRBP -> faster, higher-fidelity NHEJ & HR repair)."
+    },
+    {
+      "id": "m5-mcq-2",
+      "sectionId": "m5-s2",
+      "question": "A cell suffers both O6-methylguanine and 1-methyladenine DNA lesions. How are these two lesions directly reversed without DNA synthesis?",
+      "options": [
+        "MGMT transfers the methyl group from O6-methylguanine onto itself in a suicide reaction, whereas AlkBH dioxygenases remove 1-methyladenine using Fe2+, alpha-KG, and O2.",
+        "AlkBH dioxygenases remove O6-methylguanine in a suicide reaction, whereas MGMT removes 1-methyladenine using Fe2+ and ATP.",
+        "UNG glycosylase excises O6-methylguanine to form an AP site, whereas MUTYH removes 1-methyladenine.",
+        "Both O6-methylguanine and 1-methyladenine are excised as a 24–32 nt oligomer by XPF–ERCC1 and XPG."
+      ],
+      "correctIndex": 0,
+      "explanation": "MGMT is a suicide methyltransferase for O6-methylguanine (forming dead methylated MGMT), while ALKBH2/3 are Fe2+/alpha-KG/O2-dependent dioxygenases that catalytically reverse 1-meA and 3-meC."
+    },
+    {
+      "id": "m5-mcq-3",
+      "sectionId": "m5-s2",
+      "question": "During Base Excision Repair of oxidative DNA damage, what is the specific role of MUTYH compared with OGG1?",
+      "options": [
+        "OGG1 removes 8-oxoG itself, whereas MUTYH removes the undamaged Adenine mispaired opposite 8-oxoG.",
+        "OGG1 cuts the DNA backbone at AP sites, whereas MUTYH seals the single-strand nick with XRCC1.",
+        "MUTYH removes 8-oxoG from RNA transcripts, whereas OGG1 removes uracil produced by cytosine deamination.",
+        "OGG1 removes Topoisomerase I from 3' DNA ends, whereas MUTYH recruits Pol beta for short-patch BER."
+      ],
+      "correctIndex": 0,
+      "explanation": "OGG1 excises the oxidized guanine (8-oxoG). If 8-oxoG mispairs with A during replication, MUTYH removes the mispaired A so repair can restore C opposite 8-oxoG."
+    },
+    {
+      "id": "m5-mcq-4",
+      "sectionId": "m5-s3",
+      "question": "Why do patients with Cockayne Syndrome (CS) show severe growth failure and neurodegeneration without strong skin-cancer predisposition, unlike Xeroderma Pigmentosum (XP) patients?",
+      "options": [
+        "CS defects in CSA/CSB block TC-NER, leaving transcription-blocking lesions that stall RNA Pol II and trigger cell death in growing/neural tissues.",
+        "CS defects hyperactivate GG-NER, which removes all UV dimers before replication but causes excessive DNA deletions.",
+        "XP defects occur only in mitochondrial DNA, whereas CS defects occur only in nuclear centromeres.",
+        "CS patients lack DNA photolyase, whereas XP patients lack MGMT and ALKBH3."
+      ],
+      "correctIndex": 0,
+      "explanation": "TC-NER defects (CSA/CSB) leave lesions on actively transcribed strands, stalling RNA Pol II and causing cell death and impaired neurogenesis/growth rather than replication-driven skin cancers."
+    },
+    {
+      "id": "m5-mcq-5",
+      "sectionId": "m5-s4",
+      "question": "A glioblastoma tumor has methylated (silenced) MGMT and intact Mismatch Repair (MGMT-, MMR+). What happens when this tumor is treated with Temozolomide (TMZ)?",
+      "options": [
+        "MMR repeatedly excises the newly synthesized strand opposite template O6-methylguanine, causing S-phase DSBs and ATR–CHK1-mediated cytotoxicity.",
+        "MMR directly removes the methyl group from O6-methylguanine, allowing tumor cells to survive.",
+        "The tumor becomes resistant to TMZ, so adding an MMR inhibitor will restore TMZ sensitivity.",
+        "N7-methylpurines block RNA Pol II and activate Cockayne Syndrome proteins to kill the tumor."
+      ],
+      "correctIndex": 0,
+      "explanation": "In MGMT- tumors, O6-Me-G persists on the template strand and mispairs with T. Intact MMR futilely repairs the daughter strand, generating DSBs in the next S phase and ATR–CHK1 apoptosis. Losing MMR causes TMZ resistance."
+    },
+    {
+      "id": "m5-mcq-6",
+      "sectionId": "m5-s4",
+      "question": "Which sequence of steps accurately describes S-phase Interstrand Crosslink (ICL) repair coordinated by the Fanconi Anemia (FA) pathway?",
+      "options": [
+        "FANCI–FANCD2 monoubiquitination -> dual incision unhooking (SLX4/XPF/MUS81) -> Translesion Synthesis (Pol zeta) -> NER remnant removal -> HR repair of the DSB.",
+        "Ku70/80 binding -> Artemis trimming -> direct reversal by MGMT -> XRCC4–Ligase IV sealing.",
+        "MutSalpha binding -> EXO1 excision -> RAD52 repeat annealing -> Pol beta 1-nt gap filling.",
+        "APE1 cleavage -> TDP1 end processing -> PNKP phosphorylation -> Pol eta bypass."
+      ],
+      "correctIndex": 0,
+      "explanation": "In S phase, FA core complex monoubiquitinates FANCI–FANCD2, recruiting SLX4/XPF/MUS81 for unhooking, followed by TLS across the adduct, NER excision of the remnant, and HR (BRCA1/2, RAD51) to resolve the DSB."
+    },
+    {
+      "id": "m5-mcq-7",
+      "sectionId": "m5-s5",
+      "question": "During Homologous Recombination (HR), which complex loads RAD51 onto RPA-coated 3' single-stranded DNA tails to form the presynaptic filament?",
+      "options": [
+        "BRCA1–PALB2–BRCA2",
+        "Ku70–Ku80–DNA-PKcs",
+        "XRCC4–XLF–PAXX",
+        "MutSalpha–MutLalpha–EXO1"
+      ],
+      "correctIndex": 0,
+      "explanation": "After MRN/CtIP and EXO1/DNA2–BLM generate RPA-coated 3' ssDNA tails, BRCA1–PALB2–BRCA2 replace RPA with RAD51 to drive strand invasion and D-loop formation."
+    },
+    {
+      "id": "m5-mcq-8",
+      "sectionId": "m5-s5",
+      "question": "Which statement about cell-cycle regulation of Double-Strand Break repair pathways in mammals is TRUE?",
+      "options": [
+        "NHEJ dominates in G1, HR peaks in S phase, NHEJ and HR compete in G2, and both pathways are downregulated in M phase.",
+        "HR dominates in G0/G1, whereas NHEJ is restricted exclusively to M phase.",
+        "Both NHEJ and HR reach maximum activity during M phase to protect condensed chromosomes.",
+        "Alt-EJ/MMEJ requires zero end resection and is the highest-fidelity pathway in S/G2."
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 43 highlights that NHEJ dominates in G1, HR is most active in S phase, both compete in G2, and both NHEJ and HR are downregulated during M phase."
+    },
+    {
+      "id": "m5-mcq-9",
+      "sectionId": "m5-s6",
+      "question": "All of the following mechanisms drive acquired resistance to PARP inhibitors EXCEPT:",
+      "options": [
+        "Overexpression of TLK1/2 and LC8 (DYNLL1) promoting 53BP1 multimerization at DSBs.",
+        "Loss of PARG, which preserves PARP1 auto-PARylation and reduces PARP trapping on DNA.",
+        "Secondary reversion mutations in BRCA1/2 restoring the open reading frame and HR.",
+        "Upregulation of P-glycoprotein drug efflux pumps (ABCB1, ABCC1, ABCG2)."
+      ],
+      "correctIndex": 0,
+      "explanation": "High TLK1/2 and LC8 promote 53BP1-mediated block of end resection, keeping HR off and maintaining PARPi SENSITIVITY. Loss (not overexpression) of TLK1/2 or LC8 drives PARPi resistance."
+    },
+    {
+      "id": "m5-mcq-10",
+      "sectionId": "m5-s7",
+      "question": "According to Prof. Lee's findings on TLK1/2 in BRCA1-mutant breast and ovarian cancers, why does loss of TLK1 or TLK2 cause PARP inhibitor resistance?",
+      "options": [
+        "TLK1/2 loss impairs 53BP1 recruitment to DSBs, freeing MRE11-dependent end resection, RPA/RAD51 loading, and Homologous Recombination.",
+        "TLK1/2 loss increases PARP1 catalytic activity and enhances PARP trapping at replication forks.",
+        "TLK1/2 loss permanently arrests cells in G0 phase so replication forks never encounter trapped PARP1.",
+        "TLK1/2 loss directly demethylates the MLH1 promoter to activate mismatch repair."
+      ],
+      "correctIndex": 0,
+      "explanation": "TLKs are required for DSB localization of 53BP1 via the LC8–53BP1 axis. Losing TLK1/2 in BRCA1-deficient cells removes 53BP1 from DSBs, restores pRPA32/RAD51 foci and HR, and confers PARPi resistance."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "m5-fc-1",
+      "sectionId": "m5-s1",
+      "term": "Genomic Instability",
+      "termVi": "Bất ổn định bộ gen",
+      "definitionEn": "An accelerated rate of DNA mutation and chromosomal rearrangement caused by excessive DNA damage or defective repair.",
+      "definitionVi": "Tốc độ tích tụ đột biến DNA và tái sắp xếp nhiễm sắc thể tăng nhanh bất thường do tổn thương DNA quá mức hoặc hệ thống sửa chữa bị lỗi.",
+      "example": "Genomic instability is a core hallmark of cancer, allowing tumors to accumulate 2–8 driver mutations.",
+      "exampleVi": "Bất ổn định bộ gen là đặc trưng cốt lõi của ung thư, giúp khối u tích lũy nhanh 2–8 đột biến dẫn đường."
+    },
+    {
+      "id": "m5-fc-2",
+      "sectionId": "m5-s1",
+      "term": "Peto's Paradox",
+      "termVi": "Nghịch lý Peto",
+      "definitionEn": "The observation that large, long-lived animals (elephants, bowhead whales) do not have higher cancer rates than humans despite having many more cells.",
+      "definitionVi": "Hiện tượng các loài động vật lớn, sống lâu (voi, cá voi đầu cong) không có tỷ lệ ung thư cao hơn người dù sở hữu số lượng tế bào lớn hơn rất nhiều.",
+      "example": "Elephants use ~20 TP53 copies for apoptosis, while bowhead whales use ~100x CIRBP for accurate DSB repair.",
+      "exampleVi": "Voi có ~20 bản sao TP53 để kích hoạt chết theo chương trình, còn cá voi đầu cong tăng ~100 lần CIRBP để sửa DSB chính xác hơn."
+    },
+    {
+      "id": "m5-fc-3",
+      "sectionId": "m5-s1",
+      "term": "Depurination",
+      "termVi": "Mất bazơ purin (Khử purin)",
+      "definitionEn": "Hydrolytic cleavage of the beta-N-glycosidic bond removing a purine (A or G) from deoxyribose and leaving an apurinic (AP) site.",
+      "definitionVi": "Phản ứng thủy phân cắt liên kết beta-N-glycosidic làm tách bazơ purin (A hoặc G) khỏi đường deoxyribose, tạo vị trí khuyết purin (AP site).",
+      "example": "Unrepaired depurination during replication can delete an A-T base pair.",
+      "exampleVi": "Vị trí mất purin không được sửa trước khi nhân đôi có thể gây mất một cặp bazơ A-T."
+    },
+    {
+      "id": "m5-fc-4",
+      "sectionId": "m5-s1",
+      "term": "Spontaneous Deamination of 5mC",
+      "termVi": "Khử amin tự phát của 5-methylcytosine",
+      "definitionEn": "Loss of the amino group from 5-methylcytosine, converting it directly into thymine rather than uracil.",
+      "definitionVi": "Sự mất nhóm amin của 5-methylcytosine (5mC), biến trực tiếp bazơ này thành thymine thay vì uracil.",
+      "example": "Because thymine is a normal DNA base, 5mC deamination at CpG islands is a major hotspot for C:G -> T:A mutations.",
+      "exampleVi": "Vì thymine là bazơ bình thường của DNA, khử amin 5mC tại đảo CpG là điểm nóng chính gây đột biến chuyển đổi C:G thành T:A."
+    },
+    {
+      "id": "m5-fc-5",
+      "sectionId": "m5-s2",
+      "term": "MGMT (Direct Reversal)",
+      "termVi": "MGMT (Sửa chữa đảo ngược trực tiếp)",
+      "definitionEn": "A suicide methyltransferase that removes the methyl group from O6-methylguanine onto itself, restoring guanine without DNA synthesis.",
+      "definitionVi": "Enzyme vận chuyển nhóm methyl tự sát giúp chuyển nhóm methyl từ O6-methylguanine sang chính nó để phục hồi guanine mà không cần tổng hợp DNA mới.",
+      "example": "After accepting one methyl group, methylated MGMT becomes a dead enzyme and is degraded.",
+      "exampleVi": "Sau khi nhận một nhóm methyl, MGMT bị methyl hóa trở thành enzyme bất hoạt và bị phân hủy."
+    },
+    {
+      "id": "m5-fc-6",
+      "sectionId": "m5-s2",
+      "term": "Base Excision Repair (BER)",
+      "termVi": "Sửa chữa cắt bỏ bazơ (BER)",
+      "definitionEn": "Repair pathway for small, non-bulky base lesions using DNA glycosylases, APE1, Pol beta (short-patch) or Pol delta/epsilon (long-patch), and DNA ligase.",
+      "definitionVi": "Con đường sửa chữa các tổn thương bazơ nhỏ không gây biến dạng xoắn DNA nhờ DNA glycosylase, APE1, Pol beta (vá ngắn) hoặc Pol delta/epsilon (vá dài) và ligase.",
+      "example": "BER fixes oxidized 8-oxoG (via OGG1), uracil (via UNG), and PARP1-sensed single-strand breaks.",
+      "exampleVi": "BER sửa bazơ bị oxy hóa 8-oxoG (qua OGG1), uracil (qua UNG) và đứt gãy mạch đơn được cảm nhận bởi PARP1."
+    },
+    {
+      "id": "m5-fc-7",
+      "sectionId": "m5-s3",
+      "term": "Nucleotide Excision Repair (NER)",
+      "termVi": "Sửa chữa cắt bỏ nucleotide (NER)",
+      "definitionEn": "Pathway that removes bulky, helix-distorting lesions (UV dimers, chemical adducts) via dual incision by XPF-ERCC1 (5') and XPG (3') releasing a ~24–32 nt fragment.",
+      "definitionVi": "Con đường loại bỏ các tổn thương cồng kềnh làm biến dạng chuỗi xoắn kép (dimer do UV, sản phẩm cộng hóa chất) bằng cách cắt kép nhờ XPF-ERCC1 (đầu 5') và XPG (đầu 3'), giải phóng đoạn ~24–32 nt.",
+      "example": "NER includes Global Genome NER (XPC-RAD23B) and Transcription-Coupled NER (stalled RNA Pol II, CSA, CSB).",
+      "exampleVi": "NER gồm GG-NER toàn bộ gen (XPC-RAD23B) và TC-NER gắn với phiên mã (RNA Pol II bị kẹt, CSA, CSB)."
+    },
+    {
+      "id": "m5-fc-8",
+      "sectionId": "m5-s3",
+      "term": "Xeroderma Pigmentosum vs Cockayne Syndrome",
+      "termVi": "Bệnh khô da sắc tố (XP) vs Hội chứng Cockayne (CS)",
+      "definitionEn": "Two NER disorders: XP (XPA–XPG defects) causes extreme skin/eye cancer risk; CS (CSA/CSB defects) causes growth failure, neurodegeneration, and progeria with minimal cancer.",
+      "definitionVi": "Hai bệnh lý khiếm khuyết NER: XP (lỗi XPA–XPG) gây nguy cơ ung thư da/mắt cực cao; CS (lỗi CSA/CSB) gây chậm tăng trưởng, thoái hóa thần kinh và lão hóa sớm nhưng ít ung thư da.",
+      "example": "In CS, blocked RNA Pol II triggers cell death in growing organs and brain.",
+      "exampleVi": "Ở bệnh CS, RNA Pol II bị kẹt kích hoạt chết tế bào tại não và các cơ quan đang phát triển."
+    },
+    {
+      "id": "m5-fc-9",
+      "sectionId": "m5-s4",
+      "term": "Mismatch Repair (MMR) & Lynch Syndrome",
+      "termVi": "Sửa chữa bắt cặp sai (MMR) & Hội chứng Lynch",
+      "definitionEn": "Post-replicative repair (MutSalpha/beta, MutLalpha, EXO1) that fixes replication errors; germline MMR loss causes Lynch syndrome and MSI-high colorectal cancer.",
+      "definitionVi": "Hệ thống sửa chữa sau nhân đôi (MutSalpha/beta, MutLalpha, EXO1) khắc phục lỗi sao chép; đột biến dòng mầm các gen MMR gây hội chứng Lynch và ung thư đại trực tràng MSI-cao.",
+      "example": "MSI-high tumors respond to immune checkpoint blockade and are sensitive to WRN helicase inhibitors.",
+      "exampleVi": "Khối u MSI-cao đáp ứng với liệu pháp ức chế điểm kiểm soát miễn dịch và nhạy với thuốc ức chế helicase WRN."
+    },
+    {
+      "id": "m5-fc-10",
+      "sectionId": "m5-s4",
+      "term": "Translesion Synthesis (TLS)",
+      "termVi": "Tổng hợp vượt tổn thương (TLS)",
+      "definitionEn": "A DNA damage tolerance mechanism triggered by Rad6-Rad18 PCNA monoubiquitination that uses low-fidelity TLS polymerases to bypass fork-blocking lesions.",
+      "definitionVi": "Cơ chế dung nạp tổn thương DNA kích hoạt bởi sự đơn-ubiquitin hóa PCNA nhờ Rad6-Rad18, huy động các polymerase TLS độ chính xác thấp để vượt qua tổn thương gây kẹt chạc sao chép.",
+      "example": "TLS prevents fork collapse via Pol eta/iota/kappa/REV1 and Pol zeta, but increases mutagenesis.",
+      "exampleVi": "TLS giúp tránh sập chạc sao chép nhờ Pol eta/iota/kappa/REV1 và Pol zeta, nhưng làm tăng tỷ lệ đột biến."
+    },
+    {
+      "id": "m5-fc-11",
+      "sectionId": "m5-s4",
+      "term": "Fanconi Anemia (FA) Pathway",
+      "termVi": "Con đường thiếu máu Fanconi (FA)",
+      "definitionEn": "Specialized S-phase pathway for repairing interstrand crosslinks (ICLs) by coordinating FANCI-FANCD2 ubiquitination, unhooking nucleases, TLS, NER, and HR.",
+      "definitionVi": "Con đường chuyên biệt ở pha S sửa chữa liên kết chéo hai mạch (ICL) bằng cách phối hợp ubiquitin hóa FANCI-FANCD2, cắt tháo móc, TLS, NER và HR.",
+      "example": "Loss of FA genes causes chromosomal breakage, bone-marrow failure, and high AML risk.",
+      "exampleVi": "Mất chức năng gen FA gây đứt gãy nhiễm sắc thể, suy tủy xương và nguy cơ cao mắc bạch cầu cấp dòng tủy (AML)."
+    },
+    {
+      "id": "m5-fc-12",
+      "sectionId": "m5-s5",
+      "term": "ATM–CHK2 vs ATR–CHK1",
+      "termVi": "Trục tín hiệu ATM–CHK2 vs ATR–CHK1",
+      "definitionEn": "Core DDR kinase cascades: MRN activates ATM-CHK2 at double-strand breaks, while RPA-ATRIP activates ATR-CHK1 at ssDNA and stalled replication forks.",
+      "definitionVi": "Hai chuỗi kinase cốt lõi của đáp ứng tổn thương DNA: phức hợp MRN hoạt hóa ATM-CHK2 tại DSB, còn RPA-ATRIP hoạt hóa ATR-CHK1 tại DNA mạch đơn và chạc sao chép bị kẹt.",
+      "example": "TP53-mutant cancers lose the G1 checkpoint and depend on ATR-CHK1-WEE1/PKMYT1 to survive S/G2.",
+      "exampleVi": "Ung thư đột biến TP53 mất điểm kiểm soát G1 nên phụ thuộc vào trục ATR-CHK1-WEE1/PKMYT1 để sống sót qua pha S/G2."
+    },
+    {
+      "id": "m5-fc-13",
+      "sectionId": "m5-s5",
+      "term": "Non-Homologous End Joining (NHEJ)",
+      "termVi": "Nối đầu không tương đồng (NHEJ)",
+      "definitionEn": "Fast, template-independent DSB repair dominant in G0/G1 using Ku70/80, DNA-PKcs, Artemis, and XRCC4-DNA ligase IV, often leaving small indels.",
+      "definitionVi": "Con đường sửa chữa DSB nhanh không cần khuôn mẫu, chiếm ưu thế ở pha G0/G1 nhờ Ku70/80, DNA-PKcs, Artemis và XRCC4-DNA ligase IV, thường tạo chèn/mất đoạn nhỏ.",
+      "example": "XLF and PAXX stabilize the synapsed Ku-DNA-PKcs complex during NHEJ.",
+      "exampleVi": "XLF và PAXX giúp ổn định phức hợp tiếp hợp Ku-DNA-PKcs trong quá trình NHEJ."
+    },
+    {
+      "id": "m5-fc-14",
+      "sectionId": "m5-s5",
+      "term": "Homologous Recombination (HR)",
+      "termVi": "Tái tổ hợp tương đồng (HR)",
+      "definitionEn": "High-fidelity S/G2 DSB repair using the sister chromatid as a template, driven by MRN/CtIP resection, EXO1/DNA2-BLM, BRCA1-PALB2-BRCA2, and RAD51 strand invasion.",
+      "definitionVi": "Cơ chế sửa chữa DSB độ chính xác cao ở pha S/G2 dùng nhiễm sắc tử chị em làm khuôn, nhờ cắt xén đầu mạch bởi MRN/CtIP, EXO1/DNA2-BLM, BRCA1-PALB2-BRCA2 và RAD51 xâm nhập mạch.",
+      "example": "HR resolves intermediates via SDSA (non-crossover) or DSBR (Holliday junction resolution).",
+      "exampleVi": "HR hoàn tất quá trình sửa chữa qua con đường SDSA (không trao đổi chéo) hoặc DSBR (phân giải nút Holliday)."
+    },
+    {
+      "id": "m5-fc-15",
+      "sectionId": "m5-s5",
+      "term": "Alt-EJ / MMEJ (Pol theta)",
+      "termVi": "Nối đầu thay thế dựa trên vi tương đồng (Alt-EJ / Pol theta)",
+      "definitionEn": "Highly mutagenic backup DSB repair aligning 2–20 bp microhomologies via PARP1, DNA polymerase theta (POLQ), and XRCC1-Ligase III.",
+      "definitionVi": "Con đường dự phòng sửa DSB gây đột biến cao, bắt cặp các đoạn vi tương đồng 2–20 bp nhờ PARP1, DNA polymerase theta (POLQ) và XRCC1-Ligase III.",
+      "example": "HR-deficient tumors rely on Pol theta, making POLQ inhibitors a promising strategy to overcome PARPi resistance.",
+      "exampleVi": "Khối u khiếm khuyết HR phụ thuộc vào Pol theta, khiến thuốc ức chế POLQ thành chiến lược vượt kháng PARPi đầy hứa hẹn."
+    },
+    {
+      "id": "m5-fc-16",
+      "sectionId": "m5-s5",
+      "term": "Single-Strand Annealing (SSA)",
+      "termVi": "Bắt cặp lại mạch đơn (SSA)",
+      "definitionEn": "Mutagenic DSB repair between direct repeats using extensive resection, RAD52 annealing, and XPF-ERCC1 flap trimming, deleting the intervening DNA.",
+      "definitionVi": "Cơ chế sửa DSB gây mất đoạn lớn giữa hai trình tự lặp trực tiếp nhờ cắt xén rộng, RAD52 bắt cặp lại và XPF-ERCC1 cắt đuôi 3', làm mất vùng DNA ở giữa.",
+      "example": "SSA deletes both the sequence between repeats and one copy of the repeat.",
+      "exampleVi": "SSA làm mất toàn bộ đoạn trình tự nằm giữa hai đoạn lặp và mất một bản sao của đoạn lặp."
+    },
+    {
+      "id": "m5-fc-17",
+      "sectionId": "m5-s6",
+      "term": "Synthetic Lethality & BRCAness",
+      "termVi": "Gây chết tổng hợp & Kiểu hình BRCAness",
+      "definitionEn": "A genetic interaction where losing either pathway alone is tolerated, but losing both (e.g., BRCA1/2 HR deficiency + PARP1 inhibition) kills the cancer cell.",
+      "definitionVi": "Tương tác di truyền trong đó mất một con đường thì tế bào vẫn sống, nhưng mất đồng thời cả hai (như thiếu HR kiểu BRCA1/2 kèm ức chế PARP1) sẽ tiêu diệt tế bào ung thư.",
+      "example": "PARP inhibitors exploit BRCAness in TNBC and HGSOC without harming normal HR-proficient cells.",
+      "exampleVi": "Thuốc ức chế PARP khai thác trạng thái BRCAness ở TNBC và HGSOC mà ít gây hại cho tế bào bình thường còn HR."
+    },
+    {
+      "id": "m5-fc-18",
+      "sectionId": "m5-s6",
+      "term": "PARP Trapping",
+      "termVi": "Bẫy phức hợp PARP trên DNA",
+      "definitionEn": "Locking PARP1 onto DNA breaks so the physical PARP-DNA complex collides with replication forks and blocks fork reversal; ranked Talazoparib > Niraparib > Olaparib > Veliparib.",
+      "definitionVi": "Cơ chế khóa chặt PARP1 trên điểm đứt gãy DNA tạo vật cản vật lý va chạm với chạc sao chép và ngăn đảo ngược chạc; mức độ bẫy: Talazoparib > Niraparib > Olaparib > Veliparib.",
+      "example": "Loss of PARG prevents PARP release and decreases PARP trapping, causing PARPi resistance.",
+      "exampleVi": "Mất PARG làm giảm phân giải chuỗi PAR, giúp PARP1 dễ tách khỏi DNA nên giảm bẫy PARP và gây kháng thuốc."
+    },
+    {
+      "id": "m5-fc-19",
+      "sectionId": "m5-s6",
+      "term": "Transcription–Replication Conflict (TRC)",
+      "termVi": "Xung đột phiên mã – sao chép (TRC)",
+      "definitionEn": "Collision between RNA transcription and DNA replication machinery; PARP1 signals TIMELESS to pause forks until resolved, so PARPi triggers lethal TRCs in HRD cells.",
+      "definitionVi": "Sự va chạm giữa bộ máy phiên mã và sao chép DNA; PARP1 truyền tín hiệu qua TIMELESS để tạm dừng chạc, do đó PARPi gây ra TRC gây chết ở tế bào thiếu HR.",
+      "example": "Unresolved TRCs, ssDNA gaps, and MRE11-mediated fork degradation all contribute to PARPi cytotoxicity.",
+      "exampleVi": "TRC không được giải quyết, khoảng trống ssDNA và thoái hóa chạc do MRE11 đều góp phần vào độc tính của PARPi."
+    },
+    {
+      "id": "m5-fc-20",
+      "sectionId": "m5-s7",
+      "term": "LC8 (DYNLL1)",
+      "termVi": "Protein LC8 (DYNLL1)",
+      "definitionEn": "An 89-aa homodimer that promotes 53BP1 multimerization for NHEJ and suppresses MRE11 dimerization for HR, thereby maintaining PARPi sensitivity in BRCA1-deficient cells.",
+      "definitionVi": "Protein homodimer 89 axit amin giúp đa phân hóa 53BP1 cho NHEJ và ức chế nhị phân hóa MRE11 cho HR, qua đó duy trì độ nhạy với PARPi ở tế bào thiếu BRCA1.",
+      "example": "Loss of DYNLL1 restores MRE11-dependent end resection and confers resistance to olaparib and cisplatin.",
+      "exampleVi": "Mất DYNLL1 phục hồi cắt xén đầu mạch phụ thuộc MRE11 và gây kháng olaparib cũng như cisplatin."
+    },
+    {
+      "id": "m5-fc-21",
+      "sectionId": "m5-s7",
+      "term": "TLK1 / TLK2 (Tousled-Like Kinases)",
+      "termVi": "Kinase TLK1 / TLK2",
+      "definitionEn": "S-phase Ser/Thr kinases (phosphorylating ASF1a/b) that support DSB localization of 53BP1 via LC8; their loss in BRCA1-deficient cells restores HR and drives PARPi resistance.",
+      "definitionVi": "Các Ser/Thr kinase hoạt động mạnh ở pha S (phosphoryl hóa ASF1a/b) cần thiết cho việc định vị 53BP1 tại DSB qua LC8; mất TLK1/2 ở tế bào thiếu BRCA1 phục hồi HR và gây kháng PARPi.",
+      "example": "Low TLK1/2 predicts worse prognosis in BRCA1-mutant cohorts, opposite to BRCA1 wild-type cohorts.",
+      "exampleVi": "Mức TLK1/2 thấp tiên lượng xấu hơn ở nhóm đột biến BRCA1, trái ngược với nhóm BRCA1 bình thường."
+    },
+    {
+      "id": "m5-fc-22",
+      "sectionId": "m5-s7",
+      "term": "Next-Wave Synthetic Lethality (Saruparib, WRN, ATR+PKMYT1)",
+      "termVi": "Thế hệ gây chết tổng hợp mới",
+      "definitionEn": "Targeted DDR therapies beyond first-gen PARPi: PARP1-selective Saruparib (HRR), Pol theta inhibitors (HRD/PARPi-resistant), WRN inhibitors (MSI-H), and Camonsertib + Lunresertib (CCNE1 amp).",
+      "definitionVi": "Các liệu pháp DDR thế hệ mới: Saruparib chọn lọc PARP1 (BRCA/PALB2/HRR), chất ức chế Pol theta (HRD/kháng PARPi), chất ức chế WRN (MSI-H) và Camonsertib + Lunresertib (khuếch đại CCNE1).",
+      "example": "Saruparib (AZD5305) traps PARP1 while sparing PARP2 to widen the clinical therapeutic window.",
+      "exampleVi": "Saruparib (AZD5305) bẫy chọn lọc PARP1 mà tránh PARP2 nhằm mở rộng cửa sổ điều trị lâm sàng."
+    }
+  ]
+}

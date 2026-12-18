@@ -1,0 +1,1670 @@
+{
+  "id": "m4",
+  "order": 4,
+  "week": "Weeks 1, 6–10",
+  "title": "4. Central Dogma, Gene Regulation & Non-Coding RNA",
+  "shortTitle": "Central Dogma & RNA",
+  "professor": "Prof. Yong Sun Lee",
+  "sourceFile": "w1-3-6-7-8-9-10 Terms prepared for MolCellApp.doc + Reference Chapters",
+  "themeColor": "#7c3aed",
+  "overview": "This module covers Prof. Yong Sun Lee's foundational framework of molecular cell biology: the Central Dogma as the bridge between reproduction (DNA) and metabolism (proteins), nucleic acid chemistry, transcriptional and post-transcriptional gene regulation, ribosome-mediated translation, and non-coding RNAs. It also highlights key comprehensive exam concepts, structural distinctions between prokaryotes, eukaryotes, and viruses, and common exam traps.",
+  "bigPictureFlow": [
+    "Living organisms unite reproduction (DNA replication) and metabolism (protein catalysis) through the Central Dogma: DNA → RNA → Protein (with RNA → cDNA via reverse transcriptase).",
+    "DNA stores heritable information via structural regularity and complementary base pairing, while proteins catalyze reactions via diverse 3D structures and amino acid R-groups.",
+    "Prokaryotes transcribe polycistronic operons using 1 RNA polymerase (+ sigma factor) with coupled translation, whereas eukaryotes use 3 RNA polymerases, chromatin regulation, and separate nuclear processing.",
+    "Eukaryotic pre-mRNA gains a 5' m7G cap, 3' poly(A) tail, and spliceosome-mediated intron removal before ribosomes decode the ORF (via Kozak vs. prokaryotic Shine-Dalgarno) into polypeptides.",
+    "Non-coding RNAs (rRNA, tRNA, snRNA, snoRNA, miRNA, siRNA) and RNA decay complexes (nucleases, exosome) control steady-state gene expression, while molecular tools (cDNA, EST, PCR, plasmids) enable modern analysis."
+  ],
+  "sections": [
+    {
+      "id": "m4-s1",
+      "heading": "Significance of the Central Dogma & Information Flow",
+      "slideRange": "Doc Notes + Ref Ch. 3",
+      "summary": "The Central Dogma describes the directional flow of genetic and coding information: DNA replicates itself, is transcribed into RNA by RNA polymerase, and is translated into protein by ribosomes (with reverse transcription converting RNA to cDNA via reverse transcriptase). Its core biological significance is linking reproduction (DNA replication) and metabolism (protein-catalyzed reactions). Because proteins produce traits and phenotypes, the Central Dogma explains how genes determine traits and how DNA mutations alter protein function.",
+      "keyPoints": [
+        {
+          "label": "Linking Reproduction and Metabolism",
+          "detail": "Every living organism performs two essential functions: reproduction and metabolism. Reproduction depends on DNA replication, whereas metabolism is catalyzed by protein enzymes; the Central Dogma connects these two pillars through genetic information flow.",
+          "highYield": true
+        },
+        {
+          "label": "Why DNA Is the Genetic Material",
+          "detail": "DNA is ideal for storing hereditary information because of its chemical regularity (uniform repeating sugar-phosphate backbone) and complementary base pairing (A–T and G–C), which allow accurate copying.",
+          "highYield": true
+        },
+        {
+          "label": "Why Proteins Catalyze Reactions",
+          "detail": "Proteins are polymers of 20 amino acids that fold into diverse 3D structures and carry varied chemical side chains (R-groups), making them ideal catalysts and structural effectors of cellular phenotype.",
+          "highYield": true
+        },
+        {
+          "label": "Why Carbohydrates & Lipids Are Excluded",
+          "detail": "Although carbohydrates and lipids carry structural or signaling information, they do NOT carry transmittable (heritable sequence) information. Only DNA, RNA, and proteins carry transmittable sequence information.",
+          "highYield": true
+        },
+        {
+          "label": "Coding, Encoding & Decoding Precision",
+          "detail": "DNA encodes information into RNA during transcription, and RNA is decoded into amino acids during translation. The terms coding, encoding, and decoding apply specifically to protein-coding information (excluding non-coding RNAs).",
+          "highYield": false
+        },
+        {
+          "label": "Complexity of Translation & Reverse Transcription",
+          "detail": "Replication and transcription are relatively simple enzymatic steps, whereas translation requires complex ribosomes, tRNAs, and rRNAs. Retroviruses and lab workflows also use reverse transcriptase to synthesize cDNA from an RNA template.",
+          "highYield": true
+        },
+        {
+          "label": "Enzyme (-ase) vs. Complex/Set (-ome) Suffixes",
+          "detail": "Biological terms ending in -ase denote enzymes (e.g., RNA polymerase, nuclease, reverse transcriptase), whereas terms ending in -ome denote macromolecular complexes or complete sets (e.g., ribosome, spliceosome, exosome, genome, transcriptome).",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "Molecular Roles in the Central Dogma & Information Types",
+        "headers": ["Biomolecule", "Key Structural Feature", "Role in Cell", "In Central Dogma?"],
+        "rows": [
+          ["DNA", "Regular repeating helix + complementary base pairing", "Stores hereditary information; drives reproduction via replication", "Yes (transmittable genetic information)"],
+          ["RNA (mRNA / ncRNA)", "Single-stranded polymer; can fold into 3D shapes", "Transfers coding message (mRNA) or regulates/catalyzes (ncRNA)", "Yes (intermediate & functional gene product)"],
+          ["Protein", "Diverse 3D structures + varied amino acid R-groups", "Catalyzes metabolism; creates cellular phenotype", "Yes (coding endpoint; does not flow back to DNA)"],
+          ["Carbohydrates & Lipids", "Branched sugars or hydrophobic hydrocarbon chains", "Energy storage, membranes, and cell signaling", "No (carry non-transmittable information only)"]
+        ]
+      },
+      "figures": [
+        {
+          "src": "assets/figures/m4/ref_01.jpg",
+          "caption": "The Central Dogma: DNA replicates for daughter cells, transcribes into single-stranded RNA, and translates into linked amino acids (protein).",
+          "slide": 15
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Comprehensive Exam Core: Significance of the Central Dogma",
+          "content": "Be ready to explain in short essay form: (1) Central Dogma links reproduction (DNA replication) and metabolism (protein catalysis); (2) DNA stores information via regularity and complementary base pairing; (3) Proteins catalyze reactions via diverse 3D structures and amino acid R-groups; (4) Central Dogma explains why genes determine traits and why mutations alter proteins."
+        },
+        {
+          "type": "trap",
+          "title": "Why Carbohydrates & Lipids Are Not in the Central Dogma",
+          "content": "Carbohydrates and lipids carry biological information, but NOT transmittable sequence information. Only DNA, RNA, and proteins carry transmittable information."
+        },
+        {
+          "type": "must-know",
+          "title": "Suffix Clue: -ase vs. -ome",
+          "content": "-ase = enzyme (polymerase, nuclease, reverse transcriptase); -ome = multiprotein/RNA complex or complete cellular set (ribosome, spliceosome, exosome, genome, transcriptome)."
+        }
+      ]
+    },
+    {
+      "id": "m4-s2",
+      "heading": "Prokaryotes, Eukaryotes, Viruses & Nucleic Acid Chemistry",
+      "slideRange": "Doc Terms + Ref Ch. 3",
+      "summary": "Cells divide into prokaryotes (circular cytoplasmic DNA in operons, no nucleus, coupled transcription–translation) and eukaryotes (linear DNA wrapped around histones in chromatin inside a membrane-bound nucleus, exon–intron genes). Viruses are non-cellular agents with a protein coat and no ribosomes, requiring a host cell to translate proteins. At the chemical level, nucleotides combine a 5-carbon pentose sugar, a phosphate group, and a nitrogenous base (purines A/G or pyrimidines C/T/U), while histone charges and modifications such as H3K4me3 govern chromatin compaction and activity.",
+      "keyPoints": [
+        {
+          "label": "Prokaryotes vs. Eukaryotes vs. Viruses",
+          "detail": "Prokaryotes are unicellular organisms lacking a nucleus, with circular polycistronic DNA in the cytoplasm and coupled transcription–translation. Eukaryotes have a membrane-bound nucleus with linear chromatin DNA; viruses lack cells and ribosomes and depend on host translation machinery.",
+          "highYield": true
+        },
+        {
+          "label": "Nucleotides, Pentose Sugars & Hexoses",
+          "detail": "A nucleotide contains a 5-carbon pentose sugar, a phosphate group, and a nitrogenous base. Ribose (RNA) has a 2'-OH group, whereas deoxyribose (DNA) lacks the 2'-oxygen; hexoses (such as glucose and fructose) are 6-carbon sugars NOT found in nucleic acids.",
+          "highYield": true
+        },
+        {
+          "label": "Purines vs. Pyrimidines",
+          "detail": "Purines (Adenine and Guanine) have fused double-ring structures, whereas pyrimidines (Cytosine, Thymine in DNA, and Uracil in RNA) have single-ring structures.",
+          "highYield": true
+        },
+        {
+          "label": "Why DNA Requires Histones for Compaction",
+          "detail": "DNA carries negatively charged phosphate groups (-PO4^2-) that strongly repel each other. Histones are rich in positively charged amino acids—mainly lysine (K) and arginine (R)—which neutralize DNA's negative charges so DNA can wrap tightly without repelling itself.",
+          "highYield": true
+        },
+        {
+          "label": "Chromatin vs. Chromosome",
+          "detail": "Chromatin is uncoiled DNA plus histones present throughout interphase as the active, functional form for gene expression. A chromosome is supercoiled chromatin formed only during mitosis or meiosis as an inactive, compact transport form for cell division.",
+          "highYield": true
+        },
+        {
+          "label": "Euchromatin, Heterochromatin, DNA Methylation & H3K4me3",
+          "detail": "Euchromatin is open, de-condensed, transcriptionally active chromatin (associated with histone acetylation and active marks like H3K4me3, trimethylation of lysine 4 on histone H3). Heterochromatin is highly condensed and silent, and DNA methylation typically silences genes.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "Prokaryotes vs. Eukaryotes: Genome & Expression",
+        "headers": ["Feature", "Prokaryotes", "Eukaryotes"],
+        "rows": [
+          ["Nucleus & organelles", "No membrane-bound nucleus or organelles", "Distinct membrane-bound nucleus and organelles"],
+          ["DNA shape & packaging", "Circular DNA in cytoplasm (+ optional plasmids)", "Linear DNA wrapped around histones in chromatin"],
+          ["Gene structure", "Polycistronic operons; no introns", "Monocistronic with individual promoters; exons + introns"],
+          ["RNA polymerases", "1 RNA polymerase (+ sigma factor)", "3 RNA polymerases (Pol I, Pol II, Pol III)"],
+          ["Transcription & translation", "Simultaneous (coupled) in cytoplasm", "Separated in space and time (nucleus vs. cytoplasm)"]
+        ]
+      },
+      "figures": [
+        {
+          "src": "assets/figures/m4/ref_02.jpg",
+          "caption": "Ribose (2'-OH) vs. Deoxyribose (2'-H) pentose sugars and 3'→5' phosphodiester linkages forming the nucleic acid backbone.",
+          "slide": 4
+        },
+        {
+          "src": "assets/figures/m4/ref_03.jpg",
+          "caption": "Single-ring pyrimidines (Cytosine, Thymine, Uracil) versus double-ring purines (Adenine, Guanine).",
+          "slide": 5
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Without Histones, DNA Repels Itself",
+          "content": "Prof. Lee emphasizes charge neutralization: DNA phosphate groups (-PO4^2-) are negatively charged and repel each other. Histones are rich in positively charged lysine and arginine to neutralize DNA and enable tight wrapping."
+        },
+        {
+          "type": "trap",
+          "title": "Decode H3K4me3 & Chromatin vs. Chromosome",
+          "content": "H3K4me3 = Histone H3, Lysine (K) at position 4, trimethylation (3 methyl groups) — an active promoter mark. Do not confuse interphase chromatin (uncoiled, active) with mitotic chromosomes (supercoiled, inactive)."
+        },
+        {
+          "type": "trap",
+          "title": "Pentose vs. Hexose & Virus Ribosome Trap",
+          "content": "Nucleic acids use 5-carbon pentose sugars (ribose or deoxyribose), NOT 6-carbon hexoses (glucose, fructose). Viruses have genetic material and a protein coat, but NO ribosomes."
+        }
+      ]
+    },
+    {
+      "id": "m4-s3",
+      "heading": "Transcription & Transcriptional Regulation",
+      "slideRange": "Doc Terms + Ref Ch. 3",
+      "summary": "Transcription copies one DNA strand into RNA using RNA polymerase. Crucially, RNA polymerase reads the template strand (3'→5') to build a complementary RNA strand (5'→3'), while the opposite coding strand (5'→3') matches the mRNA sequence (with T instead of U) and is used for genome annotation. Regulatory cis-elements (promoters, enhancers, operators) and protein transcription factors (or bacterial sigma factors) control where and how efficiently transcription begins.",
+      "keyPoints": [
+        {
+          "label": "Template Strand (3'→5') vs. Coding Strand (5'→3')",
+          "detail": "RNA polymerase reads the 3'→5' template strand to synthesize RNA 5'→3'. The opposite 5'→3' DNA strand is the coding strand, which has the same sequence as the mRNA (except T instead of U) and is used in genome annotation to read protein-coding information directly.",
+          "highYield": true
+        },
+        {
+          "label": "Prokaryotic vs. Eukaryotic RNA Polymerases",
+          "detail": "Prokaryotes use a single type of RNA polymerase for all RNAs, guided to promoters by a bacterial subunit called sigma factor. Eukaryotes use three distinct nuclear RNA polymerases: Pol I (most rRNA), Pol II (mRNA and many ncRNAs), and Pol III (tRNA and 5S rRNA).",
+          "highYield": true
+        },
+        {
+          "label": "Cis-Elements: Promoter, Enhancer & Operator",
+          "detail": "A cis-element is a regulatory DNA sequence located on the same DNA molecule as the gene it controls. Promoters sit upstream to initiate transcription, enhancers boost transcription efficiency, and prokaryotic operators act as switches controlling operons.",
+          "highYield": true
+        },
+        {
+          "label": "Transcription Factors, Operons & Cistrons",
+          "detail": "Transcription factors are proteins that bind promoters, enhancers, or operators to modulate RNA polymerase binding and initiation. An operon is a prokaryotic gene cluster controlled by one promoter, whereas a cistron is a DNA sequence encoding a single polypeptide chain.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "DNA Template Strand vs. Coding Strand",
+        "headers": ["Property", "Template Strand", "Coding Strand"],
+        "rows": [
+          ["Orientation", "3' → 5' (relative to RNA synthesis)", "5' → 3' (same direction as mRNA)"],
+          ["Base-pair relationship to mRNA", "Complementary to mRNA (A↔U, T↔A, G↔C)", "Identical to mRNA sequence (with T instead of U)"],
+          ["Primary function", "Directly read by RNA polymerase during transcription", "Used in genome annotation to read protein-coding sequence"]
+        ]
+      },
+      "figures": [
+        {
+          "src": "assets/figures/m4/ref_04.jpg",
+          "caption": "Differing patterns of transcription: prokaryotic polycistronic mRNA (multiple genes per transcript) vs. eukaryotic monocistronic mRNA (one gene per transcript).",
+          "slide": 16
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "trap",
+          "title": "Coding Strand Trap in Genome Annotation",
+          "content": "RNA polymerase does NOT transcribe from the coding strand—it reads the 3'→5' template strand. However, genome databases annotate the 5'→3' coding strand because its sequence directly matches the mRNA (replacing T with U)."
+        },
+        {
+          "type": "must-know",
+          "title": "Bacterial Sigma Factor & Cis-Elements",
+          "content": "Remember that sigma factor is a bacterial RNA polymerase subunit that recognizes promoters. Cis-elements (promoter, enhancer, operator) always lie on the same DNA molecule as the regulated gene."
+        }
+      ]
+    },
+    {
+      "id": "m4-s4",
+      "heading": "RNA Processing & Post-Transcriptional Regulation",
+      "slideRange": "Doc Terms + Ref Ch. 3",
+      "summary": "In eukaryotes, primary transcripts undergo nuclear processing before export: 5' capping with 7-methylguanosine, 3' polyadenylation, and spliceosome-catalyzed removal of introns via a lariat intermediate. Post-transcriptional regulation also includes RNA chemical modification, RNA editing, and controlled RNA decay via nucleases and the exosome complex, which together determine the steady-state RNA concentration.",
+      "keyPoints": [
+        {
+          "label": "5' Cap, 3' Poly(A) Tail & UTRs",
+          "detail": "Eukaryotic pre-mRNA receives a 5' 7-methylguanosine cap (protecting from degradation and aiding translation) and a 3' poly(A) tail (adenine string enhancing stability and translation). Noncoding 5' and 3' untranslated regions (UTRs) flank the ORF to regulate translation and stability.",
+          "highYield": true
+        },
+        {
+          "label": "Exons vs. Introns vs. Open Reading Frame (ORF)",
+          "detail": "Introns are intervening sequences removed during RNA splicing, whereas exons remain in mature mRNA. Crucially, an exon is NOT identical to the coding sequence (ORF) because exons include both the 5'/3' UTRs and the ORF.",
+          "highYield": true
+        },
+        {
+          "label": "Spliceosome, snRNA & Lariat Intermediate",
+          "detail": "The spliceosome is a nuclear complex of small nuclear RNAs (snRNAs) and proteins that removes introns and joins exons. During splicing, the excised intron forms a loop-like intermediate called a lariat.",
+          "highYield": true
+        },
+        {
+          "label": "RNA Modification vs. RNA Editing",
+          "detail": "RNA modification adds chemical groups (such as methyl groups, -CH3) to nucleotides after transcription WITHOUT changing the base sequence. In contrast, RNA editing alters the actual nucleotide sequence of the RNA after transcription.",
+          "highYield": true
+        },
+        {
+          "label": "Steady-State Level & RNA Decay (Nuclease + Exosome)",
+          "detail": "Steady-state RNA or protein concentration reflects the dynamic balance between synthesis and degradation. RNA decay removes unnecessary or defective RNAs using nucleases (nucleic acid-degrading enzymes) and the multiprotein exosome complex.",
+          "highYield": true
+        },
+        {
+          "label": "Nucleus, Nucleolus & snoRNA",
+          "detail": "The nucleus houses eukaryotic DNA, whereas the nucleolus is a membraneless nuclear structure dedicated to ribosome synthesis and assembly. Inside the nucleolus, small nucleolar RNAs (snoRNAs) guide chemical modifications of rRNA.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "RNA Modification vs. RNA Editing",
+        "headers": ["Feature", "RNA Modification", "RNA Editing"],
+        "rows": [
+          ["Effect on base sequence", "Does NOT change the nucleotide sequence", "Alters the actual RNA nucleotide sequence"],
+          ["Mechanism", "Adds chemical groups (e.g., CH3 methylation) to bases or ribose", "Inserts, deletes, or converts bases post-transcriptionally"],
+          ["Key example / guide", "snoRNA guiding chemical modification of rRNA in the nucleolus", "Post-transcriptional base sequence change altering mRNA coding"]
+        ]
+      },
+      "figures": [
+        {
+          "src": "assets/figures/m4/ref_05.jpg",
+          "caption": "Eukaryotic RNA processing: transcription of exons and introns into nuclear pre-mRNA, followed by RNA splicing to join exons into mature mRNA.",
+          "slide": 3
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "trap",
+          "title": "Major Exam Trap: Exon ≠ Coding Sequence (ORF)",
+          "content": "Never equate an exon with a protein-coding sequence. Exons are segments retained after splicing, and they contain the 5' UTR and 3' UTR at the ends in addition to the open reading frame (start codon to stop codon)."
+        },
+        {
+          "type": "must-know",
+          "title": "Steady-State = Synthesis vs. Degradation",
+          "content": "Steady-state RNA level depends on BOTH transcription rate and RNA decay (mediated by nucleases and the exosome complex). Also remember: snoRNA guides rRNA modification in the nucleolus, while snRNA functions in the spliceosome."
+        }
+      ]
+    },
+    {
+      "id": "m4-s5",
+      "heading": "Translation, Ribosomes & Protein Synthesis",
+      "slideRange": "Doc Terms + Ref Ch. 3",
+      "summary": "Translation decodes mature mRNA into a polypeptide chain along the open reading frame (start codon to stop codon UAA, UAG, or UGA). Prokaryotes use the Shine-Dalgarno sequence (pairing with rRNA) to locate the start codon, whereas eukaryotes use the Kozak sequence directly on mRNA. Amino acids are linked by covalent peptide bonds (electron-sharing between -COOH and -NH2) inside ribosomes, whose subunits are measured in non-additive Svedberg (S) units.",
+      "keyPoints": [
+        {
+          "label": "Open Reading Frame (ORF) & Start/Stop Codons",
+          "detail": "An ORF is a continuous stretch of triplet codons that can be translated into protein, beginning at a start codon (AUG) and ending at a stop codon (UAA, UAG, or UGA).",
+          "highYield": true
+        },
+        {
+          "label": "Shine-Dalgarno (Prokaryotes) vs. Kozak (Eukaryotes)",
+          "detail": "In prokaryotes, the Shine-Dalgarno ribosome-binding sequence guides start codon recognition by base-pairing directly with rRNA. In eukaryotes, the Kozak consensus sequence facilitates start codon recognition directly on the mRNA.",
+          "highYield": true
+        },
+        {
+          "label": "Codons, Anticodons & Wobble Base Pairing",
+          "detail": "Each 3-nucleotide mRNA codon specifies one amino acid (or stop signal) and pairs with a complementary triplet anticodon on tRNA. Wobble base pairing allows flexible pairing at the 3rd codon position, explaining genetic code redundancy.",
+          "highYield": true
+        },
+        {
+          "label": "Covalent & Peptide Bonds",
+          "detail": "A covalent bond links atoms by sharing electrons. A peptide bond is a covalent bond formed between the carboxyl group (-COOH) of one amino acid and the amino group (-NH2) of the next amino acid to build a polypeptide chain.",
+          "highYield": true
+        },
+        {
+          "label": "Ribosomes, rRNA & Svedberg Units (70S vs. 80S)",
+          "detail": "Ribosomes are non-membranous complexes of proteins and rRNA (which plays structural and catalytic roles). Ribosome size is expressed in Svedberg (S) sedimentation units (70S in bacteria = 50S + 30S; 80S in eukaryotes = 60S + 40S), which depend on mass, shape, and density—not just size.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "Shine-Dalgarno Sequence vs. Kozak Sequence",
+        "headers": ["Feature", "Shine-Dalgarno Sequence", "Kozak Sequence"],
+        "rows": [
+          ["Organism group", "Prokaryotes (Bacteria)", "Eukaryotes"],
+          ["Mechanism of start recognition", "Base-pairs directly with 16S rRNA of the small ribosomal subunit", "Consensus sequence around AUG recognized directly on mRNA"],
+          ["mRNA context", "Can occur internally ahead of each gene in polycistronic operons", "Usually near the 5' cap-scanned start codon of monocistronic mRNA"]
+        ]
+      },
+      "figures": [
+        {
+          "src": "assets/figures/m4/ref_06.jpg",
+          "caption": "Structural components of the bacterial 70S ribosome: 30S small subunit (16S rRNA + 21 proteins) and 50S large subunit (5S + 23S rRNA + proteins).",
+          "slide": 16
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "trap",
+          "title": "Svedberg Units Are NOT Additive (50S + 30S = 70S)",
+          "content": "Sedimentation rate (S) depends on mass, shape, and density—not linear weight. Therefore, 50S + 30S forms a 70S prokaryotic ribosome (not 80S), and 60S + 40S forms an 80S eukaryotic ribosome."
+        },
+        {
+          "type": "must-know",
+          "title": "Peptide Bond Chemistry & Wobble Position",
+          "content": "Know that peptide bonds are covalent (electron-sharing) bonds between -COOH and -NH2, and that wobble flexibility occurs at the 3rd nucleotide position of the mRNA codon."
+        }
+      ]
+    },
+    {
+      "id": "m4-s6",
+      "heading": "Non-Coding RNAs, Molecular Tools & Mutations",
+      "slideRange": "Doc Terms + Ref Ch. 3",
+      "summary": "Not all transcribed RNAs become proteins: non-coding RNAs (ncRNAs) such as miRNA and siRNA regulate gene expression post-transcriptionally by inhibiting translation or triggering mRNA degradation. Importantly, viral siRNA is RNA but is NOT a cellular transcript. Researchers study the genome and transcriptome using reverse-transcribed cDNA, ESTs, plasmids, PCR, and ATP-driven assays, while mutations such as nonsense mutations demonstrate how DNA changes truncate proteins.",
+      "keyPoints": [
+        {
+          "label": "Coding RNA vs. Non-Coding RNA (ncRNA)",
+          "detail": "Coding RNA refers to mRNA carrying protein-coding information for translation. Non-coding RNAs (ncRNAs) are functional RNA molecules—such as rRNA, tRNA, snRNA, snoRNA, miRNA, siRNA, and lncRNA—that are NOT translated into protein.",
+          "highYield": true
+        },
+        {
+          "label": "miRNA vs. siRNA & the Viral Transcript Trap",
+          "detail": "microRNA (miRNA) binds target mRNAs to inhibit translation post-transcriptionally, whereas siRNA is double-stranded RNA that induces mRNA degradation via RNA interference (RNAi). Note: a transcript is a product of transcription, so viral siRNA is RNA but is NOT a cellular transcript.",
+          "highYield": true
+        },
+        {
+          "label": "Genome, Transcriptome, cDNA & EST",
+          "detail": "The genome is an organism's complete DNA set, while the transcriptome is the complete set of RNA transcripts in a cell. Complementary DNA (cDNA) is synthesized from RNA by reverse transcriptase for PCR and sequencing, and ESTs (expressed sequence tags) are short cDNA tags representing expressed genes.",
+          "highYield": true
+        },
+        {
+          "label": "Plasmids, PCR & ATP",
+          "detail": "A plasmid is a small, self-replicating circular DNA (not essential for bacterial survival) used as a cloning vector. PCR amplifies DNA sequences in vitro, and ATP (adenosine triphosphate) serves as the universal cellular energy currency.",
+          "highYield": false
+        },
+        {
+          "label": "Mutation & Nonsense Mutation",
+          "detail": "A mutation is a heritable change in DNA sequence. A nonsense mutation is a point mutation in DNA that converts an amino acid codon into a premature stop codon, producing a truncated, non-functional protein.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "microRNA (miRNA) vs. small interfering RNA (siRNA)",
+        "headers": ["Feature", "microRNA (miRNA)", "siRNA (Small Interfering RNA)"],
+        "rows": [
+          ["Molecular origin", "Endogenous single-stranded small ncRNA processed from cellular transcript", "Double-stranded RNA (often exogenous/viral or synthetic)"],
+          ["Primary mechanism", "Binds target mRNA and inhibits translation post-transcriptionally", "Induces sequence-specific mRNA degradation via RNA interference (RNAi)"],
+          ["Net effect on protein", "Reduces protein synthesis from target mRNA", "Prevents protein production by destroying mRNA"],
+          ["Transcript status trap", "Produced as a cellular transcript", "Viral siRNA is RNA, NOT a cellular transcript"]
+        ]
+      },
+      "figures": [],
+      "examAlerts": [
+        {
+          "type": "trap",
+          "title": "Exam Trap: Viral siRNA Is RNA, NOT a Transcript",
+          "content": "Prof. Lee specifically flags this distinction: a 'transcript' is the direct product of DNA transcription. Viral siRNA is an RNA molecule, but it is NOT a cellular transcript."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Nonsense Mutations & cDNA Diagnostics",
+          "content": "A nonsense mutation creates a premature stop codon (UAA, UAG, or UGA) that truncates tumor suppressor proteins in cancer. Clinicians reverse-transcribe patient mRNA into cDNA for PCR and sequencing to detect expressed mutations."
+        }
+      ]
+    }
+  ],
+  "fillInTheBlank": [
+    {
+      "id": "m4-fib-1",
+      "sentence": "The biological significance of the Central Dogma is linking _____ (via DNA replication) and _____ (catalyzed by proteins).",
+      "blanks": ["reproduction", "metabolism"],
+      "acceptedAnswers": [["reproduction"], ["metabolism"]],
+      "explanation": "Living organisms perform reproduction (DNA replication) and metabolism (protein catalysis); the Central Dogma connects them through genetic information flow."
+    },
+    {
+      "id": "m4-fib-2",
+      "sentence": "DNA is suitable as genetic material because of its chemical _____ and complementary _____ pairing.",
+      "blanks": ["regularity", "base"],
+      "acceptedAnswers": [["regularity"], ["base", "base-"]],
+      "explanation": "DNA's regular repeating backbone and complementary A–T / G–C base pairing allow stable storage and accurate copying of hereditary information."
+    },
+    {
+      "id": "m4-fib-3",
+      "sentence": "Proteins are suitable for catalysis because they fold into diverse _____ structures and have varied amino acid _____.",
+      "blanks": ["3D", "R-groups"],
+      "acceptedAnswers": [["3D", "three-dimensional", "three dimensional"], ["R-groups", "R groups", "side chains", "chemical residues"]],
+      "explanation": "Diverse 3D folding and chemically varied amino acid side chains (R-groups) allow proteins to form specific catalytic active sites."
+    },
+    {
+      "id": "m4-fib-4",
+      "sentence": "DNA carries negative charges on its _____ groups, which are neutralized by positively charged _____ and arginine residues in histones.",
+      "blanks": ["phosphate", "lysine"],
+      "acceptedAnswers": [["phosphate", "PO4"], ["lysine", "K"]],
+      "explanation": "Without histones, negatively charged DNA phosphate groups (-PO4^2-) repel each other; positively charged lysine and arginine in histones neutralize DNA for compaction."
+    },
+    {
+      "id": "m4-fib-5",
+      "sentence": "In the active promoter histone mark H3K4me3, 'me3' denotes _____ of _____ at position 4 of histone H3.",
+      "blanks": ["trimethylation", "lysine"],
+      "acceptedAnswers": [["trimethylation", "3 methyl groups"], ["lysine", "K"]],
+      "explanation": "H3 = histone H3, K4 = lysine at position 4, and me3 = trimethylation (addition of three methyl groups)."
+    },
+    {
+      "id": "m4-fib-6",
+      "sentence": "RNA polymerase reads the 3'→5' _____ strand to make RNA, whereas genome annotation records the 5'→3' _____ strand.",
+      "blanks": ["template", "coding"],
+      "acceptedAnswers": [["template"], ["coding"]],
+      "explanation": "The coding strand (5'→3') matches the mRNA nucleotide sequence (with T instead of U), allowing direct annotation of protein-coding regions."
+    },
+    {
+      "id": "m4-fib-7",
+      "sentence": "In prokaryotes, the _____ factor guides RNA polymerase to promoters, and a cluster of genes under one promoter is called an _____.",
+      "blanks": ["sigma", "operon"],
+      "acceptedAnswers": [["sigma", "σ"], ["operon"]],
+      "explanation": "Bacterial RNA polymerase uses a sigma subunit for promoter recognition, and operons transcribe polycistronic mRNAs from a single promoter."
+    },
+    {
+      "id": "m4-fib-8",
+      "sentence": "An exon is NOT identical to a coding sequence (ORF) because exons retained after splicing also contain the 5' and 3' _____.",
+      "blanks": ["UTRs"],
+      "acceptedAnswers": [["UTRs", "UTR", "untranslated regions", "untranslated region"]],
+      "explanation": "Exons remain in mature mRNA and encompass the 5' UTR, the open reading frame (ORF), and the 3' UTR."
+    },
+    {
+      "id": "m4-fib-9",
+      "sentence": "During pre-mRNA splicing, the _____ (composed of snRNA and proteins) removes introns through a loop-like _____ intermediate.",
+      "blanks": ["spliceosome", "lariat"],
+      "acceptedAnswers": [["spliceosome"], ["lariat"]],
+      "explanation": "The spliceosome excises introns as lariat loop structures and joins exons into mature mRNA."
+    },
+    {
+      "id": "m4-fib-10",
+      "sentence": "Start codon recognition uses the _____ sequence pairing with rRNA in prokaryotes, versus the _____ sequence directly on mRNA in eukaryotes.",
+      "blanks": ["Shine-Dalgarno", "Kozak"],
+      "acceptedAnswers": [["Shine-Dalgarno", "Shine Dalgarno"], ["Kozak"]],
+      "explanation": "Prokaryotic ribosomes pair 16S rRNA with the Shine-Dalgarno site, while eukaryotic ribosomes recognize the Kozak consensus directly on mRNA."
+    },
+    {
+      "id": "m4-fib-11",
+      "sentence": "Svedberg (S) units measure sedimentation rate in a centrifuge and depend on particle mass, _____, and _____—not just size.",
+      "blanks": ["shape", "density"],
+      "acceptedAnswers": [["shape"], ["density"]],
+      "explanation": "Because sedimentation rate depends on mass, shape, and density, 50S and 30S subunits combine into a 70S bacterial ribosome rather than 80S."
+    },
+    {
+      "id": "m4-fib-12",
+      "sentence": "A _____ mutation introduces a premature stop codon, and the enzyme _____ synthesizes cDNA from an RNA template.",
+      "blanks": ["nonsense", "reverse transcriptase"],
+      "acceptedAnswers": [["nonsense"], ["reverse transcriptase"]],
+      "explanation": "Nonsense point mutations create premature stop codons (UAA, UAG, UGA) that truncate proteins; reverse transcriptase copies RNA into cDNA for PCR and sequencing."
+    }
+  ],
+  "mcq": [
+    {
+      "id": "m4-mcq-1",
+      "question": "Why are carbohydrates and lipids excluded from the Central Dogma?",
+      "options": [
+        "They cannot participate in cellular metabolism or generate ATP",
+        "They do not carry transmittable (heritable sequence) information across generations",
+        "They are found only in non-cellular viruses and bacteria",
+        "They are linked by peptide bonds rather than phosphodiester bonds"
+      ],
+      "answerIndex": 1,
+      "explanation": "While carbohydrates and lipids carry biological information, only DNA, RNA, and proteins carry transmittable sequence information included in the Central Dogma."
+    },
+    {
+      "id": "m4-mcq-2",
+      "question": "Why can DNA not compact tightly in the eukaryotic nucleus without histone proteins?",
+      "options": [
+        "DNA lacks a 2'-OH group, making it rigid and insoluble",
+        "Negatively charged phosphate groups (-PO4^2-) in DNA repel each other unless neutralized by positively charged lysine and arginine in histones",
+        "Eukaryotic DNA is circular and requires sigma factors to bend",
+        "Ribose sugars in DNA form hydrogen bonds that push strands apart"
+      ],
+      "answerIndex": 1,
+      "explanation": "DNA's phosphate backbone carries negative charges that repel itself; lysine- and arginine-rich histones carry positive charges that neutralize DNA for tight wrapping."
+    },
+    {
+      "id": "m4-mcq-3",
+      "question": "Which comparison accurately contrasts chromatin and a mitotic chromosome?",
+      "options": [
+        "Chromatin is supercoiled and silent, whereas chromosomes are uncoiled and active",
+        "Chromatin is uncoiled DNA + histones active during interphase, whereas a chromosome is supercoiled, inactive chromatin formed during mitosis or meiosis",
+        "Chromatin contains RNA and ribosomes, whereas chromosomes contain only lipids",
+        "Chromosomes are found in prokaryotes, whereas chromatin is found only in viruses"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chromatin is the uncoiled, transcriptionally active form in interphase; chromosomes are supercoiled, compact, inactive structures formed for cell division."
+    },
+    {
+      "id": "m4-mcq-4",
+      "question": "Which statement correctly identifies nucleic acid sugars and nitrogenous bases?",
+      "options": [
+        "Ribose is a 6-carbon hexose, and adenine is a single-ring pyrimidine",
+        "Deoxyribose is a 5-carbon pentose lacking a 2'-OH group, and guanine is a double-ring purine",
+        "Glucose is the pentose sugar in RNA, and thymine is a double-ring purine",
+        "Cytosine is a double-ring purine, and uracil is found only in DNA"
+      ],
+      "answerIndex": 1,
+      "explanation": "DNA and RNA use 5-carbon pentoses (deoxyribose lacks 2'-OH; ribose has 2'-OH); purines (A, G) have two rings, while pyrimidines (C, T, U) have one ring."
+    },
+    {
+      "id": "m4-mcq-5",
+      "question": "What is the key difference between the DNA template strand and the DNA coding strand?",
+      "options": [
+        "RNA polymerase reads the 5'→3' coding strand directly to synthesize mRNA",
+        "The 3'→5' template strand has the exact same sequence as the mature protein",
+        "The 5'→3' coding strand matches the mRNA sequence (with T instead of U) and is used in genome annotation",
+        "Both strands are simultaneously translated by ribosomes in the nucleus"
+      ],
+      "answerIndex": 2,
+      "explanation": "RNA polymerase uses the 3'→5' template strand to synthesize RNA, whereas the 5'→3' coding strand matches the mRNA sequence (T for U) and is recorded in genome annotation."
+    },
+    {
+      "id": "m4-mcq-6",
+      "question": "How do prokaryotic and eukaryotic transcription machineries differ?",
+      "options": [
+        "Prokaryotes have three RNA polymerases (Pol I, II, III), whereas eukaryotes have one",
+        "Prokaryotes have one RNA polymerase guided by a sigma factor, whereas eukaryotes have three nuclear RNA polymerases (Pol I, II, and III)",
+        "Eukaryotes transcribe polycistronic operons simultaneously with translation",
+        "Prokaryotes require a spliceosome and 5' m7G cap before translation begins"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bacteria use a single RNA polymerase with sigma factor on polycistronic operons; eukaryotes use Pol I, II, and III with separate promoters and nuclear processing."
+    },
+    {
+      "id": "m4-mcq-7",
+      "question": "Why is it inaccurate to say 'an exon is the protein-coding sequence of a gene'?",
+      "options": [
+        "Exons are spliced out as lariats and degraded by the exosome",
+        "Exons retained in mature mRNA include both the open reading frame (ORF) and the 5' and 3' untranslated regions (UTRs)",
+        "Exons exist only in prokaryotic operons without UTRs",
+        "Exons begin at the AUG start codon and stop before the 3' poly(A) signal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Exons remain after splicing, so they contain noncoding 5' and 3' UTRs at the ends in addition to the protein-coding ORF."
+    },
+    {
+      "id": "m4-mcq-8",
+      "question": "Which distinction accurately separates RNA modification from RNA editing?",
+      "options": [
+        "RNA modification alters the base sequence, whereas RNA editing adds methyl groups",
+        "RNA modification adds chemical groups (such as CH3) without changing the base sequence, whereas RNA editing alters the RNA sequence itself",
+        "RNA editing occurs only in DNA replication, whereas RNA modification occurs in translation",
+        "Both processes remove introns using snRNA and proteins"
+      ],
+      "answerIndex": 1,
+      "explanation": "RNA modification attaches chemical groups like CH3 without altering base identity, whereas RNA editing changes the nucleotide sequence after transcription."
+    },
+    {
+      "id": "m4-mcq-9",
+      "question": "What are the primary roles of the nucleolus and small nucleolar RNA (snoRNA)?",
+      "options": [
+        "The nucleolus packages mitotic chromosomes, and snoRNA splices pre-mRNA introns",
+        "The nucleolus is a membraneless nuclear site for ribosome synthesis and assembly, where snoRNA guides chemical modifications of rRNA",
+        "The nucleolus degrades damaged mRNAs via the exosome complex",
+        "snoRNA pairs with the Shine-Dalgarno sequence in bacterial cytoplasm"
+      ],
+      "answerIndex": 1,
+      "explanation": "Inside the eukaryotic nucleus, the membraneless nucleolus assembles ribosomal subunits, and snoRNAs guide chemical modifications of rRNA."
+    },
+    {
+      "id": "m4-mcq-10",
+      "question": "How does start codon recognition differ between prokaryotes and eukaryotes?",
+      "options": [
+        "Prokaryotes use the Kozak sequence directly on mRNA, while eukaryotes use Shine-Dalgarno pairing with rRNA",
+        "Prokaryotes use the Shine-Dalgarno sequence via base-pairing with rRNA, whereas eukaryotes use the Kozak sequence directly on mRNA",
+        "Both prokaryotes and eukaryotes recognize start codons through intron lariat formation",
+        "Eukaryotes lack start codons and initiate translation at the 3' poly(A) tail"
+      ],
+      "answerIndex": 1,
+      "explanation": "Prokaryotic mRNAs contain a Shine-Dalgarno site that base-pairs with rRNA, whereas eukaryotic mRNAs use the Kozak consensus directly on mRNA."
+    },
+    {
+      "id": "m4-mcq-11",
+      "question": "Why does a bacterial 50S large subunit plus a 30S small subunit form a 70S ribosome rather than an 80S ribosome?",
+      "options": [
+        "Ten Svedberg units of rRNA are degraded during assembly",
+        "Svedberg units measure sedimentation rate, which depends on mass, shape, and density rather than simple addition",
+        "The 30S subunit dissociates before peptide bond formation",
+        "Bacterial ribosomes lack proteins and consist only of tRNA"
+      ],
+      "answerIndex": 1,
+      "explanation": "Svedberg (S) values reflect sedimentation velocity determined by mass, shape, and density, so subunit S-values are not linearly additive."
+    },
+    {
+      "id": "m4-mcq-12",
+      "question": "Which statement about non-coding RNAs and viral siRNA is TRUE?",
+      "options": [
+        "Viral siRNA is a normal cellular mRNA transcript produced by RNA polymerase II",
+        "miRNA inhibits translation of target mRNAs, whereas siRNA is dsRNA that triggers mRNA degradation via RNAi (and viral siRNA is RNA, not a cellular transcript)",
+        "Both miRNA and siRNA are translated into short enzymes in the nucleolus",
+        "Non-coding RNAs include mRNA and cDNA"
+      ],
+      "answerIndex": 1,
+      "explanation": "miRNA binds mRNA to block translation, siRNA triggers mRNA degradation via RNAi, and viral siRNA is an RNA molecule—not a transcript produced from host DNA."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "m4-fc-1",
+      "term": "Central dogma",
+      "category": "Central Dogma & Information",
+      "en": {
+        "definition": "The directional flow of genetic information: DNA replicates itself, is transcribed into RNA, and is translated into protein (with RNA → cDNA via reverse transcriptase). Its significance is linking reproduction (DNA) and metabolism (protein).",
+        "example": "Because proteins create cellular phenotype, the Central Dogma explains how genes determine traits and how mutations alter proteins."
+      },
+      "vi": {
+        "termVi": "Học thuyết trung tâm (Central dogma)",
+        "definition": "Chiều dòng thông tin di truyền: DNA tự nhân đôi, phiên mã thành RNA và dịch mã thành protein (kèm RNA → cDNA nhờ phiên mã ngược). Ý nghĩa cốt lõi là kết nối sinh sản (DNA) và chuyển hóa (protein).",
+        "example": "Vì protein tạo nên kiểu hình, học thuyết trung tâm giải thích vì sao gen quy định tính trạng và đột biến làm biến đổi protein."
+      }
+    },
+    {
+      "id": "m4-fc-2",
+      "term": "Gene",
+      "category": "Central Dogma & Information",
+      "en": {
+        "definition": "The basic functional unit of heredity that transmits traits to the next generation by encoding a polypeptide or functional non-coding RNA.",
+        "example": "A human gene with exons and introns is transcribed into pre-mRNA and processed into mature mRNA."
+      },
+      "vi": {
+        "termVi": "Gen (Gene)",
+        "definition": "Đơn vị chức năng cơ bản của tính di truyền, truyền đặc điểm sang thế hệ sau thông qua mã hóa chuỗi polypeptid hoặc RNA chức năng không mã hóa.",
+        "example": "Một gen ở người gồm exon và intron được phiên mã thành tiền mRNA rồi xử lý thành mRNA trưởng thành."
+      }
+    },
+    {
+      "id": "m4-fc-3",
+      "term": "Reverse transcriptase",
+      "category": "Central Dogma & Information",
+      "en": {
+        "definition": "An enzyme that synthesizes complementary DNA (cDNA) from an RNA template, reversing the standard DNA-to-RNA flow.",
+        "example": "Retroviruses use reverse transcriptase in host cells, and researchers use it in the lab to build cDNA for PCR."
+      },
+      "vi": {
+        "termVi": "Enzyme phiên mã ngược (Reverse transcriptase)",
+        "definition": "Enzyme tổng hợp DNA bổ sung (cDNA) từ mạch khuôn RNA, đi ngược chiều DNA → RNA thông thường.",
+        "example": "Retrovirus dùng enzyme này trong tế bào chủ, còn phòng thí nghiệm dùng để tạo cDNA phục vụ phản ứng PCR."
+      }
+    },
+    {
+      "id": "m4-fc-4",
+      "term": "Transmittable vs. non-transmittable information",
+      "category": "Central Dogma & Information",
+      "en": {
+        "definition": "DNA, RNA, and proteins carry transmittable sequence information; carbohydrates and lipids carry biological information that is NOT transmittable and are therefore excluded from the Central Dogma.",
+        "example": "DNA regularity and complementary base pairing transmit hereditary sequence across generations, whereas lipids cannot replicate a sequence."
+      },
+      "vi": {
+        "termVi": "Thông tin di truyền được vs. không di truyền được",
+        "definition": "DNA, RNA và protein mang thông tin trình tự có thể truyền đạt; carbohydrate và lipid mang thông tin sinh học nhưng không di truyền được nên không nằm trong học thuyết trung tâm.",
+        "example": "Cấu trúc đều đặn và bắt cặp bổ sung của DNA giúp truyền thông tin qua các thế hệ, còn lipid thì không."
+      }
+    },
+    {
+      "id": "m4-fc-5",
+      "term": "-ase vs. -ome suffixes",
+      "category": "Central Dogma & Information",
+      "en": {
+        "definition": "In molecular biology, '-ase' denotes an enzyme (catalytic protein), whereas '-ome' denotes a macromolecular complex or complete cellular set.",
+        "example": "Polymerase and nuclease (-ase) are enzymes; ribosome, spliceosome, exosome, genome, and transcriptome (-ome) are complexes or complete sets."
+      },
+      "vi": {
+        "termVi": "Hậu tố -ase và -ome",
+        "definition": "Trong sinh học phân tử, hậu tố '-ase' chỉ enzyme xúc tác, còn '-ome' chỉ phức hợp đại phân tử hoặc toàn bộ tập hợp trong tế bào.",
+        "example": "Polymerase và nuclease (-ase) là enzyme; ribosome, spliceosome, exosome, genome và transcriptome (-ome) là phức hợp hoặc tập hợp."
+      }
+    },
+    {
+      "id": "m4-fc-6",
+      "term": "ATP (Adenosine triphosphate)",
+      "category": "Central Dogma & Information",
+      "en": {
+        "definition": "The universal energy currency of the cell that powers biochemical reactions, nucleic acid synthesis, and metabolic work.",
+        "example": "Cells consume ATP to charge tRNAs with amino acids and drive enzymatic reactions."
+      },
+      "vi": {
+        "termVi": "ATP (Adenosine triphosphate)",
+        "definition": "Đồng tiền năng lượng phổ biến của tế bào, cung cấp năng lượng cho các phản ứng sinh hóa, tổng hợp acid nucleic và chuyển hóa.",
+        "example": "Tế bào dùng ATP để gắn acid amin vào tRNA và vận hành nhiều phản ứng enzyme."
+      }
+    },
+    {
+      "id": "m4-fc-7",
+      "term": "DNA (Deoxyribonucleic acid)",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "The double-stranded genetic material storing hereditary information in most organisms; suitable for genetic storage due to its structural regularity and complementary base pairing.",
+        "example": "DNA uses deoxyribose sugar and bases A, T, G, and C."
+      },
+      "vi": {
+        "termVi": "DNA (Acid deoxyribonucleic)",
+        "definition": "Vật chất di truyền mạch kép lưu giữ thông tin di truyền ở hầu hết sinh vật; phù hợp làm vật chất di truyền nhờ tính đều đặn và bắt cặp base bổ sung.",
+        "example": "DNA chứa đường deoxyribose và bốn loại base A, T, G, C."
+      }
+    },
+    {
+      "id": "m4-fc-8",
+      "term": "RNA (Ribonucleic acid)",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "A typically single-stranded nucleic acid containing ribose (2'-OH) and uracil (U) instead of thymine (T), involved in gene expression and regulation.",
+        "example": "mRNA carries coding messages to ribosomes, while miRNA and rRNA perform regulatory or catalytic roles."
+      },
+      "vi": {
+        "termVi": "RNA (Acid ribonucleic)",
+        "definition": "Acid nucleic thường ở dạng mạch đơn, chứa đường ribose (có nhóm 2'-OH) và uracil (U) thay cho thymine (T), tham gia biểu hiện và điều hòa gen.",
+        "example": "mRNA mang thông tin mã hóa tới ribosome, còn miRNA và rRNA thực hiện chức năng điều hòa hoặc xúc tác."
+      }
+    },
+    {
+      "id": "m4-fc-9",
+      "term": "Prokaryote",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "A unicellular organism lacking a membrane-bound nucleus; its DNA is circular in the cytoplasm, genes are polycistronic in operons without introns, and translation occurs simultaneously with transcription.",
+        "example": "Bacteria use 70S ribosomes and a single RNA polymerase with sigma factor."
+      },
+      "vi": {
+        "termVi": "Sinh vật nhân sơ (Prokaryote)",
+        "definition": "Sinh vật đơn bào không có nhân có màng bao; DNA dạng vòng nằm trong tế bào chất, gen đa cistron xếp thành operon không có intron, phiên mã và dịch mã xảy ra đồng thời.",
+        "example": "Vi khuẩn sử dụng ribosome 70S và một loại RNA polymerase gắn yếu tố sigma."
+      }
+    },
+    {
+      "id": "m4-fc-10",
+      "term": "Eukaryote",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "An organism whose cells contain a distinct membrane-bound nucleus and organelles; its DNA is linear, wrapped around histones in chromatin, and organized into individual promoters with exons and introns.",
+        "example": "Human cells transcribe monocistronic pre-mRNA in the nucleus and translate mature mRNA in the cytoplasm."
+      },
+      "vi": {
+        "termVi": "Sinh vật nhân thực (Eukaryote)",
+        "definition": "Sinh vật có nhân được bao bọc bởi màng nhân và có các bào quan có màng; DNA mạch thẳng quấn quanh histone tạo chất nhiễm sắc, mỗi gen có promoter riêng kèm exon và intron.",
+        "example": "Tế bào người phiên mã tiền mRNA đơn cistron trong nhân rồi dịch mã mRNA trưởng thành ở tế bào chất."
+      }
+    },
+    {
+      "id": "m4-fc-11",
+      "term": "Virus",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "A non-cellular infectious agent consisting of genetic material (DNA or RNA) inside a protein coat; viruses have no ribosomes to translate proteins and require a host cell to replicate.",
+        "example": "A virus must hijack host ribosomes to translate viral mRNA into viral coat proteins."
+      },
+      "vi": {
+        "termVi": "Virus",
+        "definition": "Tác nhân gây nhiễm phi tế bào gồm vật chất di truyền (DNA hoặc RNA) bọc trong vỏ protein; virus không có ribosome để dịch mã nên bắt buộc phụ thuộc tế bào chủ.",
+        "example": "Virus phải chiếm dụng ribosome của tế bào chủ để dịch mã mRNA virus thành protein vỏ."
+      }
+    },
+    {
+      "id": "m4-fc-12",
+      "term": "Nucleotide",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "The monomer unit of nucleic acids (DNA and RNA), composed of a 5-carbon pentose sugar (ribose or deoxyribose), a phosphate group, and a nitrogenous base.",
+        "example": "Nucleotides join via 3'→5' phosphodiester bonds to build DNA and RNA strands."
+      },
+      "vi": {
+        "termVi": "Nucleotide",
+        "definition": "Đơn phân cấu tạo nên acid nucleic (DNA và RNA), gồm đường 5 carbon (ribose hoặc deoxyribose), một nhóm phosphat và một base nitơ.",
+        "example": "Các nucleotide nối với nhau bằng liên kết phosphodiester 3'→5' tạo thành mạch DNA hoặc RNA."
+      }
+    },
+    {
+      "id": "m4-fc-13",
+      "term": "Pentose",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "A five-carbon monosaccharide sugar forming part of every nucleotide: ribose (with a 2'-OH group) in RNA and deoxyribose (lacking 2'-oxygen) in DNA.",
+        "example": "The 2'-OH group on the ribose pentose makes RNA chemically less stable than DNA."
+      },
+      "vi": {
+        "termVi": "Đường pentose (Đường 5 carbon)",
+        "definition": "Đường đơn 5 carbon trong cấu trúc nucleotide: ribose (có nhóm 2'-OH) ở RNA và deoxyribose (mất oxy ở vị trí 2') ở DNA.",
+        "example": "Nhóm 2'-OH trên đường pentose ribose làm RNA kém bền hóa học hơn DNA."
+      }
+    },
+    {
+      "id": "m4-fc-14",
+      "term": "Hexose",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "A six-carbon monosaccharide sugar (such as glucose or fructose), used in energy metabolism rather than nucleic acid backbones.",
+        "example": "Glucose is a hexose, whereas nucleotides strictly require a 5-carbon pentose sugar."
+      },
+      "vi": {
+        "termVi": "Đường hexose (Đường 6 carbon)",
+        "definition": "Đường đơn 6 carbon (như glucose, fructose), tham gia chuyển hóa năng lượng và không nằm trong khung acid nucleic.",
+        "example": "Glucose là đường hexose, trong khi nucleotide bắt buộc sử dụng đường pentose 5 carbon."
+      }
+    },
+    {
+      "id": "m4-fc-15",
+      "term": "Purine vs. Pyrimidine",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "Purines (Adenine and Guanine) are nitrogenous bases with fused double-ring structures, whereas pyrimidines (Cytosine, Thymine, and Uracil) have single-ring structures.",
+        "example": "A double-ring purine always pairs with a single-ring pyrimidine (A–T/U, G–C) to maintain uniform helix width."
+      },
+      "vi": {
+        "termVi": "Base Purin và Pyrimidin",
+        "definition": "Purin (Adenin, Guanin) là các base nitơ có cấu trúc vòng đôi, còn pyrimidin (Cytosin, Thymin, Uracil) có cấu trúc một vòng đơn.",
+        "example": "Một purin vòng đôi luôn bắt cặp với một pyrimidin vòng đơn (A–T/U, G–C) để giữ đường kính chuỗi xoắn ổn định."
+      }
+    },
+    {
+      "id": "m4-fc-16",
+      "term": "Chromatin vs. Chromosome",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "Chromatin is uncoiled DNA + histone/non-histone proteins present during interphase as the active, functional form for gene expression; a chromosome is supercoiled, inactive chromatin formed during mitosis or meiosis.",
+        "example": "Transcription requires open chromatin in interphase, whereas mitotic chromosomes compact DNA for equal segregation."
+      },
+      "vi": {
+        "termVi": "Chất nhiễm sắc và Nhiễm sắc thể",
+        "definition": "Chất nhiễm sắc là DNA + histone dạng tháo xoắn hoạt động trong gian kỳ để biểu hiện gen; nhiễm sắc thể là chất nhiễm sắc siêu xoắn, cô đặc và bất hoạt hình thành khi nguyên phân hoặc giảm phân.",
+        "example": "Phiên mã cần chất nhiễm sắc mở ở gian kỳ, còn nhiễm sắc thể phân bào giúp chia đều DNA."
+      }
+    },
+    {
+      "id": "m4-fc-17",
+      "term": "Histone charge neutralization",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "DNA phosphate groups (-PO4^2-) carry strong negative charges that repel each other; histones are rich in positively charged lysine (K) and arginine (R) residues that neutralize DNA so it can wrap tightly.",
+        "example": "Without positively charged histones, DNA cannot compact efficiently inside the nucleus."
+      },
+      "vi": {
+        "termVi": "Trung hòa điện tích DNA bởi histone",
+        "definition": "Nhóm phosphat (-PO4^2-) của DNA mang điện tích âm mạnh nên tự đẩy nhau; histone giàu acid amin tích điện dương (chủ yếu lysine và arginine) giúp trung hòa điện tích để DNA quấn chặt.",
+        "example": "Nếu thiếu histone tích điện dương, DNA không thể nén gọn trong nhân tế bào."
+      }
+    },
+    {
+      "id": "m4-fc-18",
+      "term": "Euchromatin vs. Heterochromatin",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "Euchromatin is diffuse, open, transcriptionally active chromatin (associated with histone acetylation), whereas heterochromatin is highly condensed, compact, and transcriptionally silent.",
+        "example": "Housekeeping genes reside in euchromatin so RNA polymerase II can access their promoters."
+      },
+      "vi": {
+        "termVi": "Chất nhiễm sắc thực và Dị nhiễm sắc",
+        "definition": "Chất nhiễm sắc thực (euchromatin) có cấu trúc lỏng lẻo, mở và hoạt động phiên mã (gắn với acetyl hóa histone); dị nhiễm sắc (heterochromatin) nén chặt và bất hoạt phiên mã.",
+        "example": "Các gen hoạt động thường xuyên nằm ở vùng euchromatin để RNA polymerase II dễ tiếp cận promoter."
+      }
+    },
+    {
+      "id": "m4-fc-19",
+      "term": "DNA methylation",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "An epigenetic modification adding methyl groups (-CH3) to DNA bases (typically cytosines), regulating chromatin structure and often silencing gene transcription.",
+        "example": "Hypermethylation of a tumor suppressor promoter silences the gene without altering the DNA sequence."
+      },
+      "vi": {
+        "termVi": "Methyl hóa DNA",
+        "definition": "Biến đổi biểu sinh gắn nhóm methyl (-CH3) vào DNA (thường ở cytosine), điều hòa cấu trúc chất nhiễm sắc và thường gây bất hoạt phiên mã gen.",
+        "example": "Tăng methyl hóa promoter gen ức chế khối u làm tắt biểu hiện gen dù không đổi trình tự DNA."
+      }
+    },
+    {
+      "id": "m4-fc-20",
+      "term": "H3K4me3",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "Trimethylation (me3, three methyl groups) of lysine (K) at position 4 on the tail of histone H3; a hallmark epigenetic mark of active promoters.",
+        "example": "ChIP-seq detection of H3K4me3 at a gene's 5' promoter indicates active chromatin."
+      },
+      "vi": {
+        "termVi": "Dấu ấn histone H3K4me3",
+        "definition": "Sự gắn ba nhóm methyl (me3) vào gốc lysine (K) ở vị trí số 4 trên đuôi histone H3; là dấu ấn đặc trưng cho vùng promoter đang hoạt động.",
+        "example": "Phát hiện H3K4me3 ở đầu 5' của gen cho thấy chất nhiễm sắc tại promoter đang ở trạng thái mở hoạt động."
+      }
+    },
+    {
+      "id": "m4-fc-21",
+      "term": "Transcription",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "The enzymatic synthesis of RNA from a DNA template strand, encoding genetic information into an RNA molecule.",
+        "example": "RNA polymerase transcribes a gene into pre-mRNA in eukaryotes or polycistronic mRNA in bacteria."
+      },
+      "vi": {
+        "termVi": "Phiên mã (Transcription)",
+        "definition": "Quá trình tổng hợp phân tử RNA dựa trên mạch khuôn DNA, chuyển thông tin di truyền từ DNA sang RNA.",
+        "example": "RNA polymerase phiên mã gen thành tiền mRNA ở nhân thực hoặc mRNA đa cistron ở vi khuẩn."
+      }
+    },
+    {
+      "id": "m4-fc-22",
+      "term": "RNA polymerase",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "The enzyme that synthesizes RNA from a DNA template: prokaryotes have 1 type of RNA polymerase, whereas eukaryotes have 3 types (Pol I, Pol II, and Pol III).",
+        "example": "Eukaryotic RNA polymerase II transcribes protein-coding mRNAs and many non-coding RNAs."
+      },
+      "vi": {
+        "termVi": "Enzyme RNA polymerase",
+        "definition": "Enzyme tổng hợp RNA từ khuôn DNA: sinh vật nhân sơ có 1 loại RNA polymerase, còn sinh vật nhân thực có 3 loại (Pol I, Pol II và Pol III).",
+        "example": "RNA polymerase II ở sinh vật nhân thực chuyên phiên mã các mRNA mã hóa protein và nhiều ncRNA."
+      }
+    },
+    {
+      "id": "m4-fc-23",
+      "term": "Template strand vs. Coding strand",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "The template strand (3'→5') is read by RNA polymerase to build RNA; the coding strand (5'→3') has the identical nucleotide sequence to mRNA (with T instead of U) and is used in genome annotation.",
+        "example": "Researchers read the 5'→3' coding strand in genome browsers to predict the mRNA and protein sequence directly."
+      },
+      "vi": {
+        "termVi": "Mạch khuôn và Mạch mã hóa",
+        "definition": "Mạch khuôn (3'→5') được RNA polymerase dùng để tổng hợp RNA; mạch mã hóa (5'→3') có trình tự giống hệt mRNA (chỉ khác T thay bằng U) và được dùng trong chú giải hệ gen.",
+        "example": "Nhà nghiên cứu đọc trực tiếp mạch mã hóa 5'→3' trên cơ sở dữ liệu hệ gen để suy ra trình tự mRNA."
+      }
+    },
+    {
+      "id": "m4-fc-24",
+      "term": "Sigma factor",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "A bacterial protein subunit of RNA polymerase that guides the core enzyme to recognize and bind specific promoter sequences.",
+        "example": "Once transcription initiates in bacteria, the sigma factor dissociates from RNA polymerase."
+      },
+      "vi": {
+        "termVi": "Yếu tố sigma (Sigma factor)",
+        "definition": "Tiểu phần protein ở vi khuẩn gắn vào RNA polymerase để dẫn enzyme tới nhận diện và bám vào trình tự promoter đặc hiệu.",
+        "example": "Sau khi khởi đầu phiên mã ở vi khuẩn, yếu tố sigma tách khỏi lõi RNA polymerase."
+      }
+    },
+    {
+      "id": "m4-fc-25",
+      "term": "Transcription factors",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "Regulatory proteins that bind specific DNA sequences (promoters, enhancers, or operators) to modulate RNA polymerase binding and transcription initiation.",
+        "example": "Activators and general transcription factors assemble at eukaryotic promoters before RNA Pol II starts transcription."
+      },
+      "vi": {
+        "termVi": "Yếu tố phiên mã (Transcription factors)",
+        "definition": "Các protein điều hòa bám vào trình tự DNA đặc hiệu (promoter, enhancer hoặc operator) để điều chỉnh sự bám của RNA polymerase và khởi đầu phiên mã.",
+        "example": "Protein hoạt hóa và yếu tố phiên mã chung tập hợp tại promoter nhân thực trước khi RNA Pol II bắt đầu phiên mã."
+      }
+    },
+    {
+      "id": "m4-fc-26",
+      "term": "Cis-element",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "A regulatory DNA sequence located on the same DNA molecule as the gene it controls (such as a promoter, enhancer, or operator).",
+        "example": "A promoter is a cis-element located upstream of the transcription start site on the same chromosome."
+      },
+      "vi": {
+        "termVi": "Yếu tố tác động cùng mạch (Cis-element)",
+        "definition": "Trình tự DNA điều hòa nằm trên cùng phân tử DNA với gen mà nó kiểm soát (ví dụ promoter, enhancer, operator).",
+        "example": "Promoter là một cis-element nằm ở phía thượng lưu điểm khởi đầu phiên mã trên cùng nhiễm sắc thể."
+      }
+    },
+    {
+      "id": "m4-fc-27",
+      "term": "Promoter",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "An upstream cis-regulatory DNA sequence where RNA polymerase and transcription factors bind to initiate transcription.",
+        "example": "Many eukaryotic promoters contain a TATA box upstream of the +1 start site."
+      },
+      "vi": {
+        "termVi": "Vùng khởi động (Promoter)",
+        "definition": "Trình tự DNA điều hòa (cis-element) nằm ở phía thượng lưu nơi RNA polymerase và các yếu tố phiên mã bám để khởi đầu phiên mã.",
+        "example": "Nhiều promoter nhân thực có hộp TATA nằm phía thượng lưu vị trí +1."
+      }
+    },
+    {
+      "id": "m4-fc-28",
+      "term": "Enhancer",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "A cis-regulatory DNA element that binds activator proteins to increase the efficiency and rate of transcription, even from a distance.",
+        "example": "DNA looping brings a distant enhancer into contact with the promoter via Mediator proteins."
+      },
+      "vi": {
+        "termVi": "Vùng tăng cường (Enhancer)",
+        "definition": "Yếu tố DNA điều hòa gắn các protein hoạt hóa để tăng hiệu suất và tốc độ phiên mã, có thể tác động từ khoảng cách xa.",
+        "example": "Sự uốn vòng DNA đưa enhancer ở xa tiếp xúc với promoter thông qua phức hợp Mediator."
+      }
+    },
+    {
+      "id": "m4-fc-29",
+      "term": "Operator",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "A regulatory DNA region in prokaryotes that acts as an on–off switch controlling operon gene expression by binding a repressor.",
+        "example": "In the bacterial lac operon, the repressor binds the operator to block RNA polymerase."
+      },
+      "vi": {
+        "termVi": "Vùng vận hành (Operator)",
+        "definition": "Vùng DNA điều hòa ở sinh vật nhân sơ đóng vai trò công tắc bật–tắt sự biểu hiện operon khi gắn với protein ức chế.",
+        "example": "Ở operon lac của vi khuẩn, chất ức chế bám vào operator để chặn RNA polymerase."
+      }
+    },
+    {
+      "id": "m4-fc-30",
+      "term": "Operon",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "A cluster of functionally related genes under the control of a single promoter and operator in prokaryotes, transcribed together as one polycistronic mRNA.",
+        "example": "The lac operon and trp operon coordinate metabolic enzyme expression in bacteria."
+      },
+      "vi": {
+        "termVi": "Operon",
+        "definition": "Cụm các gen liên quan chức năng nằm dưới sự kiểm soát của một promoter và operator duy nhất ở sinh vật nhân sơ, phiên mã thành một mRNA đa cistron.",
+        "example": "Operon lac và operon trp điều phối biểu hiện các enzyme chuyển hóa ở vi khuẩn."
+      }
+    },
+    {
+      "id": "m4-fc-31",
+      "term": "Cistron",
+      "category": "Transcription & Regulation",
+      "en": {
+        "definition": "A DNA sequence encoding a single polypeptide chain; prokaryotic mRNAs are often polycistronic, whereas eukaryotic mRNAs are monocistronic.",
+        "example": "A polycistronic operon mRNA contains multiple cistrons translated into separate proteins."
+      },
+      "vi": {
+        "termVi": "Cistron",
+        "definition": "Đoạn trình tự DNA mã hóa cho một chuỗi polypeptid duy nhất; mRNA nhân sơ thường đa cistron còn mRNA nhân thực là đơn cistron.",
+        "example": "Một mRNA đa cistron từ operon chứa nhiều cistron được dịch mã thành các protein riêng biệt."
+      }
+    },
+    {
+      "id": "m4-fc-32",
+      "term": "Post-transcriptional regulation",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "Control of gene expression after RNA synthesis, including splicing, 5' capping, polyadenylation, RNA editing, RNA stability/decay, and translational control.",
+        "example": "miRNA repression and spliceosome choice both regulate protein output post-transcriptionally."
+      },
+      "vi": {
+        "termVi": "Điều hòa sau phiên mã",
+        "definition": "Kiểm soát biểu hiện gen sau khi tổng hợp RNA, bao gồm cắt nối, gắn mũ 5', gắn đuôi poly(A), chỉnh sửa RNA, độ bền/phân hủy RNA và kiểm soát dịch mã.",
+        "example": "Sự ức chế bởi miRNA và lựa chọn cắt nối đều điều hòa lượng protein ở mức sau phiên mã."
+      }
+    },
+    {
+      "id": "m4-fc-33",
+      "term": "Transcript",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "An RNA molecule produced directly by DNA-templated transcription. Important exam distinction: viral siRNA is RNA, but it is NOT a cellular transcript.",
+        "example": "Pre-mRNA is the primary nuclear transcript before splicing removes introns."
+      },
+      "vi": {
+        "termVi": "Bản phiên mã (Transcript)",
+        "definition": "Phân tử RNA được tạo ra trực tiếp từ quá trình phiên mã trên khuôn DNA. Lưu ý bẫy thi: siRNA từ virus là RNA nhưng KHÔNG phải bản phiên mã của tế bào.",
+        "example": "Tiền mRNA là bản phiên mã sơ cấp trong nhân trước khi cắt bỏ intron."
+      }
+    },
+    {
+      "id": "m4-fc-34",
+      "term": "mRNA (Messenger RNA)",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "Translation-ready coding RNA that carries genetic instructions from DNA to ribosomes to specify a polypeptide sequence.",
+        "example": "Mature eukaryotic mRNA has a 5' cap, 5' UTR, ORF, 3' UTR, and 3' poly(A) tail."
+      },
+      "vi": {
+        "termVi": "mRNA (RNA thông tin)",
+        "definition": "RNA mã hóa sẵn sàng cho dịch mã, mang thông tin di truyền từ DNA tới ribosome để quy định trình tự chuỗi polypeptid.",
+        "example": "mRNA trưởng thành nhân thực gồm mũ 5', 5' UTR, khung đọc mở ORF, 3' UTR và đuôi poly(A) 3'."
+      }
+    },
+    {
+      "id": "m4-fc-35",
+      "term": "mRNA capping (5' m7G cap)",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "Addition of a modified 7-methylguanosine (m7G) cap to the 5' end of eukaryotic pre-mRNA, protecting the transcript from degradation and aiding nuclear export and translation.",
+        "example": "Without a 5' m7G cap, eukaryotic pre-mRNA is rapidly degraded by 5'→3' exonucleases."
+      },
+      "vi": {
+        "termVi": "Gắn mũ 5' (7-methylguanosine)",
+        "definition": "Quá trình gắn gốc 7-methylguanosine biến đổi vào đầu 5' của tiền mRNA nhân thực, giúp bảo vệ khỏi phân hủy, hỗ trợ xuất nhân và dịch mã.",
+        "example": "Nếu thiếu mũ 5', tiền mRNA nhân thực sẽ nhanh chóng bị nuclease phân hủy."
+      }
+    },
+    {
+      "id": "m4-fc-36",
+      "term": "Poly(A) tail",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "A string of adenine nucleotides added to the 3' end of eukaryotic mRNA after cleavage, enhancing mRNA stability, export, and translation efficiency.",
+        "example": "Shortening of the 3' poly(A) tail signals that an mRNA is ready for RNA decay."
+      },
+      "vi": {
+        "termVi": "Đuôi Poly(A)",
+        "definition": "Chuỗi các nucleotide adenin được gắn vào đầu 3' của mRNA nhân thực sau khi cắt, giúp tăng độ bền, hỗ trợ xuất nhân và hiệu quả dịch mã.",
+        "example": "Khi đuôi poly(A) bị rút ngắn, mRNA sẽ đi vào con đường phân hủy RNA."
+      }
+    },
+    {
+      "id": "m4-fc-37",
+      "term": "UTR (Untranslated region)",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "Non-protein-coding regions at the 5' and 3' ends of mature mRNA (part of the first and last exons) that regulate translation initiation, localization, and mRNA stability.",
+        "example": "miRNAs often bind to the 3' UTR of target mRNAs to repress translation."
+      },
+      "vi": {
+        "termVi": "Vùng không dịch mã (UTR)",
+        "definition": "Các vùng không mã hóa protein nằm ở hai đầu 5' và 3' của mRNA trưởng thành (thuộc các exon đầu/cuối), điều hòa khởi đầu dịch mã và độ bền mRNA.",
+        "example": "miRNA thường bám vào vùng 3' UTR của mRNA đích để ức chế dịch mã."
+      }
+    },
+    {
+      "id": "m4-fc-38",
+      "term": "Exon",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "An RNA segment that remains in mature mRNA after splicing. Exam trap: an exon is NOT identical to the coding sequence (ORF) because exons also contain the 5' and 3' UTRs.",
+        "example": "Exons 1 and 3 of a gene typically include both UTR nucleotides and ORF codons."
+      },
+      "vi": {
+        "termVi": "Exon",
+        "definition": "Đoạn trình tự được giữ lại trong mRNA trưởng thành sau cắt nối. Bẫy thi: exon KHÔNG đồng nghĩa với trình tự mã hóa (ORF) vì exon còn chứa vùng 5' UTR và 3' UTR.",
+        "example": "Exon đầu và exon cuối của gen thường chứa cả vùng UTR không dịch mã lẫn các codon của ORF."
+      }
+    },
+    {
+      "id": "m4-fc-39",
+      "term": "Intron",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "An intervening noncoding sequence in eukaryotic pre-mRNA that is removed during RNA splicing before the mature mRNA exits the nucleus.",
+        "example": "The spliceosome excises introns as lariat intermediates and joins the flanking exons."
+      },
+      "vi": {
+        "termVi": "Intron",
+        "definition": "Đoạn trình tự xen giữa không mã hóa trong tiền mRNA nhân thực, bị loại bỏ trong quá trình cắt nối RNA trước khi mRNA rời nhân.",
+        "example": "Spliceosome cắt bỏ intron dưới dạng cấu trúc trung gian hình thòng lọng và nối các exon."
+      }
+    },
+    {
+      "id": "m4-fc-40",
+      "term": "Lariat",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "A loop-like intermediate structure formed by the excised intron during pre-mRNA splicing.",
+        "example": "After exon ligation, the released intron lariat is debranched and degraded."
+      },
+      "vi": {
+        "termVi": "Cấu trúc thòng lọng (Lariat)",
+        "definition": "Cấu trúc trung gian hình vòng thòng lọng được tạo bởi đoạn intron trong quá trình cắt nối tiền mRNA.",
+        "example": "Sau khi nối hai exon, đoạn intron dạng lariat được giải phóng và phân hủy."
+      }
+    },
+    {
+      "id": "m4-fc-41",
+      "term": "snRNA (Small nuclear RNA)",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "A class of small non-coding RNAs in the nucleus that associate with proteins (forming snRNPs) as core catalytic and recognition components of the spliceosome.",
+        "example": "snRNAs base-pair with splice sites at exon–intron junctions to guide intron removal."
+      },
+      "vi": {
+        "termVi": "snRNA (RNA nhân nhỏ)",
+        "definition": "Nhóm RNA không mã hóa kích thước nhỏ trong nhân, kết hợp với protein (tạo snRNP) làm thành phần nhận diện và xúc tác cốt lõi của spliceosome.",
+        "example": "snRNA bắt cặp bổ sung với vị trí ranh giới exon–intron để dẫn đường cắt bỏ intron."
+      }
+    },
+    {
+      "id": "m4-fc-42",
+      "term": "Spliceosome",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "A large nuclear macromolecular complex of snRNA and proteins that catalyzes pre-mRNA splicing by removing introns and joining exons.",
+        "example": "Mutations disrupting spliceosome recognition sites can cause aberrant exon skipping in cancer."
+      },
+      "vi": {
+        "termVi": "Phức hợp cắt nối (Spliceosome)",
+        "definition": "Phức hợp đại phân tử lớn trong nhân gồm snRNA và protein, xúc tác quá trình cắt bỏ intron và nối liền exon của tiền mRNA.",
+        "example": "Đột biến làm hỏng vị trí nhận diện của spliceosome có thể gây bỏ sót exon bất thường trong ung thư."
+      }
+    },
+    {
+      "id": "m4-fc-43",
+      "term": "RNA modification",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "Post-transcriptional addition of chemical groups (such as methyl groups, -CH3) to RNA nucleotides WITHOUT changing the underlying base sequence.",
+        "example": "snoRNAs guide 2'-O-methylation and other chemical modifications on rRNA inside the nucleolus."
+      },
+      "vi": {
+        "termVi": "Biến đổi hóa học RNA (RNA modification)",
+        "definition": "Sự gắn thêm các nhóm hóa học (như nhóm methyl -CH3) vào nucleotide của RNA sau phiên mã mà KHÔNG làm thay đổi trình tự base.",
+        "example": "snoRNA dẫn đường cho các biến đổi hóa học như methyl hóa trên rRNA tại hạch nhân."
+      }
+    },
+    {
+      "id": "m4-fc-44",
+      "term": "RNA editing",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "Post-transcriptional alteration of the actual nucleotide sequence of an RNA molecule (changing base identity, inserting, or deleting bases).",
+        "example": "Unlike chemical modification, RNA editing changes the sequence read by the ribosome."
+      },
+      "vi": {
+        "termVi": "Chỉnh sửa RNA (RNA editing)",
+        "definition": "Sự thay đổi trực tiếp trình tự nucleotide của phân tử RNA sau khi phiên mã (chuyển đổi, chèn hoặc xóa base).",
+        "example": "Khác với biến đổi hóa học, chỉnh sửa RNA làm thay đổi trình tự mà ribosome đọc được."
+      }
+    },
+    {
+      "id": "m4-fc-45",
+      "term": "Steady-state",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "A stable cellular concentration of RNA or protein reflecting the dynamic balance between its synthesis rate and its degradation rate.",
+        "example": "Even if transcription stays constant, accelerating RNA decay lowers the steady-state mRNA level."
+      },
+      "vi": {
+        "termVi": "Trạng thái ổn định (Steady-state)",
+        "definition": "Nồng độ ổn định của RNA hoặc protein trong tế bào, phản ánh sự cân bằng động giữa tốc độ tổng hợp và tốc độ phân hủy.",
+        "example": "Ngay cả khi phiên mã không đổi, tăng phân hủy RNA sẽ làm giảm mức mRNA ở trạng thái ổn định."
+      }
+    },
+    {
+      "id": "m4-fc-46",
+      "term": "RNA decay (RNA degradation)",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "The regulated breakdown of unnecessary, aged, or defective RNA molecules to control steady-state gene expression.",
+        "example": "Prokaryotic mRNAs undergo rapid RNA decay within minutes, whereas eukaryotic mRNAs last hours to days."
+      },
+      "vi": {
+        "termVi": "Phân hủy RNA (RNA decay)",
+        "definition": "Quá trình phân giải có kiểm soát các phân tử RNA dư thừa hoặc bị lỗi nhằm điều hòa mức biểu hiện gen.",
+        "example": "mRNA nhân sơ bị phân hủy chỉ sau vài phút, còn mRNA nhân thực tồn tại nhiều giờ đến nhiều ngày."
+      }
+    },
+    {
+      "id": "m4-fc-47",
+      "term": "Nuclease",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "An enzyme (-ase) that cleaves phosphodiester bonds to degrade nucleic acids (DNA or RNA).",
+        "example": "Endonucleases cut internally within an RNA strand, while exonucleases chew from the 5' or 3' ends."
+      },
+      "vi": {
+        "termVi": "Enzyme Nuclease",
+        "definition": "Enzyme (-ase) cắt các liên kết phosphodiester để phân hủy acid nucleic (DNA hoặc RNA).",
+        "example": "Endonuclease cắt bên trong mạch RNA, còn exonuclease gặm dần từ đầu 5' hoặc 3'."
+      }
+    },
+    {
+      "id": "m4-fc-48",
+      "term": "Exosome (RNA degradation complex)",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "A multiprotein complex (-ome) that degrades unnecessary or damaged RNA as a central tool in cellular RNA decay.",
+        "example": "Defective nuclear transcripts without proper processing are degraded by the exosome complex."
+      },
+      "vi": {
+        "termVi": "Phức hợp Exosome phân hủy RNA",
+        "definition": "Phức hợp đa protein (-ome) chuyên phân hủy các phân tử RNA dư thừa hoặc hư hỏng, là công cụ chủ chốt của quá trình RNA decay.",
+        "example": "Các bản phiên mã lỗi chưa được xử lý đúng sẽ bị phức hợp exosome phân hủy."
+      }
+    },
+    {
+      "id": "m4-fc-49",
+      "term": "Nucleus",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "The membrane-bound eukaryotic organelle housing linear chromosomes and serving as the site of DNA replication, transcription, and pre-mRNA processing.",
+        "example": "Mature mRNA must exit through nuclear pores to reach cytoplasmic ribosomes."
+      },
+      "vi": {
+        "termVi": "Nhân tế bào (Nucleus)",
+        "definition": "Bào quan có màng kép ở sinh vật nhân thực chứa các nhiễm sắc thể mạch thẳng, là nơi diễn ra nhân đôi DNA, phiên mã và xử lý tiền mRNA.",
+        "example": "mRNA trưởng thành phải đi qua lỗ màng nhân để ra gặp ribosome ở tế bào chất."
+      }
+    },
+    {
+      "id": "m4-fc-50",
+      "term": "Nucleolus",
+      "category": "Cell Organization & Chromatin",
+      "en": {
+        "definition": "A membraneless subcompartment inside the eukaryotic nucleus primarily responsible for rRNA transcription, processing, and ribosomal subunit assembly.",
+        "example": "Eukaryotic large and small ribosomal subunits are assembled in the nucleolus before export to the cytoplasm."
+      },
+      "vi": {
+        "termVi": "Hạch nhân / Nhân con (Nucleolus)",
+        "definition": "Cấu trúc không có màng nằm bên trong nhân tế bào nhân thực, chuyên trách tổng hợp, xử lý rRNA và lắp ráp các tiểu phần ribosome.",
+        "example": "Tiểu phần lớn và nhỏ của ribosome nhân thực được lắp ráp tại hạch nhân trước khi xuất ra tế bào chất."
+      }
+    },
+    {
+      "id": "m4-fc-51",
+      "term": "snoRNA (Small nucleolar RNA)",
+      "category": "RNA Processing & Regulation",
+      "en": {
+        "definition": "A class of small non-coding RNAs localized in the nucleolus that guide chemical modifications (such as methylation) of rRNA.",
+        "example": "snoRNAs pair with pre-rRNA sequences to position modifying enzymes at exact nucleotides."
+      },
+      "vi": {
+        "termVi": "snoRNA (RNA hạch nhân nhỏ)",
+        "definition": "Nhóm RNA không mã hóa nằm trong hạch nhân, dẫn đường cho các biến đổi hóa học (như methyl hóa) trên phân tử rRNA.",
+        "example": "snoRNA bắt cặp với tiền rRNA để định vị chính xác các enzyme biến đổi hóa học."
+      }
+    },
+    {
+      "id": "m4-fc-52",
+      "term": "Translation",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "The process of synthesizing a polypeptide (protein) by decoding triplet codons on mRNA at the ribosome.",
+        "example": "Ribosomes translate the open reading frame from the AUG start codon to a stop codon."
+      },
+      "vi": {
+        "termVi": "Dịch mã (Translation)",
+        "definition": "Quá trình tổng hợp chuỗi polypeptid (protein) bằng cách giải mã các bộ ba codon trên mRNA tại ribosome.",
+        "example": "Ribosome dịch mã khung đọc mở từ codon khởi đầu AUG cho đến codon kết thúc."
+      }
+    },
+    {
+      "id": "m4-fc-53",
+      "term": "Open reading frame (ORF)",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A continuous sequence of mRNA codons translatable into protein, beginning with a start codon (AUG) and ending with a stop codon (UAA, UAG, or UGA).",
+        "example": "An ORF sits inside the exons of mature mRNA, flanked by the 5' UTR and 3' UTR."
+      },
+      "vi": {
+        "termVi": "Khung đọc mở (Open reading frame - ORF)",
+        "definition": "Đoạn trình tự codon liên tục trên mRNA có thể dịch mã thành protein, bắt đầu bằng codon mở đầu (AUG) và kết thúc bằng codon kết thúc (UAA, UAG hoặc UGA).",
+        "example": "ORF nằm bên trong các exon của mRNA trưởng thành, kẹp giữa hai vùng 5' UTR và 3' UTR."
+      }
+    },
+    {
+      "id": "m4-fc-54",
+      "term": "Shine-Dalgarno sequence",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A ribosome-binding site in prokaryotic mRNA that guides start codon recognition via complementary base-pairing with rRNA.",
+        "example": "Each cistron in a bacterial polycistronic mRNA has its own Shine-Dalgarno sequence."
+      },
+      "vi": {
+        "termVi": "Trình tự Shine-Dalgarno",
+        "definition": "Vị trí bám ribosome trên mRNA sinh vật nhân sơ, giúp nhận diện codon khởi đầu nhờ bắt cặp bổ sung trực tiếp với rRNA.",
+        "example": "Mỗi cistron trên mRNA đa cistron của vi khuẩn đều có trình tự Shine-Dalgarno riêng."
+      }
+    },
+    {
+      "id": "m4-fc-55",
+      "term": "Kozak sequence",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A consensus sequence surrounding the start codon in eukaryotic mRNA that facilitates start codon recognition directly on the mRNA.",
+        "example": "Unlike Shine-Dalgarno in bacteria, the Kozak sequence does not rely on base-pairing with rRNA."
+      },
+      "vi": {
+        "termVi": "Trình tự Kozak",
+        "definition": "Trình tự đồng thuận bao quanh codon khởi đầu trên mRNA sinh vật nhân thực, giúp ribosome nhận diện trực tiếp điểm bắt đầu dịch mã trên mRNA.",
+        "example": "Khác với Shine-Dalgarno ở vi khuẩn, trình tự Kozak được nhận diện trực tiếp trên mRNA mà không cần bắt cặp với rRNA."
+      }
+    },
+    {
+      "id": "m4-fc-56",
+      "term": "Codon & Anticodon",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A codon is a 3-nucleotide triplet on mRNA specifying one amino acid (or stop signal); an anticodon is the complementary 3-nucleotide triplet on tRNA that pairs with the codon.",
+        "example": "The tRNA carrying methionine has the anticodon 3'-UAC-5' to pair with the 5'-AUG-3' start codon."
+      },
+      "vi": {
+        "termVi": "Bộ ba mã sao (Codon) và Bộ ba đối mã (Anticodon)",
+        "definition": "Codon là bộ ba nucleotide trên mRNA quy định một acid amin (hoặc tín hiệu dừng); anticodon là bộ ba bổ sung trên tRNA bắt cặp chính xác với codon.",
+        "example": "tRNA mang methionin có anticodon bắt cặp bổ sung với codon khởi đầu AUG trên mRNA."
+      }
+    },
+    {
+      "id": "m4-fc-57",
+      "term": "Wobble base pairing",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "Flexibility in hydrogen-bond pairing at the third nucleotide position of an mRNA codon, allowing a single tRNA to recognize multiple synonymous codons.",
+        "example": "Wobble pairing explains why 61 sense codons can be decoded by fewer than 61 tRNA species."
+      },
+      "vi": {
+        "termVi": "Bắt cặp linh động (Wobble base pairing)",
+        "definition": "Tính linh hoạt khi bắt cặp ở vị trí nucleotide thứ 3 của codon trên mRNA, cho phép một loại tRNA nhận diện nhiều codon đồng nghĩa.",
+        "example": "Cơ chế wobble giải thích vì sao tế bào cần ít hơn 61 loại tRNA vẫn giải mã được cả 61 codon."
+      }
+    },
+    {
+      "id": "m4-fc-58",
+      "term": "Covalent bond",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A strong chemical bond formed when two atoms share electrons.",
+        "example": "Both phosphodiester bonds in DNA and peptide bonds in proteins are covalent electron-sharing bonds."
+      },
+      "vi": {
+        "termVi": "Liên kết cộng hóa trị (Covalent bond)",
+        "definition": "Liên kết hóa học bền vững được hình thành khi các nguyên tử dùng chung (chia sẻ) cặp electron.",
+        "example": "Cả liên kết phosphodiester trong DNA lẫn liên kết peptid trong protein đều là liên kết cộng hóa trị."
+      }
+    },
+    {
+      "id": "m4-fc-59",
+      "term": "Peptide bond",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A covalent (electron-sharing) bond linking the carboxyl group (-COOH) of one amino acid to the amino group (-NH2) of the next amino acid in a polypeptide chain.",
+        "example": "Ribosomal rRNA catalyzes peptide bond formation between the P-site chain and A-site amino acid."
+      },
+      "vi": {
+        "termVi": "Liên kết peptid (Peptide bond)",
+        "definition": "Liên kết cộng hóa trị (chia sẻ electron) nối nhóm carboxyl (-COOH) của acid amin này với nhóm amin (-NH2) của acid amin kế tiếp tạo chuỗi polypeptid.",
+        "example": "rRNA của ribosome xúc tác tạo liên kết peptid giữa chuỗi đang dài ở vị trí P và acid amin mới ở vị trí A."
+      }
+    },
+    {
+      "id": "m4-fc-60",
+      "term": "rRNA (Ribosomal RNA)",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A major non-protein-coding RNA forming roughly two-thirds of the ribosome; provides both structural scaffolding and catalytic (ribozyme) activity for translation.",
+        "example": "Bacterial 70S ribosomes contain 16S rRNA in the 30S subunit and 5S + 23S rRNA in the 50S subunit."
+      },
+      "vi": {
+        "termVi": "rRNA (RNA ribosome)",
+        "definition": "Loại RNA không mã hóa protein chiếm thành phần chính của ribosome, đảm nhiệm cả vai trò cấu trúc lẫn xúc tác (ribozyme) cho dịch mã.",
+        "example": "Ribosome 70S của vi khuẩn chứa rRNA 16S ở tiểu phần 30S và rRNA 5S + 23S ở tiểu phần 50S."
+      }
+    },
+    {
+      "id": "m4-fc-61",
+      "term": "Ribosome",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A non-membranous macromolecular machine (-ome) composed of rRNA and proteins that translates mRNA codons into a polypeptide chain.",
+        "example": "Bacteria use 70S ribosomes, eukaryotes use 80S cytoplasmic ribosomes, and viruses have no ribosomes."
+      },
+      "vi": {
+        "termVi": "Ribosome",
+        "definition": "Cỗ máy đại phân tử không có màng (-ome) gồm rRNA và protein, thực hiện dịch mã thông tin trên mRNA thành chuỗi polypeptid.",
+        "example": "Vi khuẩn có ribosome 70S, nhân thực có ribosome bào tương 80S, còn virus không có ribosome."
+      }
+    },
+    {
+      "id": "m4-fc-62",
+      "term": "Svedberg unit (S)",
+      "category": "Translation & Ribosomes",
+      "en": {
+        "definition": "A measure of sedimentation rate during ultracentrifugation used to describe ribosome size (e.g., 70S, 80S). Sedimentation depends on mass, shape, and density—not just size—so S-values are not additive.",
+        "example": "A 50S and 30S subunit combine to form a 70S bacterial ribosome (not 80S)."
+      },
+      "vi": {
+        "termVi": "Đơn vị Svedberg (S)",
+        "definition": "Đơn vị đo tốc độ lắng trong ly tâm siêu tốc dùng để mô tả ribosome (70S, 80S). Tốc độ lắng phụ thuộc vào khối lượng, hình dạng và tỷ trọng nên giá trị S không cộng tuyến tính.",
+        "example": "Tiểu phần 50S và 30S ghép lại tạo ribosome vi khuẩn 70S (không phải 80S)."
+      }
+    },
+    {
+      "id": "m4-fc-63",
+      "term": "Non-coding RNA (ncRNA)",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "Functional RNA molecules that are NOT translated into protein, in contrast to coding RNA (mRNA); includes rRNA, tRNA, snRNA, snoRNA, miRNA, siRNA, and lncRNA.",
+        "example": "Terms like 'coding' and 'decoding' apply to mRNA/proteins, not to non-coding RNAs."
+      },
+      "vi": {
+        "termVi": "RNA không mã hóa (Non-coding RNA)",
+        "definition": "Các phân tử RNA chức năng KHÔNG được dịch mã thành protein, đối lập với RNA mã hóa (mRNA); gồm rRNA, tRNA, snRNA, snoRNA, miRNA, siRNA và lncRNA.",
+        "example": "Các khái niệm mã hóa và giải mã chỉ áp dụng cho thông tin tạo protein, ngoại trừ các ncRNA."
+      }
+    },
+    {
+      "id": "m4-fc-64",
+      "term": "microRNA (miRNA)",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "A small non-coding RNA that regulates gene expression post-transcriptionally by binding to target mRNA and inhibiting its translation.",
+        "example": "Dysregulated miRNAs in cancer can suppress tumor-suppressor mRNA translation."
+      },
+      "vi": {
+        "termVi": "microRNA (miRNA)",
+        "definition": "Phân tử RNA nhỏ không mã hóa điều hòa biểu hiện gen sau phiên mã bằng cách gắn vào mRNA đích và ức chế dịch mã.",
+        "example": "Rối loạn biểu hiện miRNA trong ung thư có thể ngăn cản dịch mã các mRNA ức chế khối u."
+      }
+    },
+    {
+      "id": "m4-fc-65",
+      "term": "siRNA (Small interfering RNA)",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "Double-stranded RNA that induces sequence-specific mRNA degradation via RNA interference (RNAi), preventing protein production. Note: viral siRNA is RNA, NOT a cellular transcript.",
+        "example": "Researchers introduce synthetic siRNA to knock down a specific oncogene mRNA in cancer cells."
+      },
+      "vi": {
+        "termVi": "siRNA (RNA can thiệp nhỏ)",
+        "definition": "RNA mạch kép gây phân hủy đặc hiệu mRNA đích qua cơ chế can thiệp RNA (RNAi), ngăn tạo protein. Lưu ý: siRNA từ virus là RNA nhưng không phải bản phiên mã.",
+        "example": "Nhà nghiên cứu đưa siRNA tổng hợp vào tế bào ung thư để làm giảm mRNA của gen sinh ung thư."
+      }
+    },
+    {
+      "id": "m4-fc-66",
+      "term": "Genome",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "The complete set of genetic material (DNA, or RNA in RNA viruses) of an organism.",
+        "example": "Every diploid somatic cell carries the organism's full nuclear genome."
+      },
+      "vi": {
+        "termVi": "Hệ gen / Bộ gen (Genome)",
+        "definition": "Toàn bộ tập hợp vật chất di truyền (DNA, hoặc RNA ở virus RNA) của một sinh vật.",
+        "example": "Mỗi tế bào sinh dưỡng lưỡng bội mang trọn vẹn hệ gen nhân của sinh vật."
+      }
+    },
+    {
+      "id": "m4-fc-67",
+      "term": "Transcriptome",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "The complete set of RNA transcripts present in a specific cell, tissue, or organism at a given time.",
+        "example": "Unlike the static genome, the transcriptome changes dynamically between liver cells and cancer cells."
+      },
+      "vi": {
+        "termVi": "Hệ phiên mã (Transcriptome)",
+        "definition": "Toàn bộ tập hợp các bản phiên mã RNA hiện diện trong một tế bào, mô hoặc sinh vật tại một thời điểm nhất định.",
+        "example": "Khác với hệ gen ổn định, hệ phiên mã thay đổi linh hoạt giữa tế bào gan bình thường và tế bào ung thư."
+      }
+    },
+    {
+      "id": "m4-fc-68",
+      "term": "cDNA (Complementary DNA)",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "DNA synthesized from an RNA template using reverse transcriptase; lacks introns and is widely used for PCR amplification and sequencing.",
+        "example": "RT-PCR first converts patient mRNA into cDNA before amplifying a fusion transcript."
+      },
+      "vi": {
+        "termVi": "cDNA (DNA bổ sung)",
+        "definition": "DNA được tổng hợp từ mạch khuôn RNA nhờ enzyme phiên mã ngược; không chứa intron và được dùng phổ biến cho PCR và giải trình tự.",
+        "example": "Kỹ thuật RT-PCR chuyển mRNA thành cDNA trước khi khuếch đại đoạn gen mục tiêu."
+      }
+    },
+    {
+      "id": "m4-fc-69",
+      "term": "EST (Expressed sequence tag)",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "A short cDNA sequence read representing a fragment of an expressed gene.",
+        "example": "Sequencing ESTs helps identify which genes are actively transcribed in a tissue."
+      },
+      "vi": {
+        "termVi": "EST (Thẻ trình tự biểu hiện)",
+        "definition": "Đoạn trình tự cDNA ngắn đại diện cho một phần của các gen đang được biểu hiện.",
+        "example": "Giải trình tự các EST giúp nhận diện những gen nào đang được phiên mã trong một loại mô."
+      }
+    },
+    {
+      "id": "m4-fc-70",
+      "term": "Plasmid",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "A small, self-replicating circular DNA molecule in bacteria that is not required for normal survival and is used as a cloning vector to insert and propagate target genes.",
+        "example": "Inserting a human cDNA into a bacterial plasmid lets bacteria replicate and amplify the gene."
+      },
+      "vi": {
+        "termVi": "Plasmid",
+        "definition": "Phân tử DNA vòng nhỏ tự nhân đôi ở vi khuẩn, không bắt buộc cho sự sống cơ bản và được dùng làm vector tách dòng để chèn và nhân bản gen.",
+        "example": "Chèn cDNA người vào plasmid vi khuẩn giúp nhân rộng bản sao gen đó khi vi khuẩn phân chia."
+      }
+    },
+    {
+      "id": "m4-fc-71",
+      "term": "PCR (Polymerase Chain Reaction)",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "An in vitro laboratory technique that exponentially amplifies specific DNA (or cDNA) sequences using primers and heat-stable DNA polymerase.",
+        "example": "PCR amplifies tiny amounts of tumor DNA or cDNA for diagnostic mutation testing."
+      },
+      "vi": {
+        "termVi": "PCR (Phản ứng chuỗi polymerase)",
+        "definition": "Kỹ thuật trong ống nghiệm (in vitro) giúp khuếch đại nhanh chóng một đoạn trình tự DNA (hoặc cDNA) đặc hiệu.",
+        "example": "PCR khuếch đại lượng nhỏ DNA hoặc cDNA khối u để xét nghiệm phát hiện đột biến."
+      }
+    },
+    {
+      "id": "m4-fc-72",
+      "term": "Mutation",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "A heritable change in the DNA nucleotide sequence that can alter gene expression or protein structure.",
+        "example": "Because genetic information flows from DNA to protein, a DNA mutation can change protein function and phenotype."
+      },
+      "vi": {
+        "termVi": "Đột biến (Mutation)",
+        "definition": "Sự thay đổi có tính di truyền trong trình tự nucleotide của DNA, có thể làm biến đổi biểu hiện gen hoặc cấu trúc protein.",
+        "example": "Do thông tin đi từ DNA sang protein, đột biến DNA có thể làm biến đổi chức năng protein và kiểu hình."
+      }
+    },
+    {
+      "id": "m4-fc-73",
+      "term": "Nonsense mutation",
+      "category": "Non-Coding RNA & Tools",
+      "en": {
+        "definition": "A point mutation in DNA that converts an amino acid codon into a premature stop codon (UAA, UAG, or UGA), truncating the synthesized protein.",
+        "example": "A nonsense mutation early in a tumor suppressor ORF produces a shortened, non-functional protein."
+      },
+      "vi": {
+        "termVi": "Đột biến vô nghĩa (Nonsense mutation)",
+        "definition": "Đột biến điểm trên DNA biến đổi một codon mã hóa acid amin thành codon kết thúc sớm (UAA, UAG hoặc UGA), làm chuỗi protein bị cắt cụt.",
+        "example": "Đột biến vô nghĩa xảy ra sớm trong khung đọc mở của gen ức chế khối u sẽ tạo protein ngắn mất chức năng."
+      }
+    }
+  ]
+}

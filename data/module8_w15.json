@@ -1,0 +1,786 @@
+{
+  "id": "m8",
+  "order": 8,
+  "week": "Week 15",
+  "title": "8. Molecular Target Therapy: Rational Drug Design (CML & BCR-ABL)",
+  "shortTitle": "Targeted Therapy (CML)",
+  "professor": "Prof. Youngwook Kim",
+  "sourceFile": "w15. MCapproach_lecture_2026.pdf",
+  "themeColor": "#be185d",
+  "overview": "This module traces the landmark discovery of molecular targeted therapy through Chronic Myeloid Leukemia (CML) and imatinib (Gleevec/STI571). You will learn how a reciprocal translocation t(9;22) creates the Philadelphia chromosome and the constitutively active BCR-ABL tyrosine kinase, which drives myeloid cell expansion. Next, we examine how academic and industry scientists overcame skepticism to rationally design a selective ATP-competitive inhibitor targeting the inactive conformation of ABL. Finally, you will study clinical trial outcomes, the CrkL phosphorylation biomarker, mechanisms of drug resistance (such as the T315I gatekeeper and P-loop mutations), and next-generation BCR-ABL inhibitors (nilotinib and dasatinib).",
+  "bigPictureFlow": [
+    {
+      "step": 1,
+      "label": "CML Clinical Progression",
+      "detail": "Massive myeloid expansion in Chronic Phase progresses through Accelerated Phase to therapy-refractory Blast Crisis."
+    },
+    {
+      "step": 2,
+      "label": "Philadelphia Chromosome t(9;22)",
+      "detail": "Reciprocal translocation fuses ABL (9q34.12) with BCR (22q11.21) on chr 22- to produce the P210 BCR-ABL fusion gene."
+    },
+    {
+      "step": 3,
+      "label": "Constitutive Tyrosine Kinase",
+      "detail": "BCR-ABL transfers phosphate from ATP to tyrosine on substrates (CrkL, STAT5, p62Dok), driving proliferation and blocking apoptosis."
+    },
+    {
+      "step": 4,
+      "label": "Rational Drug Design (Imatinib)",
+      "detail": "2-phenylaminopyrimidine lead optimization produced STI571 (CGP 57148B), which blocks the ATP pocket in ABL's inactive conformation."
+    },
+    {
+      "step": 5,
+      "label": "Clinical Success & Relapse",
+      "detail": "Imatinib achieved 98% CHR in chronic phase and ~90% 5-year survival, but advanced phases had high relapse rates via BCR-ABL reactivation."
+    },
+    {
+      "step": 6,
+      "label": "Resistance & Next-Gen TKIs",
+      "detail": "Gatekeeper T315I and P-loop mutations block imatinib; nilotinib (lipophilic flexibility, inactive state) and dasatinib (active state) overcome many mutants."
+    }
+  ],
+  "sections": [
+    {
+      "id": "m8-s1",
+      "title": "1. Chronic Myeloid Leukemia (CML) & Three-Phase Progression",
+      "slides": "Slides 1–5",
+      "summary": "Chronic myeloid leukemia (CML) is a clonal blood cancer caused by uncontrolled expansion of myeloid cells. In the early stable phase, white blood cells still mature and function normally, so patients have few symptoms. However, over time the malignant clone accumulates genomic instability, loses terminal differentiation, and advances into an acute, drug-resistant leukemia.",
+      "keyPoints": [
+        "Stable (Chronic) Phase features massive expansion of myeloid cells, raising the white blood cell (WBC) count to 50–500,000/mm3 (normal is 5–10,000/mm3).",
+        "In the Chronic Phase, maturation and function of white blood cells remain normal, and patients are usually asymptomatic.",
+        "Without treatment, Chronic Phase lasts a median of 5–6 years with 10–15% blasts.",
+        "Accelerated Phase lasts a median of 6–9 months, showing new cytogenetic abnormalities, >15% to <30% blasts, tiredness, weight loss, and an enlarged spleen.",
+        "Blast Crisis lasts a median of 3–6 months, driven by increased genomic instability and >30% blasts in bone marrow, blood, and extramedullary sites.",
+        "In the Advanced Phase, the malignant clone loses the capacity for terminal differentiation, progresses to acute leukemia, and becomes highly refractory to therapy."
+      ],
+      "tables": [
+        {
+          "title": "Three Clinical Phases of CML (Slide 3–5)",
+          "headers": [
+            "Feature",
+            "Chronic Phase (Stable)",
+            "Accelerated Phase",
+            "Blast Crisis (Advanced)"
+          ],
+          "rows": [
+            [
+              "Median duration without treatment",
+              "5–6 years",
+              "6–9 months",
+              "3–6 months"
+            ],
+            [
+              "Molecular / Cytogenetic driver",
+              "BCR-ABL drives expansion of myeloid compartment",
+              "New cytogenetic abnormalities appear",
+              "Increased genomic instability; loss of terminal differentiation"
+            ],
+            [
+              "Blast percentage",
+              "10–15%",
+              ">15% and <30%",
+              ">30%"
+            ],
+            [
+              "Clinical symptoms & features",
+              "Asymptomatic; WBC 50–500,000/mm3; normal cell maturation/function",
+              "Increased tiredness, weight loss, enlarged spleen",
+              "Increased blasts in bone marrow & blood; extramedullary disease; acute leukemia; highly refractory"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m8/slide_03.jpg",
+          "slide": 3,
+          "caption": "CML progression from Chronic Phase (5–6 years) to Accelerated Phase (6–9 months) and Blast Crisis (3–6 months), showing blast percentages and clinical symptoms."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "WBC Count & Differentiation in Stable vs Advanced CML",
+          "detail": "In Chronic Phase, WBC is 50–500,000/mm3 (vs normal 5–10,000/mm3) AND maturation/function is normal. In Blast Crisis (>30% blasts), cells lose terminal differentiation and resist therapy."
+        },
+        {
+          "type": "trap",
+          "title": "Blast Cutoffs Across CML Phases",
+          "detail": "Memorize the exact slide cutoffs: Chronic = 10–15% blasts; Accelerated = >15% and <30%; Blast Crisis = >30%."
+        }
+      ]
+    },
+    {
+      "id": "m8-s2",
+      "title": "2. Philadelphia Chromosome, BCR-ABL Fusion & Tyrosine Kinase Discovery",
+      "slides": "Slides 6–19",
+      "summary": "CML was the first human cancer linked to a consistent chromosomal abnormality: the Philadelphia (Ph1) chromosome. Banding and molecular studies proved that a reciprocal translocation between chromosomes 9 and 22 creates the BCR-ABL hybrid gene. Functional studies then showed that BCR-ABL encodes a P210 tyrosine kinase that is both necessary and sufficient to cause CML.",
+      "keyPoints": [
+        "1960 (Nowell & Hungerford, Science 132:1497): Discovered a tiny ('minute') chromosome called the Philadelphia chromosome (Ph1) in CML blood cells, absent in normal cells.",
+        "1973 (Janet Rowley): Banding analysis showed Ph1 is not a simple deletion, but a reciprocal translocation t(9;22) creating a larger der(9) (9+) and smaller 22 Ph (22-).",
+        "Translocation breakpoints: ABL at 9q34.12 fuses with BCR (breakpoint cluster region) at 22q11.21 on the Philadelphia chromosome (22-).",
+        "FISH confirms co-localization of BCR (green) and ABL (red) signals on both Ph and der(9).",
+        "1986 (Ben-Neriah et al., Science): Showed CML cells express an 8.5-kb hybrid bcr/abl mRNA (vs 6 & 7 kb normal c-abl) producing a 210-kDa phosphoprotein (P210, vs normal 145-kDa c-abl).",
+        "1990 (Daley, Van Etten & Baltimore, Science): Retroviral expression of P210 bcr/abl in mouse bone marrow induced a CML-like syndrome in mice, proving causality.",
+        "Witte, Dasgupta & Baltimore (Nature, 1980 paper / labeled 1991 on slide) showed Abelson murine leukemia virus P120 phosphorylates tyrosine (stimulated by Mn2+/Mg2+, not Ca2+); Hunter & Sefton (1980 PNAS) showed Rous sarcoma virus pp60src phosphorylates tyrosine (Tyr(P) distinct from Ser(P)/Thr(P))."
+      ],
+      "tables": [
+        {
+          "title": "Landmark Discoveries Establishing BCR-ABL as the Driver of CML",
+          "headers": [
+            "Investigators & Year",
+            "Key Discovery",
+            "Molecular / Experimental Evidence"
+          ],
+          "rows": [
+            [
+              "Nowell & Hungerford (1960)",
+              "Philadelphia chromosome (Ph1)",
+              "Consistent minute chromosome in 7 CML cases; absent in normal cells"
+            ],
+            [
+              "Janet Rowley",
+              "Reciprocal translocation t(9;22)",
+              "Chromosome banding revealed exchange between chr 9 (der(9)/9+) and chr 22 (Ph/22-)"
+            ],
+            [
+              "Ben-Neriah et al. (1986)",
+              "P210 bcr/abl hybrid protein",
+              "8.5-kb bcr/abl mRNA encodes P210 fusion protein (normal c-abl is P145)"
+            ],
+            [
+              "Daley et al. (1990)",
+              "P210 induces CML in mice",
+              "Retroviral P210 bcr/abl bone marrow transplant caused CML-like disease"
+            ],
+            [
+              "Witte et al. / Hunter & Sefton",
+              "Tyrosine phosphorylation",
+              "v-abl P120 and pp60src phosphorylate tyrosine residues (P-Tyr), linking tyrosine kinases to cancer"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m8/slide_14.jpg",
+          "slide": 14,
+          "caption": "BCR/ABL reciprocal translocation between ABL (9q34.12) and BCR (22q11.21), generating chromosome 9+ and the shortened Philadelphia chromosome (22-)."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Exact Chromosomal Loci & Protein Sizes",
+          "detail": "ABL is on 9q34.12 and BCR is on 22q11.21. The Philadelphia chromosome is chromosome 22- (not 9+). Normal c-ABL is P145; CML fusion BCR-ABL is P210 (from an 8.5-kb transcript)."
+        },
+        {
+          "type": "trap",
+          "title": "Nowell & Hungerford vs Janet Rowley",
+          "detail": "Nowell & Hungerford (1960) discovered the minute Ph1 chromosome. Janet Rowley proved it was a reciprocal t(9;22) translocation, not a simple deletion."
+        }
+      ]
+    },
+    {
+      "id": "m8-s3",
+      "title": "3. Rational Drug Design & Development of Imatinib (STI571)",
+      "slides": "Slides 20–31",
+      "summary": "In 1984, most scientists doubted that a drug could selectively block one kinase without causing lethal toxicity. At Ciba-Geigy, Nick Lydon and Alex Matter teamed up with Brian Druker to screen and optimize small-molecule inhibitors against BCR-ABL. Through iterative medicinal chemistry on a 2-phenylaminopyrimidine scaffold, they created imatinib (STI571 / CGP 57148B / Gleevec), an ATP-competitive inhibitor.",
+      "keyPoints": [
+        "1984 skepticism: (1) Targeting too many kinases will kill patients; (2) Nobody knew if targeting just one kinase was possible.",
+        "Lydon and Matter at Ciba-Geigy launched the first kinase inhibitor program (chemists + biologists) targeting PKC, EGFR, PDGFR, and BCR/ABL.",
+        "Abl was questioned commercially (only ~5,000 new CML patients/year) but chosen scientifically as the best-defined kinase in human cancer.",
+        "Brian Druker (M.D. post-doc in Tom Roberts' lab at Dana-Farber) expressed Abl using a baculovirus system and developed the 4G10 anti-phosphotyrosine antibody.",
+        "Druker's 4G10 antibody detected whether drugs blocked tyrosine phosphorylation, and his M.D. qualification enabled clinical testing in patients.",
+        "Mechanism: BCR-ABL binds ATP to phosphorylate tyrosine (TYR) on substrates, causing altered cellular adhesion, abnormal proliferation, and inhibition of apoptosis.",
+        "STI571 (Imatinib) occupies the ATP-binding site of BCR-ABL, preventing ATP binding and blocking downstream survival and proliferation signals.",
+        "Medicinal chemistry optimization (Slide 30): Started with a 2-phenylaminopyrimidine core (a), added an amide linker (b), added a flag-methyl (H3C) group (c) to gain selectivity against PKC, and attached an N-methylpiperazine ring (d) to improve solubility and drug properties, yielding STI571 (CGP 57148B / Gleevec / Glivec)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m8/slide_27.jpg",
+          "slide": 27,
+          "caption": "Mechanism of BCR-ABL tyrosine kinase activity (left: ATP-driven tyrosine phosphorylation drives CML) and inhibition by STI571 blocking ATP binding (right)."
+        },
+        {
+          "src": "assets/figures/m8/slide_30.jpg",
+          "slide": 30,
+          "caption": "Stepwise chemical optimization (a to d) from the 2-phenylaminopyrimidine scaffold through methyl (H3C) selectivity tuning and piperazine addition to produce imatinib."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Brian Druker's Two Key Contributions (4G10 & Clinical Translation)",
+          "detail": "Druker developed the 4G10 anti-phosphotyrosine antibody (screening assay tool) in Tom Roberts' lab (baculovirus system) and, as an M.D., led clinical trials in CML patients."
+        },
+        {
+          "type": "must-know",
+          "title": "Three Cellular Consequences of BCR-ABL Kinase Activity",
+          "detail": "Slide 27 explicitly lists: (1) Altered cellular adhesion, (2) Abnormal proliferation, and (3) Inhibition of apoptosis. STI571 blocks all three by competing with ATP."
+        }
+      ]
+    },
+    {
+      "id": "m8-s4",
+      "title": "4. Preclinical Validation, Phase I Trial & 5-Year Clinical Outcomes",
+      "slides": "Slides 32–40",
+      "summary": "Imatinib showed remarkable selectivity in cell and mouse models before entering human trials. In Phase I clinical testing led by Druker (2001), daily oral STI571 normalized white blood cell counts with minimal side effects. Five-year follow-up data confirmed that imatinib transformed CML survival compared with interferon or chemotherapy, although advanced-stage patients relapsed rapidly.",
+      "keyPoints": [
+        "1996 (Druker et al., Nature Medicine): BCR-ABL is present in 95% of CML patients; CGP 57148 reduced CML patient bcr-abl colonies by 92–98% without inhibiting normal colony formation.",
+        "In K562 cells, 1 µM and 10 µM CGP 57148 blocked cell proliferation and induced differentiation (% benzidine-positive cells rose sharply); mouse tumor size also decreased over 10 days.",
+        "2001 Phase I trial (Druker et al., NEJM): 83 interferon-failed chronic-phase CML patients received 25 to 1000 mg/day oral STI571.",
+        "At 300 mg/day and above: significant therapeutic benefits with minimal side effects (nausea, myalgias, edema, diarrhea; no maximal tolerated dose reached).",
+        "Phase I efficacy: Chronic phase (interferon failure) achieved 98% Complete Hematologic Response (CHR) with 96% durable; Blast crisis had 59% response rate with only 18% durable.",
+        "White blood cell counts normalized below 10 x 10^3/mm3 within ~30 days of starting STI571.",
+        "2006 IRIS 5-Year Follow-up (NEJM): Kaplan-Meier overall survival for Gleevec (~90% at 60–66 months) was far superior to Interferon (~60%) and Chemotherapy (~40%).",
+        "4-Year Relapse Rate depends strongly on disease stage: Chronic (IFN failure) = 26%, Accelerated = 73%, Blast crisis = 95%."
+      ],
+      "tables": [
+        {
+          "title": "Imatinib Clinical Response & 4-Year Relapse Rates by CML Phase",
+          "headers": [
+            "CML Phase",
+            "Phase I Response Rate",
+            "Durability in Phase I",
+            "4-Year Relapse Rate (Slide 40)"
+          ],
+          "rows": [
+            [
+              "Chronic Phase (IFN failure)",
+              "98% CHR",
+              "96% durable",
+              "26%"
+            ],
+            [
+              "Accelerated Phase",
+              "Intermediate response",
+              "Reduced durability",
+              "73%"
+            ],
+            [
+              "Blast Crisis",
+              "59% response rate",
+              "18% durable",
+              "95%"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m8/slide_39.jpg",
+          "slide": 39,
+          "caption": "Overall survival (%) over 72 months showing Gleevec (~90% survival) compared with historical Interferon and Chemotherapy treatments."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "clinical-link",
+          "title": "Key Clinical Numbers to Remember",
+          "detail": "300 mg/day threshold for benefit; 98% CHR (96% durable) in chronic phase vs 59% response (18% durable) in blast crisis; 4-year relapse = 26% (Chronic), 73% (Accelerated), 95% (Blast)."
+        }
+      ]
+    },
+    {
+      "id": "m8-s5",
+      "title": "5. Biomarker CrkL & Mechanisms of Imatinib Resistance",
+      "slides": "Slides 41–48",
+      "summary": "To understand why patients relapse, researchers tracked BCR-ABL kinase activity using its direct substrate CrkL. In relapsed patients, CrkL phosphorylation returns, proving that BCR-ABL is reactivated rather than bypassed. Sequencing and crystal structures revealed point mutations in the kinase domain—especially the T315I gatekeeper mutation and P-loop mutations—that prevent imatinib from binding.",
+      "keyPoints": [
+        "Major tyrosine-phosphorylated proteins in CML patient samples: BCR-ABL, CrkL, p62Dok, and STAT5.",
+        "CrkL (domains: SH2 – SH3N – Y207 – SH3C) is the most heavily tyrosine-phosphorylated protein in CML cells, a direct substrate of BCR-ABL (at Y207), and required for transformation.",
+        "Western blot shows imatinib (0.3–5 µM) eliminates the upper P-CRKL band and global P-TYR signal in CML cells, serving as a pharmacodynamic biomarker.",
+        "Gorre et al. (2001, Science): At relapse (day 22 vs day 5), P-CRKL reappears, proving reactivation of BCR-ABL kinase activity.",
+        "Kinase domain mutation hotspots (Slide 45): P-loop (M244V, G250E, Q252H/R, Y253F/H, E255K), gatekeeper/hinge (T315I, F317L), C-region (M351T, E355G, F359V), and A-loop (V379I, L387M, H396R).",
+        "Structural selectivity (Lin et al., PNAS 2013): Imatinib binds the inactive (DFG-out) conformation of Abl (stabilized by P-loop, DFG motif, alphaC-helix, and A-loop), explaining why Abl binds Gleevec much more tightly than c-Src.",
+        "T315I gatekeeper mutation (Gorre et al., 2001): Replacing Thr315 with bulkier Ile315 eliminates a critical hydrogen bond with STI571 and causes steric clash; BCR-ABL T315I remains phosphorylated even at 10 µM STI571.",
+        "P-loop mutants (e.g., Tyr253, Glu255 disrupting Lys247/Asn322 interactions) destabilize the kinked P-loop fold required for imatinib binding, favoring the active AMP-PNP/ATP-binding conformation."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m8/slide_45.jpg",
+          "slide": 45,
+          "caption": "Map of BCR-ABL kinase domain resistance mutations across the P-loop (M244V–E255K), gatekeeper region (T315I, F317L), catalytic region (M351T–F359V), and A-loop (V379I–H396R)."
+        },
+        {
+          "src": "assets/figures/m8/slide_47.jpg",
+          "slide": 47,
+          "caption": "T315I gatekeeper mutation (Gorre et al., 2001): Isoleucine 315 removes the Thr315 hydrogen bond and sterically blocks STI-571, preserving BCR-ABL phosphorylation up to 10 µM."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Dual Mechanism of the T315I Gatekeeper Mutation",
+          "detail": "T315I causes resistance in TWO ways: (1) loss of a critical hydrogen bond between Thr315 and imatinib, and (2) steric hindrance (clash) from the bulky isoleucine side chain."
+        },
+        {
+          "type": "trap",
+          "title": "CrkL Phosphorylation at Relapse",
+          "detail": "Relapse on imatinib is usually NOT due to BCR-ABL-independent bypass; reappearance of P-CRKL (Gorre et al. 2001) proves BCR-ABL kinase itself is reactivated."
+        }
+      ]
+    },
+    {
+      "id": "m8-s6",
+      "title": "6. Next-Generation BCR-ABL Inhibitors: Nilotinib & Dasatinib",
+      "slides": "Slides 49–51",
+      "summary": "To overcome imatinib resistance, structural biologists designed next-generation BCR-ABL inhibitors using two distinct strategies. Nilotinib was built on the imatinib scaffold to bind the inactive conformation with higher affinity and lipophilic flexibility. Dasatinib uses a completely different scaffold that binds the active conformation of ABL, bypassing mutations that destabilize the inactive state.",
+      "keyPoints": [
+        "Imatinib forms 6 hydrogen bonds with ABL: to Glu286, Phe317, Thr315 (shown as Thr31 on slide 51), Asp381, plus two H-bonds to Ile360 and His361 in the auxiliary binding pocket.",
+        "Nilotinib retains the inactive-conformation binding mode and maintains 4 hydrogen bonds (Glu286, Phe317, Thr315, Asp381).",
+        "Nilotinib replaces the Ile360/His361 H-bonds with lipophilic interactions in the auxiliary binding pocket, allowing greater flexibility of the protein surface and lower susceptibility to point mutations.",
+        "Dasatinib has a distinct chemical structure (thiazole-carboxamide) and binds the active conformation of ABL (with an open/extended A-loop).",
+        "Because dasatinib does not require the strict inactive DFG-out conformation, it inhibits many P-loop and A-loop imatinib-resistant mutants."
+      ],
+      "tables": [
+        {
+          "title": "Comparison of First- and Second-Generation BCR-ABL Inhibitors (Slides 49–51)",
+          "headers": [
+            "Drug",
+            "Target ABL Conformation",
+            "Binding Interactions & Key Design Feature",
+            "Mutation Sensitivity"
+          ],
+          "rows": [
+            [
+              "Imatinib (STI571 / Gleevec)",
+              "Inactive (DFG-out)",
+              "6 H-bonds (Glu286, Phe317, Thr315, Asp381, plus Ile360 & His361 in auxiliary pocket)",
+              "Sensitive to P-loop, A-loop, and T315I mutations due to rigid H-bond network"
+            ],
+            [
+              "Nilotinib",
+              "Inactive (DFG-out)",
+              "4 H-bonds (Glu286, Phe317, Thr315, Asp381) + lipophilic interactions in auxiliary pocket",
+              "Less susceptible to point mutations due to greater surface flexibility (still blocked by T315I)"
+            ],
+            [
+              "Dasatinib",
+              "Active conformation",
+              "Structurally distinct scaffold; tolerates open A-loop and active kinase state",
+              "Overcomes many P-loop/A-loop mutants that destabilize the inactive fold (still blocked by T315I)"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m8/slide_50.jpg",
+          "slide": 50,
+          "caption": "Binding modes of Imatinib, Nilotinib, and Dasatinib in the ABL kinase domain: Imatinib and Nilotinib lock the inactive conformation, whereas Dasatinib binds the active conformation (extended A-loop in pink)."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Nilotinib vs Dasatinib Binding Strategy",
+          "detail": "Nilotinib binds the INACTIVE conformation using 4 H-bonds + lipophilic auxiliary-pocket contacts for flexibility. Dasatinib binds the ACTIVE conformation with a distinct scaffold."
+        },
+        {
+          "type": "trap",
+          "title": "Hydrogen Bond Count: Imatinib (6) vs Nilotinib (4)",
+          "detail": "Do not assume stronger drugs always have MORE hydrogen bonds! Nilotinib only maintains 4 H-bonds (losing Ile360 & His361 H-bonds) and uses lipophilic interactions instead to resist point mutations."
+        }
+      ]
+    }
+  ],
+  "fillInTheBlank": [
+    {
+      "id": "m8-fib-1",
+      "question": "In the stable (chronic) phase of CML, the white blood cell count rises to 50–500,000/mm3, compared with a normal range of ____ per mm3.",
+      "answer": "5–10,000",
+      "acceptableAnswers": ["5–10,000", "5 - 10,000", "5,000–10,000", "5-10,000"],
+      "explanation": "Slide 4 states that normal white blood cell count is 5–10,000/mm3, whereas stable-phase CML expands myeloid cells to 50–500,000/mm3 while preserving normal cell maturation and function.",
+      "slideRef": "Slide 4"
+    },
+    {
+      "id": "m8-fib-2",
+      "question": "The Philadelphia chromosome (Ph1) was first observed in 1960 as a minute chromosome in CML by ____ and ____.",
+      "answer": "Nowell and Hungerford",
+      "acceptableAnswers": ["Nowell and Hungerford", "Peter Nowell and David Hungerford", "Nowell & Hungerford"],
+      "explanation": "Peter C. Nowell and David A. Hungerford (1960, Science 132:1497) discovered the minute Philadelphia chromosome in human chronic granulocytic leukemia.",
+      "slideRef": "Slides 6–7"
+    },
+    {
+      "id": "m8-fib-3",
+      "question": "The BCR/ABL translocation moves the ABL gene from chromosome locus ____ to fuse with the BCR gene at 22q11.21.",
+      "answer": "9q34.12",
+      "acceptableAnswers": ["9q34.12", "9q34"],
+      "explanation": "Slide 14 diagrams the reciprocal translocation between ABL at 9q34.12 and BCR at 22q11.21, creating 9+ (der(9)) and 22- (the Philadelphia chromosome).",
+      "slideRef": "Slide 14"
+    },
+    {
+      "id": "m8-fib-4",
+      "question": "Ben-Neriah et al. (1986) proved that the 8.5-kb bcr/abl hybrid mRNA encodes a CML-specific ____-kDa fusion phosphoprotein.",
+      "answer": "P210",
+      "acceptableAnswers": ["P210", "210", "210-kDa"],
+      "explanation": "Normal c-abl produces a 145-kDa protein (P145), whereas the bcr/abl hybrid gene produces the P210 (210-kDa) tyrosine kinase protein.",
+      "slideRef": "Slides 13, 15"
+    },
+    {
+      "id": "m8-fib-5",
+      "question": "Brian Druker developed the ____ anti-phosphotyrosine monoclonal antibody, which served as a critical tool for screening tyrosine kinase inhibitors.",
+      "answer": "4G10",
+      "acceptableAnswers": ["4G10"],
+      "explanation": "During his post-doc in Tom Roberts' lab at Dana-Farber, Brian Druker created the 4G10 anti-phosphotyrosine antibody to detect tyrosine kinase activity and inhibition.",
+      "slideRef": "Slide 26"
+    },
+    {
+      "id": "m8-fib-6",
+      "question": "Imatinib (Gleevec) was originally developed under the experimental code name ____ (or CGP 57148B) by Lydon and Matter at Ciba-Geigy.",
+      "answer": "STI571",
+      "acceptableAnswers": ["STI571", "STI-571"],
+      "explanation": "Slide 31 lists the drug names: Imatinib, Gleevec, Glivec, STI571 (CGP 57148B).",
+      "slideRef": "Slides 22, 31"
+    },
+    {
+      "id": "m8-fib-7",
+      "question": "In the 2001 Phase I clinical trial of imatinib at 300 mg/day and above, chronic-phase CML patients who failed interferon achieved a ____% complete hematologic response (CHR).",
+      "answer": "98",
+      "acceptableAnswers": ["98", "98%"],
+      "explanation": "At 300 mg/day or higher, chronic-phase (IFN failure) patients achieved 98% CHR (96% durable), whereas blast crisis patients had a 59% response rate (18% durable).",
+      "slideRef": "Slide 36"
+    },
+    {
+      "id": "m8-fib-8",
+      "question": "____ is the most heavily tyrosine-phosphorylated protein in CML cells and serves as a direct BCR-ABL substrate (at Y207) to monitor kinase inhibition.",
+      "answer": "CrkL",
+      "acceptableAnswers": ["CrkL", "CRKL"],
+      "explanation": "CrkL (with SH2, SH3N, Y207, SH3C) is directly phosphorylated by BCR-ABL, required for transformation, and used on Western blots (P-CRKL) to confirm drug inhibition or relapse.",
+      "slideRef": "Slides 42–44"
+    },
+    {
+      "id": "m8-fib-9",
+      "question": "The ____ gatekeeper mutation in the BCR-ABL kinase domain causes imatinib resistance by eliminating a hydrogen bond and introducing steric clash.",
+      "answer": "T315I",
+      "acceptableAnswers": ["T315I"],
+      "explanation": "Gorre et al. (2001) showed that replacing Thr315 with Ile315 removes the hydrogen bond to STI571 and sterically blocks drug entry, keeping BCR-ABL active up to 10 µM STI571.",
+      "slideRef": "Slides 45, 47"
+    },
+    {
+      "id": "m8-fib-10",
+      "question": "Unlike imatinib and nilotinib, which bind the inactive conformation of ABL, the second-generation inhibitor ____ binds the active conformation.",
+      "answer": "dasatinib",
+      "acceptableAnswers": ["dasatinib", "Dasatinib"],
+      "explanation": "Slide 50 shows that imatinib and nilotinib bind the inactive (closed A-loop) ABL conformation, while dasatinib binds the active conformation with an extended A-loop.",
+      "slideRef": "Slide 50"
+    }
+  ],
+  "mcq": [
+    {
+      "id": "m8-mcq-1",
+      "question": "Which statement accurately describes the transition from Chronic Phase to Blast Crisis in untreated CML?",
+      "options": [
+        "Blasts drop below 5% while white blood cell differentiation improves",
+        "Median duration in Blast Crisis is 5–6 years with asymptomatic splenomegaly",
+        "A malignant clone loses terminal differentiation capacity and blasts exceed 30%",
+        "Genomic stability increases and the disease becomes highly sensitive to interferon"
+      ],
+      "correctIndex": 2,
+      "explanation": "In Blast Crisis (median duration 3–6 months), increased genomic instability causes the malignant clone to lose terminal differentiation, blasts exceed 30%, and the leukemia becomes highly refractory to therapy.",
+      "slideRef": "Slides 3, 5"
+    },
+    {
+      "id": "m8-mcq-2",
+      "question": "How did Janet Rowley advance our understanding of the Philadelphia chromosome beyond Nowell and Hungerford's 1960 report?",
+      "options": [
+        "She cloned the P210 bcr/abl fusion cDNA from K562 cells",
+        "She proved using chromosome banding that Ph1 results from a reciprocal t(9;22) translocation",
+        "She demonstrated that P210 bcr/abl induces CML in irradiated mice",
+        "She discovered that Rous sarcoma virus pp60src phosphorylates tyrosine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nowell and Hungerford identified the small Ph1 chromosome in 1960, and Janet Rowley later used chromosome banding to show it was a reciprocal translocation between chromosomes 9 and 22, not a simple deletion.",
+      "slideRef": "Slides 6–10"
+    },
+    {
+      "id": "m8-mcq-3",
+      "question": "Which experiment directly proved that the P210 BCR-ABL protein is sufficient to cause CML in vivo?",
+      "options": [
+        "In vitro phosphorylation of P120 in cell membranes using [gamma-32P]ATP and Mn2+",
+        "Co-localization of BCR and ABL FISH probes on der(9) and chromosome 22",
+        "Retroviral transfer of P210 bcr/abl into mouse bone marrow transplanted into irradiated recipients",
+        "Inhibition of K562 cell growth with 1 µM CGP 57148 in culture"
+      ],
+      "correctIndex": 2,
+      "explanation": "Daley, Van Etten, and Baltimore (1990, Science) infected murine bone marrow with a retrovirus encoding P210 bcr/abl and transplanted it into irradiated mice, inducing a CML-like myeloproliferative disease.",
+      "slideRef": "Slide 15"
+    },
+    {
+      "id": "m8-mcq-4",
+      "question": "Why did pharmaceutical companies initially doubt that developing an Abl kinase inhibitor in 1984 was worthwhile?",
+      "options": [
+        "Abl was not known to be expressed in any human cancer cells",
+        "All kinases share ATP pockets, raising fear of lethal toxicity and doubts about single-kinase selectivity, plus CML has only ~5,000 new patients/year",
+        "ATP-competitive inhibitors cannot cross the cell membrane when given orally",
+        "Normal white blood cells require BCR-ABL kinase activity for survival"
+      ],
+      "correctIndex": 1,
+      "explanation": "Slides 20–24 highlight both scientific skepticism (targeting too many kinases kills patients; nobody knew if targeting one kinase was possible) and commercial concern (only ~5,000 new CML cases per year).",
+      "slideRef": "Slides 20–24"
+    },
+    {
+      "id": "m8-mcq-5",
+      "question": "During chemical optimization of the 2-phenylaminopyrimidine lead series (Slide 30), what key modification helped create selective, drug-like imatinib?",
+      "options": [
+        "Replacing the pyrimidine ring with a thiazole ring to lock the active kinase conformation",
+        "Adding a flag-methyl (H3C) group for selectivity and an N-methylpiperazine group for solubility",
+        "Deleting all amide bonds so the molecule forms covalent disulfide bonds with Cys315",
+        "Attaching a CF3 group to eliminate all hydrogen bonds in the ATP pocket"
+      ],
+      "correctIndex": 1,
+      "explanation": "Slide 30 shows stepwise optimization from 2-phenylaminopyrimidine (a) to amide (b), adding the ortho H3C group (c) for selectivity against PKC, and adding the N-methylpiperazine tail (d) to form imatinib (STI571).",
+      "slideRef": "Slides 30–31"
+    },
+    {
+      "id": "m8-mcq-6",
+      "question": "In Druker et al. (1996, Nature Medicine), how did CGP 57148 (imatinib) affect primary cells from CML patients compared with normal donors?",
+      "options": [
+        "It reduced both CML and normal bone marrow colonies equally by 50%",
+        "It decreased bcr-abl colonies by 92–98% without inhibiting normal colony formation",
+        "It increased K562 proliferation while blocking benzidine-positive differentiation",
+        "It was toxic only at doses above 100 µM in vitro"
+      ],
+      "correctIndex": 1,
+      "explanation": "Slide 32 states that in colony-forming assays from CML patients, CGP 57148 produced a 92–98% decrease in bcr-abl colonies with no inhibition of normal colony formation.",
+      "slideRef": "Slide 32"
+    },
+    {
+      "id": "m8-mcq-7",
+      "question": "Based on the 4-year follow-up data (Slide 40), which CML patient group had the highest relapse rate on imatinib?",
+      "options": [
+        "Chronic phase (interferon failure) at 26%",
+        "Accelerated phase at 73%",
+        "Blast crisis at 95%",
+        "Newly diagnosed chronic phase at 5%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Slide 40 shows 4-year relapse rates climb sharply with disease progression: 26% in Chronic (IFN failure), 73% in Accelerated, and 95% in Blast crisis.",
+      "slideRef": "Slide 40"
+    },
+    {
+      "id": "m8-mcq-8",
+      "question": "What did Gorre et al. (2001) conclude when P-CRKL bands reappeared on Western blots at day 22 in relapsed CML patients?",
+      "options": [
+        "CML cells permanently deleted the BCR-ABL gene and switched to EGFR signaling",
+        "Imatinib stimulated normal CrkL transcription in healthy lymphocytes",
+        "BCR-ABL tyrosine kinase activity was reactivated inside the relapsed leukemic cells",
+        "CrkL Y207 phosphorylation is independent of BCR-ABL kinase activity"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because CrkL is a direct substrate of BCR-ABL, loss of P-CRKL at day 5 followed by return of P-CRKL at day 22 proves that BCR-ABL kinase itself was reactivated at relapse.",
+      "slideRef": "Slides 42–44"
+    },
+    {
+      "id": "m8-mcq-9",
+      "question": "Why does the ABL kinase domain bind imatinib (Gleevec) much more strongly than c-Src despite high sequence similarity?",
+      "options": [
+        "Imatinib binds the active conformation of Abl, whereas c-Src stays in the inactive conformation",
+        "Imatinib stabilizes the inactive (DFG-out) conformation of Abl, which c-Src resists adopting",
+        "c-Src naturally carries an Ile315 gatekeeper residue instead of Thr315",
+        "c-Src lacks a P-loop and an alphaC-helix in its catalytic domain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Slide 46 compares Abl:Gleevec and c-Src:Gleevec (Lin et al., PNAS 2013), highlighting differences in P-loop, DFG motif, alphaC-helix, and A-loop conformation when Abl adopts the Gleevec-bound inactive state.",
+      "slideRef": "Slide 46"
+    },
+    {
+      "id": "m8-mcq-10",
+      "question": "Why is nilotinib less susceptible to many BCR-ABL point mutations than imatinib?",
+      "options": [
+        "Nilotinib forms 10 additional hydrogen bonds inside the ATP-binding pocket",
+        "Nilotinib binds only the active kinase conformation and ignores the P-loop",
+        "Nilotinib maintains 4 H-bonds and uses lipophilic auxiliary-pocket interactions that allow greater surface flexibility",
+        "Nilotinib irreversibly covalently modifies the T315I isoleucine side chain"
+      ],
+      "correctIndex": 2,
+      "explanation": "Slide 51 shows imatinib forms 6 H-bonds (including Ile360 & His361), whereas nilotinib keeps only 4 H-bonds (Glu286, Phe317, Thr315, Asp381) and uses lipophilic interactions in the auxiliary pocket, increasing protein surface flexibility and tolerance to point mutations.",
+      "slideRef": "Slide 51"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "m8-fc-1",
+      "term": "Chronic Myeloid Leukemia (CML)",
+      "termVi": "Bệnh bạch cầu tủy mạn (CML)",
+      "definition": "A clonal hematologic malignancy characterized by massive expansion of myeloid cells driven by the BCR-ABL fusion tyrosine kinase.",
+      "definitionVi": "Bệnh ung thư máu dòng tủy đơn dòng đặc trưng bởi sự tăng sinh ồ ạt các tế bào dòng tủy do tyrosine kinase dung hợp BCR-ABL thúc đẩy.",
+      "example": "In chronic-phase CML, WBC rises to 50–500,000/mm3, yet white cells still mature normally.",
+      "exampleVi": "Ở giai đoạn mạn tính, bạch cầu tăng 50–500.000/mm3 nhưng tế bào vẫn trưởng thành và hoạt động bình thường."
+    },
+    {
+      "id": "m8-fc-2",
+      "term": "Chronic Phase vs Accelerated Phase vs Blast Crisis",
+      "termVi": "Giai đoạn mạn tính vs Tăng tốc vs Chuyển lơxêmi cấp (Blast Crisis)",
+      "definition": "The three sequential stages of CML progression: stable (5–6 yr, 10–15% blasts), accelerated (6–9 mo, >15–<30% blasts), and blast crisis (3–6 mo, >30% blasts).",
+      "definitionVi": "Ba giai đoạn tiến triển liên tiếp của CML: mạn tính ổn định (5–6 năm, 10–15% blast), tăng tốc (6–9 tháng, >15–<30% blast) và chuyển cấp (3–6 tháng, >30% blast).",
+      "example": "4-year imatinib relapse rises from 26% in chronic phase to 73% in accelerated phase and 95% in blast crisis.",
+      "exampleVi": "Tỷ lệ tái phát sau 4 năm dùng imatinib tăng vọt từ 26% (mạn tính) lên 73% (tăng tốc) và 95% (chuyển cấp)."
+    },
+    {
+      "id": "m8-fc-3",
+      "term": "Philadelphia Chromosome (Ph1)",
+      "termVi": "Nhiễm sắc thể Philadelphia (Ph1)",
+      "definition": "The shortened derivative chromosome 22 (22-) produced by reciprocal translocation t(9;22)(q34;q11), carrying the BCR-ABL oncogene.",
+      "definitionVi": "Nhiễm sắc thể 22 bị rút ngắn (22-) sinh ra từ chuyển đoạn tương hỗ t(9;22)(q34;q11), mang gen ung thư dung hợp BCR-ABL.",
+      "example": "Discovered in 1960 by Nowell and Hungerford as a minute chromosome in CML patients.",
+      "exampleVi": "Được Nowell và Hungerford phát hiện năm 1960 như một nhiễm sắc thể siêu nhỏ ở bệnh nhân CML."
+    },
+    {
+      "id": "m8-fc-4",
+      "term": "Reciprocal Translocation t(9;22)",
+      "termVi": "Chuyển đoạn tương hỗ t(9;22)",
+      "definition": "An exchange of chromosome arms fusing ABL at 9q34.12 with BCR at 22q11.21, first proven by Janet Rowley using chromosome banding.",
+      "definitionVi": "Sự trao đổi đoạn giữa NST 9 (ABL tại 9q34.12) và NST 22 (BCR tại 22q11.21), được Janet Rowley chứng minh bằng kỹ thuật nhuộm băng NST.",
+      "example": "Produces a longer chromosome 9+ (der(9)) and a shorter chromosome 22- (Ph chromosome).",
+      "exampleVi": "Tạo ra NST 9+ dài hơn (der(9)) và NST 22- ngắn hơn (NST Philadelphia)."
+    },
+    {
+      "id": "m8-fc-5",
+      "term": "P210 BCR-ABL Fusion Protein",
+      "termVi": "Protein dung hợp P210 BCR-ABL",
+      "definition": "A 210-kDa constitutively active tyrosine kinase translated from an 8.5-kb hybrid bcr/abl mRNA in CML (normal c-ABL is P145).",
+      "definitionVi": "Tyrosine kinase 210-kDa hoạt động liên tục được dịch mã từ mRNA lai bcr/abl 8,5 kb trong CML (c-ABL bình thường nặng 145 kDa).",
+      "example": "Daley et al. (1990) showed P210 bcr/abl alone induces CML-like disease in transplanted mice.",
+      "exampleVi": "Daley và cs. (1990) chứng minh chỉ riêng P210 bcr/abl đủ gây bệnh giống CML ở chuột ghép tủy."
+    },
+    {
+      "id": "m8-fc-6",
+      "term": "Tyrosine Phosphorylation (P-Tyr)",
+      "termVi": "Phosphoryl hóa gốc Tyrosine (P-Tyr)",
+      "definition": "Transfer of a gamma-phosphate from ATP onto a tyrosine hydroxyl group, discovered in v-Abl (Witte/Baltimore) and v-Src (Hunter/Sefton).",
+      "definitionVi": "Sự gắn nhóm phosphate từ ATP lên gốc tyrosine trên protein, được phát hiện ở v-Abl và v-Src, mở ra cơ chế gây ung thư qua tyrosine kinase.",
+      "example": "BCR-ABL tyrosine phosphorylation alters adhesion, drives proliferation, and blocks apoptosis.",
+      "exampleVi": "Phosphoryl hóa tyrosine bởi BCR-ABL làm biến đổi bám dính tế bào, tăng sinh bất thường và ức chế apoptosis."
+    },
+    {
+      "id": "m8-fc-7",
+      "term": "Rational Drug Design",
+      "termVi": "Thiết kế thuốc hợp lý (theo mục tiêu phân tử)",
+      "definition": "Developing selective small-molecule drugs by screening and optimizing compounds against a defined molecular target driving the disease.",
+      "definitionVi": "Chiến lược phát triển thuốc phân tử nhỏ đặc hiệu bằng cách sàng lọc và tối ưu hóa hợp chất nhắm đúng đích phân tử gây bệnh.",
+      "example": "Nick Lydon, Alex Matter (Ciba-Geigy), and Brian Druker pioneered rational kinase drug design with imatinib.",
+      "exampleVi": "Lydon, Matter (Ciba-Geigy) và Brian Druker tiên phong thiết kế thuốc ức chế kinase chọn lọc với imatinib."
+    },
+    {
+      "id": "m8-fc-8",
+      "term": "4G10 Antibody",
+      "termVi": "Kháng thể 4G10 (kháng phosphotyrosine)",
+      "definition": "A monoclonal antibody against phosphotyrosine developed by Brian Druker that enabled rapid screening of tyrosine kinase inhibitors.",
+      "definitionVi": "Kháng thể đơn dòng nhận diện đặc hiệu phosphotyrosine do Brian Druker tạo ra, giúp đo trực tiếp hiệu quả ức chế kinase của thuốc.",
+      "example": "Used on Western blots (alpha-P-TYR) to confirm loss of BCR-ABL and CrkL phosphorylation.",
+      "exampleVi": "Dùng trong Western blot để kiểm tra sự biến mất tín hiệu phosphoryl hóa tyrosine khi thêm thuốc."
+    },
+    {
+      "id": "m8-fc-9",
+      "term": "Imatinib (STI571 / CGP 57148B / Gleevec)",
+      "termVi": "Imatinib (STI571 / Gleevec)",
+      "definition": "The first FDA-approved selective BCR-ABL ATP-competitive tyrosine kinase inhibitor, derived from a 2-phenylaminopyrimidine scaffold.",
+      "definitionVi": "Thuốc ức chế tyrosine kinase BCR-ABL cạnh tranh ATP đầu tiên được phê duyệt, tối ưu hóa từ khung 2-phenylaminopyrimidine.",
+      "example": "At 300 mg/day and above, imatinib achieved 98% CHR in chronic-phase CML patients failing interferon.",
+      "exampleVi": "Ở liều từ 300 mg/ngày trở lên, imatinib đạt 98% đáp ứng huyết học hoàn toàn ở bệnh nhân CML giai đoạn mạn."
+    },
+    {
+      "id": "m8-fc-10",
+      "term": "2-Phenylaminopyrimidine Optimization",
+      "termVi": "Tối ưu hóa khung 2-Phenylaminopyrimidine",
+      "definition": "Medicinal chemistry steps adding a flag-methyl (H3C) for Abl selectivity over PKC and an N-methylpiperazine ring for solubility.",
+      "definitionVi": "Các bước hóa dược gắn nhóm methyl (H3C) để tăng tính chọn lọc lên Abl (tránh PKC) và vòng N-methylpiperazine để tăng độ tan.",
+      "example": "Slide 30 illustrates progression from compound (a) through (b) and (c) to STI571 (d).",
+      "exampleVi": "Slide 30 minh họa chuỗi tối ưu hóa từ hợp chất (a) qua (b), (c) đến STI571 (d)."
+    },
+    {
+      "id": "m8-fc-11",
+      "term": "K562 Cell Line & Colony Assay",
+      "termVi": "Dòng tế bào K562 & Thử nghiệm tạo cụm tế bào",
+      "definition": "Preclinical models used by Druker et al. (1996) showing 92–98% inhibition of CML colonies with zero inhibition of normal colonies.",
+      "definitionVi": "Mô hình tiền lâm sàng chứng minh CGP 57148 giảm 92–98% cụm tế bào bcr-abl của bệnh nhân mà không ức chế cụm tủy bình thường.",
+      "example": "1 µM CGP 57148 stopped K562 proliferation and induced erythroid differentiation (benzidine-positive cells).",
+      "exampleVi": "1 µM CGP 57148 chặn tăng sinh K562 và kích thích tế bào biệt hóa dòng hồng cầu."
+    },
+    {
+      "id": "m8-fc-12",
+      "term": "Complete Hematologic Response (CHR)",
+      "termVi": "Đáp ứng huyết học hoàn toàn (CHR)",
+      "definition": "Normalization of blood cell counts (WBC < 10 x 10^3/mm3) and disappearance of clinical leukemia signs after therapy.",
+      "definitionVi": "Chỉ số tế bào máu trở về mức bình thường (bạch cầu < 10.000/mm3) và hết triệu chứng bệnh trên lâm sàng.",
+      "example": "In Phase I, chronic-phase patients achieved 98% CHR within weeks of starting STI571.",
+      "exampleVi": "Trong thử nghiệm Pha I, 98% bệnh nhân giai đoạn mạn đạt CHR chỉ sau khoảng 30 ngày dùng STI571."
+    },
+    {
+      "id": "m8-fc-13",
+      "term": "IRIS 5-Year Follow-Up",
+      "termVi": "Nghiên cứu theo dõi 5 năm (IRIS)",
+      "definition": "Long-term clinical study (NEJM 2006) proving Gleevec (~90% overall survival) vastly outperformed interferon and chemotherapy in CML.",
+      "definitionVi": "Nghiên cứu theo dõi dài hạn (NEJM 2006) chứng minh Gleevec đạt tỷ lệ sống còn toàn bộ ~90% sau 5 năm, vượt trội interferon và hóa trị.",
+      "example": "Survival curves over 72 months show Gleevec plateauing near 90% while chemotherapy falls below 40%.",
+      "exampleVi": "Đường cong sống còn 72 tháng cho thấy nhóm Gleevec duy trì ~90% trong khi hóa trị giảm dưới 40%."
+    },
+    {
+      "id": "m8-fc-14",
+      "term": "CrkL (Y207 Phosphorylation)",
+      "termVi": "Protein CrkL (Phosphoryl hóa tại Y207)",
+      "definition": "An adaptor protein (SH2-SH3N-Y207-SH3C) that is the most heavily tyrosine-phosphorylated direct substrate of BCR-ABL in CML.",
+      "definitionVi": "Protein cầu nối là cơ chất trực tiếp bị phosphoryl hóa tyrosine mạnh nhất của BCR-ABL (tại Y207) và cần thiết cho sự chuyển dạng ác tính.",
+      "example": "Gorre et al. (2001) tracked P-CRKL disappearance at day 5 and reappearance at day 22 to prove kinase reactivation at relapse.",
+      "exampleVi": "Gorre và cs. (2001) dùng P-CRKL mất ở ngày 5 và tái xuất hiện ở ngày 22 để chứng minh BCR-ABL tái hoạt hóa khi tái phát."
+    },
+    {
+      "id": "m8-fc-15",
+      "term": "Inactive (DFG-out) Kinase Conformation",
+      "termVi": "Cấu dạng bất hoạt (DFG-out) của Kinase",
+      "definition": "The closed, autoinhibited conformation of the ABL kinase domain (DFG motif flipped out, A-loop closed) required for imatinib and nilotinib binding.",
+      "definitionVi": "Cấu dạng đóng bất hoạt của miền kinase ABL (mô-típ DFG quay ra ngoài, vòng A-loop đóng) cần thiết để imatinib và nilotinib gắn kết.",
+      "example": "c-Src pays a higher energetic cost to adopt this inactive fold, explaining imatinib's selectivity for Abl.",
+      "exampleVi": "c-Src khó chuyển sang cấu dạng bất hoạt này hơn Abl, giải thích vì sao Gleevec chọn lọc mạnh trên Abl."
+    },
+    {
+      "id": "m8-fc-16",
+      "term": "T315I Gatekeeper Mutation",
+      "termVi": "Đột biến gác cổng T315I",
+      "definition": "Substitution of threonine 315 with isoleucine in BCR-ABL, removing a critical hydrogen bond and creating steric clash that blocks imatinib.",
+      "definitionVi": "Đột biến thay threonine 315 bằng isoleucine tại vị trí gác cổng, vừa làm mất liên kết hydro vừa gây cản trở không gian chặn imatinib.",
+      "example": "BCR-ABL T315I remains phosphorylated even at 10 µM STI571 and resists both nilotinib and dasatinib.",
+      "exampleVi": "BCR-ABL T315I vẫn bị phosphoryl hóa ở nồng độ 10 µM STI571 và kháng cả nilotinib lẫn dasatinib."
+    },
+    {
+      "id": "m8-fc-17",
+      "term": "P-loop Mutations",
+      "termVi": "Đột biến vùng P-loop (vòng gắn phosphate)",
+      "definition": "Point mutations in the phosphate-binding loop (M244V, G250E, Q252H/R, Y253F/H, E255K) that destabilize the kinked conformation needed for imatinib.",
+      "definitionVi": "Các đột biến điểm tại vòng P-loop (như Y253F/H, E255K) phá vỡ cấu dạng gập cần thiết để ôm giữ imatinib, đẩy kinase sang trạng thái hoạt động.",
+      "example": "Disrupting Tyr253–Asn322 or Glu255–Lys247 interactions impairs imatinib binding while preserving ATP binding.",
+      "exampleVi": "Phá vỡ tương tác Tyr253–Asn322 hoặc Glu255–Lys247 làm thuốc mất ái lực nhưng ATP vẫn gắn bình thường."
+    },
+    {
+      "id": "m8-fc-18",
+      "term": "Nilotinib",
+      "termVi": "Nilotinib (Thuốc ức chế thế hệ 2)",
+      "definition": "A second-generation BCR-ABL inhibitor binding the inactive conformation using 4 hydrogen bonds plus lipophilic auxiliary-pocket contacts.",
+      "definitionVi": "Thuốc ức chế BCR-ABL thế hệ 2 gắn cấu dạng bất hoạt bằng 4 liên kết hydro kết hợp tương tác kỵ nước tại túi phụ.",
+      "example": "Lipophilic interactions allow greater protein surface flexibility, making nilotinib less sensitive to point mutations than imatinib.",
+      "exampleVi": "Tương tác kỵ nước cho phép bề mặt protein linh hoạt hơn, giúp nilotinib ít bị ảnh hưởng bởi đột biến điểm hơn imatinib."
+    },
+    {
+      "id": "m8-fc-19",
+      "term": "Dasatinib",
+      "termVi": "Dasatinib (Thuốc ức chế thế hệ 2)",
+      "definition": "A structurally distinct second-generation BCR-ABL inhibitor that binds the active conformation of the ABL kinase domain.",
+      "definitionVi": "Thuốc ức chế BCR-ABL thế hệ 2 có cấu trúc khác biệt hoàn toàn, gắn trực tiếp vào cấu dạng hoạt động (mở A-loop) của miền kinase ABL.",
+      "example": "Because it binds the active conformation, dasatinib overcomes many P-loop and A-loop mutations that destabilize the inactive state.",
+      "exampleVi": "Nhờ gắn cấu dạng hoạt động, dasatinib vượt qua nhiều đột biến P-loop và A-loop vốn làm mất ổn định cấu dạng bất hoạt."
+    },
+    {
+      "id": "m8-fc-20",
+      "term": "Auxiliary Binding Pocket (Ile360 / His361)",
+      "termVi": "Túi gắn phụ (Ile360 / His361)",
+      "definition": "A pocket in ABL contacted by imatinib via 2 rigid hydrogen bonds (Ile360, His361) and by nilotinib via flexible lipophilic interactions.",
+      "definitionVi": "Khoang gắn phụ trên ABL nơi imatinib tạo 2 liên kết hydro cứng nhắc (với Ile360, His361), còn nilotinib dùng tương tác kỵ nước linh hoạt.",
+      "example": "Replacing the polar piperazine tail with lipophilic groups reduces nilotinib's dependence on rigid H-bonds (4 vs 6 H-bonds).",
+      "exampleVi": "Thay đuôi phân cực bằng nhóm kỵ nước giúp nilotinib giảm phụ thuộc vào liên kết hydro cứng (4 so với 6 liên kết)."
+    }
+  ]
+}

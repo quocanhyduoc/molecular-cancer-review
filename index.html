@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SC5001 Molecular &amp; Cellular Approaches to Human Cancer — Final Exam Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <button
+          id="sidebarToggleBtn"
+          class="icon-btn sidebar-toggle-btn"
+          type="button"
+          aria-label="Toggle study navigation sidebar"
+          aria-expanded="true"
+        >
+          <span class="hamburger-icon" aria-hidden="true"></span>
+        </button>
+        <div class="brand-text">
+          <span class="course-code">SC5001 · FINAL EXAM HUB 2026</span>
+          <h1 class="site-title">SC5001 Molecular &amp; Cellular Approaches to Human Cancer — Final Exam Hub</h1>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary study views">
+        <button class="nav-tab is-active" type="button" data-view="study">Study Guide</button>
+        <button class="nav-tab" type="button" data-view="flashcards">Flashcards (EN/VI)</button>
+        <button class="nav-tab" type="button" data-view="quiz">Practice Quiz</button>
+        <button class="nav-tab" type="button" data-view="cheatsheet">Exam Cheat Sheet</button>
+        <a
+          class="btn-download-pdf"
+          href="Molecular_Cancer_Final_Review_2026.pdf"
+          download="Molecular_Cancer_Final_Review_2026.pdf"
+          title="Download printable PDF study guide"
+        >
+          <span aria-hidden="true">⬇</span> Download PDF
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="appShell" class="app-shell">
+    <!-- Left Sidebar (Study Guide view) -->
+    <aside id="studySidebar" class="study-sidebar" aria-label="Module navigation">
+      <div class="sidebar-sticky">
+        <div class="sidebar-controls">
+          <label class="search-field">
+            <span class="sr-only">Search study guide</span>
+            <input
+              id="studySearchInput"
+              type="search"
+              placeholder="Search topics, genes, pathways..."
+              autocomplete="off"
+            />
+          </label>
+
+          <label class="toggle-switch" for="highYieldToggle">
+            <input id="highYieldToggle" type="checkbox" />
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="toggle-label">High-Yield Only</span>
+          </label>
+        </div>
+
+        <div class="sidebar-progress">
+          <div class="sidebar-progress-head">
+            <span>Course Progress</span>
+            <span id="sidebarProgressText">0 / 8</span>
+          </div>
+          <div class="progress-bar">
+            <div id="sidebarProgressFill" class="progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <a id="roadmapJumpLink" class="sidebar-roadmap-link" href="#course-roadmap">
+          <span class="roadmap-dot" aria-hidden="true"></span>
+          Course Big-Picture Map (W1–15)
+        </a>
+
+        <div id="sidebarModuleList" class="sidebar-module-list"></div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main id="mainContent" class="main-content" tabindex="-1">
+      <!-- Empty / Bundle Missing Fallback -->
+      <section id="emptyStateView" class="empty-state-card" hidden>
+        <h2>Study Data Not Built Yet</h2>
+        <p>
+          <code>data/bundle.js</code> was not found or contains no modules. Run
+          <code>python3 study-site/build_artifacts.py</code> after the module JSON files are generated.
+        </p>
+      </section>
+
+      <!-- VIEW 1: STUDY GUIDE -->
+      <section id="view-study" class="view-panel is-active" aria-label="Study Guide">
+        <div id="course-roadmap" class="roadmap-card">
+          <div class="roadmap-header">
+            <div>
+              <span class="eyebrow">COURSE BIG-PICTURE MAP · WEEKS 1–15</span>
+              <h2>From Molecular Foundations to Rational Targeted Therapy</h2>
+            </div>
+            <p class="roadmap-subtitle">
+              Follow the logical arc across all 8 modules—click any stage to jump directly to its notes.
+            </p>
+          </div>
+          <div id="roadmapTrack" class="roadmap-track"></div>
+        </div>
+
+        <div id="studyFilterBanner" class="filter-banner" hidden></div>
+        <div id="studyModulesContainer" class="modules-container"></div>
+      </section>
+
+      <!-- VIEW 2: FLASHCARDS (EN/VI) -->
+      <section id="view-flashcards" class="view-panel" aria-label="Flashcards" hidden>
+        <div class="panel-header-bar">
+          <div>
+            <span class="eyebrow">BILINGUAL ACTIVE RECALL · EN / TIẾNG VIỆT</span>
+            <h2>Molecular Cancer Flashcards</h2>
+          </div>
+
+          <div class="lang-segmented" id="flashcardLangGlobal" role="group" aria-label="Global flashcard language mode">
+            <button type="button" class="lang-btn" data-lang="en">English</button>
+            <button type="button" class="lang-btn" data-lang="vi">Tiếng Việt</button>
+            <button type="button" class="lang-btn is-active" data-lang="both">EN + VI</button>
+          </div>
+        </div>
+
+        <div class="toolbar-card">
+          <div class="filter-pills" id="fcModuleFilter"></div>
+
+          <div class="toolbar-row">
+            <label class="search-field fc-search">
+              <span class="sr-only">Search flashcards</span>
+              <input id="fcSearchInput" type="search" placeholder="Search terms or Vietnamese translations..." />
+            </label>
+
+            <div class="toolbar-actions">
+              <label class="toggle-switch" for="fcUnmasteredToggle">
+                <input id="fcUnmasteredToggle" type="checkbox" />
+                <span class="toggle-track" aria-hidden="true"></span>
+                <span class="toggle-label">Unmastered Only</span>
+              </label>
+
+              <button id="fcShuffleBtn" type="button" class="btn-secondary">Shuffle Deck</button>
+              <button id="fcResetMasteredBtn" type="button" class="btn-ghost">Reset Mastered</button>
+            </div>
+          </div>
+
+          <div class="deck-progress-row">
+            <span id="fcProgressLabel">0 / 0 Mastered</span>
+            <div class="progress-bar">
+              <div id="fcProgressFill" class="progress-fill" style="width: 0%"></div>
+            </div>
+            <span id="fcPositionLabel" class="deck-counter">Card 0 of 0</span>
+          </div>
+        </div>
+
+        <div id="fcStage" class="flashcard-stage">
+          <div id="flashcard3D" class="flashcard-3d" tabindex="0" role="button" aria-label="Flip flashcard">
+            <div class="flashcard-face flashcard-front">
+              <div class="fc-face-top">
+                <div class="fc-badges">
+                  <span id="fcFrontModuleBadge" class="badge-pill">M1</span>
+                  <span id="fcFrontCatBadge" class="badge-pill badge-neutral">Category</span>
+                  <span id="fcFrontMasteredBadge" class="badge-pill badge-mastered" hidden>Mastered</span>
+                </div>
+                <button
+                  id="fcCardLangBtnFront"
+                  type="button"
+                  class="btn-card-lang"
+                  title="Switch card language (Shortcut: L)"
+                >
+                  EN ↔ VI
+                </button>
+              </div>
+              <div class="fc-front-body">
+                <div id="fcFrontTerm" class="fc-term">Term</div>
+                <div id="fcFrontTermVi" class="fc-term-vi"></div>
+              </div>
+              <div class="fc-face-footer">
+                <span>Click card or press <kbd>Space</kbd> to flip</span>
+                <span><kbd>L</kbd> toggle EN/VI</span>
+              </div>
+            </div>
+
+            <div class="flashcard-face flashcard-back">
+              <div class="fc-face-top">
+                <div class="fc-badges">
+                  <span id="fcBackModuleBadge" class="badge-pill">M1</span>
+                  <span id="fcBackTermSmall" class="fc-back-title">Term</span>
+                </div>
+                <button
+                  id="fcCardLangBtnBack"
+                  type="button"
+                  class="btn-card-lang"
+                  title="Switch card language (Shortcut: L)"
+                >
+                  EN ↔ VI
+                </button>
+              </div>
+              <div id="fcBackBody" class="fc-back-body"></div>
+              <div class="fc-face-footer">
+                <span><kbd>←</kbd> Prev · <kbd>Space</kbd> Flip · <kbd>→</kbd> Next · <kbd>M</kbd> Mastered</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="fcEmptyNotice" class="empty-inline-notice" hidden>
+          No flashcards match your current filter or search.
+        </div>
+
+        <div class="fc-controls">
+          <button id="fcPrevBtn" type="button" class="btn-secondary">← Previous</button>
+          <button id="fcFlipBtn" type="button" class="btn-primary">Flip Card</button>
+          <button id="fcMasterBtn" type="button" class="btn-master">Mark Mastered</button>
+          <button id="fcNextBtn" type="button" class="btn-secondary">Next →</button>
+        </div>
+
+        <!-- Collapsible Bilingual Glossary Table -->
+        <section class="glossary-section">
+          <div class="glossary-header">
+            <div>
+              <h3>Bilingual Glossary Table (All Terms EN + VI)</h3>
+              <p class="muted-text">Quick reference table across modules—search or filter below.</p>
+            </div>
+            <button id="glossaryToggleBtn" type="button" class="btn-secondary" aria-expanded="true">
+              Collapse Glossary
+            </button>
+          </div>
+          <div id="glossaryBody" class="glossary-body">
+            <div class="glossary-controls">
+              <div class="filter-pills" id="glossaryModuleFilter"></div>
+              <label class="search-field glossary-search">
+                <span class="sr-only">Filter glossary terms</span>
+                <input id="glossarySearchInput" type="search" placeholder="Filter glossary (EN / VI / definition)..." />
+              </label>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table glossary-table">
+                <thead>
+                  <tr>
+                    <th>Module</th>
+                    <th>English Term</th>
+                    <th>Tiếng Việt</th>
+                    <th>Definition (EN / VI)</th>
+                    <th>Example / Exam Tip</th>
+                  </tr>
+                </thead>
+                <tbody id="glossaryTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- VIEW 3: PRACTICE QUIZ -->
+      <section id="view-quiz" class="view-panel" aria-label="Practice Quiz" hidden>
+        <div class="panel-header-bar">
+          <div>
+            <span class="eyebrow">EXAM SIMULATION &amp; SELF-TESTING</span>
+            <h2>Practice Quiz</h2>
+          </div>
+          <div class="quiz-mode-tabs" role="tablist" aria-label="Quiz type">
+            <button type="button" class="subtab-btn is-active" data-quiz-mode="fitb" role="tab" aria-selected="true">
+              Fill-in-the-Blank
+            </button>
+            <button type="button" class="subtab-btn" data-quiz-mode="mcq" role="tab" aria-selected="false">
+              Multiple Choice (MCQ)
+            </button>
+          </div>
+        </div>
+
+        <div class="toolbar-card">
+          <div class="filter-pills" id="quizModuleFilter"></div>
+          <div class="quiz-score-bar">
+            <div id="quizScoreStats" class="quiz-score-stats">Score: 0 / 0</div>
+            <div class="quiz-action-btns">
+              <button id="quizCheckAllBtn" type="button" class="btn-secondary">Check All</button>
+              <button id="quizRetryWrongBtn" type="button" class="btn-secondary" hidden>Retry Wrong</button>
+              <button id="quizResetBtn" type="button" class="btn-ghost">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="quizQuestionsContainer" class="quiz-container"></div>
+      </section>
+
+      <!-- VIEW 4: EXAM CHEAT SHEET -->
+      <section id="view-cheatsheet" class="view-panel" aria-label="Exam Cheat Sheet" hidden>
+        <div class="panel-header-bar">
+          <div>
+            <span class="eyebrow">FINAL-NIGHT RAPID REVIEW</span>
+            <h2>Exam Cheat Sheet</h2>
+          </div>
+          <div class="cheatsheet-actions">
+            <button id="csPrintBtn" type="button" class="btn-secondary">Print Cheat Sheet</button>
+          </div>
+        </div>
+
+        <div class="toolbar-card">
+          <div class="filter-pills" id="csModuleFilter"></div>
+          <div class="toolbar-row">
+            <div class="filter-pills" id="csTypeFilter">
+              <button type="button" class="pill-btn is-active" data-cs-type="all">All High-Yield Items</button>
+              <button type="button" class="pill-btn" data-cs-type="must-know">Must-Know</button>
+              <button type="button" class="pill-btn" data-cs-type="trap">Exam Traps</button>
+              <button type="button" class="pill-btn" data-cs-type="clinical-link">Clinical Links</button>
+              <button type="button" class="pill-btn" data-cs-type="high-yield-point">High-Yield Points</button>
+            </div>
+            <label class="search-field cs-search">
+              <span class="sr-only">Filter cheat sheet</span>
+              <input id="csSearchInput" type="search" placeholder="Filter alerts &amp; high-yield points..." />
+            </label>
+          </div>
+        </div>
+
+        <div id="csContainer" class="cheatsheet-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Figure Lightbox Modal -->
+  <div id="figureLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="lightbox-backdrop" data-close-lightbox="true"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-toolbar">
+        <span id="lightboxSlideMeta" class="lightbox-meta">Slide</span>
+        <div class="lightbox-zoom-controls">
+          <button id="lightboxZoomOut" type="button" class="icon-btn-light" title="Zoom out">−</button>
+          <span id="lightboxZoomLevel" class="zoom-readout">100%</span>
+          <button id="lightboxZoomIn" type="button" class="icon-btn-light" title="Zoom in">+</button>
+          <button id="lightboxZoomReset" type="button" class="icon-btn-light" title="Reset zoom">Reset</button>
+          <button id="lightboxCloseBtn" type="button" class="icon-btn-light close-x" aria-label="Close lightbox">✕</button>
+        </div>
+      </div>
+      <div id="lightboxViewport" class="lightbox-viewport">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <button id="lightboxPrevBtn" type="button" class="btn-secondary btn-sm">← Prev Figure</button>
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+        <button id="lightboxNextBtn" type="button" class="btn-secondary btn-sm">Next Figure →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

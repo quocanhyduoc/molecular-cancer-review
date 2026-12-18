@@ -1,0 +1,995 @@
+{
+  "id": "m3",
+  "order": 3,
+  "week": "Week 5",
+  "title": "3. Genes, Genomics, and Chromosomes",
+  "shortTitle": "Genes & Chromosomes",
+  "professor": "Prof. Anders Lindroth",
+  "sourceFile": "w5 3. Genes and Chrom_2026.pdf",
+  "themeColor": "#0d9488",
+  "overview": {
+    "summary": "This lecture explains how eukaryotic genomes are organized from DNA and nucleosomes into higher-order chromosomes inside the interphase nucleus and during mitosis. It also covers human genome composition, repetitive and transposable DNA, comparative genomics, 3D chromatin looping, and telomere maintenance by telomerase.",
+    "slideCount": 45,
+    "learningObjectives": [
+      "Explain how FISH and chromosome painting detect aneuploidy and cancer translocations such as the Philadelphia chromosome.",
+      "Describe nucleosome structure, histone tail modifications, and the molecular difference between euchromatin and heterochromatin.",
+      "Compare coding genes, non-coding RNAs, satellite repeats, DNA transposons, and retrotransposons in the human genome.",
+      "Explain how the CDKN2A locus uses alternative first exons to regulate both the p53 and RB tumor suppressor pathways.",
+      "Understand how SMC complexes and 3C/Hi-C reveal topological domains and how telomerase solves the end-replication problem."
+    ],
+    "keyTakeaways": [
+      "A nucleosome octamer contains 2 copies each of H2A, H2B, H3, and H4 wrapped twice by 145 bp of DNA, plus 1 linker H1.",
+      "Euchromatin (92% of the genome) is acetylated and transcriptionally active; heterochromatin (8%) is marked by H3K9me3/H3K27me3, bound by HP1, and silent.",
+      "The human genome (GRCh38.p14) contains 19,878 protein-coding genes (~1.2–2.0% exons) and 42,155 long non-coding RNA genes.",
+      "Telomerase acts as a reverse transcriptase with an internal RNA template to extend TTAGGG repeats before DNA polymerase alpha-primase fills the lagging strand."
+    ]
+  },
+  "bigPictureFlow": [
+    {
+      "step": 1,
+      "title": "DNA Wraps Around Histone Octamers",
+      "description": "Negatively charged DNA (145 bp) wraps twice around a positively charged histone octamer (2x H2A, H2B, H3, H4) to form nucleosomes, while linker H1 compacts chromatin into 30-nm fibers."
+    },
+    {
+      "step": 2,
+      "title": "Histone Marks Toggle Chromatin State",
+      "description": "Histone acetylation opens euchromatin (92%) for active transcription. In contrast, H3K9me3 recruits HP1 oligomers to condense silent heterochromatin (8%) until insulators block spreading."
+    },
+    {
+      "step": 3,
+      "title": "3D Loops & Chromosome Territories",
+      "description": "SMC complexes (Smc2, Smc4, Kleisin) fold chromatin into megabase loops and topological domains (200 kb–1.5 Mb). Each interphase chromosome stays inside a non-overlapping nuclear territory."
+    },
+    {
+      "step": 4,
+      "title": "Genome Architecture & Mobile Elements",
+      "description": "Protein-coding exons cover only ~1.2–2.0% of human DNA, while mobile elements (LINEs, SINEs, LTRs, DNA transposons) and satellite repeats shape gene duplication, evolution, and DNA fingerprinting."
+    },
+    {
+      "step": 5,
+      "title": "Mitotic Condensation & Stable Inheritance",
+      "description": "During mitosis, axial condensin (Smc2) glues chromosomes into 500–750 nm chromatids. Replication origins (ARS), centromeres (CEN), and telomeres (TEL + telomerase) ensure faithful genome inheritance."
+    }
+  ],
+  "sections": [
+    {
+      "id": "m3-s1",
+      "title": "Cytogenetics, FISH Painting, and Mitotic Condensation",
+      "slideRange": "Slides 1–9",
+      "summary": "Fluorescence in situ hybridization (FISH), chromosome painting, and metaphase banding reveal karyotypes, trisomy 21, and cancer translocations like the Philadelphia chromosome in CML. During mitosis, axial condensin (Smc2) folds chromatin hierarchically into dense sister chromatids.",
+      "keyConcepts": [
+        {
+          "heading": "Course Context & Cytogenetic Visualization (Slides 1–5)",
+          "points": [
+            "Week 5 follows Lodish Molecular Cell Biology (Chapter 6 in 7th ed., Chapter 8 in 8th ed.).",
+            "FISH stains chromosomes with locus-specific fluorescent probes to map sequence positions.",
+            "Multiplex FISH (M-FISH) and chromosome painting align all human chromosomes to detect cancer anomalies, species karyotype differences, and trisomy 21 in Down syndrome."
+          ]
+        },
+        {
+          "heading": "Chromosomal Banding & Cancer Translocations (Slide 6)",
+          "points": [
+            "Metaphase chromosome staining produces reproducible banding patterns specific to each chromosome.",
+            "Translocation occurs when two chromosomes break and exchange segments.",
+            "In chronic myeloid leukemia (CML), a reciprocal translocation between the q-arms of chromosomes 9 and 22 creates der(9) and the shortened Philadelphia chromosome, der(22)."
+          ]
+        },
+        {
+          "heading": "Drosophila Polytene Chromosomes (Slide 7)",
+          "points": [
+            "Larval salivary gland cells undergo ~10 rounds of DNA replication without cell division (endoreduplication), producing 2^10 = 1,024 aligned DNA strands.",
+            "The four polytene chromosomes (X, 2, 3, 4) show ~5,000 reproducible bands; dark bands represent highly compacted chromatin.",
+            "Centromeres stick together to form a chromocenter, and neither centromere nor telomere DNA is amplified."
+          ]
+        },
+        {
+          "heading": "Mitotic Chromosome Structure & Hierarchical Folding (Slides 8–9)",
+          "points": [
+            "Scanning electron microscopy (SEM) shows replicated sister chromatids joined at the centromere and capped by telomeres.",
+            "The 'hierarchical folding, axial glue' model compacts the 100–130 nm chromonema fiber into a 200–250 nm middle prophase chromatid and finally a 500–750 nm metaphase chromatid.",
+            "Smc2 (condensin) concentrates along the central chromatid axis, acting as a cross-linking glue to stabilize metaphase structure."
+          ]
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "Cytogenetic & Chromosome Visualization Methods",
+          "headers": ["Method / Structure", "Target & Mechanism", "Key Output / Clinical Use"],
+          "rows": [
+            ["FISH / M-FISH (Chromosome painting)", "Locus- or chromosome-specific fluorescent probes hybridized to mitotic spreads", "Detects aneuploidy (Down syndrome trisomy 21), cancer translocations (CML), and species differences"],
+            ["Metaphase banding", "Dye staining of condensed metaphase chromosomes", "Reveals chromosome-specific dark/light band patterns and reciprocal translocations"],
+            ["Drosophila polytene chromosomes", "Interphase endoreduplication (~10 cycles -> 1,024 strands) without cell division", "Produces ~5,000 bands for physical mapping; centromeres fuse at chromocenter (not amplified)"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "id": "m3-fig-1",
+          "src": "assets/figures/m3/slide_06.jpg",
+          "slide": 6,
+          "title": "Chromosomal Translocations & the Philadelphia Chromosome",
+          "caption": "Schematic (a) and chromosome painting FISH (b) showing the reciprocal translocation between the q-arms of chromosomes 9 and 22 in chronic myeloid leukemia (CML), forming der(9) and the Philadelphia chromosome der(22)."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "clinical-link",
+          "title": "Philadelphia Chromosome in CML",
+          "detail": "The Philadelphia chromosome, der(22), arises from a reciprocal translocation between the q-arms of chromosomes 9 and 22 in chronic myeloid leukemia (CML)."
+        },
+        {
+          "type": "trap",
+          "title": "Polytene Endoreduplication Exception",
+          "detail": "In Drosophila salivary gland polytene chromosomes (10 replications = 1,024 strands), centromeres and telomeres are NOT amplified, and centromeres fuse into the chromocenter."
+        },
+        {
+          "type": "must-know",
+          "title": "Metaphase Condensation Dimensions & Smc2",
+          "detail": "Chromatin condenses from 100–130 nm chromonema -> 200–250 nm prophase chromatid -> 500–750 nm metaphase chromatid, stabilized by axial condensin (Smc2)."
+        }
+      ]
+    },
+    {
+      "id": "m3-s2",
+      "title": "Nuclear Territories, ChromSTEM Imaging, and the Nucleosome",
+      "slideRange": "Slides 10–15",
+      "summary": "Interphase chromosomes occupy distinct non-overlapping territories inside the nucleus. At the molecular level, chromatin consists of 145 bp of DNA wrapped twice around a histone octamer, which blocks transcription unless remodeled.",
+      "keyConcepts": [
+        {
+          "heading": "Nuclear Territories & ChromSTEM (Slides 10–12)",
+          "points": [
+            "Fluorescent probes show that interphase chromosomes occupy discrete, non-overlapping compartments called chromosome territories.",
+            "Chromatin scanning transmission electron microscopy (ChromSTEM) reconstructs 3D DNA density in A549 lung adenocarcinoma cells, separating high-density (pink) from low-density (green) chromatin domains."
+          ]
+        },
+        {
+          "heading": "Nucleosome Octamer & Histone Tails (Slides 13–15)",
+          "points": [
+            "Interphase chromatin is uncondensed and toggles between open and closed states.",
+            "Chromatin equals DNA plus associated proteins (histones and non-histone proteins).",
+            "Each nucleosome core contains a histone octamer of two copies each of H2A, H2B, H3, and H4, wrapped twice by 145 bp of genomic DNA, plus 1 linker histone H1 outside the core.",
+            "Histones are basic (positively charged) proteins with globular domains, C-terminal domains, and protruding N-terminal tails modified by phosphorylation (P), methylation (Me), acetylation (Ac), and ubiquitinylation (Ub).",
+            "Because nucleosomes physically block RNA polymerase and transcription factors, they must be moved or removed to activate transcription."
+          ]
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "Core Histones vs. Linker Histone H1",
+          "headers": ["Feature", "Core Histones (H2A, H2B, H3, H4)", "Linker Histone (H1)"],
+          "rows": [
+            ["Stoichiometry per nucleosome", "2 copies each (8 subunits = octamer)", "1 molecule per nucleosome"],
+            ["DNA interaction", "Wrapped twice by 145 bp of core genomic DNA", "Binds linker DNA entering/exiting the core; 6 H1 molecules stabilize 30-nm solenoid turn"],
+            ["Regulatory modifications", "Extensive N-terminal tail Ac, Me, P, Ub (e.g., H3K9, H3K27, H3K4)", "Can be phosphorylated/acetylated/methylated (e.g., H1b K26 Ac/Me)"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "id": "m3-fig-2",
+          "src": "assets/figures/m3/slide_11.jpg",
+          "slide": 11,
+          "title": "Chromosome Territories in the Interphase Nucleus",
+          "caption": "Fluorescently labeled chromosome-specific probes show that interphase chromosomes occupy distinct, non-overlapping nuclear compartments (territories) in human fibroblast nuclei."
+        },
+        {
+          "id": "m3-fig-3",
+          "src": "assets/figures/m3/slide_14.jpg",
+          "slide": 14,
+          "title": "Structure of the Nucleosome and Histone Tail Modifications",
+          "caption": "The nucleosome core octamer consists of 2x (H2A, H2B, H3, H4) wrapped twice by 145 bp of DNA. Protruding N-terminal tails receive phosphorylation (P), methylation (Me), acetylation (Ac), and ubiquitinylation (Ub)."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Nucleosome Numbers: Octamer & 145 bp",
+          "detail": "Memorize the exact composition: 2x (H2A, H2B, H3, H4) = 8-subunit octamer wrapped twice by 145 bp of DNA, plus 1 linker histone H1."
+        },
+        {
+          "type": "trap",
+          "title": "Histone Charge & H1 Role",
+          "detail": "Histones are BASIC proteins (not acidic) so they bind negatively charged DNA. Histone H1 is a linker histone and is NOT part of the core octamer."
+        }
+      ]
+    },
+    {
+      "id": "m3-s3",
+      "title": "30-nm Fiber, DNaseI Accessibility, and Euchromatin vs. Heterochromatin",
+      "slideRange": "Slides 16–20",
+      "summary": "Nucleosomes fold into 30-nm fibers and scaffold-attached loops. Histone modifications divide the interphase nucleus into open, acetylated euchromatin (92%) and condensed, H3K9me3/HP1-compacted heterochromatin (8%).",
+      "keyConcepts": [
+        {
+          "heading": "Models of the 30-nm Chromatin Fiber & Scaffold Loops (Slides 16, 20)",
+          "points": [
+            "The longest human chromosome DNA molecule is 2.8 x 10^8 bp (nearly 10 cm long) and must fold hierarchically.",
+            "Two models explain the 30-nm fiber: the Solenoid model (stabilized by 6 histone H1 molecules) and the Two-start helix ('zigzag ribbon') model.",
+            "Solenoids form loops attached to a nuclear scaffold; supercoiling depends on scaffold attachment regions (SARs) and topoisomerase."
+          ]
+        },
+        {
+          "heading": "DNaseI Sensitivity Assay (Slide 17)",
+          "points": [
+            "DNaseI cuts DNA only when chromatin is open and accessible.",
+            "In 14-day erythroblasts, the active globin gene is digested by DNaseI. In lymphoblastic leukemia cells (MSB), the silent globin gene stays condensed and undigested.",
+            "Therefore, condensed chromatin blocks transcription factors from binding promoters and enhancers."
+          ]
+        },
+        {
+          "heading": "Euchromatin vs. Heterochromatin & HP1 Spreading (Slides 18–19)",
+          "points": [
+            "Euchromatin represents 92% of the genome: histone lysines are acetylated (e.g., H3K9Ac, H3K14Ac, H3K18Ac, H3K27Ac, with H3K4me3 and H3K10P), keeping chromatin open and actively transcribed.",
+            "Heterochromatin represents 8% of the genome: repressive histone marks such as H3K9me3 and H3K27me3 keep chromatin condensed and silent.",
+            "First, H3K9 methyltransferase adds H3K9me3. Next, Heterochromatin protein 1 (HP1) binds H3K9me3 via its chromodomain and oligomerizes to condense chromatin. Finally, H3K9 methyltransferase and HP1 spread heterochromatin until blocked by insulators (boundary elements)."
+          ]
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "Euchromatin vs. Heterochromatin",
+          "headers": ["Property", "Euchromatin", "Heterochromatin"],
+          "rows": [
+            ["Fraction of genome", "92% of the human genome", "8% of the human genome"],
+            ["Chromatin structure", "Open / de-condensed", "Closed / condensed"],
+            ["Key histone marks", "Acetylated lysines (H3K9Ac, K14Ac, K18Ac, K27Ac), H3K4me3, H3K10P", "Repressive methylation (H3K9me3, H3K27me3)"],
+            ["Key binding/spreading proteins", "Transcription factors, RNA polymerase II", "H3K9 methyltransferase + HP1 oligomers (stopped by insulators)"],
+            ["DNaseI sensitivity & activity", "Sensitive (digested); transcriptionally active", "Resistant (not digested); transcriptionally silent"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "id": "m3-fig-4",
+          "src": "assets/figures/m3/slide_18.jpg",
+          "slide": 18,
+          "title": "Euchromatin and Heterochromatin in the Interphase Nucleus",
+          "caption": "Electron micrograph of an interphase nucleus showing light euchromatin and dark condensed heterochromatin, paired with activating histone H3 marks (K4me3, acetylated lysines) versus repressive H3K9me3 and H3K27me3."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "92% Euchromatin vs. 8% Heterochromatin",
+          "detail": "Euchromatin covers 92% of the genome (lysine acetylation -> open -> active); heterochromatin covers 8% (H3K9me3/H3K27me3 -> condensed -> silent)."
+        },
+        {
+          "type": "must-know",
+          "title": "HP1-Mediated Condensation & Insulators",
+          "detail": "HP1 binds H3K9me3 via its chromodomain and oligomerizes to condense chromatin. Spreading by H3K9 methyltransferase and HP1 stops only at insulators (boundary elements)."
+        },
+        {
+          "type": "trap",
+          "title": "DNaseI Digestion Trap",
+          "detail": "DNaseI digests ACTIVE, open chromatin (such as globin in erythroblasts), NOT silent condensed chromatin (globin in MSB leukemia cells)."
+        }
+      ]
+    },
+    {
+      "id": "m3-s4",
+      "title": "Gene Duplication, CDKN2A Alternative Exons, and Human Genome Composition",
+      "slideRange": "Slides 21–28",
+      "summary": "Unequal crossing over at LINE-1 elements duplicates exons and genes, while complex transcription units like CDKN2A use alternative first exons to produce distinct tumor suppressors. Ensembl GRCh38.p14 reveals 19,878 protein-coding genes versus 42,155 lncRNA genes.",
+      "keyConcepts": [
+        {
+          "heading": "Unequal Crossing Over & Complex Transcription Units (Slides 21–22)",
+          "points": [
+            "Unequal crossing over between abundant, similar LINE-1 (L1) retrotransposons duplicates or deletes single exons (e.g., Exon 3) or whole genes (e.g., beta-globin) in the germline.",
+            "Splicing removes introns and joins exons; regulatory, exon, or intron mutations alter expression, amino acid sequence, or splice choice.",
+            "Complex transcription units create diversity via alternative splice sites, alternative poly-A signals (different 3'-ends), and tissue-specific alternative promoters."
+          ]
+        },
+        {
+          "heading": "The CDKN2A Dual Tumor Suppressor Locus (Slide 23)",
+          "points": [
+            "CDKN2A is mutated or silenced in about 50% of all human cancers.",
+            "It uses two different first exons—Exon 1-alpha and Exon 1-beta—spliced to shared Exons 2 and 3 in alternative open reading frames (ARF) to produce p16INK4A and p14ARF.",
+            "p14ARF inhibits MDM2 to stabilize p53, which activates p21 (inhibiting CDK2) and stress-response genes; loss of p14ARF shuts off stress-response genes.",
+            "p16INK4A (like nearby p15INK4B) inhibits CDK4/CDK6, keeping RB active to repress E2F; loss of p16INK4A lets E2Fs upregulate S-phase genes."
+          ]
+        },
+        {
+          "heading": "Ensembl GRCh38.p14, Gene Density & Non-Coding RNAs (Slides 24–28)",
+          "points": [
+            "Updated Ensembl assembly GRCh38.p14 lists 19,878 protein-coding genes (~40% including introns, but only 1.2–2.0% coding exons) and 42,155 long non-coding RNA (lncRNA) genes (~15% total, 0.9% exons).",
+            "Simple eukaryotes like S. cerevisiae (chromosome III) have compact genes with longer exons and very short introns, whereas humans (beta-globin cluster) have short exons, long introns, pseudogenes, and Alu elements.",
+            "Alu elements are primate-specific SINEs originating from the 7SL RNA gene.",
+            "Non-coding RNAs include multi-copy rRNAs (~300), tRNAs (~500), and snRNAs (~40)—present in many copies to boost expression when needed—plus miRNAs (~2,000), Xist (1, X-inactivation), and Telomerase RNA (1)."
+          ]
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "CDKN2A Alternative First Exon Pathways",
+          "headers": ["Protein Product", "First Exon", "Primary Target & Pathway", "Effect When Lost in Cancer (~50% of tumors)"],
+          "rows": [
+            ["p14ARF", "Exon 1-beta", "Inhibits MDM2 -> stabilizes p53 -> induces p21 & stress-response genes", "Stress-response genes turn off, allowing cancer cells to survive"],
+            ["p16INK4A", "Exon 1-alpha", "Inhibits CDK4/CDK6 -> keeps RB active -> represses E2Fs", "E2F transcription factors upregulate S-phase genes, driving cell cycle entry"]
+          ]
+        },
+        {
+          "title": "Major Classes of Nuclear Eukaryotic DNA (Table 8-1 Updated)",
+          "headers": ["DNA Class", "Length", "Copy Number in Human Genome", "Fraction of Genome (%)"],
+          "rows": [
+            ["Protein-coding genes", "0.5–2,200 kb", "19,878 (updated from ~21,000)", "~40% (2.0% exons; 1.2% coding)"],
+            ["Long noncoding RNA genes", "0.2–50 kb", "42,155 (updated from ~10,000)", "~15% (0.9% exons)"],
+            ["Simple-sequence (satellite) DNA", "1–500 bp", "Variable", "~6%"],
+            ["DNA transposons", "2–3 kb", "300,000", "3%"],
+            ["LTR retrotransposons", "6–11 kb", "440,000", "8%"],
+            ["Non-LTR LINEs", "6–8 kb", "860,000", "21%"],
+            ["Non-LTR SINEs (e.g., Alu)", "100–400 bp", "1,600,000", "13%"],
+            ["Processed pseudogenes / Intergenic", "Variable", "~12,500 / n.a.", "~0.4% / ~25%"]
+          ]
+        }
+      ],
+      "figures": [],
+      "examAlerts": [
+        {
+          "type": "clinical-link",
+          "title": "CDKN2A Links Both RB and p53 Pathways",
+          "detail": "Mutated or silenced in ~50% of cancers, CDKN2A encodes p14ARF (Exon 1-beta -> MDM2 -> p53) and p16INK4A (Exon 1-alpha -> CDK4/6 -> RB -> E2F) from overlapping exons in different reading frames."
+        },
+        {
+          "type": "must-know",
+          "title": "Updated Ensembl Gene Counts (GRCh38.p14)",
+          "detail": "Remember the professor's updated numbers: 19,878 protein-coding genes (only 1.2–2.0% exons) and 42,155 lncRNA genes. rRNA/tRNA/snRNA have many copies to boost expression when needed."
+        },
+        {
+          "type": "trap",
+          "title": "Origin of Alu Elements",
+          "detail": "Alu elements are primate-specific SINEs derived from the 7SL RNA gene (SRP component), not from LINE-1 or tRNA."
+        }
+      ]
+    },
+    {
+      "id": "m3-s5",
+      "title": "Repetitive DNA, Centromeres, DNA Fingerprinting, and Transposons",
+      "slideRange": "Slides 29–33",
+      "summary": "Simple-sequence satellite DNA forms centromeric heterochromatin and enables DNA fingerprinting via minisatellites, whereas microsatellites expand by replication slippage. Mobile interspersed elements transpose via either DNA intermediates (cut-and-paste) or RNA intermediates (copy-cut-and-paste).",
+      "keyConcepts": [
+        {
+          "heading": "Simple-Sequence Satellite DNA & Replication Slippage (Slides 29, 32)",
+          "points": [
+            "Simple-sequence (satellite) DNA represents ~6% of the genome as perfect repeats of 1–500 bp.",
+            "Microsatellites (1–13 bp units, <150 repeats) arise from backward slippage and repair during DNA replication or unequal crossing over.",
+            "Minisatellites (1–5 kb regions of 14–100 bp units repeated 20–50 times) are analyzed by Southern blot for paternity testing and forensic identification, using victim DNA as a negative control against specimen contamination."
+          ]
+        },
+        {
+          "heading": "Centromeric Heterochromatin & Chromosome Shapes (Slide 30)",
+          "points": [
+            "Centromeres contain simple-sequence satellite DNA (14–500 bp units arranged in 20–100 kb tandem arrays) inside centromeric heterochromatin.",
+            "FISH probes stain centromeric heterochromatin light blue while DAPI stains whole chromosomes dark blue.",
+            "Centromere position classifies chromosomes into Telocentric (not found in humans), Acrocentric, Submetacentric, and Metacentric, dividing arms into p (short) and q (long)."
+          ]
+        },
+        {
+          "heading": "DNA Transposons vs. Retrotransposons (Slide 33)",
+          "points": [
+            "DNA transposons move via a DNA intermediate using a cut-and-paste mechanism (leaving the former donor site without the element).",
+            "Retrotransposons are transcribed by RNA polymerase into an RNA intermediate and then reverse-transcribed back into DNA by reverse transcriptase before insertion.",
+            "Retrotransposons behave like intracellular retroviruses and spread via a copy-cut-and-paste mechanism, keeping a copy at the donor site."
+          ]
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "DNA Transposons vs. Retrotransposons",
+          "headers": ["Feature", "DNA Transposons", "Retrotransposons (LTR, LINEs, SINEs)"],
+          "rows": [
+            ["Intermediate molecule", "DNA intermediate", "RNA intermediate -> reverse-transcribed to DNA"],
+            ["Key enzymes", "Transposase (cut-and-paste)", "RNA polymerase + Reverse transcriptase"],
+            ["Mechanism", "Cut-and-paste", "Copy-cut-and-paste (behaves like intracellular retroviruses)"],
+            ["Human genome share", "3% (~300,000 copies)", "42% total (LINEs 21%, SINEs 13%, LTR 8%)"]
+          ]
+        },
+        {
+          "title": "Tandem Simple-Sequence Repeats",
+          "headers": ["Repeat Type", "Unit Size & Array Length", "Mechanism / Application"],
+          "rows": [
+            ["Microsatellites", "1–13 bp units, <150 repeats", "Generated by backward slippage during replication or unequal crossing over"],
+            ["Minisatellites", "14–100 bp units repeated 20–50 times (1–5 kb)", "Southern blot DNA fingerprinting (paternity and forensics)"],
+            ["Centromeric satellite DNA", "14–500 bp units in 20–100 kb tandem arrays", "Forms centromeric heterochromatin for sister chromatid attachment"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "id": "m3-fig-5",
+          "src": "assets/figures/m3/slide_30.jpg",
+          "slide": 30,
+          "title": "Simple-Sequence Satellite DNA at Centromeres",
+          "caption": "FISH hybridization (light blue) highlights centromeric heterochromatin (14–500 bp repeats in 20–100 kb arrays) against DAPI-stained chromosomes (dark blue), alongside telocentric (absent in humans), acrocentric, submetacentric, and metacentric morphologies."
+        },
+        {
+          "id": "m3-fig-6",
+          "src": "assets/figures/m3/slide_33.jpg",
+          "slide": 33,
+          "title": "Transposable Elements: Cut-and-Paste vs. Copy-Cut-and-Paste",
+          "caption": "Comparison of DNA transposons (moving via a DNA intermediate by cut-and-paste) and retrotransposons (transcribed to RNA and converted to DNA by reverse transcriptase via copy-cut-and-paste)."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Transposon Mechanisms & Enzyme",
+          "detail": "DNA transposons use a DNA intermediate (cut-and-paste). Retrotransposons require transcription to RNA followed by reverse transcriptase (copy-cut-and-paste)."
+        },
+        {
+          "type": "trap",
+          "title": "Telocentric Chromosomes Are Absent in Humans",
+          "detail": "Human chromosomes are acrocentric, submetacentric, or metacentric—telocentric chromosomes are NOT present in humans."
+        },
+        {
+          "type": "must-know",
+          "title": "Minisatellites vs. Microsatellites",
+          "detail": "Minisatellites (14–100 bp, 1–5 kb) are used for Southern blot DNA fingerprinting; microsatellites (1–13 bp) arise from backward replication slippage."
+        }
+      ]
+    },
+    {
+      "id": "m3-s6",
+      "title": "Comparative Genomics, SMC Looping, and 3C/Hi-C Domains",
+      "slideRange": "Slides 34–41",
+      "summary": "Genomics uses sequence alignment (BLAST) to infer protein function and distinguish orthologues from paralogues. Inside the nucleus, SMC complexes organize megabase chromatin loops into 200 kb–1.5 Mb topological domains detected by 3C and Hi-C.",
+      "keyConcepts": [
+        {
+          "heading": "Genomics, BLAST Alignment, Orthologues & Paralogues (Slides 34–36)",
+          "points": [
+            "Genomics analyzes whole genomes (stored at NCBI and Ensembl) to predict genes and evolutionary relationships; organismal complexity does not match protein-coding gene count.",
+            "BLAST aligns human neurofibromatosis protein NF1 with yeast S. cerevisiae Ira GAP, showing high similarity (P = 10^-28).",
+            "Orthologues are the same protein in different species (e.g., human and yeast alpha-tubulin). Paralogues are different proteins of one family within the same organism created by gene duplication (e.g., alpha-tubulin and beta-tubulin)."
+          ]
+        },
+        {
+          "heading": "Chromatin Looping, Lampbrush Chromosomes & SMC Complexes (Slides 37–39)",
+          "points": [
+            "Non-histone proteins organize megabase-pair (Mbp) chromatin loops in interphase nuclei.",
+            "Lampbrush chromosomes in amphibian oocytes (which lack a nuclear membrane) allow direct DIC imaging of transcribed loops bound by hnRNP proteins and densely packed RNA polymerase II.",
+            "SMC (Structural Maintenance of Chromatin) complexes—Smc2 and Smc4 held together by a Kleisin protein—link two 30-nm fibers and form topologically constrained knots at loop bases. Removing an SMC prevents chromosome condensation."
+          ]
+        },
+        {
+          "heading": "3C/Hi-C Strategy & Muntjac Karyotype Evolution (Slides 40–41)",
+          "points": [
+            "Chromosome conformation capture (3C, 4C, 5C, and Hi-C) cross-links chromatin, shears DNA to 200–600 bp fragments, ligates biotin linkers, dilutes samples to ligate nearby ends, digests proteins with proteases, and sequences ligated junctions.",
+            "Hi-C heat maps (10-kb pixels) reveal topological domains (200 kb to 1.5 Mb long) where sequences contact each other far more often inside the same domain than across domains.",
+            "Muntjac deer demonstrate rapid karyotype evolution: the Chinese muntjac has 22 chromosome pairs, whereas the Indian muntjac has only 3 pairs (the lowest of any mammal), reshaping multi-megabase contacts."
+          ]
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "Orthologues vs. Paralogues",
+          "headers": ["Term", "Evolutionary Origin", "Example from Lecture"],
+          "rows": [
+            ["Orthologues", "Same gene/protein in different species diverging from speciation", "Alpha-tubulin in human, fly, worm, and yeast"],
+            ["Paralogues", "Different genes/proteins of one family in the same organism from gene duplication", "Alpha-tubulin and beta-tubulin within humans"]
+          ]
+        }
+      ],
+      "figures": [],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Orthologues vs. Paralogues",
+          "detail": "Orthologues = same protein across DIFFERENT species. Paralogues = related proteins in the SAME organism produced by gene duplication (e.g., alpha- vs. beta-tubulin)."
+        },
+        {
+          "type": "must-know",
+          "title": "SMC Complex Subunits & 3C Topological Domains",
+          "detail": "SMC complexes consist of Smc2, Smc4, and Kleisin. 3C/Hi-C maps show topological domains spanning 200 kb to 1.5 Mb."
+        },
+        {
+          "type": "trap",
+          "title": "3C Dilution Step Logic",
+          "detail": "In 3C/Hi-C, samples are DILUTED before ligation so that only DNA ends cross-linked close together in the nucleus ligate to each other, rather than random free fragments."
+        }
+      ]
+    },
+    {
+      "id": "m3-s7",
+      "title": "Functional Chromosome Elements & Telomerase Maintenance",
+      "slideRange": "Slides 42–45",
+      "summary": "Stable chromosomes require replication origins (ARS), centromeres (CEN), and telomeres (TEL). Telomerase, a reverse transcriptase with an internal RNA template, adds TTAGGG repeats to the 3' lagging-strand template so DNA polymerase alpha-primase can prevent chromosome shortening.",
+      "keyConcepts": [
+        {
+          "heading": "Three Functional Elements & the End-Replication Problem (Slides 42–43)",
+          "points": [
+            "Three DNA elements are essential for chromosome replication and inheritance: Replication origins (ARS), Centromeres (CEN), and Telomeres (TEL).",
+            "Telomeres consist of a few thousand bases of the repeat sequence TTAGGG.",
+            "Normal replication completes the leading strand to the template end, but the lagging strand needs an RNA primer. Without a primer at the extreme end, the 5' end loses DNA by endonuclease erosion.",
+            "The G-rich 3' end extends 12–16 nucleotides past the 5' C-rich strand and binds protective proteins against exonucleases."
+          ]
+        },
+        {
+          "heading": "Telomere Extension by Telomerase (Slides 44–45)",
+          "points": [
+            "Telomerase is a reverse transcriptase that carries its own RNA template.",
+            "Step 1: Telomerase RNA base-pairs with the 3' end of the lagging-strand template and adds deoxyribonucleotides TTG.",
+            "Step 2 (Translocation): The DNA-RNA duplex moves outward so the new 3' TTG pairs again with the complementary telomerase RNA sequence.",
+            "Step 3 (Elongation): Telomerase extends the 3' end again and repeats Steps 2–3 to add multiple TTAGGG repeats.",
+            "Finally, DNA polymerase alpha-primase primes new Okazaki fragments on the extended 3' template strand, preventing lagging-strand shortening at each cell cycle."
+          ]
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "Three Essential Functional Elements of Linear Chromosomes",
+          "headers": ["Element", "Abbreviation", "Function"],
+          "rows": [
+            ["Replication origins", "ARS", "Sites where DNA polymerase initiates DNA replication"],
+            ["Centromere", "CEN", "Constricted heterochromatin region required for sister chromatid segregation"],
+            ["Telomere", "TEL", "TTAGGG chromosome ends protecting linear DNA from shortening and exonucleases"]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "id": "m3-fig-7",
+          "src": "assets/figures/m3/slide_44.jpg",
+          "slide": 44,
+          "title": "How Telomerase Extends the Telomere",
+          "caption": "Telomerase acts as a reverse transcriptase using its internal RNA template to elongate the 3' G-rich lagging-strand template via repeated elongation and translocation cycles, allowing DNA polymerase alpha-primase to synthesize new Okazaki fragments."
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Telomere Repeat, Overhang & Enzymes",
+          "detail": "Human telomeres repeat TTAGGG with a 12–16 nt 3' G-rich overhang. Telomerase (reverse transcriptase + RNA template) extends the 3' template; DNA polymerase alpha-primase primes new Okazaki fragments."
+        },
+        {
+          "type": "trap",
+          "title": "Which Strand Does Telomerase Extend?",
+          "detail": "Telomerase extends the 3' end of the G-rich lagging-strand TEMPLATE, not the 5' end of the daughter lagging strand directly."
+        }
+      ]
+    }
+  ],
+  "fillInTheBlank": [
+    {
+      "id": "m3-fib-1",
+      "slide": 6,
+      "question": "The Philadelphia chromosome in chronic myeloid leukemia (CML) results from a reciprocal translocation between the q-arms of chromosomes ______ and ______.",
+      "answer": "9 and 22",
+      "acceptableAnswers": ["9 and 22", "9, 22", "9;22"],
+      "explanation": "Chromosome painting shows that CML arises from a reciprocal q-arm exchange between chromosomes 9 and 22, generating der(9) and the Philadelphia chromosome der(22)."
+    },
+    {
+      "id": "m3-fib-2",
+      "slide": 7,
+      "question": "Drosophila larval salivary gland polytene chromosomes form by roughly 10 rounds of DNA replication without cell division, a process called ______.",
+      "answer": "endoreduplication",
+      "acceptableAnswers": ["endoreduplication"],
+      "explanation": "Endoreduplication produces 2^10 = 1,024 aligned DNA strands with ~5,000 bands, while centromeres and telomeres are not amplified."
+    },
+    {
+      "id": "m3-fib-3",
+      "slide": 14,
+      "question": "A nucleosome core octamer consists of two copies each of histones H2A, H2B, H3, and H4 wrapped twice by ______ bp of genomic DNA.",
+      "answer": "145",
+      "acceptableAnswers": ["145", "145 bp"],
+      "explanation": "Exactly 145 bp of DNA wraps twice around the histone octamer, and one linker histone H1 binds outside the core."
+    },
+    {
+      "id": "m3-fib-4",
+      "slide": 19,
+      "question": "Heterochromatin protein 1 (HP1) binds methylated ______ on histone H3 and oligomerizes to condense chromatin until blocked by insulators.",
+      "answer": "H3K9me3",
+      "acceptableAnswers": ["H3K9me3", "H3K9", "H3K9me"],
+      "explanation": "H3K9 methyltransferase methylates H3K9 to H3K9me3, which recruits HP1 via its chromodomain to spread heterochromatin up to insulator boundary elements."
+    },
+    {
+      "id": "m3-fib-5",
+      "slide": 18,
+      "question": "In the interphase nucleus, open and transcriptionally active ______ accounts for 92% of the genome, whereas silent condensed heterochromatin accounts for 8%.",
+      "answer": "euchromatin",
+      "acceptableAnswers": ["euchromatin", "Euchromatin"],
+      "explanation": "Euchromatin (92%) has acetylated histone lysines and remains accessible to transcription factors and DNaseI."
+    },
+    {
+      "id": "m3-fib-6",
+      "slide": 23,
+      "question": "Using alternative first exons (alpha and beta), the CDKN2A tumor suppressor locus produces two distinct proteins: p16INK4A and ______.",
+      "answer": "p14ARF",
+      "acceptableAnswers": ["p14ARF", "p14"],
+      "explanation": "Exon 1-beta encodes p14ARF (inhibiting MDM2 to activate p53), while Exon 1-alpha encodes p16INK4A (inhibiting CDK4/6 to keep RB active)."
+    },
+    {
+      "id": "m3-fib-7",
+      "slide": 27,
+      "question": "Primate-specific Alu elements belong to the SINE class of repetitive DNA and originated from the ______ gene.",
+      "answer": "7SL RNA",
+      "acceptableAnswers": ["7SL RNA", "7SL"],
+      "explanation": "Alu elements are short interspersed nuclear elements (SINEs) specific to primates that evolved from the 7SL RNA gene (SRP component)."
+    },
+    {
+      "id": "m3-fib-8",
+      "slide": 33,
+      "question": "Unlike DNA transposons that move by cut-and-paste, retrotransposons transcribe into an RNA intermediate and require ______ to copy back into DNA.",
+      "answer": "reverse transcriptase",
+      "acceptableAnswers": ["reverse transcriptase"],
+      "explanation": "Retrotransposons behave like intracellular retroviruses, converting their RNA intermediate into DNA via reverse transcriptase for copy-cut-and-paste insertion."
+    },
+    {
+      "id": "m3-fib-9",
+      "slide": 39,
+      "question": "Chromatin loops are held together at their base by SMC complexes composed of Smc2, Smc4, and a ______ protein.",
+      "answer": "Kleisin",
+      "acceptableAnswers": ["Kleisin", "kleisin"],
+      "explanation": "Smc2 and Smc4 interact via a Kleisin subunit to link 30-nm chromatin fibers and constrain chromatin loops."
+    },
+    {
+      "id": "m3-fib-10",
+      "slide": 43,
+      "question": "Human telomeres consist of thousands of bases of the repeat sequence ______, with a 12–16 nucleotide 3' G-rich overhang.",
+      "answer": "TTAGGG",
+      "acceptableAnswers": ["TTAGGG", "5'-TTAGGG-3'"],
+      "explanation": "Telomerase adds TTAGGG repeats using its internal RNA template, allowing DNA polymerase alpha-primase to synthesize new Okazaki fragments."
+    }
+  ],
+  "mcq": [
+    {
+      "id": "m3-mcq-1",
+      "slide": 7,
+      "question": "Which statement about Drosophila salivary gland polytene chromosomes is INCORRECT?",
+      "options": [
+        "They form by about 10 rounds of endoreduplication without cell division, producing 1,024 strands",
+        "Dark bands represent highly compacted chromatin within roughly 5,000 reproducible bands",
+        "Centromeres stick together to form a structure called the chromocenter",
+        "Telomeric and centromeric DNA sequences are amplified to the same 1,024-copy level as euchromatic arms"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Telomeric and centromeric DNA sequences are amplified to the same 1,024-copy level as euchromatic arms",
+      "explanation": "Slide 7 explicitly notes that telomeres and centromeres DNA are NOT amplified during polytene endoreduplication."
+    },
+    {
+      "id": "m3-mcq-2",
+      "slide": 9,
+      "question": "According to the 'hierarchical folding, axial glue' model of metaphase chromosome condensation, what is the role of Smc2?",
+      "options": [
+        "It acetylates histone H3 lysines to open the 100–130 nm chromonema fiber",
+        "It localizes along the central chromatid axis as condensin glue to stabilize the 500–750 nm metaphase chromosome",
+        "It acts as a linker histone replacing H1 inside the 30-nm solenoid fiber",
+        "It digests single-stranded DNA overhangs at telomeres during prophase"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "It localizes along the central chromatid axis as condensin glue to stabilize the 500–750 nm metaphase chromosome",
+      "explanation": "Immunogold TEM and fluorescence staining show Smc2 (condensin) along the chromatid center acting as cross-linking glue through the 100–130 nm, 200–250 nm, and 500–750 nm stages."
+    },
+    {
+      "id": "m3-mcq-3",
+      "slide": 17,
+      "question": "In the DNaseI digestion assay comparing 14-day erythroblasts and lymphoblastic leukemia (MSB) cells, why is the globin gene digested only in erythroblasts?",
+      "options": [
+        "Erythroblasts actively transcribe globin, so its chromatin is open and accessible to DNaseI",
+        "MSB leukemia cells lack histone octamers at the globin locus, blocking DNaseI recognition",
+        "Erythroblasts contain higher levels of H3K9me3 and HP1 at the globin promoter",
+        "DNaseI specifically cleaves methylated heterochromatin in hematopoietic cells"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Erythroblasts actively transcribe globin, so its chromatin is open and accessible to DNaseI",
+      "explanation": "Active genes have de-condensed, open chromatin that permits DNaseI digestion, whereas non-transcribed genes in MSB cells remain condensed and undigested."
+    },
+    {
+      "id": "m3-mcq-4",
+      "slide": 19,
+      "question": "What stops the spreading of silent heterochromatin mediated by H3K9 methyltransferase and HP1?",
+      "options": [
+        "Linker histone H1 binding to 30-nm fibers",
+        "Insulators (boundary elements)",
+        "Centromeric simple-sequence satellite arrays",
+        "Unequal crossing over at LINE-1 elements"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Insulators (boundary elements)",
+      "explanation": "H3K9 methyltransferase and HP1 oligomers spread condensed heterochromatin along the chromosome until they encounter insulators (boundary elements)."
+    },
+    {
+      "id": "m3-mcq-5",
+      "slide": 23,
+      "question": "If a cancer cell loses p14ARF expression from the CDKN2A locus while retaining p16INK4A, what is the immediate downstream consequence?",
+      "options": [
+        "CDK4/6 becomes hyperactive and phosphorylates RB directly via Exon 1-alpha loss",
+        "MDM2 is no longer inhibited, causing p53 loss and turning off stress-response genes",
+        "E2F transcription factors directly bind and degrade p21",
+        "S-phase genes are immediately repressed by hypophosphorylated RB"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "MDM2 is no longer inhibited, causing p53 loss and turning off stress-response genes",
+      "explanation": "p14ARF (from Exon 1-beta) inhibits MDM2 to stabilize p53; when p14ARF is non-functional, stress-response genes are turned off, allowing cancer to thrive."
+    },
+    {
+      "id": "m3-mcq-6",
+      "slide": 24,
+      "question": "Based on the updated Ensembl annotation (GRCh38.p14) shown in lecture, how do human protein-coding genes compare to long non-coding RNA (lncRNA) genes?",
+      "options": [
+        "There are ~42,155 protein-coding genes and ~19,878 lncRNA genes",
+        "Protein-coding exons make up ~40% of the human genome",
+        "There are 19,878 protein-coding genes (exons ~1.2–2.0% of genome) and 42,155 lncRNA genes",
+        "SINEs and LINEs together account for less than 5% of human nuclear DNA"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "There are 19,878 protein-coding genes (exons ~1.2–2.0% of genome) and 42,155 lncRNA genes",
+      "explanation": "Slide 24 updates Table 8-1 to 19,878 protein-coding genes (exons 2.0% total / 1.2% coding) and 42,155 lncRNA genes, while LINEs (21%) and SINEs (13%) total 34%."
+    },
+    {
+      "id": "m3-mcq-7",
+      "slide": 30,
+      "question": "Which chromosome morphology based on centromere position does NOT exist in humans?",
+      "options": [
+        "Metacentric",
+        "Submetacentric",
+        "Acrocentric",
+        "Telocentric"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "Telocentric",
+      "explanation": "Slide 30 explicitly labels telocentric chromosomes as '(not in humans)'; human chromosomes are acrocentric, submetacentric, or metacentric."
+    },
+    {
+      "id": "m3-mcq-8",
+      "slide": 36,
+      "question": "Human alpha-tubulin and beta-tubulin belong to the same protein family within humans, whereas human alpha-tubulin and yeast alpha-tubulin are the same protein in different species. How are these pairs classified?",
+      "options": [
+        "Alpha vs. beta in humans are orthologues; human vs. yeast alpha-tubulin are paralogues",
+        "Alpha vs. beta in humans are paralogues; human vs. yeast alpha-tubulin are orthologues",
+        "Both pairs are orthologues formed by unequal crossing over",
+        "Both pairs are processed pseudogenes derived from retrotransposition"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Alpha vs. beta in humans are paralogues; human vs. yeast alpha-tubulin are orthologues",
+      "explanation": "Paralogues are different proteins of one family within the same organism (gene duplication), while orthologues are the same proteins in different organisms."
+    },
+    {
+      "id": "m3-mcq-9",
+      "slide": 40,
+      "question": "In a Chromosome Conformation Capture (3C / Hi-C) experiment, what do the intense red squares along the heat map diagonal represent?",
+      "options": [
+        "Topological domains (200 kb to 1.5 Mb) where DNA sequences lie close together and ligate frequently",
+        "Centromeric satellite arrays that cannot be sheared into 200–600 bp fragments",
+        "Random background ligation between uncross-linked chromosomes in different nuclei",
+        "Deletion breakpoints caused by DNA transposon cut-and-paste excision"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "Topological domains (200 kb to 1.5 Mb) where DNA sequences lie close together and ligate frequently",
+      "explanation": "Hi-C heat maps reveal topological domains (200 kb to 1.5 Mb) in which sequences within the same domain ligate to each other far more often than to sequences in other domains."
+    },
+    {
+      "id": "m3-mcq-10",
+      "slide": 44,
+      "question": "After telomerase extends the 3' end of the telomere using its RNA template, which enzyme initiates synthesis of new Okazaki fragments to prevent lagging-strand shortening?",
+      "options": [
+        "Reverse transcriptase subunit of telomerase",
+        "Topoisomerase II",
+        "DNA polymerase alpha-primase",
+        "RNase P"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "DNA polymerase alpha-primase",
+      "explanation": "Once telomerase elongates and translocates to add TTAGGG repeats to the 3' template, DNA polymerase alpha-primase primes synthesis of new Okazaki fragments on the extended strand."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "m3-fc-1",
+      "slide": 4,
+      "term": "FISH (Fluorescence in situ hybridization) & M-FISH",
+      "termVi": "Lai tại chỗ phát huỳnh quang (FISH) & Đa màu (M-FISH)",
+      "definitionEn": "A cytogenetic method that stains chromosomes with locus-specific or chromosome-specific fluorescent probes to map genes, detect cancer anomalies, and compare species karyotypes.",
+      "definitionVi": "Kỹ thuật di truyền tế bào dùng đầu dò huỳnh quang đặc hiệu vị trí hoặc đặc hiệu nhiễm sắc thể (NST) để định vị gen, phát hiện bất thường NST trong ung thư và so sánh bộ NST giữa các loài.",
+      "exampleEn": "Chromosome painting with FISH detects trisomy 21 in Down syndrome and the Philadelphia chromosome in CML.",
+      "exampleVi": "Nhuộm màu NST bằng FISH phát hiện thể ba NST 21 trong hội chứng Down và NST Philadelphia trong bệnh bạch cầu tủy mạn (CML).",
+      "examTipVi": "Nhớ phân biệt FISH (đầu dò đặc hiệu vị trí/NST) với nhuộm DAPI không đặc hiệu (Slide 30)."
+    },
+    {
+      "id": "m3-fc-2",
+      "slide": 6,
+      "term": "Philadelphia chromosome (CML translocation)",
+      "termVi": "Nhiễm sắc thể Philadelphia (Chuyển đoạn trong CML)",
+      "definitionEn": "An abnormal derivative chromosome 22, der(22), formed by a reciprocal translocation between the q-arms of chromosomes 9 and 22 in chronic myeloid leukemia (CML).",
+      "definitionVi": "Nhiễm sắc thể dẫn xuất der(22) hình thành do chuyển đoạn tương hỗ giữa hai nhánh dài (nhánh q) của NST số 9 và số 22 trong bệnh bạch cầu dòng tủy mạn tính (CML).",
+      "exampleEn": "Chromosome painting reveals exchanged red (chr 9) and green (chr 22) q-arm segments on der(9) and der(22).",
+      "exampleVi": "Kỹ thuật sơn NST cho thấy sự trao đổi đoạn nhánh q giữa NST 9 và NST 22 tạo thành der(9) và der(22).",
+      "examTipVi": "Bẫy thi: Nhớ rõ là chuyển đoạn tương hỗ ở NHÁNH q (q-arms) của NST 9 và 22, đặc trưng cho CML."
+    },
+    {
+      "id": "m3-fc-3",
+      "slide": 7,
+      "term": "Polytene chromosome & Endoreduplication",
+      "termVi": "Nhiễm sắc thể khổng lồ (đa sợi) & Nội nhân đôi",
+      "definitionEn": "Giant interphase chromosomes in Drosophila larval salivary glands created by ~10 rounds of DNA replication without cell division (1,024 strands), with fused centromeres forming a chromocenter.",
+      "definitionVi": "NST khổng lồ ở tuyến nước bọt ấu trùng ruồi giấm hình thành qua khoảng 10 lần nhân đôi DNA không phân bào (2^10 = 1.024 sợi); các tâm động dính vào nhau tạo trung tâm sắc (chromocenter).",
+      "exampleEn": "Polytene chromosomes show ~5,000 reproducible bands, while telomeres and centromeres are not amplified.",
+      "exampleVi": "NST đa sợi có khoảng 5.000 băng ổn định, nhưng vùng đầu mút (telomere) và tâm động không được khuếch đại.",
+      "examTipVi": "Mẹo nhớ: 10 lần nhân đôi = 1024 sợi; telomere và tâm động KHÔNG khuếch đại."
+    },
+    {
+      "id": "m3-fc-4",
+      "slide": 9,
+      "term": "Hierarchical folding, axial glue model (Smc2)",
+      "termVi": "Mô hình cuộn xoắn thứ bậc, keo trục (Smc2)",
+      "definitionEn": "Mitotic condensation model where 100–130 nm chromonema fibers fold into 200–250 nm prophase and 500–750 nm metaphase chromatids, stabilized by central axial condensin (Smc2).",
+      "definitionVi": "Mô hình cô đặc NST nguyên phân: sợi chromonema 100–130 nm gấp thành chromatid kỳ đầu 200–250 nm rồi chromatid kỳ giữa 500–750 nm, ổn định nhờ condensin (Smc2) nằm dọc trục trung tâm như chất keo.",
+      "exampleEn": "Immunogold TEM detects Smc2 concentrated along the central axis of metaphase chromatids.",
+      "exampleVi": "Kính hiển vi điện tử miễn dịch vàng cho thấy Smc2 tập trung dọc trục giữa của chromatid kỳ giữa.",
+      "examTipVi": "Nhớ dãy kích thước: 100–130 nm -> 200–250 nm -> 500–750 nm và protein trục là Smc2 (condensin)."
+    },
+    {
+      "id": "m3-fc-5",
+      "slide": 11,
+      "term": "Chromosome territories",
+      "termVi": "Lãnh thổ nhiễm sắc thể",
+      "definitionEn": "Distinct, non-overlapping compartments occupied by individual chromosomes inside the interphase nucleus.",
+      "definitionVi": "Các khoang không gian riêng biệt, ít chồng lấn mà từng nhiễm sắc thể chiếm giữ trong nhân tế bào ở kỳ trung gian.",
+      "exampleEn": "Fluorescent probes for chromosomes 7 and 8 stain separate regions inside a single interphase fibroblast nucleus.",
+      "exampleVi": "Đầu dò huỳnh quang cho NST 7 và 8 bắt màu ở những vùng tách biệt trong nhân nguyên bào sợi.",
+      "examTipVi": "NST kỳ trung gian không rối tung ngẫu nhiên mà nằm gọn trong từng lãnh thổ riêng (non-overlapping)."
+    },
+    {
+      "id": "m3-fc-6",
+      "slide": 14,
+      "term": "Nucleosome & Histone octamer",
+      "termVi": "Nucleosome & Lõi tám phân tử histone",
+      "definitionEn": "The fundamental chromatin unit containing 145 bp of DNA wrapped twice around a basic octamer of 2x (H2A, H2B, H3, H4), associated with 1 linker histone H1.",
+      "definitionVi": "Đơn vị cơ bản của chất nhiễm sắc gồm 145 cặp bazơ (bp) DNA quấn 2 vòng quanh lõi tám phân tử protein kiềm tính 2x (H2A, H2B, H3, H4), kèm 1 phân tử histone nối H1.",
+      "exampleEn": "N-terminal histone tails protrude outside the nucleosome core to receive acetylation, methylation, phosphorylation, and ubiquitinylation.",
+      "exampleVi": "Đuôi tận N của histone nhô ra ngoài lõi để nhận các biến đổi acetyl hóa, methyl hóa, phosphoryl hóa và ubiquitin hóa.",
+      "examTipVi": "Con số vàng: lõi octamer = 2x(H2A, H2B, H3, H4), 145 bp DNA quấn 2 vòng; H1 nằm ngoài lõi."
+    },
+    {
+      "id": "m3-fc-7",
+      "slide": 16,
+      "term": "30-nm chromatin fiber (Solenoid vs. Two-start helix)",
+      "termVi": "Sợi nhiễm sắc 30 nm (Mô hình Solenoid vs. Xoắn hai khởi đầu)",
+      "definitionEn": "Higher-order folding of nucleosomes ('beads on a string') into a 30-nm fiber, modeled either as a solenoid stabilized by 6 H1 molecules or a zigzag two-start helix.",
+      "definitionVi": "Cấu trúc gấp bậc cao hơn của chuỗi hạt nucleosome thành sợi 30 nm, giải thích theo mô hình Solenoid (ổn định bởi 6 phân tử H1) hoặc mô hình xoắn hai khởi đầu dạng dải zíc-zắc.",
+      "exampleEn": "Compaction into 30-nm fibers and loops helps pack a 10-cm human chromosome DNA molecule (2.8 x 10^8 bp) into the nucleus.",
+      "exampleVi": "Sự đóng gói thành sợi 30 nm và các vòng xoắn giúp thu gọn phân tử DNA dài gần 10 cm (2,8 x 10^8 bp) vào nhân.",
+      "examTipVi": "Nhớ hai mô hình 30-nm: Solenoid (6 histone H1 ổn định) và Two-start helix (zigzag ribbon)."
+    },
+    {
+      "id": "m3-fc-8",
+      "slide": 17,
+      "term": "DNaseI sensitivity (Open vs. closed chromatin)",
+      "termVi": "Độ nhạy cảm với DNaseI (Chất nhiễm sắc mở vs. đóng)",
+      "definitionEn": "An assay showing that DNaseI digests only open, transcriptionally active DNA, whereas condensed inactive chromatin resists digestion and blocks transcription factors.",
+      "definitionVi": "Thí nghiệm chứng minh enzyme DNaseI chỉ cắt được DNA ở trạng thái mở (đang phiên mã), còn chất nhiễm sắc cô đặc bất hoạt sẽ kháng cắt và cản trở yếu tố phiên mã gắn vào.",
+      "exampleEn": "The globin gene is digested by DNaseI in 14-day erythroblasts (active) but not in MSB lymphoblastic leukemia cells (silent).",
+      "exampleVi": "Gen globin bị DNaseI cắt trong nguyên hồng cầu 14 ngày (hoạt động) nhưng không bị cắt trong tế bào bạch cầu MSB (im lặng).",
+      "examTipVi": "Bẫy thi: DNaseI cắt gen ĐANG HOẠT ĐỘNG (open), không cắt gen bất hoạt."
+    },
+    {
+      "id": "m3-fc-9",
+      "slide": 18,
+      "term": "Euchromatin vs. Heterochromatin",
+      "termVi": "Chất nhiễm sắc thực (Euchromatin) vs. Dị nhiễm sắc (Heterochromatin)",
+      "definitionEn": "Euchromatin (92% of genome) is open with acetylated lysines and active transcription; Heterochromatin (8%) is condensed by repressive marks (H3K9me3, H3K27me3) and silent.",
+      "definitionVi": "Chất nhiễm sắc thực (92% bộ gen) có cấu trúc mở do acetyl hóa lysine trên histone nên phiên mã tích cực; Dị nhiễm sắc (8%) đóng chặt nhờ dấu ấn ức chế (H3K9me3, H3K27me3) nên im lặng phiên mã.",
+      "exampleEn": "Euchromatin carries H3K4me3 and lysine acetylation (K9Ac, K14Ac, K18Ac, K27Ac), whereas heterochromatin carries H3K9me3 and H3K27me3.",
+      "exampleVi": "Euchromatin mang H3K4me3 và các nhóm acetyl ở lysine, còn heterochromatin mang H3K9me3 và H3K27me3.",
+      "examTipVi": "Tỷ lệ cố định trong bài: Euchromatin 92% (mở/acetyl hóa) vs. Heterochromatin 8% (đóng/methyl hóa K9, K27)."
+    },
+    {
+      "id": "m3-fc-10",
+      "slide": 19,
+      "term": "HP1 (Heterochromatin protein 1) & Insulators",
+      "termVi": "Protein dị nhiễm sắc 1 (HP1) & Yếu tố cách ly (Insulator)",
+      "definitionEn": "HP1 binds H3K9me3 via its chromodomain and oligomerizes to condense and spread heterochromatin together with H3K9 methyltransferase until blocked by boundary insulators.",
+      "definitionVi": "HP1 gắn vào H3K9me3 qua vùng chromodomain rồi tự trùng hợp (oligomer hóa) để cô đặc và lan truyền dị nhiễm sắc cùng enzyme H3K9 methyltransferase cho đến khi bị các yếu tố ranh giới (insulator) chặn lại.",
+      "exampleEn": "Without insulators, HP1-mediated silencing would spread into adjacent active euchromatin.",
+      "exampleVi": "Nếu thiếu insulator, sự bất hoạt qua trung gian HP1 sẽ lan sang vùng euchromatin đang hoạt động bên cạnh.",
+      "examTipVi": "Chuỗi cơ chế: H3K9me3 -> HP1 gắn vào & tạo oligomer -> lan truyền -> dừng lại tại insulator."
+    },
+    {
+      "id": "m3-fc-11",
+      "slide": 21,
+      "term": "Unequal crossing over at LINE-1 (L1) elements",
+      "termVi": "Trao đổi chéo không cân tại các yếu tố LINE-1 (L1)",
+      "definitionEn": "Recombination misalignment between abundant, sequence-similar LINE-1 autonomous retrotransposons that duplicates or deletes exons or entire genes in the germline.",
+      "definitionVi": "Sự bắt cặp lệch khi trao đổi chéo giữa các yếu tố chuyển vị ngược LINE-1 (rất giống nhau và phổ biến) dẫn đến lặp đoạn hoặc mất đoạn exon hay toàn bộ gen ở tế bào mầm.",
+      "exampleEn": "Unequal crossing over at L1 elements can duplicate Exon 3 or the entire beta-globin gene.",
+      "exampleVi": "Trao đổi chéo không cân tại L1 có thể làm lặp Exon 3 hoặc lặp cả gen beta-globin.",
+      "examTipVi": "LINE-1 là retrotransposon tự chủ (autonomous), tạo điểm tương đồng dễ gây lặp gen trong tiến hóa."
+    },
+    {
+      "id": "m3-fc-12",
+      "slide": 23,
+      "term": "CDKN2A locus (p14ARF & p16INK4A)",
+      "termVi": "Locus gen CDKN2A (p14ARF & p16INK4A)",
+      "definitionEn": "A tumor suppressor locus mutated/silenced in ~50% of cancers that uses alternative first exons (1-beta and 1-alpha) and reading frames to encode p14ARF (p53 pathway) and p16INK4A (RB pathway).",
+      "definitionVi": "Locus gen ức chế khối u bị đột biến hoặc bất hoạt ở ~50% các loại ung thư; dùng hai exon đầu tiên thay thế (1-beta và 1-alpha) với khung đọc khác nhau để tạo p14ARF (trục p53) và p16INK4A (trục RB).",
+      "exampleEn": "p14ARF inhibits MDM2 to stabilize p53, whereas p16INK4A inhibits CDK4/6 to keep RB repressing E2F.",
+      "exampleVi": "p14ARF ức chế MDM2 giúp ổn định p53, còn p16INK4A ức chế CDK4/6 giúp RB tiếp tục kìm hãm E2F.",
+      "examTipVi": "Điểm thi lâm sàng cực cao: 1 locus CDKN2A -> 2 exon đầu khác nhau -> 2 protein bảo vệ cả p53 lẫn RB!"
+    },
+    {
+      "id": "m3-fc-13",
+      "slide": 24,
+      "term": "Human genome annotation (Ensembl GRCh38.p14)",
+      "termVi": "Chú giải bộ gen người (Ensembl GRCh38.p14)",
+      "definitionEn": "The current Genome Reference Consortium human assembly (GRCh38.p14), containing 19,878 protein-coding genes (~1.2–2.0% exons) and 42,155 lncRNA genes.",
+      "definitionVi": "Phiên bản lắp ráp bộ gen người chuẩn hiện tại (GRCh38.p14), ghi nhận 19.878 gen mã hóa protein (exon chỉ chiếm ~1,2–2,0% bộ gen) và 42.155 gen RNA không mã hóa dài (lncRNA).",
+      "exampleEn": "Multi-copy rRNAs (~300), tRNAs (~500), and snRNAs (~40) exist in high copy numbers to boost expression when needed.",
+      "exampleVi": "Các gen rRNA (~300), tRNA (~500) và snRNA (~40) có nhiều bản sao để tăng cường biểu hiện khi tế bào cần.",
+      "examTipVi": "Chú ý số giảng viên sửa tay trên Slide 24: 19.878 protein-coding và 42.155 lncRNA."
+    },
+    {
+      "id": "m3-fc-14",
+      "slide": 27,
+      "term": "Alu elements (SINEs)",
+      "termVi": "Yếu tố lặp Alu (SINE)",
+      "definitionEn": "Primate-specific short interspersed nuclear elements (SINEs, 100–400 bp, ~1.6 million copies, 13% of genome) originating from the 7SL RNA gene.",
+      "definitionVi": "Các yếu tố nhân xen kẽ ngắn (SINE, 100–400 bp, ~1,6 triệu bản sao, 13% bộ gen) đặc trưng ở linh trưởng, có nguồn gốc từ gen 7SL RNA.",
+      "exampleEn": "Alu elements and long introns lower gene density in the human beta-globin cluster compared to yeast chromosome III.",
+      "exampleVi": "Các yếu tố Alu và intron dài làm mật độ gen ở cụm beta-globin người thấp hơn nhiều so với NST III của nấm men.",
+      "examTipVi": "Nhớ nguồn gốc: Alu là SINE ở linh trưởng, tiến hóa từ gen 7SL RNA (thành phần của SRP)."
+    },
+    {
+      "id": "m3-fc-15",
+      "slide": 29,
+      "term": "Microsatellites vs. Minisatellites",
+      "termVi": "Vi vệ tinh (Microsatellites) vs. Tiểu vệ tinh (Minisatellites)",
+      "definitionEn": "Microsatellites (1–13 bp, <150 repeats) arise from backward replication slippage; Minisatellites (14–100 bp repeated 20–50 times in 1–5 kb) are used in Southern blot DNA fingerprinting.",
+      "definitionVi": "Vi vệ tinh (1–13 bp, <150 lần lặp) sinh ra do trượt lùi khi nhân đôi DNA; Tiểu vệ tinh (14–100 bp lặp 20–50 lần trong vùng 1–5 kb) dùng trong xét nghiệm dấu vân tay DNA (Southern blot).",
+      "exampleEn": "Forensic DNA fingerprinting includes the victim's minisatellite profile as a negative control to rule out contamination.",
+      "exampleVi": "Xét nghiệm pháp y dùng mẫu DNA nạn nhân làm chứng âm để loại trừ khả năng ngoại nhiễm mẫu.",
+      "examTipVi": "Phân biệt: Micro (1–13 bp, trượt nhân đôi) vs. Mini (14–100 bp, dấu vân tay DNA huyết thống/pháp y)."
+    },
+    {
+      "id": "m3-fc-16",
+      "slide": 30,
+      "term": "Centromeric heterochromatin & Chromosome shapes",
+      "termVi": "Dị nhiễm sắc tâm động & Hình thái nhiễm sắc thể",
+      "definitionEn": "Tandem arrays (20–100 kb) of 14–500 bp satellite DNA at centromeres; centromere position defines metacentric, submetacentric, acrocentric, and telocentric (absent in humans) shapes.",
+      "definitionVi": "Các dãy lặp nối tiếp (20–100 kb) gồm đơn vị 14–500 bp tại tâm động; vị trí tâm động chia NST thành tâm giữa, tâm lệch, tâm mút gần và tâm đầu (không có ở người).",
+      "exampleEn": "Human chromosomes have p (short) and q (long) arms, but none are telocentric.",
+      "exampleVi": "NST người có nhánh ngắn p và nhánh dài q, nhưng không có dạng tâm đầu (telocentric).",
+      "examTipVi": "Nhớ: p = nhánh ngắn (petit), q = nhánh dài; NST người KHÔNG có dạng telocentric."
+    },
+    {
+      "id": "m3-fc-17",
+      "slide": 33,
+      "term": "DNA transposons vs. Retrotransposons",
+      "termVi": "Yếu tố chuyển vị DNA vs. Yếu tố chuyển vị ngược (Retrotransposon)",
+      "definitionEn": "DNA transposons move via a DNA intermediate using cut-and-paste (3%); retrotransposons transcribe into RNA and reverse-transcribe to DNA using copy-cut-and-paste (42%).",
+      "definitionVi": "Yếu tố chuyển vị DNA di chuyển qua trung gian DNA theo cơ chế cắt-và-dán (3%); Retrotransposon phiên mã thành RNA rồi phiên mã ngược về DNA theo cơ chế sao chép-cắt-dán (42%).",
+      "exampleEn": "Retrotransposons include LTR elements (8%), LINEs (21%), and SINEs (13%), behaving like intracellular retroviruses.",
+      "exampleVi": "Retrotransposon gồm LTR (8%), LINE (21%) và SINE (13%), hoạt động giống retrovirus nội bào.",
+      "examTipVi": "Từ khóa: DNA transposon = cut-and-paste; Retrotransposon = RNA + reverse transcriptase + copy-cut-and-paste."
+    },
+    {
+      "id": "m3-fc-18",
+      "slide": 36,
+      "term": "Orthologues vs. Paralogues",
+      "termVi": "Gen tương đồng khác loài (Orthologue) vs. Cùng loài (Paralogue)",
+      "definitionEn": "Orthologues are the same protein across different species; paralogues are distinct members of one protein family within the same organism created by gene duplication.",
+      "definitionVi": "Orthologue là cùng một loại protein ở các loài khác nhau; Paralogue là các protein khác nhau thuộc cùng một họ gen trong cùng một loài, phát sinh do lặp gen.",
+      "exampleEn": "BLAST aligns human NF1 and yeast Ira GAP (P = 10^-28); human alpha- and beta-tubulin are paralogues.",
+      "exampleVi": "BLAST đối chiếu NF1 người và Ira của nấm men (P = 10^-28); alpha- và beta-tubulin ở người là paralogue.",
+      "examTipVi": "Mẹo nhớ: O = Other species (khác loài, cùng protein); P = Parallel duplicates in same species (cùng loài, lặp gen)."
+    },
+    {
+      "id": "m3-fc-19",
+      "slide": 40,
+      "term": "SMC complexes & 3C/Hi-C Topological domains",
+      "termVi": "Phức hợp SMC & Miền cấu trúc tôpô (3C/Hi-C)",
+      "definitionEn": "Smc2, Smc4, and Kleisin hold chromatin loops together; 3C/Hi-C cross-linking and sequencing map topological domains (200 kb–1.5 Mb) with high internal contact frequency.",
+      "definitionVi": "Smc2, Smc4 và Kleisin giữ gốc các vòng chất nhiễm sắc; kỹ thuật bắt giữ cấu hình NST (3C/Hi-C) lập bản đồ các miền tôpô (200 kb–1,5 Mb) có tần suất tiếp xúc nội miền cao.",
+      "exampleEn": "Hi-C uses 10-kb pixel heat maps to show that sequences interact mostly within the same topological domain.",
+      "exampleVi": "Bản đồ nhiệt Hi-C (điểm ảnh 10 kb) cho thấy các đoạn DNA tương tác chủ yếu bên trong cùng một miền tôpô.",
+      "examTipVi": "Nhớ dãy số 3C/Hi-C: cắt 200–600 bp -> miền tôpô 200 kb đến 1,5 Mb -> độ phân giải điểm ảnh 10 kb."
+    },
+    {
+      "id": "m3-fc-20",
+      "slide": 44,
+      "term": "Telomere (TTAGGG) & Telomerase reverse transcriptase",
+      "termVi": "Đầu mút NST (TTAGGG) & Enzyme phiên mã ngược Telomerase",
+      "definitionEn": "Telomeres carry TTAGGG repeats with a 12–16 nt 3' overhang; telomerase uses an internal RNA template to add TTG repeats via translocation before DNA polymerase alpha-primase fills the lagging strand.",
+      "definitionVi": "Telomere chứa chuỗi lặp TTAGGG với đầu nhô 3' dài 12–16 nucleotide; telomerase hoạt động như enzyme phiên mã ngược dùng khuôn RNA nội tại để nối dài đầu 3' qua các bước dịch chuyển, giúp DNA polymerase alpha-primase tổng hợp đoạn Okazaki mới.",
+      "exampleEn": "Without telomerase, lagging-strand RNA primer removal causes chromosome end erosion at each division.",
+      "exampleVi": "Nếu không có telomerase, việc loại bỏ mồi RNA ở mạch chậm sẽ làm ngắn dần đầu mút NST sau mỗi lần phân bào.",
+      "examTipVi": "Bộ ba từ khóa bắt buộc: TTAGGG + 12–16 nt 3' overhang + Telomerase (reverse transcriptase + RNA template) + DNA pol alpha-primase."
+    }
+  ]
+}

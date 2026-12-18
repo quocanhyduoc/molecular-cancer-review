@@ -1,0 +1,916 @@
+{
+  "id": "m1",
+  "order": 1,
+  "week": "Week 2",
+  "title": "1. General Concepts in Molecular Biology",
+  "shortTitle": "General Mol Biol",
+  "professor": "Prof. Anders Lindroth",
+  "sourceFile": "w2. 1. Gen Conc Mol Biol_pres_2026.pdf",
+  "themeColor": "#1d4ed8",
+  "overview": "This module introduces the four fundamental genetic processes of the cell: transcription, RNA processing, translation, and DNA replication. It explains how the chemical structure of DNA and RNA controls stability, directionality, and gene expression in prokaryotes and eukaryotes. Finally, it covers how cells repair DNA damage and how retroviruses hijack cellular machinery to cause mutations and cancer.",
+  "bigPictureFlow": [
+    "DNA double helix stores genetic information stably using antiparallel 5'→3' strands without a reactive 2'-OH group.",
+    "RNA polymerase transcribes the DNA template 5'→3' into pre-mRNA, which eukaryotes process by 5' capping, 3' polyadenylation, and splicing.",
+    "Ribosomes decode mRNA codons into polypeptides using aminoacyl-tRNAs at the A, P, and E sites, with large rRNA catalyzing peptide bonds.",
+    "DNA replication copies the genome semi-conservatively using helicase, primase–Pol α, PCNA–RFC–Pol ε/δ, and 3'→5' exonuclease proofreading.",
+    "Cells protect genome integrity via BER, MMR, NER, NHEJ, and HR (BRCA1/2), whereas retroviruses integrate viral DNA and can trigger cancer."
+  ],
+  "sections": [
+    {
+      "id": "m1-s1",
+      "heading": "Molecular Biology Foundations & Nucleic Acid Chemistry",
+      "slideRange": "Slides 1–15",
+      "summary": "Cells rely on four core genetic processes: transcription, RNA processing, translation, and DNA replication. DNA is an exceptionally stable double-stranded polymer because it lacks a 2'-OH group and uses repair systems that keep mutation rates below 1 in 10^9 nucleotides. Base composition (G•C percentage), helical conformation (A, B, Z forms), and Topoisomerase I activity control DNA melting, bending, and supercoiling.",
+      "keyPoints": [
+        {
+          "label": "Four Key Cellular Processes",
+          "detail": "The four central molecular genetic processes are transcription, RNA processing, translation, and DNA replication.",
+          "highYield": true
+        },
+        {
+          "label": "Four Vital Roles of Nucleic Acids",
+          "detail": "Nucleic acids store protein-coding sequences (DNA and mRNA), align amino acids during synthesis (tRNA), catalyze reactions such as peptide bond formation (ribozymes), and regulate gene expression by binding transcription factors (proteins or non-coding RNA).",
+          "highYield": true
+        },
+        {
+          "label": "5'→3' Chemical Directionality",
+          "detail": "Nucleotides consist of a 5'-phosphate, a 5-carbon sugar, and a nitrogenous base at the 1'-carbon. Phosphodiester bonds link the 5'-phosphate of one nucleotide to the 3'-OH of the next, giving every strand 5'→3' polarity.",
+          "highYield": true
+        },
+        {
+          "label": "DNA Double Helix & Flexibility",
+          "detail": "Two antiparallel strands form a double helix with major and minor grooves. B-DNA is the standard DNA::DNA form, A-DNA forms under low hydration (such as DNA::RNA and RNA::RNA hybrids), and Z-DNA is a left-handed form. Because DNA lacks hydrogen bonds parallel to the strand axis, proteins such as TATA box-binding protein can bend DNA for chromatin compaction.",
+          "highYield": false
+        },
+        {
+          "label": "Why RNA Is Less Stable Than DNA",
+          "detail": "RNA carries a reactive hydroxyl group at the 2' carbon (2'-OH), which attacks the adjacent phosphodiester bond and causes hydrolysis via a 2',3'-cyclic monophosphate intermediate. DNA lacks the 2'-OH group and is therefore far more stable.",
+          "highYield": true
+        },
+        {
+          "label": "G•C Content & Melting Temperature (Tm)",
+          "detail": "Tm is the temperature at which 50% of the base pairs in a DNA double helix have denatured. G•C base pairs have three hydrogen bonds and denature at higher temperatures than A•T pairs, so a higher G+C percentage raises Tm.",
+          "highYield": true
+        },
+        {
+          "label": "Topoisomerase I & Supercoiling",
+          "detail": "Underwound circular dsDNA has fewer helical turns than linear B-DNA and forms supercoils. Topoisomerase I relieves torsional stress by breaking a phosphodiester bond in one strand (nicking the DNA) so the supercoil unwinds.",
+          "highYield": true
+        },
+        {
+          "label": "RNA Secondary & Tertiary Structures",
+          "detail": "RNA replaces thymine with uracil and folds into single-stranded hairpins, stem-loops, and complex tertiary structures such as telomeric pseudoknots.",
+          "highYield": false
+        }
+      ],
+      "comparisonTable": {
+        "title": "DNA vs. RNA Structure and Stability",
+        "headers": ["Feature", "DNA", "RNA"],
+        "rows": [
+          ["Pentose sugar", "Deoxyribose (lacks 2'-OH)", "Ribose (contains reactive 2'-OH)"],
+          ["Pyrimidine bases", "Cytosine (C) and Thymine (T)", "Cytosine (C) and Uracil (U)"],
+          ["Chemical stability", "High; resists alkaline hydrolysis (error rate <1 in 10^9 nt)", "Lower; hydrolyzed at the 2'-OH position"],
+          ["Typical structure", "Antiparallel double helix (usually B-form)", "Single-stranded with hairpins, stem-loops, and pseudoknots; A-form duplexes"]
+        ]
+      },
+      "figures": [
+        {
+          "src": "assets/figures/m1/slide_09.jpg",
+          "caption": "The DNA double helix showing antiparallel 5'→3' and 3'→5' strands, major and minor grooves, and complementary A–T and G–C base pairing.",
+          "slide": 9
+        },
+        {
+          "src": "assets/figures/m1/slide_12.jpg",
+          "caption": "Chemical mechanism explaining why RNA is less stable than DNA: nucleophilic attack by the 2'-OH group cleaves the phosphodiester backbone.",
+          "slide": 12
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Why RNA Hydrolyzes Faster Than DNA",
+          "content": "Expect fill-in-the-blank or MCQ questions asking which chemical group makes RNA unstable: the 2'-OH (2'-hydroxyl) group on ribose."
+        },
+        {
+          "type": "trap",
+          "title": "Topoisomerase I vs. Double-Strand Breaks",
+          "content": "Topoisomerase I relieves supercoiling by nicking ONLY ONE DNA strand (breaking one phosphodiester bond), not both strands."
+        }
+      ]
+    },
+    {
+      "id": "m1-s2",
+      "heading": "Transcription & Prokaryotic vs. Eukaryotic Gene Organization",
+      "slideRange": "Slides 16–19",
+      "summary": "During transcription, RNA polymerase synthesizes RNA in the 5'→3' direction using the DNA template strand starting at position +1 of the promoter. Transcription progresses through initiation, elongation, and termination at roughly 1 kbp/min. While RNA polymerase structure is conserved across domains of life, prokaryotes use polycistronic operons with coupled translation, whereas eukaryotes transcribe monocistronic genes that require processing before translation.",
+      "keyPoints": [
+        {
+          "label": "5'→3' RNA Synthesis & Promoter +1",
+          "detail": "RNA polymerase adds ribonucleoside triphosphates (rNTPs) to the growing 3' end, synthesizing RNA 5'→3' while moving 3'→5' along the DNA template strand. Transcription begins at nucleotide +1 of the promoter and moves downstream into the gene.",
+          "highYield": true
+        },
+        {
+          "label": "Five Stages of Transcription",
+          "detail": "Initiation involves (1) binding to the promoter (closed complex), (2) melting duplex DNA to form a transcription bubble (open complex), and (3) joining the first rNTPs. Next, (4) elongation extends the RNA–DNA hybrid, and (5) termination releases the completed RNA at the stop site.",
+          "highYield": true
+        },
+        {
+          "label": "Transcription Speed & Dystrophin (DMD)",
+          "detail": "RNA polymerase synthesizes RNA at about 1 kilobase pair (kbp) per minute. Therefore, transcribing the largest human gene, Dystrophin (DMD, 2 Mbp), takes approximately 33 hours.",
+          "highYield": true
+        },
+        {
+          "label": "Conservation of RNA Polymerase",
+          "detail": "Bacterial, archaeal, and eukaryotic RNA polymerases share fundamental structural and functional similarity (bacterial core includes α, α', β, β', and ω subunits).",
+          "highYield": false
+        },
+        {
+          "label": "Polycistronic vs. Monocistronic Organization",
+          "detail": "Bacterial genes are often organized into polycistronic operons (such as the trp operon) where one mRNA encodes multiple proteins, whereas each eukaryotic gene has its own promoter.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "Prokaryotic vs. Eukaryotic Gene Expression",
+        "headers": ["Feature", "Prokaryotes (Bacteria)", "Eukaryotes"],
+        "rows": [
+          ["Gene organization", "Polycistronic operons (multiple genes per mRNA)", "Monocistronic (each gene has its own promoter)"],
+          ["Coupling with translation", "Translation begins while mRNA is still being transcribed", "Transcription and translation are separated in space and time"],
+          ["Pre-mRNA processing", "Not processed (no 5' cap, poly(A) tail, or intron splicing)", "Processed extensively before nuclear export and translation"]
+        ]
+      },
+      "figures": [
+        {
+          "src": "assets/figures/m1/slide_17.jpg",
+          "caption": "Five stages in transcription: closed-complex binding, open-complex bubble formation, initial rNTP linkage, elongation with a DNA–RNA hybrid, and termination.",
+          "slide": 17
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Longest Human Gene Number Check",
+          "content": "Remember Dystrophin (DMD): 2 million bp (2 Mbp) long, taking ~33 hours to transcribe at 1 kbp/min."
+        },
+        {
+          "type": "trap",
+          "title": "Synthesis Direction vs. Template Reading",
+          "content": "RNA is ALWAYS synthesized 5'→3'. On the template DNA strand, the polymerase advances 3'→5' (note that +1 marks the transcription start site, with promoter elements upstream)."
+        }
+      ]
+    },
+    {
+      "id": "m1-s3",
+      "heading": "Eukaryotic mRNA Processing & Alternative Splicing",
+      "slideRange": "Slides 20–23",
+      "summary": "Eukaryotic primary transcripts undergo three major processing steps in the nucleus to become functional mature mRNAs: 5' capping, 3' cleavage with polyadenylation, and spliceosome-mediated intron removal. Alternative splicing joins different combinations of exons to produce tissue-specific protein isoforms, expanding proteome diversity across 90% of human genes.",
+      "keyPoints": [
+        {
+          "label": "5' Methylated Cap (m7Gppp)",
+          "detail": "A 7-methylguanylate cap is added via a 5'→5' triphosphate linkage to the first nucleotide, along with 2'-O-methylation on bases 1 and 2. This cap protects mRNA from enzymatic degradation, aids export to the cytoplasm, and recruits translation initiation factors.",
+          "highYield": true
+        },
+        {
+          "label": "3' Poly(A) Tail",
+          "detail": "After 3' cleavage, poly(A) polymerase adds 100–250 adenylic acid (A) residues one at a time to the 3' end of the mRNA.",
+          "highYield": true
+        },
+        {
+          "label": "Spliceosome & UTR Boundaries",
+          "detail": "In the β-globin gene (3 exons), transcription starts in the 5'-UTR and ends in the 3'-UTR. The spliceosome removes introns and joins exons into a mature mRNA.",
+          "highYield": true
+        },
+        {
+          "label": "Alternative Splicing & Fibronectin Isoforms",
+          "detail": "About 90% of human genes undergo alternative splicing to yield distinct isoforms. Fibroblast fibronectin retains exons EIIIA and EIIIB to adhere to the extracellular matrix, whereas hepatocyte fibronectin lacks EIIIA and EIIIB so it circulates freely in blood and binds fibrin for clotting.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": null,
+      "figures": [
+        {
+          "src": "assets/figures/m1/slide_22.jpg",
+          "caption": "Overview of eukaryotic RNA processing in the β-globin gene: addition of the 5' m7Gppp cap, 3' cleavage and poly(A) tailing, and intron splicing by the spliceosome.",
+          "slide": 22
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Fibronectin Tissue-Specific Splicing",
+          "content": "Fibroblast fibronectin INCLUDES exons EIIIA and EIIIB (sticks to ECM); hepatocyte fibronectin LACKS EIIIA and EIIIB (circulates in blood for clotting)."
+        },
+        {
+          "type": "must-know",
+          "title": "Exact Cap Linkage & Poly(A) Enzyme",
+          "content": "The 5' cap uses an unusual 5'→5' linkage (m7Gppp) and methylates the 2'-OH of bases 1 and 2; the 3' tail (100–250 nt) is added by poly(A) polymerase."
+        }
+      ]
+    },
+    {
+      "id": "m1-s4",
+      "heading": "Genetic Code, tRNA & Ribosome Translation Machinery",
+      "slideRange": "Slides 24–35",
+      "summary": "Protein synthesis requires mRNA, tRNA, and rRNA working together on ribosomes. The genetic code uses 64 triplet codons (61 sense, 3 stop) across three possible reading frames. Aminoacyl-tRNA synthetases charge L-shaped tRNAs with specific amino acids, and eukaryotic 80S ribosomes translate mRNA through initiation, EF1α/EF2-driven elongation with rRNA-catalyzed peptide bond formation, and eRF1/RF3-mediated termination.",
+      "keyPoints": [
+        {
+          "label": "64 Triplet Codons & Special Amino Acids",
+          "detail": "Of 64 codons, 61 specify amino acids and 3 are stop codons (UAA, UAG, UGA). Under special conditions, UGA encodes selenocysteine and UAG encodes pyrrolysine, bringing proteinogenic amino acids to 22.",
+          "highYield": true
+        },
+        {
+          "label": "Reading Frames & Frameshifting",
+          "detail": "Each mRNA strand has three possible reading frames; shifting the reading frame by even one nucleotide alters every downstream amino acid.",
+          "highYield": false
+        },
+        {
+          "label": "Two-Step Decoding & tRNA L-Shape",
+          "detail": "First, aminoacyl-tRNA synthetase couples a specific amino acid to its tRNA. Second, the tRNA anticodon pairs with the mRNA codon (with wobble tolerance at the 3rd codon position). All tRNAs contain modified bases, a 4-stem/3-loop cloverleaf, and an L-shaped 3D fold.",
+          "highYield": true
+        },
+        {
+          "label": "Conserved Ribosome Composition",
+          "detail": "Ribosomes are 50% rRNA and contain up to 80 proteins split into large and small subunits, using 3 rRNAs in bacteria/archaea or 4 rRNAs in eukaryotes.",
+          "highYield": false
+        },
+        {
+          "label": "Eukaryotic Translation Initiation (8 Steps)",
+          "detail": "Initiator tRNAi^Met binds the 40S subunit (43S preinitiation complex), joins PABPC-activated mRNA (48S complex), and scans for the AUG start codon using GTP hydrolysis. The 60S subunit then joins and eIFs dissociate to form the active 80S initiation complex.",
+          "highYield": true
+        },
+        {
+          "label": "Elongation: A, P, E Sites & Peptidyl Transferase",
+          "detail": "The first amino acid is always Met at the P site. Incoming EF1α·GTP–AA-tRNA enters the A site, and GTP hydrolysis occurs only upon correct codon–anticodon match. The large rRNA (a ribozyme) catalyzes peptide bond formation, and EF2·GTP drives translocation.",
+          "highYield": true
+        },
+        {
+          "label": "Termination & Polysomes",
+          "detail": "At a stop codon (UAA, UGA, UAG), release factor eRF1 enters the A site and RF3 hydrolyzes GTP to release the polypeptide. Translation takes 1–2 minutes, and multiple ribosomes on one mRNA form polysomes.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": null,
+      "figures": [
+        {
+          "src": "assets/figures/m1/slide_34.jpg",
+          "caption": "Translation elongation and translocation: EF1α·GTP delivers AA-tRNA to the A site, large rRNA catalyzes the peptidyl transferase reaction, and GTP-driven translocation advances the ribosome.",
+          "slide": 34
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "What Catalyzes Peptide Bond Formation?",
+          "content": "The peptidyl transferase reaction is catalyzed by the LARGE rRNA (not a ribosomal protein), making the ribosome a ribozyme."
+        },
+        {
+          "type": "trap",
+          "title": "Special Codons: UGA and UAG",
+          "content": "While UAA, UAG, and UGA are stop codons, remember the exception from Slide 26: UGA can encode selenocysteine and UAG can encode pyrrolysine."
+        }
+      ]
+    },
+    {
+      "id": "m1-s5",
+      "heading": "DNA Replication & Proofreading",
+      "slideRange": "Slides 36–40",
+      "summary": "The Meselson–Stahl 15N/14N experiment proved that DNA replication is semi-conservative. At the replication fork, helicases unwind parental DNA, RPA stabilizes single strands, primase–Pol α initiates short RNA primers, and PCNA-clamped Pol ε and Pol δ synthesize leading and lagging strands 5'→3'. DNA polymerases maintain high fidelity through 3'→5' exonuclease proofreading.",
+      "keyPoints": [
+        {
+          "label": "Meselson–Stahl Experiment",
+          "detail": "Growing cells in heavy 15N medium then shifting to light 14N medium produced hybrid H/L DNA after one doubling and equal H/L and L/L bands after two doublings, confirming semi-conservative replication.",
+          "highYield": true
+        },
+        {
+          "label": "Leading vs. Lagging Strand Synthesis",
+          "detail": "DNA polymerases add nucleotides only 5'→3'. Therefore, the leading strand grows continuously toward the fork, while the lagging strand is made discontinuously as Okazaki fragments (RNA primer extended with DNA), whose primers are later removed by exonuclease and ligated.",
+          "highYield": true
+        },
+        {
+          "label": "Key Replisome Proteins",
+          "detail": "Helicase (such as SV40 Large T antigen) unwinds DNA using ATP hydrolysis, Replication Protein A (RPA) keeps DNA single-stranded, and PCNA (Proliferating Cell Nuclear Antigen, loaded by RFC) acts as a sliding clamp keeping Pol δ and Pol ε bound to the template.",
+          "highYield": true
+        },
+        {
+          "label": "Division of Labor Between Polymerases",
+          "detail": "Primase–Pol α synthesizes short RNA–DNA primers on both strands, PCNA–RFC–Pol ε extends the leading strand, and PCNA–RFC–Pol δ displaces Pol α to extend Okazaki fragments on the lagging strand.",
+          "highYield": true
+        },
+        {
+          "label": "3'→5' Exonuclease Proofreading",
+          "detail": "Human cells face 10^4 to 10^6 DNA damage events per day. If a polymerase inserts a wrong nucleotide at the 3' end, the duplex tip melts and shifts the mismatched base into the exonuclease (Exo) site for excision.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": null,
+      "figures": [
+        {
+          "src": "assets/figures/m1/slide_38.jpg",
+          "caption": "Proteins at the eukaryotic/SV40 DNA replication fork: Large T antigen helicase, RPA single-strand binding protein, PCNA sliding clamp, RFC, Pol α/primase, Pol δ, and Pol ε.",
+          "slide": 38
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "PCNA and RPA Functions",
+          "content": "PCNA is the sliding clamp that prevents Pol δ and Pol ε from dissociating from DNA; RPA binds and stabilizes single-stranded DNA."
+        },
+        {
+          "type": "trap",
+          "title": "Leading (Pol ε) vs. Lagging (Pol δ)",
+          "content": "Do not swap the eukaryotic replicative polymerases: Primase–Pol α makes primers, Pol ε extends the leading strand, and Pol δ extends lagging-strand Okazaki fragments."
+        }
+      ]
+    },
+    {
+      "id": "m1-s6",
+      "heading": "DNA Damage & Major Repair Pathways",
+      "slideRange": "Slides 41–47",
+      "summary": "Spontaneous chemical reactions like 5-methylcytosine deamination (producing C→T transitions, the most common mutation in cancer) and UV radiation continuously damage DNA. Cells deploy specialized pathways: BER for single damaged bases (T•G mismatches), MMR for replication errors on daughter strands, NER for bulky UV dimers, NHEJ for rapid but error-prone DSB joining, and HR (requiring BRCA1/BRCA2) for accurate template-based DSB and collapsed fork repair.",
+      "keyPoints": [
+        {
+          "label": "5-Methylcytosine Deamination & C→T Transition",
+          "detail": "Spontaneous deamination converts 5-methylcytosine directly into thymine, bypassing some recognition systems and causing C→T transitions—the single most common mutation in human cancer.",
+          "highYield": true
+        },
+        {
+          "label": "Base Excision Repair (BER) of T•G Mismatches",
+          "detail": "DNA glycosylase flips out and excises the mismatched thymine base, AP endonuclease / AP lyase (associated with DNA pol β) removes the remaining deoxyribose-phosphate, and DNA pol β plus DNA ligase seal the gap.",
+          "highYield": true
+        },
+        {
+          "label": "Mismatch Excision Repair (MMR)",
+          "detail": "Repairs replication errors on the newly synthesized daughter strand: the MSH2/MSH6 complex recognizes the mismatch (with MLH1/PMS2, helicase, and exonuclease), removes a segment of the daughter strand, and fills it using DNA polymerase and ligase.",
+          "highYield": true
+        },
+        {
+          "label": "Nucleotide Excision Repair (NER) of UV Dimers",
+          "detail": "UV irradiation creates bulky thymine–thymine dimers. XP-C/23B recognizes the bulge, TFIIH unwinds a 25-nt bubble stabilized by RPA and XPG, endonucleases XP-G and XP-F excise a 24–32 nt patch, and DNA polymerase plus ligase fill the gap.",
+          "highYield": true
+        },
+        {
+          "label": "Non-Homologous End-Joining (NHEJ)",
+          "detail": "Repairs double-strand breaks (DSBs) when KU80/KU70 and DNA-PK capture the ends, nucleases trim 5'/3'-overhangs, and ligase joins them. NHEJ introduces errors (loses nucleotides at the junction) and can fuse different chromosomes.",
+          "highYield": true
+        },
+        {
+          "label": "Homologous Recombination (HR) & BRCA1/BRCA2",
+          "detail": "Uses an undamaged homologous template (sister chromatid/homologous chromosome) via end resection, RecA/Rad51-mediated strand invasion (forming a Holliday X junction), polymerase extension, and ligation. BRCA1 and BRCA2 are essential HR proteins frequently mutated in breast cancer.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "Comparison of Major DNA Repair Pathways",
+        "headers": ["Pathway", "Target Lesion", "Key Proteins", "Fidelity & Clinical Note"],
+        "rows": [
+          ["Base Excision Repair (BER)", "Single damaged/mismatched base (e.g., T•G from deamination)", "DNA glycosylase, AP endonuclease/lyase, DNA pol β, ligase", "High fidelity; corrects C→T risk before replication"],
+          ["Mismatch Repair (MMR)", "Replication errors in newly made daughter strand", "MSH2/MSH6, MLH1, PMS2, helicase, exonuclease, DNA pol", "High fidelity; distinguishes daughter from parental strand"],
+          ["Nucleotide Excision Repair (NER)", "Bulky distortions such as UV-induced T–T dimers", "XP-C/23B, TFIIH, RPA, XP-G & XP-F (cut 24–32 nt)", "High fidelity; defects cause Xeroderma Pigmentosum (XP)"],
+          ["Non-Homologous End-Joining (NHEJ)", "Double-strand breaks (DSBs)", "KU80/KU70, DNA-PK, nucleases, DNA ligase", "Error-prone; loses junction nucleotides and can cause translocations"],
+          ["Homologous Recombination (HR)", "DSBs & collapsed replication forks", "Exonucleases, RecA/Rad51, BRCA1, BRCA2, DNA pol, ligase", "High fidelity (template-based); BRCA1/2 mutated in breast cancer"]
+        ]
+      },
+      "figures": [],
+      "examAlerts": [
+        {
+          "type": "clinical-link",
+          "title": "Most Common Cancer Mutation & Breast Cancer Genes",
+          "content": "C→T transition (from 5-methylcytosine deamination) is the most common mutation in cancer. BRCA1 and BRCA2 mediate homologous recombination (HR) and are mutated in hereditary breast cancer."
+        },
+        {
+          "type": "trap",
+          "title": "BER vs. NER Patch Size & Enzymes",
+          "content": "BER removes ONE base using DNA glycosylase and DNA pol β; NER excises a 24–32 nt oligonucleotide using XP-C/23B, TFIIH, XP-G, and XP-F."
+        }
+      ]
+    },
+    {
+      "id": "m1-s7",
+      "heading": "Viruses, Retroviruses & Oncogenesis",
+      "slideRange": "Slides 48–50",
+      "summary": "Viruses are genetic parasites whose virions inject either DNA or RNA (more common) into host cells to produce more virions. Retroviruses such as HIV carry two identical copies of single-stranded RNA and use viral reverse transcriptase to synthesize DNA that integrates into host chromosomes—a process that can introduce mutations and trigger cancer.",
+      "keyPoints": [
+        {
+          "label": "Virions & Nucleic Acid Diversity",
+          "detail": "A virus particle (virion) injects RNA or DNA into host cells; RNA viruses are most common. Notable single-stranded RNA viruses include influenza, SARS, MERS, Covid-19, and hepatitis C.",
+          "highYield": false
+        },
+        {
+          "label": "Retroviral Genome Structure",
+          "detail": "Retroviruses (such as HIV, which causes AIDS) possess an outer envelope and a genome consisting of two identical copies of single-stranded RNA.",
+          "highYield": true
+        },
+        {
+          "label": "Retroviral Life Cycle & Cancer Risk",
+          "detail": "After fusion, viral reverse transcriptase copies the RNA genome into viral DNA. This DNA enters the nucleus and integrates into host chromosomal DNA as a provirus; integration can disrupt host genes and cause mutations that trigger cancer.",
+          "highYield": true
+        }
+      ],
+      "comparisonTable": {
+        "title": "DNA Viruses vs. Standard RNA Viruses vs. Retroviruses",
+        "headers": ["Category", "Genome in Virion", "Key Replication Step", "Examples & Clinical Impact"],
+        "rows": [
+          ["DNA Viruses", "DNA (less common than RNA viruses)", "Uses host or viral DNA polymerase in host cell", "Various oncogenic and lytic DNA viruses"],
+          ["Standard ssRNA Viruses", "Single-stranded RNA (most common type)", "Replicates RNA in host cell without DNA integration", "Influenza, SARS, MERS, Covid-19, Hepatitis C"],
+          ["Retroviruses", "Two identical copies of ssRNA + outer envelope", "Reverse transcriptase makes DNA that integrates into host genome", "HIV (AIDS); proviral integration can cause cancer-triggering mutations"]
+        ]
+      },
+      "figures": [
+        {
+          "src": "assets/figures/m1/slide_49.jpg",
+          "caption": "Retroviral life cycle: viral fusion, reverse transcription of two ssRNA copies into viral DNA, nuclear import and integration into host chromatin, transcription, and budding.",
+          "slide": 49
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "clinical-link",
+          "title": "How Retroviruses Trigger Cancer",
+          "content": "Retroviruses use reverse transcriptase to make DNA and integrate it into host chromosomal DNA; this insertion can mutate host genes and initiate cancer."
+        },
+        {
+          "type": "must-know",
+          "title": "Two Identical ssRNA Copies",
+          "content": "A retroviral virion carries TWO identical copies of single-stranded RNA inside an outer lipid envelope."
+        }
+      ]
+    }
+  ],
+  "fillInTheBlank": [
+    {
+      "id": "m1-fib-1",
+      "sentence": "RNA is less stable than DNA because RNA can be hydrolyzed at the _____ position, whereas DNA lacks this group.",
+      "blanks": ["2'-OH"],
+      "acceptedAnswers": [["2'-OH", "2'OH", "2' OH", "2'-hydroxyl", "2' hydroxyl"]],
+      "explanation": "Slide 12 shows that the reactive 2'-OH group on ribose attacks the phosphodiester bond, making RNA prone to hydrolysis."
+    },
+    {
+      "id": "m1-fib-2",
+      "sentence": "The temperature at which half of the base pairs in a DNA double helix have denatured is called the _____, and it increases with a higher _____ percentage.",
+      "blanks": ["Tm", "G+C"],
+      "acceptedAnswers": [["Tm", "melting temperature"], ["G+C", "GC", "G•C", "G-C"]],
+      "explanation": "Slide 13 defines Tm as the melting temperature (50% denatured) and notes that G•C pairs denature at higher temperatures than A•T pairs."
+    },
+    {
+      "id": "m1-fib-3",
+      "sentence": "Topoisomerase I relieves torsional stress in supercoiled circular DNA by breaking a phosphodiester bond in _____ strand(s).",
+      "blanks": ["one"],
+      "acceptedAnswers": [["one", "1", "a single"]],
+      "explanation": "Slide 14 states that Topoisomerase I nicks one strand of the duplex so the supercoil can unwind."
+    },
+    {
+      "id": "m1-fib-4",
+      "sentence": "During transcription, RNA polymerase synthesizes RNA in the _____ direction starting at nucleotide _____ of the promoter.",
+      "blanks": ["5'→3'", "+1"],
+      "acceptedAnswers": [["5'→3'", "5'->3'", "5' to 3'", "5 to 3"], ["+1", "1"]],
+      "explanation": "Slide 16 specifies that RNA is synthesized 5'→3' starting at position +1 of the promoter."
+    },
+    {
+      "id": "m1-fib-5",
+      "sentence": "Eukaryotic pre-mRNAs receive a 5' _____ cap and a 3' poly(A) tail of 100–250 bases added by the enzyme _____.",
+      "blanks": ["m7Gppp", "poly(A) polymerase"],
+      "acceptedAnswers": [["m7Gppp", "7-methylguanylate", "methylated"], ["poly(A) polymerase", "poly A polymerase"]],
+      "explanation": "Slide 20 details the 5' m7Gppp cap and addition of 100–250 adenylic acid residues by poly(A) polymerase."
+    },
+    {
+      "id": "m1-fib-6",
+      "sentence": "During translation elongation, the peptidyl transferase reaction is catalyzed by the _____ of the ribosome, and translocation requires hydrolysis of _____.",
+      "blanks": ["large rRNA", "GTP"],
+      "acceptedAnswers": [["large rRNA", "rRNA", "ribosomal RNA"], ["GTP"]],
+      "explanation": "Slide 34 highlights that the large rRNA acts as a ribozyme for peptide bond formation and that ribosome translocation requires GTP hydrolysis."
+    },
+    {
+      "id": "m1-fib-7",
+      "sentence": "At the eukaryotic replication fork, _____ binds and stabilizes single-stranded DNA, while _____ acts as a sliding clamp for DNA Pol δ and Pol ε.",
+      "blanks": ["RPA", "PCNA"],
+      "acceptedAnswers": [["RPA", "Replication Protein A"], ["PCNA", "proliferating cell nuclear antigen"]],
+      "explanation": "Slide 38 shows that Replication Protein A (RPA) maintains ssDNA and PCNA keeps Pol δ and Pol ε attached to the template."
+    },
+    {
+      "id": "m1-fib-8",
+      "sentence": "Spontaneous deamination of 5-methylcytosine converts cytosine into thymine, producing a _____ transition, which is the most common mutation in cancer.",
+      "blanks": ["C→T"],
+      "acceptedAnswers": [["C→T", "C->T", "C to T", "C-to-T"]],
+      "explanation": "Slide 41 identifies C→T transitions from spontaneous deamination of methyl-cytosines as the most common cancer mutation."
+    },
+    {
+      "id": "m1-fib-9",
+      "sentence": "In nucleotide excision repair of a UV-induced thymine–thymine dimer, TFIIH unwinds a 25-nt bubble and endonucleases _____ and _____ cut the damaged strand 24–32 nt apart.",
+      "blanks": ["XP-G", "XP-F"],
+      "acceptedAnswers": [["XP-G", "XPG"], ["XP-F", "XPF"]],
+      "explanation": "Slide 44 lists XP-G and XP-F as the two endonucleases that cleave 24–32 nucleotides apart around the lesion."
+    },
+    {
+      "id": "m1-fib-10",
+      "sentence": "Retroviruses carry two identical copies of single-stranded RNA and use viral _____ to copy their RNA into DNA for integration into the host chromosome.",
+      "blanks": ["reverse transcriptase"],
+      "acceptedAnswers": [["reverse transcriptase"]],
+      "explanation": "Slide 49 describes how viral reverse transcriptase synthesizes viral DNA from the retroviral ssRNA genome."
+    }
+  ],
+  "mcq": [
+    {
+      "id": "m1-mcq-1",
+      "question": "Which DNA sample would have the highest melting temperature (Tm)?",
+      "options": [
+        "A duplex with 25% G+C content",
+        "A duplex with 40% G+C content",
+        "A duplex with 65% G+C content",
+        "A single-stranded RNA hairpin with 20% G+C content"
+      ],
+      "answerIndex": 2,
+      "explanation": "G•C base pairs form three hydrogen bonds (versus two for A•T) and denature at higher temperatures; therefore, the greater the G+C percentage, the higher the Tm (Slide 13)."
+    },
+    {
+      "id": "m1-mcq-2",
+      "question": "How does hepatocyte fibronectin differ from fibroblast fibronectin as a result of alternative splicing?",
+      "options": [
+        "Hepatocyte fibronectin retains exons EIIIA and EIIIB so it adheres tightly to fibroblasts",
+        "Hepatocyte fibronectin lacks exons EIIIA and EIIIB, allowing it to circulate in blood and bind fibrin for clotting",
+        "Hepatocyte fibronectin lacks a 5' m7Gppp cap and poly(A) tail",
+        "Hepatocyte fibronectin is transcribed from a polycistronic operon"
+      ],
+      "answerIndex": 1,
+      "explanation": "Slide 23 explains that hepatocyte fibronectin lacks exons EIIIA and EIIIB, so it does not adhere to fibroblasts and circulates in blood to aid blood clot formation."
+    },
+    {
+      "id": "m1-mcq-3",
+      "question": "Which statement accurately contrasts prokaryotic and eukaryotic gene expression?",
+      "options": [
+        "Bacterial genes are monocistronic with individual promoters, whereas eukaryotic genes are polycistronic",
+        "Eukaryotic translation begins while pre-mRNA is still being transcribed",
+        "Bacterial translation can occur while RNA is still being transcribed, without pre-mRNA processing",
+        "Both bacteria and eukaryotes require spliceosome removal of introns before translation"
+      ],
+      "answerIndex": 2,
+      "explanation": "Slide 19 contrasts bacterial polycistronic mRNAs (coupled transcription–translation, no processing) with eukaryotic monocistronic genes that undergo nuclear RNA processing first."
+    },
+    {
+      "id": "m1-mcq-4",
+      "question": "What happens during translation termination when the ribosome reaches UAA, UGA, or UAG?",
+      "options": [
+        "EF1α·GTP delivers a specialized suppressor tRNA to the E site",
+        "Release factor eRF1 enters the A site and GTP hydrolysis on RF3 releases the peptide chain",
+        "Poly(A) polymerase cleaves the nascent polypeptide from the P-site tRNA",
+        "The 40S subunit scans backward to the 5' cap"
+      ],
+      "answerIndex": 1,
+      "explanation": "Slide 35 shows that eRF1 enters the A site at a stop codon and RF3 hydrolyzes GTP to release the completed polypeptide chain."
+    },
+    {
+      "id": "m1-mcq-5",
+      "question": "During translation elongation, when does GTP hydrolysis on EF1α occur?",
+      "options": [
+        "Before any aminoacyl-tRNA diffuses toward the ribosome",
+        "Only when the correct aminoacyl-tRNA binds to the A site",
+        "Immediately after the polypeptide exits through the E site",
+        "During charging of the tRNA by aminoacyl-tRNA synthetase"
+      ],
+      "answerIndex": 1,
+      "explanation": "Slides 33 and 34 emphasize that EF1α GTP hydrolysis occurs only when the correct AA-tRNA pairs in the A site, ensuring translational fidelity."
+    },
+    {
+      "id": "m1-mcq-6",
+      "question": "In the eukaryotic replication fork, which enzyme complex displaces Primase–Pol α and extends lagging-strand Okazaki fragments?",
+      "options": [
+        "PCNA–RFC–Pol ε",
+        "PCNA–RFC–Pol δ",
+        "DNA polymerase β with AP lyase",
+        "KU80/KU70 with DNA-PK"
+      ],
+      "answerIndex": 1,
+      "explanation": "Slide 39 states that PCNA–RFC–Pol ε extends the leading strand, while PCNA–RFC–Pol δ displaces Primase–Pol α and extends lagging-strand Okazaki fragments."
+    },
+    {
+      "id": "m1-mcq-7",
+      "question": "Why does DNA polymerase transfer a newly incorporated mismatched nucleotide to its exonuclease (Exo) site?",
+      "options": [
+        "Because the incorrect base at the 3' end causes melting of the newly formed duplex end",
+        "Because RPA recruits DNA glycosylase to the replication fork",
+        "Because Topoisomerase I nicks the leading strand template",
+        "Because the 2'-OH group hydrolyzes the primer"
+      ],
+      "answerIndex": 0,
+      "explanation": "Slide 40 explains that incorporating a wrong nucleotide at the 3' end melts the newly formed duplex tip, shifting the mismatched base into the Exo site."
+    },
+    {
+      "id": "m1-mcq-8",
+      "question": "Which protein complex initiates mismatch excision repair (MMR) by detecting replication errors on the daughter strand?",
+      "options": [
+        "XP-C/23B",
+        "MSH2/MSH6",
+        "KU80/KU70",
+        "RecA/Rad51"
+      ],
+      "answerIndex": 1,
+      "explanation": "Slide 43 specifies that the MSH2/MSH6 complex locates replication mismatches so an exonuclease can excise a segment of the newly synthesized daughter strand."
+    },
+    {
+      "id": "m1-mcq-9",
+      "question": "Which statement about Non-Homologous End-Joining (NHEJ) is TRUE?",
+      "options": [
+        "It uses a homologous chromosome as a template for error-free repair",
+        "It requires BRCA1 and BRCA2 to form a Holliday junction",
+        "It is error-prone, loses nucleotides at the junction, and can link ends from different chromosomes",
+        "It specifically repairs UV-induced thymine–thymine dimers"
+      ],
+      "answerIndex": 2,
+      "explanation": "Slide 45 warns that NHEJ (mediated by KU80/KU70, DNA-PK, nucleases, and ligase) loses nucleotides at the junction and can join ends from different chromosomes."
+    },
+    {
+      "id": "m1-mcq-10",
+      "question": "In hereditary breast cancer, mutations in BRCA1 or BRCA2 impair which DNA repair mechanism?",
+      "options": [
+        "Base excision repair of T•G mismatches",
+        "Nucleotide excision repair of pyrimidine dimers",
+        "Homologous recombination (HR) repair of double-strand breaks",
+        "Mismatch repair of single-nucleotide slippage"
+      ],
+      "answerIndex": 2,
+      "explanation": "Slide 47 states that BRCA1 and BRCA2 are involved in homologous recombination (HR), which repairs double-stranded DNA breaks using an undamaged homologous copy."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "m1-fc-1",
+      "term": "Phosphodiester bond",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "A covalent bond linking the 5'-phosphate of one nucleotide to the 3'-hydroxyl (3'-OH) of the adjacent nucleotide, establishing 5'→3' strand directionality.",
+        "example": "Topoisomerase I breaks one phosphodiester bond in circular DNA to relax supercoils."
+      },
+      "vi": {
+        "termVi": "Liên kết phosphodiester",
+        "definition": "Liên kết cộng hóa trị nối nhóm 5'-phosphat của nucleotide này với nhóm 3'-OH của nucleotide kế tiếp, tạo tính định hướng 5'→3' cho mạch acid nucleic.",
+        "example": "Topoisomerase I cắt một liên kết phosphodiester trên DNA vòng để tháo siêu xoắn."
+      }
+    },
+    {
+      "id": "m1-fc-2",
+      "term": "2'-OH hydrolysis",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "Cleavage of the RNA sugar-phosphate backbone caused by the reactive hydroxyl group at the 2' ribose carbon, making RNA less stable than DNA.",
+        "example": "DNA lacks a 2'-OH group and can survive for thousands of years in ancient samples such as mummies."
+      },
+      "vi": {
+        "termVi": "Thủy phân tại vị trí 2'-OH",
+        "definition": "Sự cắt đứt khung đường-phosphat của RNA do nhóm hydroxyl hoạt động ở carbon 2' của đường ribose, khiến RNA kém bền hơn DNA.",
+        "example": "DNA không có nhóm 2'-OH nên rất bền và có thể tồn tại trong mẫu cổ như xác ướp."
+      }
+    },
+    {
+      "id": "m1-fc-3",
+      "term": "Melting temperature (Tm)",
+      "category": "Nucleic Acid Chemistry",
+      "en": {
+        "definition": "The temperature at which 50% of the base pairs in a DNA double helix have denatured into single strands; increases with higher G+C content.",
+        "example": "A DNA fragment rich in G•C pairs requires a higher Tm to denature than an A•T-rich fragment."
+      },
+      "vi": {
+        "termVi": "Nhiệt độ nóng chảy (Tm)",
+        "definition": "Nhiệt độ tại đó một nửa (50%) số cặp base trong chuỗi xoắn kép DNA bị biến tính thành mạch đơn; tăng khi tỷ lệ G+C cao hơn.",
+        "example": "Đoạn DNA giàu G•C cần nhiệt độ Tm cao hơn để tách mạch so với đoạn giàu A•T."
+      }
+    },
+    {
+      "id": "m1-fc-4",
+      "term": "Topoisomerase I",
+      "category": "DNA Topology",
+      "en": {
+        "definition": "An enzyme that relieves torsional stress in supercoiled DNA by nicking one DNA strand and allowing the helix to unwind.",
+        "example": "Underwound circular DNA returns to a relaxed circle after Topoisomerase I action."
+      },
+      "vi": {
+        "termVi": "Enzyme Topoisomerase I",
+        "definition": "Enzyme giải tỏa lực căng xoắn ở DNA siêu xoắn bằng cách cắt đứt một mạch (tạo vết khía đơn) để chuỗi xoắn tháo xoắn.",
+        "example": "DNA vòng thiếu xoắn trở về trạng thái vòng giãn nhờ hoạt động của Topoisomerase I."
+      }
+    },
+    {
+      "id": "m1-fc-5",
+      "term": "Ribozyme",
+      "category": "RNA Function",
+      "en": {
+        "definition": "An RNA molecule capable of catalyzing a chemical reaction in the cell.",
+        "example": "The large ribosomal RNA (rRNA) acts as a ribozyme to catalyze peptide bond formation during translation."
+      },
+      "vi": {
+        "termVi": "Ribozyme (RNA xúc tác)",
+        "definition": "Phân tử RNA có khả năng xúc tác các phản ứng hóa học thiết yếu trong tế bào.",
+        "example": "rRNA tiểu phần lớn hoạt động như một ribozyme để xúc tác hình thành liên kết peptid khi dịch mã."
+      }
+    },
+    {
+      "id": "m1-fc-6",
+      "term": "Polycistronic mRNA",
+      "category": "Gene Organization",
+      "en": {
+        "definition": "A single mRNA molecule transcribed from an operon that encodes multiple proteins, characteristic of prokaryotes.",
+        "example": "The bacterial trp operon produces a polycistronic mRNA encoding five proteins (E, D, C, B, A)."
+      },
+      "vi": {
+        "termVi": "mRNA đa cistron (Polycistronic)",
+        "definition": "Một phân tử mRNA duy nhất được phiên mã từ operon và mã hóa nhiều protein khác nhau, đặc trưng ở sinh vật nhân sơ.",
+        "example": "Operon trp ở vi khuẩn tạo ra mRNA đa cistron mã hóa năm protein (E, D, C, B, A)."
+      }
+    },
+    {
+      "id": "m1-fc-7",
+      "term": "5' m7Gppp cap",
+      "category": "RNA Processing",
+      "en": {
+        "definition": "A 7-methylguanylate cap linked 5'→5' to the first nucleotide of eukaryotic pre-mRNA, with 2'-O-methylation on bases 1 and 2.",
+        "example": "The 5' cap protects mRNA from enzymatic degradation, aids nuclear export, and initiates translation."
+      },
+      "vi": {
+        "termVi": "Mũ 5' methyl hóa (m7Gppp)",
+        "definition": "Cấu trúc 7-methylguanylate gắn theo liên kết 5'→5' vào nucleotide đầu tiên của tiền mRNA nhân thực, kèm methyl hóa 2'-OH ở base 1 và 2.",
+        "example": "Mũ 5' bảo vệ mRNA khỏi enzyme phân hủy, hỗ trợ xuất nhân và khởi đầu dịch mã."
+      }
+    },
+    {
+      "id": "m1-fc-8",
+      "term": "Poly(A) polymerase",
+      "category": "RNA Processing",
+      "en": {
+        "definition": "The nuclear enzyme that adds 100–250 adenylic acid residues one at a time to the cleaved 3' end of eukaryotic pre-mRNA.",
+        "example": "Poly(A) polymerase builds the poly(A) tail during maturation of β-globin mRNA."
+      },
+      "vi": {
+        "termVi": "Enzyme Poly(A) polymerase",
+        "definition": "Enzyme gắn lần lượt 100–250 gốc acid adenylic (A) vào đầu 3' đã cắt của tiền mRNA ở sinh vật nhân thực.",
+        "example": "Poly(A) polymerase tổng hợp đuôi poly(A) trong quá trình hoàn thiện mRNA β-globin."
+      }
+    },
+    {
+      "id": "m1-fc-9",
+      "term": "Alternative splicing",
+      "category": "RNA Processing",
+      "en": {
+        "definition": "The regulated joining of different exon combinations from a single gene to produce distinct mRNA and protein isoforms across tissues; occurs in 90% of human genes.",
+        "example": "Fibroblast fibronectin retains EIIIA/EIIIB exons for ECM adhesion, whereas hepatocyte fibronectin excludes them to circulate in blood."
+      },
+      "vi": {
+        "termVi": "Cắt nối thay thế (Alternative splicing)",
+        "definition": "Sự kết hợp các tổ hợp exon khác nhau từ cùng một gen để tạo các dạng đồng phân (isoform) mRNA/protein đặc hiệu mô; gặp ở 90% gen người.",
+        "example": "Fibronectin nguyên bào sợi giữ exon EIIIA/EIIIB để bám chất nền ngoại bào, còn ở tế bào gan thì loại bỏ để lưu hành trong máu."
+      }
+    },
+    {
+      "id": "m1-fc-10",
+      "term": "Aminoacyl-tRNA synthetase",
+      "category": "Translation",
+      "en": {
+        "definition": "An enzyme that specifically couples an amino acid to its corresponding tRNA via a high-energy ester bond prior to translation.",
+        "example": "Accurate aminoacylation by aminoacyl-tRNA synthetase ensures the correct amino acid matches each tRNA anticodon."
+      },
+      "vi": {
+        "termVi": "Enzyme Aminoacyl-tRNA synthetase",
+        "definition": "Enzyme gắn đặc hiệu một acid amin vào phân tử tRNA tương ứng thông qua liên kết ester giàu năng lượng trước khi dịch mã.",
+        "example": "Hoạt động chính xác của aminoacyl-tRNA synthetase bảo đảm đúng acid amin đi cùng bộ ba đối mã trên tRNA."
+      }
+    },
+    {
+      "id": "m1-fc-11",
+      "term": "Wobble position",
+      "category": "Translation",
+      "en": {
+        "definition": "The third nucleotide position of an mRNA codon, which allows flexible non-standard base pairing with the first position of the tRNA anticodon.",
+        "example": "Wobble pairing allows fewer than 61 tRNA species to decode all 61 sense codons."
+      },
+      "vi": {
+        "termVi": "Vị trí linh động (Wobble)",
+        "definition": "Vị trí nucleotide thứ 3 của codon trên mRNA, cho phép bắt cặp linh hoạt với vị trí thứ nhất của anticodon trên tRNA.",
+        "example": "Hiện tượng wobble giúp tế bào dùng ít hơn 61 loại tRNA vẫn đọc được cả 61 codon mã hóa acid amin."
+      }
+    },
+    {
+      "id": "m1-fc-12",
+      "term": "A, P, and E ribosomal sites",
+      "category": "Translation",
+      "en": {
+        "definition": "The three functional tRNA-binding pockets on the ribosome: Aminoacyl (A) receives incoming AA-tRNA, Peptidyl (P) holds the growing chain, and Exit (E) releases uncharged tRNA.",
+        "example": "Initiator tRNAi^Met binds directly to the P site, leaving the A site open for the second aminoacyl-tRNA."
+      },
+      "vi": {
+        "termVi": "Vị trí A, P và E trên ribosome",
+        "definition": "Ba vị trí gắn tRNA trên ribosome: Aminoacyl (A) nhận AA-tRNA mới, Peptidyl (P) giữ chuỗi peptid đang dài ra, và Exit (E) giải phóng tRNA rỗng.",
+        "example": "tRNA khởi đầu mang Met gắn trực tiếp vào vị trí P, để trống vị trí A cho AA-tRNA tiếp theo."
+      }
+    },
+    {
+      "id": "m1-fc-13",
+      "term": "Polysome",
+      "category": "Translation",
+      "en": {
+        "definition": "A cluster of multiple ribosomes simultaneously translating a single mRNA molecule to rapidly produce many copies of a protein.",
+        "example": "Cells use polysomes so that translating a typical mRNA takes only 1–2 minutes per polypeptide."
+      },
+      "vi": {
+        "termVi": "Polysome (Chuỗi đa ribosome)",
+        "definition": "Cụm nhiều ribosome cùng lúc dịch mã trên một phân tử mRNA để tạo nhanh nhiều bản sao protein.",
+        "example": "Nhờ polysome, tế bào tổng hợp hiệu quả nhiều chuỗi polypeptid chỉ trong 1–2 phút mỗi lượt dịch mã."
+      }
+    },
+    {
+      "id": "m1-fc-14",
+      "term": "Okazaki fragment",
+      "category": "DNA Replication",
+      "en": {
+        "definition": "A short RNA-primed DNA segment synthesized discontinuously 5'→3' on the lagging strand during DNA replication.",
+        "example": "PCNA–RFC–Pol δ extends Okazaki fragments before RNA primers are degraded by exonuclease and joined by DNA ligase."
+      },
+      "vi": {
+        "termVi": "Đoạn Okazaki",
+        "definition": "Đoạn ngắn gồm mồi RNA nối với DNA được tổng hợp gián đoạn theo chiều 5'→3' trên mạch ra chậm khi nhân đôi DNA.",
+        "example": "Phức hợp PCNA–RFC–Pol δ kéo dài các đoạn Okazaki, sau đó mồi RNA bị exonuclease phân hủy và DNA ligase nối liền."
+      }
+    },
+    {
+      "id": "m1-fc-15",
+      "term": "PCNA (Proliferating Cell Nuclear Antigen)",
+      "category": "DNA Replication",
+      "en": {
+        "definition": "A ring-shaped sliding clamp loaded by RFC that encircles DNA and prevents DNA polymerases δ and ε from dissociating from the template.",
+        "example": "Without PCNA, Pol δ and Pol ε would fall off the template before finishing replication."
+      },
+      "vi": {
+        "termVi": "Kẹp trượt PCNA",
+        "definition": "Protein dạng vòng đóng vai trò kẹp trượt (do RFC nạp vào DNA) giúp giữ DNA polymerase δ và ε bám chặt mạch khuôn khi tổng hợp.",
+        "example": "Nếu thiếu PCNA, Pol δ và Pol ε sẽ sớm tách khỏi mạch khuôn trước khi hoàn tất sao chép."
+      }
+    },
+    {
+      "id": "m1-fc-16",
+      "term": "Base Excision Repair (BER)",
+      "category": "DNA Repair",
+      "en": {
+        "definition": "A repair pathway that removes a single damaged or mismatched base (such as a T•G mismatch) using DNA glycosylase, AP endonuclease/lyase, DNA pol β, and DNA ligase.",
+        "example": "BER corrects T•G mismatches caused by spontaneous deamination of 5-methylcytosine before replication fixes a C→T mutation."
+      },
+      "vi": {
+        "termVi": "Sửa chữa cắt bỏ base (BER)",
+        "definition": "Con đường sửa chữa loại bỏ một base bị hỏng hoặc bắt cặp sai (như T•G) nhờ DNA glycosylase, AP endonuclease/lyase, DNA pol β và DNA ligase.",
+        "example": "BER sửa lỗi T•G do khử amin tự phát của 5-methylcytosine trước khi nhân đôi cố định thành đột biến C→T."
+      }
+    },
+    {
+      "id": "m1-fc-17",
+      "term": "Mismatch Repair (MMR)",
+      "category": "DNA Repair",
+      "en": {
+        "definition": "A replication-coupled repair system where MSH2/MSH6 and MLH1/PMS2 detect base mismatches and exonuclease removes a patch on the newly synthesized daughter strand.",
+        "example": "Because MMR distinguishes the daughter strand from the parental strand, it fixes polymerase errors after replication."
+      },
+      "vi": {
+        "termVi": "Sửa chữa bắt cặp sai (MMR)",
+        "definition": "Hệ thống sửa lỗi sao chép trong đó MSH2/MSH6 và MLH1/PMS2 nhận diện cặp base sai, rồi exonuclease cắt bỏ đoạn trên mạch con mới tổng hợp.",
+        "example": "Nhờ phân biệt được mạch con với mạch mẹ, MMR loại bỏ chính xác sai sót của DNA polymerase."
+      }
+    },
+    {
+      "id": "m1-fc-18",
+      "term": "Nucleotide Excision Repair (NER)",
+      "category": "DNA Repair",
+      "en": {
+        "definition": "A repair pathway for bulky DNA distortions like UV-induced T–T dimers, where XP-C/23B recognizes the bulge, TFIIH opens a 25-nt bubble, and XP-G/XP-F excise 24–32 nt.",
+        "example": "Sunlight causes thymine–thymine dimers that must be cleared by NER to prevent skin carcinogenesis."
+      },
+      "vi": {
+        "termVi": "Sửa chữa cắt bỏ nucleotide (NER)",
+        "definition": "Con đường sửa tổn thương cồng kềnh như dimer T–T do tia UV: XP-C/23B nhận diện chỗ phồng, TFIIH mở bóng 25 nt và XP-G/XP-F cắt đoạn 24–32 nt.",
+        "example": "Tia UV gây dimer thymine–thymine cần được NER loại bỏ để phòng ngừa ung thư da."
+      }
+    },
+    {
+      "id": "m1-fc-19",
+      "term": "Homologous Recombination (HR) & BRCA1/2",
+      "category": "DNA Repair & Cancer",
+      "en": {
+        "definition": "A high-fidelity double-strand break repair mechanism that uses an undamaged homologous template via end resection and RecA/Rad51 strand invasion; requires BRCA1 and BRCA2.",
+        "example": "Inherited mutations in BRCA1 or BRCA2 impair HR and strongly predispose patients to breast cancer."
+      },
+      "vi": {
+        "termVi": "Tái tổ hợp tương đồng (HR) & BRCA1/2",
+        "definition": "Cơ chế sửa chữa đứt gãy mạch kép chính xác cao bằng khuôn tương đồng nguyên vẹn qua cắt gọt đầu mút và xâm nhập mạch nhờ RecA/Rad51; cần BRCA1 và BRCA2.",
+        "example": "Đột biến gen BRCA1 hoặc BRCA2 làm suy yếu HR và làm tăng mạnh nguy cơ ung thư vú."
+      }
+    },
+    {
+      "id": "m1-fc-20",
+      "term": "Retrovirus",
+      "category": "Virology & Cancer",
+      "en": {
+        "definition": "An enveloped RNA virus carrying two identical copies of ssRNA that uses viral reverse transcriptase to make DNA and integrate it into host chromosomes.",
+        "example": "HIV is a retrovirus; proviral integration into host chromosomal DNA can cause mutations that trigger cancer."
+      },
+      "vi": {
+        "termVi": "Retrovirus (Virus phiên mã ngược)",
+        "definition": "Virus RNA có vỏ bọc mang hai bản sao ssRNA giống hệt nhau, sử dụng enzyme phiên mã ngược tạo DNA rồi gắn vào nhiễm sắc thể vật chủ.",
+        "example": "HIV là một retrovirus; việc gắn DNA virus vào hệ gen vật chủ có thể gây đột biến khởi phát ung thư."
+      }
+    }
+  ]
+}
