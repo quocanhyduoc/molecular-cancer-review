@@ -2,7 +2,7 @@
 window.STUDY_DATA = {
   "courseCode": "SC5001",
   "courseTitle": "SC5001 Molecular & Cellular Approaches to Human Cancer",
-  "generatedAt": "2026-12-18T04:20:31Z",
+  "generatedAt": "2026-12-19T10:41:25Z",
   "modules": [
     {
       "id": "m1",
@@ -1273,42 +1273,12 @@ window.STUDY_DATA = {
       "themeColor": "#0284c7",
       "overview": "This lecture covers the core experimental tools used to discover gene function and study cancer biology. First, it explains classical forward genetics, reverse genetics, allele behavior, genetic mapping, complementation, double-mutant epistasis, and synthetic lethality. Next, it details DNA cloning, PCR, Gibson Assembly, site-directed mutagenesis, blotting, in situ hybridization, DNA microarrays, and three generations of DNA sequencing. Finally, it presents mammalian cell transfection and the CRISPR-Cas9 genome-editing toolkit applied to cancer research.",
       "bigPictureFlow": [
-        {
-          "step": 1,
-          "title": "Identify Gene & Allele Behavior",
-          "description": "Use forward genetics (mutant phenotype to gene) or reverse genetics (gene sequence to protein function), and classify dominant, recessive, haploinsufficient, or dominant-negative alleles.",
-          "slides": "1–7"
-        },
-        {
-          "step": 2,
-          "title": "Screen Mutants & Map Pathways",
-          "description": "Isolate temperature-sensitive mutants, test whether recessive mutations lie in the same gene by complementation, and order pathways or find synthetic lethality using double mutants.",
-          "slides": "8–12"
-        },
-        {
-          "step": 3,
-          "title": "Clone, Amplify & Mutagenize DNA",
-          "description": "Cut and ligate DNA into plasmid vectors, build cDNA libraries from mRNA, amplify targets by PCR, join fragments via Gibson Assembly, and introduce point mutations.",
-          "slides": "13–23"
-        },
-        {
-          "step": 4,
-          "title": "Detect Sequences & Profile Expression",
-          "description": "Detect specific DNA, RNA, or protein targets with blotting or in situ hybridization, and quantify whole-transcriptome changes with DNA microarrays and heatmaps.",
-          "slides": "24–28"
-        },
-        {
-          "step": 5,
-          "title": "Sequence Genomes Across Generations",
-          "description": "Read single clones with Sanger ddNTP chain termination (1st gen), millions of short reads with Illumina bridge PCR (2nd gen), or single long molecules (3rd gen).",
-          "slides": "29–33"
-        },
-        {
-          "step": 6,
-          "title": "Edit Genomes & Model Cancer with CRISPR",
-          "description": "Deliver genes into mammalian cells via transient or stable transfection, and deploy CRISPR-Cas9, dCas9, Cas12a, Cas13, base editors, and prime editors.",
-          "slides": "34–40"
-        }
+        "1. Identify Gene & Allele Behavior",
+        "2. Screen Mutants & Map Pathways",
+        "3. Clone, Amplify & Mutagenize DNA",
+        "4. Detect Sequences & Profile Expression",
+        "5. Sequence Genomes Across Generations",
+        "6. Edit Genomes & Model Cancer with CRISPR"
       ],
       "sections": [
         {
@@ -2976,49 +2946,13 @@ window.STUDY_DATA = {
       "professor": "Prof. Anders Lindroth",
       "sourceFile": "w5 3. Genes and Chrom_2026.pdf",
       "themeColor": "#0d9488",
-      "overview": {
-        "summary": "This lecture explains how eukaryotic genomes are organized from DNA and nucleosomes into higher-order chromosomes inside the interphase nucleus and during mitosis. It also covers human genome composition, repetitive and transposable DNA, comparative genomics, 3D chromatin looping, and telomere maintenance by telomerase.",
-        "slideCount": 45,
-        "learningObjectives": [
-          "Explain how FISH and chromosome painting detect aneuploidy and cancer translocations such as the Philadelphia chromosome.",
-          "Describe nucleosome structure, histone tail modifications, and the molecular difference between euchromatin and heterochromatin.",
-          "Compare coding genes, non-coding RNAs, satellite repeats, DNA transposons, and retrotransposons in the human genome.",
-          "Explain how the CDKN2A locus uses alternative first exons to regulate both the p53 and RB tumor suppressor pathways.",
-          "Understand how SMC complexes and 3C/Hi-C reveal topological domains and how telomerase solves the end-replication problem."
-        ],
-        "keyTakeaways": [
-          "A nucleosome octamer contains 2 copies each of H2A, H2B, H3, and H4 wrapped twice by 145 bp of DNA, plus 1 linker H1.",
-          "Euchromatin (92% of the genome) is acetylated and transcriptionally active; heterochromatin (8%) is marked by H3K9me3/H3K27me3, bound by HP1, and silent.",
-          "The human genome (GRCh38.p14) contains 19,878 protein-coding genes (~1.2–2.0% exons) and 42,155 long non-coding RNA genes.",
-          "Telomerase acts as a reverse transcriptase with an internal RNA template to extend TTAGGG repeats before DNA polymerase alpha-primase fills the lagging strand."
-        ]
-      },
+      "overview": "This lecture explains how eukaryotic genomes are organized from DNA and nucleosomes into higher-order chromosomes inside the interphase nucleus and during mitosis. It also covers human genome composition, repetitive and transposable DNA, comparative genomics, 3D chromatin looping, and telomere maintenance by telomerase.",
       "bigPictureFlow": [
-        {
-          "step": 1,
-          "title": "DNA Wraps Around Histone Octamers",
-          "description": "Negatively charged DNA (145 bp) wraps twice around a positively charged histone octamer (2x H2A, H2B, H3, H4) to form nucleosomes, while linker H1 compacts chromatin into 30-nm fibers."
-        },
-        {
-          "step": 2,
-          "title": "Histone Marks Toggle Chromatin State",
-          "description": "Histone acetylation opens euchromatin (92%) for active transcription. In contrast, H3K9me3 recruits HP1 oligomers to condense silent heterochromatin (8%) until insulators block spreading."
-        },
-        {
-          "step": 3,
-          "title": "3D Loops & Chromosome Territories",
-          "description": "SMC complexes (Smc2, Smc4, Kleisin) fold chromatin into megabase loops and topological domains (200 kb–1.5 Mb). Each interphase chromosome stays inside a non-overlapping nuclear territory."
-        },
-        {
-          "step": 4,
-          "title": "Genome Architecture & Mobile Elements",
-          "description": "Protein-coding exons cover only ~1.2–2.0% of human DNA, while mobile elements (LINEs, SINEs, LTRs, DNA transposons) and satellite repeats shape gene duplication, evolution, and DNA fingerprinting."
-        },
-        {
-          "step": 5,
-          "title": "Mitotic Condensation & Stable Inheritance",
-          "description": "During mitosis, axial condensin (Smc2) glues chromosomes into 500–750 nm chromatids. Replication origins (ARS), centromeres (CEN), and telomeres (TEL + telomerase) ensure faithful genome inheritance."
-        }
+        "1. DNA Wraps Around Histone Octamers",
+        "2. Histone Marks Toggle Chromatin State",
+        "3. 3D Loops & Chromosome Territories",
+        "4. Genome Architecture & Mobile Elements",
+        "5. Mitotic Condensation & Stable Inheritance"
       ],
       "sections": [
         {
@@ -6715,36 +6649,12 @@ window.STUDY_DATA = {
       "themeColor": "#b45309",
       "overview": "Every human cell suffers 10^4 to 10^5 DNA lesions per day from endogenous and exogenous sources. Normal cells use specialized repair pathways and DNA damage response (DDR) checkpoints to protect genome integrity. When repair fails, mutations accumulate and drive genomic instability, a core hallmark of cancer. Importantly, losing one repair pathway forces cancer cells to rely on a backup pathway, creating druggable synthetic lethality targets such as PARP inhibitors in BRCA1/2-mutant tumors, WRN inhibitors in MSI-high tumors, and ATR/PKMYT1 inhibitors in replication-stressed cancers.",
       "bigPictureFlow": [
-        {
-          "step": 1,
-          "label": "DNA Damage",
-          "detail": "Cells face 10^4–10^5 daily lesions from ROS, deamination, depurination, UV, radiation, and crosslinkers."
-        },
-        {
-          "step": 2,
-          "label": "Lesion-Specific Repair",
-          "detail": "Small base lesions use Direct Reversal or BER; bulky adducts use NER; replication errors use MMR; ICLs use Fanconi Anemia + TLS + HR."
-        },
-        {
-          "step": 3,
-          "label": "DDR Signaling",
-          "detail": "Sensors (MRN for DSBs; RPA-ATRIP for ssDNA) activate ATM-CHK2 and ATR-CHK1 kinases to trigger p53/WEE1 arrest or apoptosis."
-        },
-        {
-          "step": 4,
-          "label": "DSB Repair Choice",
-          "detail": "NHEJ dominates in G0/G1 (error-prone); HR dominates in S/G2 (error-free); Alt-EJ (Pol theta) and SSA (RAD52) act as mutagenic backups."
-        },
-        {
-          "step": 5,
-          "label": "Genomic Instability & Cancer",
-          "detail": "Unrepaired or misrepaired lesions accumulate 2–8 driver mutations with age and accelerate tumorigenesis."
-        },
-        {
-          "step": 6,
-          "label": "Synthetic Lethality & Resistance",
-          "detail": "HR-deficient cancers die from PARP trapping and fork collapse, while TLK1/2 or LC8-53BP1 loss restores HR and drives PARPi resistance."
-        }
+        "1. DNA Damage",
+        "2. Lesion-Specific Repair",
+        "3. DDR Signaling",
+        "4. DSB Repair Choice",
+        "5. Genomic Instability & Cancer",
+        "6. Synthetic Lethality & Resistance"
       ],
       "sections": [
         {
@@ -8231,61 +8141,15 @@ window.STUDY_DATA = {
       "professor": "Prof. Anders Lindroth",
       "sourceFile": "w12 4. Cancer genomics_2026.pdf",
       "themeColor": "#dc2626",
-      "overview": {
-        "summary": "This lecture explains how normal cells transform into cancer through progressive genetic and epigenetic changes. First, we cover tumor origins, stem cell pluripotency, clonality, oncogenes, tumor suppressor genes, and chromothripsis. Next, we examine mutation sources (hereditary, environmental, and replication errors), pan-cancer driver genomics, and metastasis. Finally, we explore precision oncology, OncoKB actionability, liquid biopsy with cfDNA/UMIs, allelic configuration, and mutational signatures.",
-        "totalSlides": 59,
-        "learningObjectives": [
-          "Describe the properties of transformed cells and the stepwise progression from hyperplasia and metaplasia to dysplasia, neoplasia, and metastasis.",
-          "Classify tumors by germ-layer and tissue origin (carcinoma, sarcoma, leukemia/lymphoma, neuroectodermal) and distinguish monoclonal from polyclonal tumors.",
-          "Contrast gain-of-function oncogenes with loss-of-function tumor suppressor genes, including Knudson's two-hit hypothesis and copy-neutral LOH.",
-          "Explain chromothripsis, DNA double-strand break repair pathways (HR, NHEJ, MMEJ), and the contribution of hereditary (H), environmental (E), and replication (R) mutations.",
-          "Summarize findings from PCAWG (4.6 drivers) and the Marra/POG570 metastasis study (epigenetic drivers, Pol zeta/POLQ, TCR + TMB).",
-          "Apply precision oncology concepts: basket trials, OncoKB levels, FDA tumor-agnostic biomarkers, somatic-germline pairing, clonal hematopoiesis, cfDNA with UMIs, allelic configuration, and mutational signatures."
-        ]
-      },
+      "overview": "This lecture explains how normal cells transform into cancer through progressive genetic and epigenetic changes. First, we cover tumor origins, stem cell pluripotency, clonality, oncogenes, tumor suppressor genes, and chromothripsis. Next, we examine mutation sources (hereditary, environmental, and replication errors), pan-cancer driver genomics, and metastasis. Finally, we explore precision oncology, OncoKB actionability, liquid biopsy with cfDNA/UMIs, allelic configuration, and mutational signatures.",
       "bigPictureFlow": [
-        {
-          "step": 1,
-          "title": "Cell Transformation & Progression",
-          "description": "Normal cells accumulate genetic and epigenetic changes. They pass through hyperplasia, metaplasia, and dysplasia to become invasive and metastatic cancer.",
-          "slides": "1–5"
-        },
-        {
-          "step": 2,
-          "title": "Tissue Origin, Stem Cells & Clonality",
-          "description": "Tumors arise from all three germ layers (80% carcinomas). Cancer stem cells use EMT to spread, and tumors start as monoclonal or polyclonal populations.",
-          "slides": "6–10"
-        },
-        {
-          "step": 3,
-          "title": "Carcinogens, Viruses & Driver Genes",
-          "description": "Chemicals, radiation, and tumor viruses (like RSV v-Src, SV40, HPV) disrupt the genome. Cancer is driven by dominant oncogenes and recessive tumor suppressor genes (two-hit model).",
-          "slides": "11–20"
-        },
-        {
-          "step": 4,
-          "title": "Chromothripsis, Repair & Mutation Sources",
-          "description": "Shattered chromosomes rejoin via NHEJ/MMEJ to cause chromothripsis. Across cancers, 66% of driver mutations come from random DNA replication errors (R), 29% from environment (E), and 5% from heredity (H).",
-          "slides": "21–29"
-        },
-        {
-          "step": 5,
-          "title": "Pan-Cancer Genomes & Metastasis",
-          "description": "PCAWG shows ~4.6 recurrent drivers per tumor. The POG570 study finds no universal metastasis driver gene; resistance mutations and epigenetic shifts dominate advanced cancer.",
-          "slides": "30–37"
-        },
-        {
-          "step": 6,
-          "title": "Precision Oncology & Clinical Actionability",
-          "description": "Tumor sequencing guides therapy via OncoKB tiers and basket trials. FDA recognizes three tumor-agnostic biomarkers: NTRK fusions, MSI-H/dMMR, and TMB-H.",
-          "slides": "38–51"
-        },
-        {
-          "step": 7,
-          "title": "Germline Integration, cfDNA & Mutational Signatures",
-          "description": "Matched normal samples filter germline variants and clonal hematopoiesis. RNA-seq, cfDNA with UMIs, allelic configuration, and 81 mutational signatures refine treatment decisions.",
-          "slides": "52–59"
-        }
+        "1. Cell Transformation & Progression",
+        "2. Tissue Origin, Stem Cells & Clonality",
+        "3. Carcinogens, Viruses & Driver Genes",
+        "4. Chromothripsis, Repair & Mutation Sources",
+        "5. Pan-Cancer Genomes & Metastasis",
+        "6. Precision Oncology & Clinical Actionability",
+        "7. Germline Integration, cfDNA & Mutational Signatures"
       ],
       "sections": [
         {
@@ -9769,42 +9633,12 @@ window.STUDY_DATA = {
       "themeColor": "#059669",
       "overview": "This module traces the major paradigm shift in cancer biology from a cell-autonomous, mutation-centered view to a systemic, ecological understanding of tumor progression and metastasis. First, we review classical concepts including tumor versus cancer, oncogenes, tumor suppressors, clonal expansion, the Hallmarks of Cancer, oncogene addiction, and targeted therapy. Next, we examine why targeted therapies fail through genetic and non-genetic heterogeneity, branching evolution, and drug-tolerant persister cells. We then explore the tumor microenvironment, the five-step metastasis cascade, Paget's Seed and Soil hypothesis, immune editing, pre-metastatic niche conditioning, and Prof. WonJae Lee's discovery of Neutrophil Extracellular Traps (NETs) in omental milky spots (FALCs). Finally, we cover non-genetic plasticity, single-cell and spatial multi-omics, immune education failure, and adaptive therapy.",
       "bigPictureFlow": [
-        {
-          "step": 1,
-          "title": "Classical Mutation Paradigm",
-          "description": "Cancer starts from accumulated driver mutations in proto-oncogenes and tumor suppressors, causing clonal expansion and oncogene addiction.",
-          "slides": "1–17"
-        },
-        {
-          "step": 2,
-          "title": "Cracks in Genomic Determinism",
-          "description": "Identical driver mutations yield different clinical outcomes across tissues due to co-mutations, branching evolution, and non-genetic heterogeneity.",
-          "slides": "18–25"
-        },
-        {
-          "step": 3,
-          "title": "Tumor Microenvironment & Metastasis Cascade",
-          "description": "Cancer cells interact with stromal, endothelial, and immune cells to complete invasion, intravasation, circulation, extravasation, and colonization.",
-          "slides": "26–33"
-        },
-        {
-          "step": 4,
-          "title": "Immune Editing & Pre-Metastatic Niche",
-          "description": "Tumor-derived factors and myeloid cells reshape distant organs before tumor arrival, while neutrophils release NETs in omental FALCs to trap cancer cells and expand Tregs.",
-          "slides": "34–46"
-        },
-        {
-          "step": 5,
-          "title": "Space, Time, Plasticity & Multi-Omics",
-          "description": "Epigenetic reprogramming and stress create reversible cell states without new DNA mutations; single-cell and spatial omics map this ecosystem.",
-          "slides": "47–55"
-        },
-        {
-          "step": 6,
-          "title": "Systemic Oncology & Adaptive Therapy",
-          "description": "Cancer behaves like a chronic wound and failed immune education at the whole-organism level; lowering drug doses to control evolution improves quality of life.",
-          "slides": "56–66"
-        }
+        "1. Classical Mutation Paradigm",
+        "2. Cracks in Genomic Determinism",
+        "3. Tumor Microenvironment & Metastasis Cascade",
+        "4. Immune Editing & Pre-Metastatic Niche",
+        "5. Space, Time, Plasticity & Multi-Omics",
+        "6. Systemic Oncology & Adaptive Therapy"
       ],
       "sections": [
         {
@@ -11138,36 +10972,12 @@ window.STUDY_DATA = {
       "themeColor": "#be185d",
       "overview": "This module traces the landmark discovery of molecular targeted therapy through Chronic Myeloid Leukemia (CML) and imatinib (Gleevec/STI571). You will learn how a reciprocal translocation t(9;22) creates the Philadelphia chromosome and the constitutively active BCR-ABL tyrosine kinase, which drives myeloid cell expansion. Next, we examine how academic and industry scientists overcame skepticism to rationally design a selective ATP-competitive inhibitor targeting the inactive conformation of ABL. Finally, you will study clinical trial outcomes, the CrkL phosphorylation biomarker, mechanisms of drug resistance (such as the T315I gatekeeper and P-loop mutations), and next-generation BCR-ABL inhibitors (nilotinib and dasatinib).",
       "bigPictureFlow": [
-        {
-          "step": 1,
-          "label": "CML Clinical Progression",
-          "detail": "Massive myeloid expansion in Chronic Phase progresses through Accelerated Phase to therapy-refractory Blast Crisis."
-        },
-        {
-          "step": 2,
-          "label": "Philadelphia Chromosome t(9;22)",
-          "detail": "Reciprocal translocation fuses ABL (9q34.12) with BCR (22q11.21) on chr 22- to produce the P210 BCR-ABL fusion gene."
-        },
-        {
-          "step": 3,
-          "label": "Constitutive Tyrosine Kinase",
-          "detail": "BCR-ABL transfers phosphate from ATP to tyrosine on substrates (CrkL, STAT5, p62Dok), driving proliferation and blocking apoptosis."
-        },
-        {
-          "step": 4,
-          "label": "Rational Drug Design (Imatinib)",
-          "detail": "2-phenylaminopyrimidine lead optimization produced STI571 (CGP 57148B), which blocks the ATP pocket in ABL's inactive conformation."
-        },
-        {
-          "step": 5,
-          "label": "Clinical Success & Relapse",
-          "detail": "Imatinib achieved 98% CHR in chronic phase and ~90% 5-year survival, but advanced phases had high relapse rates via BCR-ABL reactivation."
-        },
-        {
-          "step": 6,
-          "label": "Resistance & Next-Gen TKIs",
-          "detail": "Gatekeeper T315I and P-loop mutations block imatinib; nilotinib (lipophilic flexibility, inactive state) and dasatinib (active state) overcome many mutants."
-        }
+        "1. CML Clinical Progression",
+        "2. Philadelphia Chromosome t(9;22)",
+        "3. Constitutive Tyrosine Kinase",
+        "4. Rational Drug Design (Imatinib)",
+        "5. Clinical Success & Relapse",
+        "6. Resistance & Next-Gen TKIs"
       ],
       "sections": [
         {

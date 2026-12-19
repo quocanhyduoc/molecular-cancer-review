@@ -82,6 +82,34 @@ def normalize_module(raw: dict[str, Any]) -> dict[str, Any]:
     """Normalize minor schema variations across module JSONs into canonical format."""
     mod = dict(raw)
 
+    # Normalize overview (may be a string or a structured dict with summary/keyTakeaways)
+    raw_overview = raw.get("overview", "")
+    if isinstance(raw_overview, dict):
+        mod["overview"] = str(
+            raw_overview.get("summary")
+            or raw_overview.get("description")
+            or raw_overview.get("text")
+            or ""
+        ).strip()
+    else:
+        mod["overview"] = str(raw_overview or "").strip()
+
+    # Normalize bigPictureFlow (may be strings or dicts with step/title/label/description/detail)
+    norm_flow: list[str] = []
+    for item in raw.get("bigPictureFlow", []):
+        if isinstance(item, dict):
+            step_num = item.get("step")
+            title = str(item.get("title") or item.get("label") or "").strip()
+            detail = str(item.get("description") or item.get("detail") or "").strip()
+            if title:
+                label = f"{step_num}. {title}" if step_num is not None else title
+                norm_flow.append(label)
+            elif detail:
+                norm_flow.append(detail)
+        elif isinstance(item, str) and item.strip():
+            norm_flow.append(item.strip())
+    mod["bigPictureFlow"] = norm_flow
+
     # Normalize sections
     norm_sections: list[dict[str, Any]] = []
     for sec in raw.get("sections", []):
@@ -358,6 +386,13 @@ def validate_modules(modules: list[dict[str, Any]], expected_count: int = 8) -> 
         elif mod_id in seen_ids:
             errors.append(f"{prefix}: duplicate module id '{mod_id}'.")
         seen_ids.add(mod_id)
+
+        if not isinstance(mod.get("overview"), str) or not mod["overview"].strip():
+            errors.append(f"{prefix}: 'overview' must be a non-empty string.")
+        if not isinstance(mod.get("bigPictureFlow"), list) or any(
+            not isinstance(x, str) or not x.strip() for x in mod["bigPictureFlow"]
+        ):
+            errors.append(f"{prefix}: 'bigPictureFlow' must be a list of non-empty strings.")
 
         order = mod["order"]
         if not isinstance(order, int) or isinstance(order, bool):
