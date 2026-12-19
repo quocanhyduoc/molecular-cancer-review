@@ -2,7 +2,7 @@
 window.STUDY_DATA = {
   "courseCode": "SC5001",
   "courseTitle": "SC5001 Molecular & Cellular Approaches to Human Cancer",
-  "generatedAt": "2026-12-19T10:41:25Z",
+  "generatedAt": "2026-12-19T10:44:47Z",
   "modules": [
     {
       "id": "m1",
@@ -1295,12 +1295,12 @@ window.STUDY_DATA = {
             {
               "label": "Forward (Classical) vs. Reverse Genetics",
               "detail": "Classical (forward) genetics isolates a mutant organism with a defective process or phenotype, then clones the responsible gene.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Forward (Classical) vs. Reverse Genetics",
               "detail": "Reverse genetics starts from a known genomic sequence and isolates or alters its encoded protein to study function, localization, and structure.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Dominant and Recessive Alleles in Diploid Organisms",
@@ -1310,12 +1310,12 @@ window.STUDY_DATA = {
             {
               "label": "Dominant and Recessive Alleles in Diploid Organisms",
               "detail": "Loss-of-function usually requires knocking out both recessive alleles, unless haploinsufficiency occurs (losing one allele causes a mutant phenotype).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Dominant and Recessive Alleles in Diploid Organisms",
               "detail": "Gain-of-function causes dominant or excessive expression, while a dominant-negative mutant allele masks or poisons the wild-type allele.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Mitosis vs. Meiosis and Position Mapping",
@@ -1335,7 +1335,7 @@ window.STUDY_DATA = {
             {
               "label": "Mitosis vs. Meiosis and Position Mapping",
               "detail": "Crossing a doubly heterozygous F1 strain to a double-knockout true-breeding tester (ab) measures recombination frequency: Genetic distance in centi-Morgans (cM) = 100 × (recombinant gametes / total gametes).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Segregation of Dominant and Recessive Mutations (3:1 Ratio)",
@@ -1345,12 +1345,12 @@ window.STUDY_DATA = {
             {
               "label": "Segregation of Dominant and Recessive Mutations (3:1 Ratio)",
               "detail": "For a dominant mutation (A/A × a/a), all F1 offspring (A/a) show the mutant phenotype, and F2 self-cross yields 3/4 mutant (A/A, A/a, a/A) and 1/4 normal (a/a).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Segregation of Dominant and Recessive Mutations (3:1 Ratio)",
               "detail": "For a recessive mutation (b/b × B/B), no F1 offspring (b/B) show the mutant phenotype, and F2 self-cross yields 1/4 mutant (b/b) and 3/4 normal (b/B, B/b, B/B).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -1479,37 +1479,37 @@ window.STUDY_DATA = {
             {
               "label": "Temperature-Sensitive (ts) Mutagenesis Screen",
               "detail": "Point mutations create temperature-sensitive proteins that function normally at 23 °C (permissive temperature) but fail at 36 °C (non-permissive temperature).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Temperature-Sensitive (ts) Mutagenesis Screen",
               "detail": "Wild-type protein remains stable and active at both 23 °C and 36 °C.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Temperature-Sensitive (ts) Mutagenesis Screen",
               "detail": "In yeast replica-plating screens, cell-division mutants such as cdc28 and cdc7 bud normally at 23 °C but arrest with no budding at 36 °C.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Complementation Analysis of Recessive Mutants",
               "detail": "Mutating different genes or different positions within the same gene can cause the same ts phenotype.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Complementation Analysis of Recessive Mutants",
               "detail": "Researchers mate opposite mating-type haploids (type a × type α) carrying recessive ts mutations and grow the resulting diploid at 36 °C.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Complementation Analysis of Recessive Mutants",
               "detail": "Growth at 36 °C (e.g., cdcX/cdcY) means the mutations are in two different genes because each wild-type allele supplies normal function.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Complementation Analysis of Recessive Mutants",
               "detail": "Absence of growth at 36 °C (e.g., cdcX/cdcZ) means both mutations are in the same gene because both alleles are nonfunctional.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Double Mutants in Biosynthetic and Signaling Pathways",
@@ -1529,12 +1529,12 @@ window.STUDY_DATA = {
             {
               "label": "TKI Resistance & Bypass Pathways in Cancer (Niederst & Engelman, 2013)",
               "detail": "Tyrosine kinase inhibitors (TKIs) block overactive receptor tyrosine kinases (RTKs) such as EGFR or EML4-ALK, causing cell-cycle arrest and apoptosis.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "TKI Resistance & Bypass Pathways in Cancer (Niederst & Engelman, 2013)",
               "detail": "Cancer cells develop TKI resistance in two ways: (1) resistance mutations in the drug target itself that block TKI binding, or (2) activation of an alternative bypass RTK.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "TKI Resistance & Bypass Pathways in Cancer (Niederst & Engelman, 2013)",
@@ -1689,7 +1689,7 @@ window.STUDY_DATA = {
             {
               "label": "Restriction Digestion, Ligation & Bacterial Cloning",
               "detail": "T4 DNA ligase seals nicks between complementary sticky ends using 2 ATP molecules (producing 2 AMP + 2 PPi).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Restriction Digestion, Ligation & Bacterial Cloning",
@@ -1719,42 +1719,42 @@ window.STUDY_DATA = {
             {
               "label": "Polymerase Chain Reaction (PCR) & PCR Cloning",
               "detail": "PCR amplifies a known DNA region using two opposite flanking primers because DNA polymerase synthesizes exclusively in the 5'→3' direction.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Polymerase Chain Reaction (PCR) & PCR Cloning",
               "detail": "Reaction components include template DNA, two primers, thermostable Taq polymerase, dNTPs, buffer, and Mg2+.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Polymerase Chain Reaction (PCR) & PCR Cloning",
               "detail": "Each cycle runs three steps for at least 30 cycles: (1) Denature dsDNA at 95 °C, (2) Anneal primers at ~55 °C, and (3) Extend new strand at 72 °C.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Polymerase Chain Reaction (PCR) & PCR Cloning",
               "detail": "PCR products can be cloned by adding restriction sites to the primers or by TA cloning (inserting Taq-added A-overhangs into a T-overhang vector).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Gibson Assembly, Site-Directed Mutagenesis & Transposons",
               "detail": "Gibson Assembly is a ligase-independent (restriction-site-independent), scarless, one-tube reaction at 50 °C using primers with 15–40 bp overlaps.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Gibson Assembly, Site-Directed Mutagenesis & Transposons",
               "detail": "Its three enzymes work together: T5 exonuclease chews back 5' ends to expose 3' overhangs, Phusion DNA polymerase fills gaps, and Taq DNA ligase seals nicks.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Gibson Assembly, Site-Directed Mutagenesis & Transposons",
               "detail": "PCR site-directed mutagenesis introduces a point mutation via mutagenic primers (A*), then digests the methylated parental plasmid with DpnI before transforming bacteria where homologous ends recombine.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Gibson Assembly, Site-Directed Mutagenesis & Transposons",
               "detail": "In Drosophila, crossing M strain (no P element) with P strain (with P element) triggers hybrid dysgenesis; P transposons randomly integrate and knock out genes, and insertion sites are mapped by restriction digestion, PCR, and sequencing.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -1843,17 +1843,17 @@ window.STUDY_DATA = {
             {
               "label": "Blotting Methods for DNA, RNA, and Protein",
               "detail": "Southern blot detects genomic DNA: digest DNA with restriction enzymes, separate on agarose gel, transfer to a positively charged (+) nylon membrane or paper, and hybridize with a 32P-labeled ssDNA or RNA probe.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Blotting Methods for DNA, RNA, and Protein",
               "detail": "Northern blot detects total RNA using a nucleic acid probe.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Blotting Methods for DNA, RNA, and Protein",
               "detail": "Western blot detects protein using an antibody probe, NorthWestern blot detects protein using an RNA probe, and Far-Western blot detects protein using a non-antibody probe.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "In Situ Hybridization (ISH)",
@@ -1873,7 +1873,7 @@ window.STUDY_DATA = {
             {
               "label": "DNA Microarray Analysis & Heatmaps",
               "detail": "mRNA from two samples (e.g., treatment vs. no treatment, or fibroblasts with vs. without serum) is reverse-transcribed into cDNA and labeled with green or red fluorescent dyes.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "DNA Microarray Analysis & Heatmaps",
@@ -1883,12 +1883,12 @@ window.STUDY_DATA = {
             {
               "label": "DNA Microarray Analysis & Heatmaps",
               "detail": "Fluorescence intensity is quantitative and proportional to gene expression level; mixed signals give yellow/intermediate colors.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "DNA Microarray Analysis & Heatmaps",
               "detail": "Results are plotted in a heatmap sorted by genes (rows) versus samples (columns), using dendrogram phylogenetic clustering to group genes and samples by similarity (Slide 28: green = upregulated, red = downregulated).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -2022,7 +2022,7 @@ window.STUDY_DATA = {
             {
               "label": "Overview of Three Sequencing Generations",
               "detail": "1st generation (low throughput): Sanger sequencing of individual DNA clones; reads 1 fragment at a time up to 1200 bases (commonly 500–900 nt).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Overview of Three Sequencing Generations",
@@ -2042,27 +2042,27 @@ window.STUDY_DATA = {
             {
               "label": "1st Generation: Sanger Sequencing (1974)",
               "detail": "Developed by Fred Sanger in 1974 using a primer, DNA polymerase, unlabeled dNTPs, and fluorescently labeled dideoxynucleotides (ddNTPs).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "1st Generation: Sanger Sequencing (1974)",
               "detail": "Normal dATP has a 3'-OH group for chain elongation, whereas ddATP lacks both 2'-OH and 3'-OH groups.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "1st Generation: Sanger Sequencing (1974)",
               "detail": "When DNA polymerase incorporates a fluorescent ddNTP, further polymerization is blocked, producing nested fragments whose terminal color reveals the sequence.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "2nd Generation: Illumina Sequencing by Synthesis",
               "detail": "Genomic DNA is fragmented (~200–300 bp) and ligated to sequencing adapters at both ends.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "2nd Generation: Illumina Sequencing by Synthesis",
               "detail": "Adapter-tagged fragments attach to a glass flow-cell coated with complementary primers and undergo solid-phase Bridge PCR (colony PCR) to form clusters.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "2nd Generation: Illumina Sequencing by Synthesis",
@@ -2174,27 +2174,27 @@ window.STUDY_DATA = {
             {
               "label": "CRISPR-Cas9 Natural Immunity & Targeting Mechanism",
               "detail": "CRISPR-Cas9 originates from archaea and bacteria as adaptive immunity against viruses: Cas1/2 cut viral proto-spacers + PAM and insert them into the CRISPR array between repeats.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "CRISPR-Cas9 Natural Immunity & Targeting Mechanism",
               "detail": "The active CRISPR unit produces tracrRNA, Cas9 nuclease, and pre-crRNA (carrying target spacers); tracrRNA base-pairs with pre-crRNA repeats and RNaseIII trims off extra nucleotides.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "CRISPR-Cas9 Natural Immunity & Targeting Mechanism",
               "detail": "Assembled tracrRNA + crRNA forms the functional sgRNA (single guide RNA).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "CRISPR-Cas9 Natural Immunity & Targeting Mechanism",
               "detail": "Cas9 first scans DNA for the PAM sequence (NGG), then checks for sgRNA base-pairing and makes a double-stranded DNA cut.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "DSB Repair Outcomes: NHEJ vs. HDR",
               "detail": "Nonhomologous end joining (NHEJ) repairs the Cas9 double-strand break imperfectly, introducing short deletions that disrupt the open reading frame and create a premature stop codon (gene knockout).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "DSB Repair Outcomes: NHEJ vs. HDR",
@@ -2204,7 +2204,7 @@ window.STUDY_DATA = {
             {
               "label": "Expanded CRISPR Toolkit in Cancer Biology (Katti et al., 2022)",
               "detail": "Catalytically dead dCas9 (D10A/H840A) prevents DNA cleavage and tethers trans-effectors (CRISPRi/a), epigenetic modifiers (methyltransferases/acetyltransferases), or APEX2 peroxidase for proximity proteome profiling.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Expanded CRISPR Toolkit in Cancer Biology (Katti et al., 2022)",
@@ -2214,12 +2214,12 @@ window.STUDY_DATA = {
             {
               "label": "Expanded CRISPR Toolkit in Cancer Biology (Katti et al., 2022)",
               "detail": "Base editing fuses Cas9n (D10A nickase) to a cytosine or adenine deaminase (plus UGI for cytosine BEs) to create targeted missense mutations without DSBs.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Expanded CRISPR Toolkit in Cancer Biology (Katti et al., 2022)",
               "detail": "Prime editing fuses Cas9 (H840A) to an engineered reverse transcriptase with pegRNA to write insertions, deletions, or point edits without DSBs.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Expanded CRISPR Toolkit in Cancer Biology (Katti et al., 2022)",
@@ -2989,12 +2989,12 @@ window.STUDY_DATA = {
             {
               "label": "Chromosomal Banding & Cancer Translocations (Slide 6)",
               "detail": "In chronic myeloid leukemia (CML), a reciprocal translocation between the q-arms of chromosomes 9 and 22 creates der(9) and the shortened Philadelphia chromosome, der(22).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Drosophila Polytene Chromosomes (Slide 7)",
               "detail": "Larval salivary gland cells undergo ~10 rounds of DNA replication without cell division (endoreduplication), producing 2^10 = 1,024 aligned DNA strands.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Drosophila Polytene Chromosomes (Slide 7)",
@@ -3004,22 +3004,22 @@ window.STUDY_DATA = {
             {
               "label": "Drosophila Polytene Chromosomes (Slide 7)",
               "detail": "Centromeres stick together to form a chromocenter, and neither centromere nor telomere DNA is amplified.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Mitotic Chromosome Structure & Hierarchical Folding (Slides 8–9)",
               "detail": "Scanning electron microscopy (SEM) shows replicated sister chromatids joined at the centromere and capped by telomeres.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Mitotic Chromosome Structure & Hierarchical Folding (Slides 8–9)",
               "detail": "The 'hierarchical folding, axial glue' model compacts the 100–130 nm chromonema fiber into a 200–250 nm middle prophase chromatid and finally a 500–750 nm metaphase chromatid.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Mitotic Chromosome Structure & Hierarchical Folding (Slides 8–9)",
               "detail": "Smc2 (condensin) concentrates along the central chromatid axis, acting as a cross-linking glue to stabilize metaphase structure.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -3108,7 +3108,7 @@ window.STUDY_DATA = {
             {
               "label": "Nuclear Territories & ChromSTEM (Slides 10–12)",
               "detail": "Fluorescent probes show that interphase chromosomes occupy discrete, non-overlapping compartments called chromosome territories.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Nuclear Territories & ChromSTEM (Slides 10–12)",
@@ -3123,17 +3123,17 @@ window.STUDY_DATA = {
             {
               "label": "Nucleosome Octamer & Histone Tails (Slides 13–15)",
               "detail": "Chromatin equals DNA plus associated proteins (histones and non-histone proteins).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Nucleosome Octamer & Histone Tails (Slides 13–15)",
               "detail": "Each nucleosome core contains a histone octamer of two copies each of H2A, H2B, H3, and H4, wrapped twice by 145 bp of genomic DNA, plus 1 linker histone H1 outside the core.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Nucleosome Octamer & Histone Tails (Slides 13–15)",
               "detail": "Histones are basic (positively charged) proteins with globular domains, C-terminal domains, and protruding N-terminal tails modified by phosphorylation (P), methylation (Me), acetylation (Ac), and ubiquitinylation (Ub).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Nucleosome Octamer & Histone Tails (Slides 13–15)",
@@ -3247,27 +3247,27 @@ window.STUDY_DATA = {
             {
               "label": "DNaseI Sensitivity Assay (Slide 17)",
               "detail": "In 14-day erythroblasts, the active globin gene is digested by DNaseI. In lymphoblastic leukemia cells (MSB), the silent globin gene stays condensed and undigested.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "DNaseI Sensitivity Assay (Slide 17)",
               "detail": "Therefore, condensed chromatin blocks transcription factors from binding promoters and enhancers.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Euchromatin represents 92% of the genome",
               "detail": "histone lysines are acetylated (e.g., H3K9Ac, H3K14Ac, H3K18Ac, H3K27Ac, with H3K4me3 and H3K10P), keeping chromatin open and actively transcribed.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Heterochromatin represents 8% of the genome",
               "detail": "repressive histone marks such as H3K9me3 and H3K27me3 keep chromatin condensed and silent.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Euchromatin vs. Heterochromatin & HP1 Spreading (Slides 18–19)",
               "detail": "First, H3K9 methyltransferase adds H3K9me3. Next, Heterochromatin protein 1 (HP1) binds H3K9me3 via its chromodomain and oligomerizes to condense chromatin. Finally, H3K9 methyltransferase and HP1 spread heterochromatin until blocked by insulators (boundary elements).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -3396,12 +3396,12 @@ window.STUDY_DATA = {
             {
               "label": "The CDKN2A Dual Tumor Suppressor Locus (Slide 23)",
               "detail": "It uses two different first exons—Exon 1-alpha and Exon 1-beta—spliced to shared Exons 2 and 3 in alternative open reading frames (ARF) to produce p16INK4A and p14ARF.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "The CDKN2A Dual Tumor Suppressor Locus (Slide 23)",
               "detail": "p14ARF inhibits MDM2 to stabilize p53, which activates p21 (inhibiting CDK2) and stress-response genes; loss of p14ARF shuts off stress-response genes.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "The CDKN2A Dual Tumor Suppressor Locus (Slide 23)",
@@ -3411,22 +3411,22 @@ window.STUDY_DATA = {
             {
               "label": "Ensembl GRCh38.p14, Gene Density & Non-Coding RNAs (Slides 24–28)",
               "detail": "Updated Ensembl assembly GRCh38.p14 lists 19,878 protein-coding genes (~40% including introns, but only 1.2–2.0% coding exons) and 42,155 long non-coding RNA (lncRNA) genes (~15% total, 0.9% exons).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Ensembl GRCh38.p14, Gene Density & Non-Coding RNAs (Slides 24–28)",
               "detail": "Simple eukaryotes like S. cerevisiae (chromosome III) have compact genes with longer exons and very short introns, whereas humans (beta-globin cluster) have short exons, long introns, pseudogenes, and Alu elements.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Ensembl GRCh38.p14, Gene Density & Non-Coding RNAs (Slides 24–28)",
               "detail": "Alu elements are primate-specific SINEs originating from the 7SL RNA gene.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Ensembl GRCh38.p14, Gene Density & Non-Coding RNAs (Slides 24–28)",
               "detail": "Non-coding RNAs include multi-copy rRNAs (~300), tRNAs (~500), and snRNAs (~40)—present in many copies to boost expression when needed—plus miRNAs (~2,000), Xist (1, X-inactivation), and Telomerase RNA (1).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -3569,7 +3569,7 @@ window.STUDY_DATA = {
             {
               "label": "Simple-Sequence Satellite DNA & Replication Slippage (Slides 29, 32)",
               "detail": "Microsatellites (1–13 bp units, <150 repeats) arise from backward slippage and repair during DNA replication or unequal crossing over.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Simple-Sequence Satellite DNA & Replication Slippage (Slides 29, 32)",
@@ -3589,22 +3589,22 @@ window.STUDY_DATA = {
             {
               "label": "Centromeric Heterochromatin & Chromosome Shapes (Slide 30)",
               "detail": "Centromere position classifies chromosomes into Telocentric (not found in humans), Acrocentric, Submetacentric, and Metacentric, dividing arms into p (short) and q (long).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "DNA Transposons vs. Retrotransposons (Slide 33)",
               "detail": "DNA transposons move via a DNA intermediate using a cut-and-paste mechanism (leaving the former donor site without the element).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "DNA Transposons vs. Retrotransposons (Slide 33)",
               "detail": "Retrotransposons are transcribed by RNA polymerase into an RNA intermediate and then reverse-transcribed back into DNA by reverse transcriptase before insertion.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "DNA Transposons vs. Retrotransposons (Slide 33)",
               "detail": "Retrotransposons behave like intracellular retroviruses and spread via a copy-cut-and-paste mechanism, keeping a copy at the donor site.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -3733,7 +3733,7 @@ window.STUDY_DATA = {
             {
               "label": "Genomics, BLAST Alignment, Orthologues & Paralogues (Slides 34–36)",
               "detail": "Genomics analyzes whole genomes (stored at NCBI and Ensembl) to predict genes and evolutionary relationships; organismal complexity does not match protein-coding gene count.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Genomics, BLAST Alignment, Orthologues & Paralogues (Slides 34–36)",
@@ -3743,7 +3743,7 @@ window.STUDY_DATA = {
             {
               "label": "Genomics, BLAST Alignment, Orthologues & Paralogues (Slides 34–36)",
               "detail": "Orthologues are the same protein in different species (e.g., human and yeast alpha-tubulin). Paralogues are different proteins of one family within the same organism created by gene duplication (e.g., alpha-tubulin and beta-tubulin).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Chromatin Looping, Lampbrush Chromosomes & SMC Complexes (Slides 37–39)",
@@ -3758,17 +3758,17 @@ window.STUDY_DATA = {
             {
               "label": "Chromatin Looping, Lampbrush Chromosomes & SMC Complexes (Slides 37–39)",
               "detail": "SMC (Structural Maintenance of Chromatin) complexes—Smc2 and Smc4 held together by a Kleisin protein—link two 30-nm fibers and form topologically constrained knots at loop bases. Removing an SMC prevents chromosome condensation.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "3C/Hi-C Strategy & Muntjac Karyotype Evolution (Slides 40–41)",
               "detail": "Chromosome conformation capture (3C, 4C, 5C, and Hi-C) cross-links chromatin, shears DNA to 200–600 bp fragments, ligates biotin linkers, dilutes samples to ligate nearby ends, digests proteins with proteases, and sequences ligated junctions.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "3C/Hi-C Strategy & Muntjac Karyotype Evolution (Slides 40–41)",
               "detail": "Hi-C heat maps (10-kb pixels) reveal topological domains (200 kb to 1.5 Mb long) where sequences contact each other far more often inside the same domain than across domains.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Muntjac deer demonstrate rapid karyotype evolution",
@@ -3851,7 +3851,7 @@ window.STUDY_DATA = {
             {
               "label": "Three Functional Elements & the End-Replication Problem (Slides 42–43)",
               "detail": "Telomeres consist of a few thousand bases of the repeat sequence TTAGGG.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Three Functional Elements & the End-Replication Problem (Slides 42–43)",
@@ -3861,12 +3861,12 @@ window.STUDY_DATA = {
             {
               "label": "Three Functional Elements & the End-Replication Problem (Slides 42–43)",
               "detail": "The G-rich 3' end extends 12–16 nucleotides past the 5' C-rich strand and binds protective proteins against exonucleases.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Telomere Extension by Telomerase (Slides 44–45)",
               "detail": "Telomerase is a reverse transcriptase that carries its own RNA template.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Step 1",
@@ -3881,12 +3881,12 @@ window.STUDY_DATA = {
             {
               "label": "Step 3 (Elongation)",
               "detail": "Telomerase extends the 3' end again and repeats Steps 2–3 to add multiple TTAGGG repeats.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Telomere Extension by Telomerase (Slides 44–45)",
               "detail": "Finally, DNA polymerase alpha-primase primes new Okazaki fragments on the extended 3' template strand, preventing lagging-strand shortening at each cell cycle.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -6671,12 +6671,12 @@ window.STUDY_DATA = {
             {
               "label": "Peto's Paradox",
               "detail": "Large, long-lived animals do not get more cancer. Elephants (~5,000 kg, cancer mortality <5%) carry ~20 copies of TP53 to eliminate damaged cells by apoptosis.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Bowhead whales (>80,000 kg, >200 years) express ~100x higher CIRBP, enabling faster and more accurate DSB repair (NHEJ and HR) and lower mutation rates.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -6691,12 +6691,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Depurination removes adenine or guanine by hydrolyzing the beta-N-glycosidic bond, leaving an apurinic (AP) site with a -OH on deoxyribose; replication across an AP site often causes a deletion.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Spontaneous deamination converts Cytosine to Uracil (releasing NH3), Adenine to Hypoxanthine, and Guanine to Xanthine. Thymine has no amino group, so it undergoes NO deamination.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -6706,12 +6706,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "5-methylcytosine (5mC) at CpG islands is a major mutational hotspot. Spontaneous deamination turns 5mC directly into Thymine (a normal DNA base), creating hard-to-fix G:T mismatches and C:G -> T:A transitions.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Bisulfite sequencing is the gold standard for single-nucleotide methylation mapping: bisulfite converts unmethylated C to U, whereas 5mC is protected and remains C.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -6755,12 +6755,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Lesion severity increases from small base damage (BER, Direct Reversal) to SSBs, bulky adducts (NER), replication mismatches (MMR), fork-blocking lesions (TLS), interstrand crosslinks (FA), and double-strand breaks (NHEJ, HR, Alt-EJ, SSA).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Direct Reversal requires NO DNA synthesis and NO strand excision. MGMT (O6-methylguanine-DNA methyltransferase) transfers the methyl group from O6-methylguanine onto itself in a suicide reaction, forming a dead methylated MGMT enzyme.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -6775,7 +6775,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "BER fixes small, non-bulky lesions such as 8-oxoG, deaminated bases (C->U), alkylated bases, and spontaneous AP sites in 4 steps: (1) DNA glycosylase flips out the damaged base and cleaves the N-glycosidic bond to make an AP site; (2) APE1 cuts the sugar-phosphate backbone to leave 3'-OH and 5'-phosphate ends; (3) Gap filling via Short-patch BER (Pol beta inserts 1 nt) or Long-patch BER (Pol delta/epsilon + PCNA + FEN1 replace 2–10 nt); (4) DNA ligase I or III seals the nick.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Key DNA glycosylases",
@@ -6785,7 +6785,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Trapped Topoisomerase I (TOP1) creates a single-strand break with a 3'-tyrosyl end. PARP1 senses the SSB and recruits XRCC1, TDP1 (removes 3'-TOP1), PNKP (restores 3'-OH and 5'-P), Pol beta, and DNA ligase III-XRCC1.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -6824,17 +6824,17 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "UVB (280–320 nm) directly induces CPDs and 6-4 photoproducts (thymine dimers) that block both DNA replication and transcription. UVA (320–400 nm) generates ROS and peroxynitrite causing melanin oxidation and chemiexcitation.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Direct reversal of UV dimers via DNA photolyase (320–500 nm light) occurs in many non-placental organisms, whereas humans rely on NER.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "NER has two recognition branches that converge on one core machinery",
               "detail": "Global Genome NER (GG-NER) uses XPC–RAD23B and DDB1–DDB2 (XPE) to scan the entire genome; Transcription-Coupled NER (TC-NER) detects stalled RNA Polymerase II on transcribed strands and recruits CSA (ERCC8) and CSB (ERCC6).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Step 2 (Opening & Verification)",
@@ -6844,7 +6844,7 @@ window.STUDY_DATA = {
             {
               "label": "Step 3 (Dual Incision)",
               "detail": "Two structure-specific endonucleases cut the damaged strand—XPF–ERCC1 cuts on the 5' side and XPG cuts on the 3' side—releasing a ~24–32 nucleotide fragment.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Steps 4–5 (Resynthesis & Ligation)",
@@ -6859,7 +6859,7 @@ window.STUDY_DATA = {
             {
               "label": "Cockayne Syndrome (CS)",
               "detail": "Defects mostly in CSA (ERCC8) or CSB (ERCC6) block TC-NER. Persistent transcription-blocking lesions stall RNA Pol II, causing apoptosis, severe growth failure, neurodevelopmental delay, and premature aging (progeroid features), but minimal skin cancer risk.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -6893,7 +6893,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "MMR acts after replication in dividing cells. MutSalpha (MSH2–MSH6) recognizes base-base mismatches and small IDLs, while MutSbeta (MSH2–MSH3) recognizes larger IDLs.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -6903,22 +6903,22 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Germline mutations in MLH1, MSH2, MSH6, or PMS2 cause Lynch syndrome (hereditary, early-onset colorectal cancer) with MSI-high (MSI-H / dMMR) tumors. Many DDR genes (MRE11, RAD50, ATR, BLM) carry coding microsatellites mutated in MSI-H tumors.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Temozolomide (TMZ) cytotoxicity depends on both MGMT and MMR",
               "detail": "MGMT+ tumors remove O6-Me-G and survive; MGMT-/MMR+ tumors enter futile MMR cycles on the new strand, causing DSBs and ATR–CHK1 apoptosis; MGMT-/MMR- tumors tolerate O6-Me-G and resist TMZ and platinum drugs.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Translesion Synthesis (TLS) is a DNA damage tolerance mechanism, not true repair. When Pol delta/epsilon stalls at a bulky lesion, Rad6 (E2)–Rad18 (E3) monoubiquitinates PCNA, recruiting low-fidelity inserter TLS Pols (Pol eta, iota, kappa, REV1) and extender Pol zeta to bypass the lesion at the cost of increased mutagenesis. POLH (Pol eta) loss causes XP variant.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Interstrand Crosslinks (ICLs) covalently link both DNA strands and block replication. The Fanconi Anemia (FA) pathway operates in S phase: FANCM/FAAP24 senses stalled forks and activates the FA core complex to monoubiquitinate FANCI–FANCD2 (reversed by USP1–UAF1).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -7121,12 +7121,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Effectors include cell-cycle arrest (p53–p21, CDC25 inhibition, WEE1), DNA repair, and apoptosis/senescence (p53). TP53-mutant cancers lack the G1 checkpoint and depend heavily on ATR–CHK1–WEE1/PKMYT1.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "NHEJ (Non-Homologous End Joining) is fast 'cut-and-paste' repair dominant in G0/G1 (active all phases) without a template. Ku70/Ku80 rings bind and protect ends, recruit DNA-PKcs, use Artemis/PNKP/Pol mu/Pol lambda to process ends, and ligate via XRCC4–DNA ligase IV + XLF + PAXX (leaving small indels).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -7141,17 +7141,17 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Alt-EJ / MMEJ (Microhomology-Mediated End Joining / TMEJ) is a mutagenic backup when NHEJ is impaired or Ku is absent. Limited MRN/CtIP resection exposes 2–20 bp microhomologies; PARP1 and central polymerase Pol theta (POLQ) align and fill gaps, and XRCC1–Ligase III seals the junction, causing deletions and translocations.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "SSA (Single-Strand Annealing) operates at DSBs between direct repeats. Extensive MRN/CtIP/EXO1/DNA2-BLM resection exposes repeats; RAD52 anneals them, XPF–ERCC1 trims non-homologous 3' flaps, and Pol delta + Ligase I/III seal the break, deleting the intervening DNA and one repeat.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Cell-cycle regulation",
               "detail": "NHEJ dominates in G1, HR peaks in S phase, NHEJ and HR compete in G2, and both pathways are downregulated during M phase.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -7280,7 +7280,7 @@ window.STUDY_DATA = {
             {
               "label": "NCCN HGSOC Guidelines",
               "detail": "Feasible -> Primary Debulking Surgery (0 mm target) + Paclitaxel/Carboplatin x6; Not feasible -> Neoadjuvant Chemo x3 -> Interval Debulking Surgery -> Chemo x3. Maintenance depends on biomarkers: BRCA+ -> Olaparib (2 yrs); HRD+/BRCA- -> Niraparib or Olaparib + Bevacizumab; HRD-/BRCA- -> Niraparib or Bevacizumab alone.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "PARP catalytic cycle",
@@ -7290,12 +7290,12 @@ window.STUDY_DATA = {
             {
               "label": "PARPi Mechanism 1 (Classical Synthetic Lethality)",
               "detail": "Inhibiting PARP1 blocks SSBR/BER; in BRCA1/2-mutant (HRD) cells, both SSBR and HR are lost, causing lethal DSB accumulation.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "PARPi Mechanism 2 (PARP Trapping)",
               "detail": "PARPi locks PARP1 onto DNA as a physical roadblock that collides with replication forks and blocks fork reversal. Trapping potency rank: Talazoparib > Niraparib > Olaparib > Veliparib.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "PARPi Mechanism 3 (Replication Fork Instability)",
@@ -7305,7 +7305,7 @@ window.STUDY_DATA = {
             {
               "label": "PARPi Mechanism 4 & 5",
               "detail": "Replication Gap Model (53BP1 blocks backup ssDNA gap filling in BRCA1-deficient cells -> unresolved toxic gaps) and Transcription–Replication Conflict (TRC: PARP1 signals TIMELESS to pause forks; PARPi causes lethal unresolved TRCs).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Clinical efficacy & resistance",
@@ -7315,7 +7315,7 @@ window.STUDY_DATA = {
             {
               "label": "Four main PARPi resistance mechanisms (Zou et al. 2025)",
               "detail": "(1) HR restoration (BRCA1/2 reversion mutations or promoter demethylation; or restored DNA end resection via loss of 53BP1/RIF1/Shieldin/CST or DYNLL1/LC8); (2) Decreased PARP trapping (PARP1 mutation/downregulation or PARG loss); (3) Increased drug efflux (P-glycoprotein pumps ABCB1, ABCC1, ABCG2); (4) Replication fork stabilization (RADX loss, EZH2/MLL3-4/PTIP/CHD4/SMARCAL1 loss blocking MRE11/MUS81) & cell-cycle/SLFN11 alterations.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -7354,7 +7354,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "LC8 (DYNLL1) is an 89-amino-acid homodimer that determines PARPi sensitivity in BRCA1-deficient cells by (1) promoting 53BP1 multimerization for NHEJ and (2) suppressing MRE11 dimerization to block HR resection. Low DYNLL1 predicts worse survival in BRCA1-mutant patients.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -7364,7 +7364,7 @@ window.STUDY_DATA = {
             {
               "label": "Prognostic & DepMap paradox",
               "detail": "In TCGA BRCA, OVCA, and UCEC cohorts, low TLK1/2 expression predicts WORSE prognosis in BRCA1-mutant tumors (and lower PARP1 dependency in DepMap), but BETTER prognosis in BRCA1 wild-type tumors.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -7374,7 +7374,7 @@ window.STUDY_DATA = {
             {
               "label": "Mechanism (Howe et al. 2025 & Prof. Lee's data)",
               "detail": "TLK1/2 promotes LC8–53BP1 oligomerization (dimer-of-trimers binding histones bivalently) and is required for 53BP1 recruitment to DSBs (shown by laser microirradiation and FokI-DD assays) and NHEJ efficiency (EJ5-GFP).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -7384,7 +7384,7 @@ window.STUDY_DATA = {
             {
               "label": "Next Wave of Synthetic Lethality (Slide 62)",
               "detail": "(1) PARP1-selective Saruparib (AZD5305, spares PARP2 -> wider therapeutic window, EvoPAR Phase 3 for BRCA1/2, PALB2, HRR); (2) Pol theta (POLQ) inhibitors (RP-3467, GSK4524101, AZD4956 for HRD & PARPi resistance); (3) WRN helicase inhibitors (HRO761, VVD-133214, RO7589831 for dMMR/MSI-H tumors with expanded TA repeats); (4) ATR + PKMYT1 combination (Camonsertib + Lunresertib, MYTHIC Phase 1 ORR ~26% endometrial, ~38% platinum-resistant ovarian with CCNE1 amp, FBXW7, or PPP2R1A).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -8161,7 +8161,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Transformed cells form tumorspheres, proliferate rapidly, and pile up instead of growing in a flat monolayer (loss of contact inhibition).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -8176,12 +8176,12 @@ window.STUDY_DATA = {
             {
               "label": "Cancer develops progressively",
               "detail": "Normal -> Hyperplastic (excess cells, normal proportion) -> Metaplasia (normal layer replaced by non-normal cells at transition zone) -> Dysplastic (abnormal cytology, non-proportional) -> Neoplastic -> Metastatic.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Barrett's esophagus is a classic example of metaplasia, where squamous epithelium changes into secretory epithelial cells.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -8196,12 +8196,12 @@ window.STUDY_DATA = {
             {
               "label": "Hyperplasia vs. Metaplasia vs. Dysplasia",
               "detail": "Hyperplasia has too many cells with normal proportions. Metaplasia replaces a normal cell layer with another cell type. Dysplasia has cytologically abnormal cells with disrupted tissue proportion.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Barrett's esophagus",
               "detail": "A premalignant metaplasia where normal squamous epithelium in the esophagus is replaced by secretory epithelial cells.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -8315,12 +8315,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Epithelial tumors (carcinomas) represent 80% of human cancers and arise from all three germ layers (endoderm, mesoderm, ectoderm).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Non-epithelial tumors represent ~1% (sarcoma, leukemia/lymphoma, neuroectodermal tumors) and have mainly mesodermal or ectodermal origin.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -8335,12 +8335,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Epithelial-to-mesenchymal transition (EMT) is a dedifferentiation step before cancer cell dissemination and metastasis (followed by MET at distant sites).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Monoclonal tumors arise from one mutated cell (common in leukemia), while polyclonal tumors arise from several cells with different mutations (common in solid tumors).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Carcinoma (80%)",
@@ -8350,12 +8350,12 @@ window.STUDY_DATA = {
             {
               "label": "Epithelial-to-mesenchymal transition (EMT)",
               "detail": "A dedifferentiation process where epithelial cancer cells gain mesenchymal, migratory traits before entering circulation and forming metastases.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Monoclonal vs. Polyclonal tumors",
               "detail": "Monoclonal tumors come from a single transformed cell (typical of leukemia). Polyclonal tumors contain multiple subclonal lineages from several independently mutated cells (typical of solid tumors).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -8481,27 +8481,27 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "In the Ames test, 40% of carcinogens cause mutations directly; the remaining 60% act via non-mutagenic mechanisms.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Incomplete combustion products (e.g., polycyclic aromatic hydrocarbons) become carcinogenic after liver enzyme degradation; alkylating agents add alkyl groups to guanine at nitrogen 7 (N7); X-rays/gamma radiation cause chromosomal breakage.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Rous Sarcoma Virus (RSV, an RNA retrovirus) carries v-Src, a mutated tyrosine kinase hijacked from the host cellular proto-oncogene c-Src via ancestral ALV insertional mutagenesis.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "DNA tumor viruses include polyomavirus SV40 (large T antigen perturbs pRB and p53) and human papillomavirus (HPV, causes squamous cell carcinoma). No retrovirus with a human proto-oncogene (RAS, MYC, SRC) exists in the human genome.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Oncogenes act as dominant gain-of-function drivers (heterozygote trait, e.g., SRC, RAS). Tumor suppressor genes (TSGs) act as recessive loss-of-function traits requiring biallelic inactivation (Knudson's two-hit hypothesis).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -8516,7 +8516,7 @@ window.STUDY_DATA = {
             {
               "label": "v-Src vs. c-Src",
               "detail": "c-Src is a normal cellular proto-oncogene encoding a non-receptor tyrosine kinase. Ancestral ALV hijacked and mutated it into viral v-Src inside RSV, proving normal host genes can become oncogenes.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Knudson's two-hit hypothesis",
@@ -8526,7 +8526,7 @@ window.STUDY_DATA = {
             {
               "label": "Copy-neutral LOH & Uniparental disomy (UPD)",
               "detail": "Nondisjunction and random chromosome elimination leave two sister chromatids inherited from one parent instead of one from each parent, losing the wild-type allele with no change in chromosome count.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Robertsonian translocation",
@@ -8650,12 +8650,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Chromothripsis breaks one or more chromosomes into many fragments that rejoin in a scrambled order; it occurs in 3–25% of cancers (leukemia, melanoma, sarcoma, glioma, colorectal, lung, esophageal, renal, thyroid).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Three hallmarks of chromothripsis",
               "detail": "(1) tens to hundreds of clustered rearrangements in localized regions, (2) low copy number states (1–2), and (3) preservation of heterozygosity.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -8670,7 +8670,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Approximately 3 mutations occur every time a normal human stem cell divides, and lifetime cancer risk across 25 tissues correlates strongly with total stem cell divisions.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Four sources of R mutations",
@@ -8690,17 +8690,17 @@ window.STUDY_DATA = {
             {
               "label": "Chromothripsis",
               "detail": "Complex genomic rearrangement where localized chromosomal regions shatter and stitch back together randomly in a single event, keeping low copy number (1–2) and preserving heterozygosity.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "HR vs. NHEJ vs. MMEJ",
               "detail": "HR repairs DSBs accurately in S and G2 phases using a homologous template. NHEJ (active all cell cycle) and MMEJ (using microhomologies) join ends without a template and cause errors.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "H, E, and R mutation sources",
               "detail": "H = Hereditary (5%), E = Environment (29%), and R = random DNA Replication errors in normal stem cells (66%, ~3 mutations per stem cell division).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -8734,7 +8734,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "PCAWG (Pan-Cancer Atlas of Whole Genomes, integrating TCGA and ICGC, Nature 2020) identified an average of 4.6 recurrent driver events per cancer.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Driver accumulation is progressive and stage-dependent",
@@ -8749,12 +8749,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "The Marra et al. / POG570 study (Pleasance et al., Nat Cancer 2020) profiled 570 advanced/metastatic patients across 25 histologies treated with endocrine therapy, chemotherapy, and checkpoint inhibitors.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Key POG570 finding",
               "detail": "NO universal genetic drivers were discovered in metastasis-specific genes; instead, known resistance mutations appear in drug-targeted genes.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -8769,12 +8769,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Combining T-cell receptor (TCR) diversity with tumor mutational burden (TMB) predicts outcome better than genomics or transcriptomics alone.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "PCAWG (Pan-Cancer Analysis of Whole Genomes)",
               "detail": "A joint TCGA and ICGC whole-genome bioinformatics study showing tumors carry an average of 4.6 recurrent driver events.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "PanIN progression model",
@@ -8784,7 +8784,7 @@ window.STUDY_DATA = {
             {
               "label": "POG570 / Marra metastasis findings",
               "detail": "Metastatic tumors lack a universal metastasis driver gene. Instead, they show drug-resistance mutations, epigenetic changes, and therapy-linked Pol zeta / POLQ mutations.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -8887,7 +8887,7 @@ window.STUDY_DATA = {
             {
               "label": "OncoKB levels classify actionability",
               "detail": "Level 1/2 = validated biomarkers for FDA-approved/standard-care drugs; Level 3 (3A/3B) = compelling clinical evidence; Level 4 = laboratory/biological evidence only; R1/R2 = resistance mutations.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -8897,22 +8897,22 @@ window.STUDY_DATA = {
             {
               "label": "FDA recognizes three tumor-agnostic biomarkers",
               "detail": "NTRK1/NTRK2/NTRK3 fusions, MSI-H/dMMR (mismatch repair deficiency), and TMB-H (>=10 mutations/Mb).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Key tumor suppressors (NF1, PTEN, RB1, STK11, KEAP1) remain 'undruggable' directly; new solutions include targeted protein degraders (PROTACs) and synthetic lethality.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Paired tumor-normal sequencing filters germline variants accurately (BRCA1 is on 17q21; BRCA2, CHEK2, PALB2, ATM, VHL, BAP1, MSH2 are also TSGs). Clonal hematopoiesis in blood can mimic tumor mutations and mislead therapy; germline dMMR (Lynch syndrome) raises TMB and predicts pembrolizumab (anti-PD-1) response.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Basket trial",
               "detail": "A clinical trial design that selects patients by their specific tumor mutation rather than by the organ where the tumor started.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Neomorphic mutation",
@@ -8922,12 +8922,12 @@ window.STUDY_DATA = {
             {
               "label": "Tumor-agnostic biomarkers",
               "detail": "Biomarkers approved by the FDA across any solid tumor type: NTRK1/2/3 fusions, MSI-H/dMMR, and TMB-H (>=10 mutations/Mb).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Clonal hematopoiesis",
               "detail": "Somatic mutations accumulating in hematopoietic stem cells in blood. Because blood is used as the normal germline control, these mutations can be misread and cause wrong drug choices.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -8965,7 +8965,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Unique molecular indices (UMIs) attach dual-index barcodes to individual DNA molecules, enabling ultra-deep error suppression to detect <1% allele frequency variants in cfDNA without PCR/oxidation artifacts.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -8980,27 +8980,27 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "In 12–15% of PIK3CA-mutated breast cancers, two mutations occur on the SAME PIK3CA allele, hyperactivating PI3K signaling and increasing sensitivity to PI3Kalpha inhibitors.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Clonal fitness & epistasis",
               "detail": "losing the wild-type BRAF allele in BRAF-V600E tumors increases vemurafenib sensitivity, while co-occurring PTEN or NF1 mutations alter RAF inhibitor response in melanoma.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Trinucleotide context defines 81 distinct SNV mutational signatures (e.g., SBS4, SBS6, SBS7a) linked to DNA repair defects (like MSI) or toxin/drug exposure; AACR GENIE links genomic profiles with clinical outcomes.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Unique Molecular Indices (UMIs)",
               "detail": "Dual-index molecular barcodes added before PCR so ultra-deep sequencing can separate true <1% cfDNA tumor mutations from PCR and sequencing artifacts.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Allelic configuration (cis double mutations)",
               "detail": "The copy count and arrangement of mutant versus wild-type alleles. Two PIK3CA mutations on the same allele (12–15% of cases) strongly boost PI3Kalpha inhibitor sensitivity.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Mutational signatures (81 SNV types)",
@@ -9660,17 +9660,17 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "The word 'cancer' comes from the ancient Greek and Latin words for 'crab' (Hippocrates), reflecting invasive projections into surrounding tissue and blood vessels (Slide 5).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Canonical cancer biology concepts (invasion, tumor microenvironment, immune evasion) were mostly built using epithelial carcinoma models, which represent 80–90% of human cancers (Slide 6).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Non-epithelial cancers use distinct classification approaches",
               "detail": "sarcomas follow a tissue-based approach (soft tissue vs hard tissue/bone), hematolymphoid cancers follow a lineage-based approach (myeloid vs lymphoid), and germ cell tumors are grouped as differentiated vs undifferentiated (Slide 6).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -9769,7 +9769,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Tumor suppressor genes normally restrain cell division and prevent uncontrolled growth (examples: RB, p53, APC, BRCA2). Oncogenes arise from mutated proto-oncogenes and promote cancer (examples: KRAS in lung/colon/pancreas; MYC in lymphomas/leukemias; HER2/neu in breast/gastric; BRAF in melanoma) (Slide 9).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -9784,7 +9784,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Hanahan & Weinberg's Hallmarks of Cancer expanded from 6 core traits in 2000 (self-sufficiency in growth signals, insensitivity to anti-growth signals, evading apoptosis, limitless replicative potential, sustained angiogenesis, tissue invasion & metastasis) to 10 traits in 2011 by adding deregulating cellular energetics, avoiding immune destruction, genome instability & mutation, and tumor-promoting inflammation—each paired with targeted drug classes such as EGFR inhibitors, CDK inhibitors, anti-CTLA4 mAb, telomerase inhibitors, selective anti-inflammatory drugs, HGF/c-Met inhibitors, VEGF inhibitors, PARP inhibitors, proapoptotic BH3 mimetics, and aerobic glycolysis inhibitors (Slide 12).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -9794,17 +9794,17 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Driver mutations promote cancer growth and are often actionable; passenger mutations confer no selective advantage and are generally not actionable (Slide 14).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Precision oncology exploits oncogene addiction—the dependence of cancer cells on a specific activated oncogene or pathway. Key examples include Trastuzumab (HER-2, breast), Imatinib (BCR/ABL in CML; C-KIT in GIST), Gefitinib/Erlotinib (EGFR in NSCLC/pancreas), Cetuximab (EGFR in head & neck/colorectal), Bevacizumab (VEGF), Sorafenib (VEGFR/RAF in kidney), plus newer breast cancer therapies like CDK4/6 inhibitors (abemaciclib, palbociclib, ribociclib), PI3K inhibitor (alpelisib), PARP inhibitors (olaparib, talazoparib), tucatinib, atezolizumab, and ADCs (T-DM1, trastuzumab deruxtecan, sacituzumab govitecan) (Slides 15–16).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Targeted therapy fails via two main routes in KRAS G12C tumors treated with Sotorasib or Adagrasib: intrinsic resistance (pre-existing resistant subclones with additional mutations survive and expand) and acquired resistance (homogeneous cells first enter a drug-tolerant state via non-genetic upregulation of ITGB4, CTNNB1, MET, and PXN, then acquire secondary genetic mutations in KRAS, EGFR/RTKs, IDH, PI3K, CTNNB1, or KEAP1) (Slide 17).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -9843,7 +9843,7 @@ window.STUDY_DATA = {
             {
               "label": "Same driver mutation, different clinical outcomes",
               "detail": "(1) BRAF V600E tumors respond well to BRAF inhibition in melanoma, but colorectal cancer shows primary unresponsiveness due to feedback activation of EGFR; (2) EGFR-mutant NSCLC outcomes change with co-mutations (such as TP53) and histological transformation (SCC/SCLC transformation); (3) BRCA1/2-mutant tumors can show primary resistance or reversion mutations to PARP inhibitors (Slide 19).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Cancer genetic heterogeneity occurs at three levels",
@@ -9858,17 +9858,17 @@ window.STUDY_DATA = {
             {
               "label": "Four evolutionary dynamics shape genetic heterogeneity",
               "detail": "(A) Linear evolution (stepwise clonal sweeps), (B) Branching evolution (phylogenetic tree of coexisting subclones), (C) Neutral evolution (minimal selective pressure), and (D) Punctuated evolution (rapid bursts rather than gradual change) (Slide 22).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "In EGFR-mutant lung cancer (PC9 models and patients), targeted therapy resistance arises either from outgrowth of pre-existing EGFR T790M subclones or through surviving persister cells that later diversify into EGFR T790M, MET amplification, or other resistance mechanisms (Slide 23).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Six mechanisms explain why drug resistance recurs",
               "detail": "(1) secondary genetic alterations (e.g., BCR-ABL kinase mutations causing imatinib resistance), (2) drug efflux/inactivation via ABC transporters, (3) enhanced DNA repair and apoptosis escape, (4) tumor microenvironment survival signals from stroma/cytokines, (5) epigenetic changes and phenotypic plasticity, and (6) expansion of pre-existing resistant subclones (Slide 24).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Four questions cannot be answered by cancer cells alone",
@@ -9961,12 +9961,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "The Tumor Microenvironment (TME) is a complex ecosystem with four component layers: cellular (immune and non-immune cells), physical niche (ECM and vasculature), molecular (cytokines and exosomes), and metabolic (ROS and pH) (Slide 26).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Stromal cells (from Greek strôma, 'bed') build the tissue framework and ECM. Four key cellular types shape the TME: (1) fibroblastic/stromal cells (ECM remodeling, TGF-beta signaling, physical barrier), (2) endothelial cells (angiogenesis, hypoxia gradients), (3) immune cells (surveillance vs suppression, cytokines), and (4) organ-specific resident cells such as mesothelial cells (adhesion, recruitment) (Slide 27).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Immune cells are active players, not bystanders",
@@ -9976,17 +9976,17 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Inflammation is an evolutionarily conserved response to physical, ischemic, infectious, or toxic injury involving innate and adaptive immunity; chronic inflammation profoundly alters TME composition and tumor/stromal plasticity (Slide 29).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Metastasis proceeds through 5 sequential steps where an intrinsic program meets a permissive niche: (1) Invasion (EMT, ECM remodeling at invasive edge), (2) Intravasation (entering blood/lymph vessels aided by macrophages), (3) Circulation (platelets shield CTCs from NK cells), (4) Extravasation (ATP/P2Y2-mediated endothelial crossing), and (5) Colonization (MET and growth in pre-metastatic niche conditioned by systemic exosomes and BM-derived VEGFR1+ cells) (Slide 30).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Stephen Paget's 'Seed and Soil' hypothesis (1889) proposed that metastatic cancer cells ('seeds') only colonize organs with a compatible microenvironment ('soil')—now explained by molecular niche mechanisms (Slide 31).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -10110,12 +10110,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Immune editing occurs in three phases—Elimination (CD8+ T, NK, NKT cells, IFN-gamma, IL-12 kill immunogenic tumor cells), Equilibrium (tumor dormancy under IL-12/IFN-gamma vs IL-23 balance), and Escape (tumor progression via TAMs, MDSCs, Tregs, PD-L1/CD47/HLA-G upregulation, and metabolic suppression via adenosine↑/tryptophan↓). Immune-mediated selective pressure drives Killing -> Selection -> Survival (Slide 35).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Cold tumors (immune-desert with low chemokines/antigens, or immune-excluded where immune cells stay trapped at the stromal border) vs Hot tumors (immune-inflamed with active CD8+ T cell infiltration and killing) are dynamic phases, not fixed states, varying spatially and temporally (Slide 36).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -10130,7 +10130,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Primary tumor-derived factors (TDSFs, EVs/exosomes) build a pre-metastatic niche before tumor cells arrive via 6 processes: inflammation (S100A8/9, SAAs, TNF-alpha, IL-6, TLR4), angiogenesis & vascular permeability (VEGFs, ANG-2, MMPs), lymphangiogenesis (SDF-1, CXCL1), immunosuppression (MDSC, TAM, TAN, Treg via IL-10, ARG-1), organotropism (exosomes, PGE2, SDF-1alpha), and stromal reprogramming (CAFs, Kupffer cells via PDK1, Ezh2) (Slide 40).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Temporal evolution of the metastatic ecosystem follows 4 stages",
@@ -10140,17 +10140,17 @@ window.STUDY_DATA = {
             {
               "label": "Organotropism reflects tissue-specific immune ecosystems",
               "detail": "e.g., ER+ breast cancer favors bone; HER2+ breast favors liver/lung; TNBC favors lung/brain; prostate favors bone/lymph nodes; pancreatic favors liver/peritoneum; ovarian favors peritoneum/pleura/lymph nodes. Resident immune cells shape each organ: alveolar macrophages (lung), microglia (brain), Kupffer cells (liver), and bone marrow-derived myeloid cells/osteoclasts (bone) (Slides 42–43).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Omentum milky spots—fat-associated lymphoid clusters (FALCs)—serve as gateways for peritoneal metastasis of ovarian cancer. FALCs are enriched in T cells, B cells, and macrophages and contain PNAd+ high-endothelial venules (HEVs) through which neutrophils enter the peritoneal cavity (Slides 44–45).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Prof. WonJae Lee's research (J Exp Med 2019; Cancer Cell 2025)",
               "detail": "Ovarian tumor cytokines (IL-8, GROalpha/beta, G-CSF, MCP-1) recruit neutrophils into omental FALCs. Activation generates ROS -> activates PAD4 (peptidyl arginine deiminase 4), converting arginine to citrulline on histones -> chromatin decondensation -> release of Neutrophil Extracellular Traps (NETs: DNA + citrullinated histones). NETs physically trap circulating tumor cells to form metastatic implants (blocked by PAD4 inhibitors or DNase). Furthermore, NETs induce CXCL13 in mesothelial cells to recruit innate-like B cells, and trigger IL-10 production via CD22 clustering and ROS-mediated SHP-1 S-nitrosylation (SHP-1-SNO), driving Treg expansion and cancer implantation (Slide 46).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -10194,7 +10194,7 @@ window.STUDY_DATA = {
             {
               "label": "Three axes define current cancer research",
               "detail": "Space (tissue-specific ecosystems, organotropism, myeloid niche conditioning), Time (immune editing, hot-cold transitions, priming/licensing/initiation/progression), and Plasticity (myeloid reprogramming, tumor cell state switching, immune remodeling) (Slide 48).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -10209,7 +10209,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Epigenetic reprogramming drives transcriptional state changes via three mechanisms: (1) chromatin remodeling (KDM6/4 UTX/JMJD3 removes repressive H3K27me3 while HATs CBP/p300 add activating H3K27ac/H4K16ac on MYC or Cyclin D1), (2) DNA methylation (hypomethylation reactivates MAGE-A1; hypermethylation silences tumor suppressors CDKN2A and MLH1), and (3) non-coding RNAs (downregulation of p53-target miR-34a increases MET; excess lncRNA HOTAIR recruits PRC2 to silence HOXD10) (Slide 51).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -10219,12 +10219,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Single-cell sequencing replaced bulk sequencing (averaged signal, one dominant mutation) with single-cell resolution revealing four insights: (1) intratumoral heterogeneity of subtypes, (2) cell state != mutation, (3) stromal and immune TME composition, and (4) lineage trajectory and state transitions (Slide 53).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Limitation of single-cell sequencing",
               "detail": "dissociating tissue resolves cell states but loses spatial context. Spatial transcriptomics preserves tissue coordinates to map cellular neighborhoods, immune infiltration patterns, and spatially restricted signaling (Slides 54–55).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -10267,12 +10267,12 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Patient-level systems oncology integrates intratumoral heterogeneity, systemic-immune interactions, and therapy-driven evolution (Slide 60).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Question 1 — Chronic wound that never heals (Dvorak, The Lancet 1986)",
               "detail": "Tumors share persistent inflammation, angiogenesis, and fibroblast activation/ECM remodeling, but unlike normal wounds they never resolve and instead chronically remodel tissue abnormally (Slides 61–62).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Question 2 — Systemic, organ-level disease (Cell 2024)",
@@ -10282,17 +10282,17 @@ window.STUDY_DATA = {
             {
               "label": "Question 3 — Failure of immune education",
               "detail": "Normal immune education follows Antigen -> APC -> Activated T cell -> Memory -> Resolution. Cancer causes abnormal immune education: Antigen -> Chronic stimulation -> Exhausted T cell (PD-1↑) -> Persistent suppression and Tolerance (Slide 64).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Question 4 — Why cancer is so difficult to cure",
               "detail": "Intratumoral heterogeneity -> Drug pressure -> Clonal selection -> Resistant expansion. Four barriers drive this: (1) genetic heterogeneity (pre-existing resistant clones), (2) cellular plasticity (drug-tolerant persisters), (3) spatial protection (drug gradients, hypoxia, stromal shielding), and (4) immune adaptation (checkpoint upregulation, T-cell exhaustion). Like viral evolution, cancer combines high mutation rate, selective pressure, and rapid adaptation in real time (Slide 65).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Question 5 — Next paradigm (Robert Gatenby, M.D.)",
               "detail": "Adaptive therapy reduces drug doses rather than aiming for toxic maximum eradication, maintaining sensitive competitors to restrain resistant clones and turning cancer into a manageable chronic disease that preserves high quality of life (Slide 66).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -10989,17 +10989,17 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Stable (Chronic) Phase features massive expansion of myeloid cells, raising the white blood cell (WBC) count to 50–500,000/mm3 (normal is 5–10,000/mm3).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "In the Chronic Phase, maturation and function of white blood cells remain normal, and patients are usually asymptomatic.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Without treatment, Chronic Phase lasts a median of 5–6 years with 10–15% blasts.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -11118,17 +11118,17 @@ window.STUDY_DATA = {
             {
               "label": "1960 (Nowell & Hungerford, Science 132:1497)",
               "detail": "Discovered a tiny ('minute') chromosome called the Philadelphia chromosome (Ph1) in CML blood cells, absent in normal cells.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "1973 (Janet Rowley)",
               "detail": "Banding analysis showed Ph1 is not a simple deletion, but a reciprocal translocation t(9;22) creating a larger der(9) (9+) and smaller 22 Ph (22-).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Translocation breakpoints",
               "detail": "ABL at 9q34.12 fuses with BCR (breakpoint cluster region) at 22q11.21 on the Philadelphia chromosome (22-).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -11138,7 +11138,7 @@ window.STUDY_DATA = {
             {
               "label": "1986 (Ben-Neriah et al., Science)",
               "detail": "Showed CML cells express an 8.5-kb hybrid bcr/abl mRNA (vs 6 & 7 kb normal c-abl) producing a 210-kDa phosphoprotein (P210, vs normal 145-kDa c-abl).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "1990 (Daley, Van Etten & Baltimore, Science)",
@@ -11267,27 +11267,27 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Brian Druker (M.D. post-doc in Tom Roberts' lab at Dana-Farber) expressed Abl using a baculovirus system and developed the 4G10 anti-phosphotyrosine antibody.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "Druker's 4G10 antibody detected whether drugs blocked tyrosine phosphorylation, and his M.D. qualification enabled clinical testing in patients.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Mechanism",
               "detail": "BCR-ABL binds ATP to phosphorylate tyrosine (TYR) on substrates, causing altered cellular adhesion, abnormal proliferation, and inhibition of apoptosis.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
               "detail": "STI571 (Imatinib) occupies the ATP-binding site of BCR-ABL, preventing ATP binding and blocking downstream survival and proliferation signals.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Medicinal chemistry optimization (Slide 30)",
               "detail": "Started with a 2-phenylaminopyrimidine core (a), added an amide linker (b), added a flag-methyl (H3C) group (c) to gain selectivity against PKC, and attached an N-methylpiperazine ring (d) to improve solubility and drug properties, yielding STI571 (CGP 57148B / Gleevec / Glivec).",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": null,
@@ -11326,7 +11326,7 @@ window.STUDY_DATA = {
             {
               "label": "1996 (Druker et al., Nature Medicine)",
               "detail": "BCR-ABL is present in 95% of CML patients; CGP 57148 reduced CML patient bcr-abl colonies by 92–98% without inhibiting normal colony formation.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -11336,7 +11336,7 @@ window.STUDY_DATA = {
             {
               "label": "2001 Phase I trial (Druker et al., NEJM)",
               "detail": "83 interferon-failed chronic-phase CML patients received 25 to 1000 mg/day oral STI571.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "At 300 mg/day and above",
@@ -11346,7 +11346,7 @@ window.STUDY_DATA = {
             {
               "label": "Phase I efficacy",
               "detail": "Chronic phase (interferon failure) achieved 98% Complete Hematologic Response (CHR) with 96% durable; Blast crisis had 59% response rate with only 18% durable.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -11356,12 +11356,12 @@ window.STUDY_DATA = {
             {
               "label": "2006 IRIS 5-Year Follow-up (NEJM)",
               "detail": "Kaplan-Meier overall survival for Gleevec (~90% at 60–66 months) was far superior to Interferon (~60%) and Chemotherapy (~40%).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "4-Year Relapse Rate depends strongly on disease stage",
               "detail": "Chronic (IFN failure) = 26%, Accelerated = 73%, Blast crisis = 95%.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {
@@ -11458,27 +11458,27 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Western blot shows imatinib (0.3–5 µM) eliminates the upper P-CRKL band and global P-TYR signal in CML cells, serving as a pharmacodynamic biomarker.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Gorre et al. (2001, Science)",
               "detail": "At relapse (day 22 vs day 5), P-CRKL reappears, proving reactivation of BCR-ABL kinase activity.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Kinase domain mutation hotspots (Slide 45)",
               "detail": "P-loop (M244V, G250E, Q252H/R, Y253F/H, E255K), gatekeeper/hinge (T315I, F317L), C-region (M351T, E355G, F359V), and A-loop (V379I, L387M, H396R).",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "Structural selectivity (Lin et al., PNAS 2013)",
               "detail": "Imatinib binds the inactive (DFG-out) conformation of Abl (stabilized by P-loop, DFG motif, alphaC-helix, and A-loop), explaining why Abl binds Gleevec much more tightly than c-Src.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "T315I gatekeeper mutation (Gorre et al., 2001)",
               "detail": "Replacing Thr315 with bulkier Ile315 eliminates a critical hydrogen bond with STI571 and causes steric clash; BCR-ABL T315I remains phosphorylated even at 10 µM STI571.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -11522,7 +11522,7 @@ window.STUDY_DATA = {
             {
               "label": "Imatinib forms 6 hydrogen bonds with ABL",
               "detail": "to Glu286, Phe317, Thr315 (shown as Thr31 on slide 51), Asp381, plus two H-bonds to Ile360 and His361 in the auxiliary binding pocket.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -11532,7 +11532,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Nilotinib replaces the Ile360/His361 H-bonds with lipophilic interactions in the auxiliary binding pocket, allowing greater flexibility of the protein surface and lower susceptibility to point mutations.",
-              "highYield": false
+              "highYield": true
             },
             {
               "label": "",
@@ -11542,7 +11542,7 @@ window.STUDY_DATA = {
             {
               "label": "",
               "detail": "Because dasatinib does not require the strict inactive DFG-out conformation, it inhibits many P-loop and A-loop imatinib-resistant mutants.",
-              "highYield": false
+              "highYield": true
             }
           ],
           "comparisonTable": {

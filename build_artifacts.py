@@ -355,7 +355,97 @@ def normalize_module(raw: dict[str, Any]) -> dict[str, Any]:
         )
     mod["flashcards"] = norm_fc
 
+    # Auto-assign highYield tags for modules whose raw JSON omitted explicit highYield flags
+    _assign_high_yield_tags(mod)
+
     return mod
+
+
+_ADMIN_PREFIXES = (
+    "reading assignment",
+    "recommended literature",
+    "week ",
+    "more about",
+    "course schedule",
+    "syllabus",
+    "see also",
+    "reference:",
+)
+
+
+def _assign_high_yield_tags(mod: dict[str, Any]) -> None:
+    """Tag the most exam-relevant keyPoints as highYield when a module has none explicitly set."""
+    existing_hy = sum(
+        1 for sec in mod.get("sections", []) for kp in sec.get("keyPoints", []) if kp.get("highYield")
+    )
+    if existing_hy > 0:
+        return
+
+    # Collect high-value exam terms from this module's FIB blanks, flashcards, and MCQ answers
+    exact_terms: set[str] = set()
+    for q in mod.get("fillInTheBlank", []):
+        for b in q.get("blanks", []):
+            b_clean = b.strip().lower()
+            if len(b_clean) >= 3:
+                exact_terms.add(b_clean)
+    for fc in mod.get("flashcards", []):
+        t = fc.get("term", "").strip().lower()
+        if len(t) >= 3:
+            exact_terms.add(t)
+            # Also add parenthetical acronym or base phrase
+            for part in re.split(r"[()/,:]+", t):
+                p = part.strip()
+                if len(p) >= 3:
+                    exact_terms.add(p)
+
+    for sec in mod.get("sections", []):
+        kps = sec.get("keyPoints", [])
+        if not kps:
+            continue
+
+        # Section-specific alert words
+        alert_tokens: set[str] = set()
+        for al in sec.get("examAlerts", []):
+            for tok in re.findall(r"[A-Za-z0-9'\-]{4,}", f"{al.get('title', '')} {al.get('content', '')}"):
+                low = tok.lower()
+                if low not in {
+                    "that", "this", "with", "from", "into", "when", "where", "which",
+                    "their", "there", "these", "those", "because", "between", "during",
+                    "without", "cells", "cancer", "memorize", "remember", "slide", "slides",
+                    "exam", "trap", "must", "know", "only", "most", "more", "than", "both",
+                }:
+                    alert_tokens.add(low)
+
+        scored: list[tuple[int, int]] = []
+        for idx, kp in enumerate(kps):
+            full_text = f"{kp.get('label', '')} {kp.get('detail', '')}".strip()
+            low_text = full_text.lower()
+            low_detail = kp.get("detail", "").strip().lower()
+            if any(low_text.startswith(pref) or low_detail.startswith(pref) for pref in _ADMIN_PREFIXES):
+                scored.append((-100, idx))
+                continue
+
+            score = 0
+            for term in exact_terms:
+                if term in low_text:
+                    score += 3
+            for tok in alert_tokens:
+                if tok in low_text:
+                    score += 1
+            if re.search(r"\b\d+(?:\.\d+)?\s*(?:%|bp|kb|kbp|mb|mbp|nm|s|mm3|mg|um|μm|°c|hrs?|years?|months?)\b", low_text):
+                score += 2
+            if re.search(r"(?:5'|3'|t\(\d+;\d+\)|3:1|h3k\d|p210|t315i|g12c|dfg-out)", low_text):
+                score += 3
+            scored.append((score, idx))
+
+        eligible = [(sc, idx) for sc, idx in scored if sc > -100]
+        if not eligible:
+            continue
+        eligible.sort(key=lambda pair: (-pair[0], pair[1]))
+        target_count = max(2, round(len(eligible) * 0.58)) if len(eligible) >= 3 else len(eligible)
+        chosen = {idx for _, idx in eligible[:target_count]}
+        for idx in chosen:
+            kps[idx]["highYield"] = True
 
 
 def validate_modules(modules: list[dict[str, Any]], expected_count: int = 8) -> list[str]:
