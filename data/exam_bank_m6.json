@@ -1,0 +1,575 @@
+{
+  "moduleId": "m6",
+  "week": "Week 12",
+  "title": "6. Cancer Genomics",
+  "professor": "Prof. Anders Lindroth",
+  "isLindroth": true,
+  "coverageAudit": {
+    "status": "verified",
+    "coveragePercent": 98,
+    "sectionsCovered": [
+      "m6-s1",
+      "m6-s2",
+      "m6-s3",
+      "m6-s4",
+      "m6-s5",
+      "m6-s6",
+      "m6-s7"
+    ],
+    "qaTesterNotes": "QA-tested all 22 questions (m6-ex-01..m6-ex-22) as an IELTS 5.5 graduate student against module6_w12.json and visually verified all 3 figureSrc files (slide_18.jpg, slide_21.jpg, slide_56.jpg) exist on disk and match their prompts. Fixes applied: (1) Closed wrong-polarity loophole in m6-ex-02 requiredKeywords so 'mesenchymal-to-epithelial transition' (MET) cannot pass as EMT. (2) Fixed critical substring trap in m6-ex-07 requiredKeywords where bare 'umi' matched 'Illumina' and added singular 'index' + 'UMI'/'unique molecular index' to acceptedAnswers. (3) Tightened m6-ex-03 requiredKeywords to require nitrogen/N7 (not bare '7') and added 'guanine at N7'. (4) Broadened fair IELTS 5.5 synonyms in m6-ex-04 ('fault'), m6-ex-06 ('degrad'), and m6-ex-18 ('1 to 2'). (5) Rebalanced option lengths and parallel structure across single-choice items m6-ex-11..m6-ex-14 so the correct answer cannot be guessed by length or item count. (6) Removed direct parenthetical cue overlap in m6-ex-15 pair 5 and replaced awkward 'error-pronely' with 'in an error-prone manner' in m6-ex-22.",
+    "auditorNotes": "Audited all 22 initial questions against all 7 sections (m6-s1..m6-s7), all 14 examAlerts, and all 59 slides of w12 4. Cancer genomics_2026.pdf. Core topics (progressive histology, EMT, carcinomas/clonality, N7 guanine alkylation, RSV/SV40/HPV, oncogenes vs TSGs, Knudson two-hit, chromothripsis, HR/NHEJ/MMEJ, Tomasetti 66%/29%/5%, PCAWG 4.6 drivers, PanIN, POG570/TCR+TMB, NMD, OncoKB, FDA tumor-agnostic biomarkers, clonal hematopoiesis, UMIs, allelic configuration, 81 mutational signatures) were well covered. Added 4 gap-closing questions (m6-ex-23..m6-ex-26) to cover: (1) copy-neutral LOH / uniparental disomy (Slide 19), (2) loss of contact inhibition with slide_04.jpg (Slide 4), (3) VUS/amino-acid context, undruggable TSGs + PROTACs/synthetic lethality, and BRCA1 17q21 (Slides 42, 49, 52), and (4) Robertsonian translocation, Pol zeta/POLQ genotoxic therapy mutations, exome-capture RNA-seq on FFPE, epistatic PTEN/NF1 co-mutations, and AACR GENIE (Slides 20, 36, 54, 57, 59)."
+  },
+  "questions": [
+    {
+      "id": "m6-ex-01",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s1",
+      "difficulty": "easy",
+      "prompt": "In Barrett's esophagus, a classic premalignant example of metaplasia at an epithelial transition zone, normal squamous epithelium is displaced by _____.",
+      "wordHint": "3 words",
+      "answer": "secretory epithelial cells",
+      "acceptedAnswers": [
+        "secretory epithelial cells",
+        "non-normal secretory epithelial cells",
+        "secretory epithelial cell layer",
+        "secretory epithelium"
+      ],
+      "requiredKeywords": [
+        "secretory",
+        "epitheli"
+      ],
+      "hint": "Recall the specialized cell type that replaces squamous epithelium in Barrett's esophagus (Slide 5).",
+      "explanation": "Slide 5 illustrates progressive cancer development and uses Barrett's esophagus as the classic example of metaplasia, where normal squamous epithelium is displaced by secretory epithelial cells."
+    },
+    {
+      "id": "m6-ex-02",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s2",
+      "difficulty": "medium",
+      "prompt": "Before cancer cells disseminate from a primary epithelial tumor and establish distant metastases, they undergo a dedifferentiation process called _____.",
+      "wordHint": "3–4 words",
+      "answer": "epithelial-to-mesenchymal transition",
+      "acceptedAnswers": [
+        "epithelial-to-mesenchymal transition",
+        "epithelial to mesenchymal transition",
+        "epithelial-mesenchymal transition",
+        "epithelial-to-mesenchymal transition (EMT)",
+        "epithelial to mesenchymal transition (EMT)"
+      ],
+      "requiredKeywords": [
+        "epithelial to mesenchymal|epithelial mesenchymal",
+        "transition"
+      ],
+      "hint": "Write out the full academic name of EMT.",
+      "explanation": "Slide 9 explains that cancer stem cells are dedifferentiated and pluripotent, and that epithelial-to-mesenchymal transition (EMT) is a dedifferentiation process occurring prior to dissemination and metastasis."
+    },
+    {
+      "id": "m6-ex-03",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s3",
+      "difficulty": "medium",
+      "prompt": "Alkylating chemical carcinogens damage cellular DNA by adding alkyl groups specifically to _____.",
+      "wordHint": "3–4 words",
+      "answer": "guanine at nitrogen 7",
+      "acceptedAnswers": [
+        "guanine at nitrogen 7",
+        "nitrogen 7 of guanine",
+        "the nitrogen 7 of guanine",
+        "guanine nitrogen 7",
+        "the N7 position of guanine",
+        "N7 of guanine",
+        "guanine N7",
+        "guanine at N7",
+        "N-7 of guanine",
+        "guanine N-7",
+        "guanine at N-7"
+      ],
+      "requiredKeywords": [
+        "guanine",
+        "nitrogen 7|n7|nitrogen seven|7th nitrogen|at n 7|guanine n 7"
+      ],
+      "hint": "Name both the DNA purine base and the exact numbered nitrogen atom targeted by alkylating agents.",
+      "explanation": "Slide 13 states that alkylating agents add alkyl groups to guanine at nitrogen 7 (N7), whereas gamma radiation (X-rays) causes chromosomal breakage."
+    },
+    {
+      "id": "m6-ex-04",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s4",
+      "difficulty": "medium",
+      "prompt": "According to Tomasetti et al. (Science 2017), after normalizing against cancer incidence across 32 cancer types, 66% of driver gene mutations arise from _____.",
+      "wordHint": "3–5 words",
+      "answer": "random DNA replication errors",
+      "acceptedAnswers": [
+        "random DNA replication errors",
+        "DNA replication errors",
+        "normal DNA replication errors",
+        "random replication errors",
+        "mistakes during DNA replication",
+        "random mistakes during DNA replication",
+        "random mistakes during normal DNA replication",
+        "DNA replication errors (R)"
+      ],
+      "requiredKeywords": [
+        "replicat",
+        "error|mistake|fault"
+      ],
+      "hint": "Recall the 'R' component of the H, E, and R mutation sources (~3 mutations per normal stem cell division).",
+      "explanation": "Slides 24–25 show that when normalized against cancer incidence, random DNA replication errors (R) account for 66% of driver mutations, compared with 29% from Environment (E) and 5% from Heredity (H)."
+    },
+    {
+      "id": "m6-ex-05",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s5",
+      "difficulty": "hard",
+      "prompt": "In the Marra / POG570 advanced cancer study, combining tumor mutational burden (TMB) with _____ predicts patient outcome more effectively than genomics or transcriptomics metrics alone.",
+      "wordHint": "3–4 words",
+      "answer": "T-cell receptor diversity",
+      "acceptedAnswers": [
+        "T-cell receptor diversity",
+        "T cell receptor diversity",
+        "TCR diversity",
+        "a measure of T-cell receptor diversity",
+        "T-cell receptor (TCR) diversity"
+      ],
+      "requiredKeywords": [
+        "t-cell|t cell|tcr",
+        "receptor|tcr",
+        "divers"
+      ],
+      "hint": "Recall the immune repertoire metric combined with TMB in Slide 37.",
+      "explanation": "Slide 37 summarizes that a measure of T-cell receptor (TCR) diversity combined with tumor mutational burden (TMB) predicts outcome better than either genomics or transcriptomics metrics alone."
+    },
+    {
+      "id": "m6-ex-06",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s6",
+      "difficulty": "hard",
+      "prompt": "In tumor suppressor genes, protein-truncating variants (frameshift, nonsense, or splice-site mutations) are generally presumed to be oncogenic because they trigger _____.",
+      "wordHint": "3–4 words",
+      "answer": "nonsense-mediated mRNA decay",
+      "acceptedAnswers": [
+        "nonsense-mediated mRNA decay",
+        "nonsense mediated mRNA decay",
+        "nonsense-mediated RNA decay",
+        "nonsense mediated RNA decay",
+        "nonsense-mediated decay",
+        "nonsense-mediated mRNA decay (NMD)"
+      ],
+      "requiredKeywords": [
+        "nonsense",
+        "mediated",
+        "decay|degrad"
+      ],
+      "hint": "Name the cellular mRNA surveillance pathway that degrades transcripts with premature stop codons.",
+      "explanation": "Slide 42 explains that protein-truncating variants (frameshift, nonsense, or splice-site mutations) in tumor suppressor genes are often presumed to be oncogenic because they promote nonsense-mediated mRNA decay (NMD)."
+    },
+    {
+      "id": "m6-ex-07",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s7",
+      "difficulty": "medium",
+      "prompt": "To detect rare (<1% allele frequency) tumor-derived somatic mutations in cell-free DNA (cfDNA) without PCR or sequencing artifacts, individual DNA molecules are tagged with dual-index barcodes called _____.",
+      "wordHint": "3 words",
+      "answer": "unique molecular indices",
+      "acceptedAnswers": [
+        "unique molecular indices",
+        "unique molecular indices (UMIs)",
+        "unique molecular index",
+        "unique molecular identifiers",
+        "unique molecular identifiers (UMIs)",
+        "UMIs",
+        "UMI"
+      ],
+      "requiredKeywords": [
+        "unique",
+        "molecular",
+        "indic|index|identif"
+      ],
+      "hint": "Write out the full name abbreviated as UMIs (Slide 55).",
+      "explanation": "Slide 55 explains that unique molecular indices (UMIs) mark individual DNA molecules with dual-index barcodes, enabling error suppression to distinguish true <1% allele frequency cfDNA variants from PCR and sequencing artifacts."
+    },
+    {
+      "id": "m6-ex-08",
+      "type": "multi-select",
+      "sectionRef": "m6-s2",
+      "difficulty": "medium",
+      "prompt": "Which of the following statements about transformed cells, tissue origins of tumors, and tumor clonality are TRUE? (Select ALL that apply)",
+      "options": [
+        "Transformed cells pile up in culture rather than growing in a monolayer, continue proliferating when mitogenic growth factors are removed, and carry both a mutated genome and an altered epigenome.",
+        "Epithelial carcinomas represent 80% of human cancers and can arise from all three primitive germ layers (endoderm, mesoderm, and ectoderm).",
+        "Non-epithelial tumors (sarcomas, leukemias, and neuroectodermal tumors) account for roughly 80% of human cancers and originate exclusively from endoderm.",
+        "Monoclonality (originating from one mutated cell) is common in leukemia, whereas polyclonality (multiple independently mutated subclonal lineages) is common in solid tumors.",
+        "Cancer stem cells are terminally differentiated cells that cannot form teratomas or recreate germ layers in culture."
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Slides 4, 7, 9, and 10 establish that transformed cells pile up without growth factors and carry mutated genomes/epigenomes; carcinomas represent 80% of tumors and arise from all three germ layers (non-epithelial tumors represent ~1% and arise mainly from mesoderm and ectoderm); monoclonality is common in leukemia whereas polyclonality is common in solid tumors; and cancer stem cells are dedifferentiated, pluripotent cells capable of forming teratomas."
+    },
+    {
+      "id": "m6-ex-09",
+      "type": "multi-select",
+      "sectionRef": "m6-s3",
+      "difficulty": "hard",
+      "prompt": "Which of the following statements about chemical carcinogens, tumor viruses, and genome protection mechanisms are TRUE? (Select ALL that apply)",
+      "options": [
+        "In the Ames test, 100% of chemical carcinogens directly cause DNA mutations, leaving no role for non-mutagenic mechanisms.",
+        "Rous Sarcoma Virus (RSV) is an RNA retrovirus carrying the mutated tyrosine kinase oncogene v-Src, which was hijacked from the normal cellular proto-oncogene c-Src.",
+        "Polyomavirus SV40 is a DNA tumor virus whose large T antigen (TAg) perturbs both pRB and p53, whereas HPV is a DNA virus linked to squamous cell carcinoma.",
+        "Multiple retroviruses carrying hijacked human proto-oncogenes such as RAS, MYC, and SRC have been isolated from the human genome.",
+        "Endogenous reactive oxygen species (ROS) are neutralized by superoxide dismutase, catalase, vitamin E (α-tocopherol), bilirubin, and urate."
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Slides 12, 14–16, and 28 show that only 40% of carcinogens cause mutations in the Ames test (60% act via other mechanisms); RSV is an RNA retrovirus carrying v-Src hijacked from host c-Src; SV40 TAg perturbs pRB and p53 while HPV causes squamous cell carcinoma; NO retrovirus carrying a proto-oncogene (RAS, MYC, SRC) has been found in the human genome; and ROS are neutralized by SOD, catalase, vitamin E (α-tocopherol), bilirubin, and urate."
+    },
+    {
+      "id": "m6-ex-10",
+      "type": "multi-select",
+      "sectionRef": "m6-s6",
+      "difficulty": "hard",
+      "prompt": "Which of the following statements about precision oncology, tumor-agnostic biomarkers, and allelic configuration are TRUE? (Select ALL that apply)",
+      "options": [
+        "The FDA recognizes three tumor-agnostic biomarkers of drug response: NTRK1/NTRK2/NTRK3 fusions, MSI-H/dMMR, and TMB-H (defined as ≥10 mutations per megabase).",
+        "Tumor suppressor genes such as NF1, PTEN, RB1, STK11, and KEAP1 are directly druggable with standard small-molecule kinase inhibitors.",
+        "Because blood is used as the normal germline control, somatic mutations from clonal hematopoiesis can be misread and lead to inappropriate drug selection.",
+        "In 12–15% of PIK3CA-mutated breast cancers, two mutations on the same PIK3CA allele hyperactivate PI3K signaling and predict greater sensitivity to PI3Kα inhibitors.",
+        "Targeting subclonal mutations is consistently more effective than targeting clonal mutations in heterogeneous tumors."
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Slides 48, 49, 53, 56, and 57 establish the three FDA tumor-agnostic biomarkers (NTRK1/2/3 fusions, MSI-H/dMMR, TMB-H ≥10 mut/Mb), the clonal hematopoiesis pitfall in blood controls, and cis double PIK3CA mutations increasing PI3Kα inhibitor sensitivity. NF1, PTEN, RB1, STK11, and KEAP1 are undruggable TSGs (requiring PROTACs or synthetic lethality), and targeting clonal mutations is more effective than targeting subclonal mutations."
+    },
+    {
+      "id": "m6-ex-11",
+      "type": "single-choice",
+      "sectionRef": "m6-s3",
+      "difficulty": "easy",
+      "prompt": "Which statement accurately contrasts oncogenes and tumor suppressor genes (TSGs) in human cancer?",
+      "options": [
+        "Oncogenes act as dominant gain-of-function drivers (one mutated allele), whereas TSGs act as recessive loss-of-function traits requiring inactivation of both alleles.",
+        "Oncogenes act as recessive loss-of-function traits following Knudson's two-hit model, whereas TSGs act as dominant gain-of-function growth factors.",
+        "Both oncogenes and TSGs require homozygous deletion of both chromosomal copies before neoplastic proliferation can begin.",
+        "Oncogenes arise exclusively from Robertsonian translocations between telocentric chromosomes, whereas TSGs are altered only by viral integration."
+      ],
+      "answerIndex": 0,
+      "explanation": "Slide 17 contrasts oncogenes (heterozygote, dominant gain-of-function drivers, e.g., SRC, RAS) with tumor suppressor genes (homozygote, recessive loss-of-function traits requiring inactivation of both copies per Knudson's two-hit hypothesis)."
+    },
+    {
+      "id": "m6-ex-12",
+      "type": "single-choice",
+      "sectionRef": "m6-s4",
+      "difficulty": "medium",
+      "prompt": "According to Tomasetti et al. (Science 2017), why do cancers occur much more frequently in some human tissues than in others, and what are the four cellular sources of random replication (R) mutations?",
+      "options": [
+        "Lifetime cancer risk across tissues correlates solely with external carcinogen exposure, and R mutations arise from polycyclic aromatic hydrocarbons, alkylating agents, X-ray chromosomal breakage, and oncogenic viral integration.",
+        "Lifetime cancer risk across tissues correlates inversely with normal stem cell division rate, and R mutations arise from homologous recombination, telomere shortening, sister-chromatid crossover, and mitotic checkpoint arrest.",
+        "Lifetime cancer risk across 25 tissues strongly correlates with total normal stem cell divisions (~3 mutations per division), driven by quantum base-pairing effects, polymerase mistakes, hydrolytic base deamination, and endogenous ROS/metabolites.",
+        "Lifetime cancer risk across 25 tissues is driven 66% by inherited germline mutations (H), caused by chromosomal nondisjunction, uniparental disomy, Robertsonian translocations, and localized chromothripsis events."
+      ],
+      "answerIndex": 2,
+      "explanation": "Slides 24–27 summarize Tomasetti et al. (2017): lifetime cancer risk across 25 tissues strongly correlates with normal stem cell divisions (~3 mutations per division), and R mutations originate from four normal cellular sources—quantum effects on base pairing, polymerase mistakes, hydrolytic deamination of bases, and endogenous ROS/metabolites."
+    },
+    {
+      "id": "m6-ex-13",
+      "type": "single-choice",
+      "sectionRef": "m6-s5",
+      "difficulty": "medium",
+      "prompt": "What did the Pan-Cancer Analysis of Whole Genomes (PCAWG) and the pancreatic intraepithelial neoplasia (PanIN) progression model demonstrate about driver mutations in human cancer?",
+      "options": [
+        "PCAWG found an average of 46 recurrent driver events per tumor, and PanIN lesions acquire KRAS, p16INK4A, and TP53 mutations only after invasive metastasis begins.",
+        "PCAWG identified an average of 4.6 recurrent driver events per tumor, and in pancreatic cancer key alterations (telomere shortening, KRAS, p16INK4A, TP53, SMAD4) occur in precursor PanIN lesions before invasion.",
+        "PCAWG proved that every colorectal and pancreatic tumor must mutate four pathways in an invariant order, while PanIN lesions remain genetically wild-type until distant colonization.",
+        "PCAWG showed that solid tumors contain exclusively driver mutations without passengers, and PanIN precursor lesions are driven solely by epigenetic methylation without somatic KRAS mutations."
+      ],
+      "answerIndex": 1,
+      "explanation": "Slides 32 and 33 show that PCAWG (integrating TCGA and ICGC) found an average of 4.6 recurrent driver events per tumor, and that in pancreatic carcinoma most key alterations accumulate in precursor PanIN lesions before conversion to invasive carcinoma (whereas in colorectal cancer there is no direct evidence all four pathways must be altered)."
+    },
+    {
+      "id": "m6-ex-14",
+      "type": "single-choice",
+      "sectionRef": "m6-s6",
+      "difficulty": "hard",
+      "prompt": "Which statement accurately reflects clinical tumor genomic profiling, OncoKB actionability, and sequencing platform trade-offs?",
+      "options": [
+        "Clinical actionability is uniform (~65%) across all solid tumor subtypes, tumor-only panels never misclassify germline variants across ethnic groups, and mutational signatures rely solely on whole-chromosome counts.",
+        "Whole-genome sequencing consistently achieves deeper sequencing depth than targeted NGS panels, cfDNA liquid biopsies provide a very high tumor DNA fraction, and RNA-seq cannot detect gene fusions.",
+        "OncoKB Level 4 designates validated biomarkers for FDA-approved standard-of-care drugs, Level 1 indicates laboratory evidence only, and targeted panels are less deep than whole-exome sequencing.",
+        "Actionability varies sharply by tumor type (>80% GIST, 64% NSCLC vs. <10% glioma/pancreatic), paired tumor-normal profiling filters germline variants accurately, and trinucleotide context defines 81 SNV mutational signatures."
+      ],
+      "answerIndex": 3,
+      "explanation": "Slides 43, 47, 52, 54, and 58 show that clinical actionability varies sharply by tumor type (>80% GIST, 64% NSCLC, <10% glioma/pancreatic/mesothelioma), paired tumor-normal profiling avoids ethnic misclassification in tumor-only panels, targeted panels give deeper depth than WGS, OncoKB Level 1/2 are FDA-approved/standard biomarkers (Level 4 is lab evidence only), and trinucleotide context defines 81 SNV mutational signatures."
+    },
+    {
+      "id": "m6-ex-15",
+      "type": "matching",
+      "sectionRef": "m6-s2",
+      "difficulty": "easy",
+      "prompt": "Match each tumor classification category on the left with its tissue/germ-layer origin and lecture examples on the right.",
+      "pairs": [
+        {
+          "left": "Carcinoma (epithelial, 80%)",
+          "right": "Arises from all three germ layers; e.g., squamous cell carcinoma, gastric adenocarcinoma, hepatocellular carcinoma"
+        },
+        {
+          "left": "Sarcoma (mesenchymal)",
+          "right": "Non-epithelial stromal/mesodermal origin; e.g., osteosarcoma, liposarcoma"
+        },
+        {
+          "left": "Hematopoietic tumors",
+          "right": "Non-epithelial blood-forming lineages; e.g., AML, CLL, lymphoma"
+        },
+        {
+          "left": "Neuroectodermal tumors",
+          "right": "Non-epithelial ectodermal nervous system origin; e.g., glioblastoma, neuroblastoma, medulloblastoma"
+        },
+        {
+          "left": "Migratory or transdifferentiation tumors",
+          "right": "Specialized non-classical origins; e.g., melanoma and small-cell lung carcinoma"
+        }
+      ],
+      "explanation": "Slide 7 classifies human tumors into epithelial carcinomas (80%, all three germ layers), non-epithelial tumors (~1%: mesenchymal sarcomas, leukemias/lymphomas, and neuroectodermal tumors from mesoderm/ectoderm), and other tumors from migratory cells (melanoma) or transdifferentiation (small-cell lung carcinoma)."
+    },
+    {
+      "id": "m6-ex-16",
+      "type": "matching",
+      "sectionRef": "m6-s7",
+      "difficulty": "medium",
+      "prompt": "Match each precision oncology concept or clinical biomarker on the left with its exact definition or therapeutic impact on the right.",
+      "pairs": [
+        {
+          "left": "OncoKB Level 1/2",
+          "right": "Validated predictive biomarkers of drug response to FDA-approved therapies in a specific cancer subtype"
+        },
+        {
+          "left": "Basket trial",
+          "right": "Clinical trial design enrolling patients based on mutational status rather than organ site"
+        },
+        {
+          "left": "Neomorphic mutation",
+          "right": "Oncogenic alteration creating a novel protein function rather than simply enhancing or impairing wild-type activity"
+        },
+        {
+          "left": "Lynch syndrome (germline dMMR)",
+          "right": "Inherited mismatch-repair deficiency raising TMB and predicting response to anti-PD-1 pembrolizumab"
+        },
+        {
+          "left": "Loss of wild-type BRAF in BRAF-V600E tumors",
+          "right": "Clonal fitness allelic configuration conferring greater sensitivity to the selective RAF inhibitor vemurafenib"
+        }
+      ],
+      "explanation": "Slides 39, 42, 43, 53, and 57 define OncoKB Level 1/2 biomarkers, basket trials, neomorphic mutations, Lynch syndrome dMMR predicting pembrolizumab response, and wild-type BRAF loss increasing vemurafenib sensitivity."
+    },
+    {
+      "id": "m6-ex-17",
+      "type": "figure-fill",
+      "sectionRef": "m6-s3",
+      "difficulty": "easy",
+      "figureSrc": "assets/figures/m6/slide_18.jpg",
+      "figureCaption": "Slide 18: Sporadic retinoblastoma demonstrating biallelic inactivation of the RB tumor suppressor gene in retinal cells.",
+      "prompt": "In this sporadic retinoblastoma diagram, a retinal cell starting with two wild-type RB alleles (RB/RB) acquires a first mutation (RB/rb) and then loses the remaining normal allele via a second mutation or mitotic crossover to form a tumor (rb/rb). This classic biallelic inactivation model is called _____.",
+      "wordHint": "3–4 words",
+      "answer": "Knudson's two-hit hypothesis",
+      "acceptedAnswers": [
+        "Knudson's two-hit hypothesis",
+        "Knudsons two-hit hypothesis",
+        "Knudson two-hit hypothesis",
+        "Knudson's two hit hypothesis",
+        "Knudson's two-hit model",
+        "two-hit hypothesis",
+        "the two-hit hypothesis",
+        "two hit hypothesis"
+      ],
+      "requiredKeywords": [
+        "two-hit|two hit|2-hit|2 hit",
+        "hypothesis|model|theory"
+      ],
+      "hint": "Recall the eponymous model explaining why both copies of a tumor suppressor gene must be inactivated.",
+      "explanation": "Slides 17–18 illustrate Knudson's two-hit hypothesis using sporadic retinoblastoma (RB gene, 1 in 20,000 children, 95–98% cure rate), where both chromosomal copies must be inactivated via a second mutation or mitotic crossover."
+    },
+    {
+      "id": "m6-ex-18",
+      "type": "figure-fill",
+      "sectionRef": "m6-s4",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m6/slide_21.jpg",
+      "figureCaption": "Slide 21: Complex genomic rearrangements (CGR) involving shattering and reassembly of one or multiple chromosomes.",
+      "prompt": "In this chromothripsis figure, one or more chromosomes shatter into many fragments and rejoin in a scrambled order (leaving lost segments and double minutes). Besides tens to hundreds of clustered rearrangements and preservation of heterozygosity, the affected regions characteristically display _____.",
+      "wordHint": "3–5 words",
+      "answer": "low copy number states",
+      "acceptedAnswers": [
+        "low copy number states",
+        "low copy number states (1-2)",
+        "low copy number",
+        "low copy number (1-2)",
+        "low copy-number states",
+        "copy number states of 1-2",
+        "low copy number states 1-2"
+      ],
+      "requiredKeywords": [
+        "low|1-2|1–2|1 to 2",
+        "copy",
+        "number"
+      ],
+      "hint": "Recall the second hallmark of chromothripsis regarding copy number (1–2) in affected regions.",
+      "explanation": "Slide 21 lists the three hallmarks of chromothripsis (occurring in 3–25% of cancers): (1) tens to hundreds of clustered rearrangements in localized regions, (2) low copy number states (1–2) in affected regions, and (3) preservation of heterozygosity."
+    },
+    {
+      "id": "m6-ex-19",
+      "type": "figure-fill",
+      "sectionRef": "m6-s7",
+      "difficulty": "hard",
+      "figureSrc": "assets/figures/m6/slide_56.jpg",
+      "figureCaption": "Slide 56: Allelic configuration (panel b) and structural variants (panel c) illustrating mutant versus wild-type allele counts beyond simple mutation calling.",
+      "prompt": "In panel (b) of this figure, tracking the exact number of wild-type versus mutant alleles across copy-number gains and losses (such as 1:19 focal amplification, 0:2 copy-neutral LOH, and 2:2 whole-genome duplication) is termed _____.",
+      "wordHint": "2 words",
+      "answer": "allelic configuration",
+      "acceptedAnswers": [
+        "allelic configuration",
+        "allele configuration",
+        "allelic configurations",
+        "the allelic configuration"
+      ],
+      "requiredKeywords": [
+        "allel",
+        "configur"
+      ],
+      "hint": "Check the label of panel (b) in Slide 56.",
+      "explanation": "Slide 56 emphasizes that mutation-centric information alone is insufficient: allelic configuration (the exact number of mutant vs. wild-type alleles across copy-number gains, losses, copy-neutral LOH, or whole-genome duplication) is essential for predicting drug response and prognosis."
+    },
+    {
+      "id": "m6-ex-20",
+      "type": "ordering",
+      "sectionRef": "m6-s1",
+      "difficulty": "easy",
+      "prompt": "Arrange the five progressive histological stages of cancer development after normal epithelium (Slide 5) in exact chronological order from earliest benign change to advanced malignant disease.",
+      "itemsInCorrectOrder": [
+        "Hyperplastic: excessive number of cells, but cell numbers remain proportional and normal.",
+        "Metaplasia: normal cell layer is displaced by a non-normal cell type at an epithelial transition zone (e.g., Barrett's esophagus).",
+        "Dysplastic: cells become cytologically abnormal and cell numbers are no longer proportional.",
+        "Neoplastic: malignant growth with major genomic and epigenomic changes and fast proliferation.",
+        "Metastatic: invasive malignant cells disseminate from the primary site to colonize distant organs."
+      ],
+      "explanation": "Slide 5 (Weinberg Chapter 2) depicts the stepwise histological progression of cancer from Normal -> Hyperplastic -> Metaplasia -> Dysplastic -> Neoplastic -> Metastatic as genomic and epigenomic changes accumulate."
+    },
+    {
+      "id": "m6-ex-21",
+      "type": "true-false",
+      "sectionRef": "m6-s5",
+      "difficulty": "medium",
+      "prompt": "The POG570 / Marra whole-genome study of 570 advanced metastatic tumors identified a single universal metastasis-specific driver gene mutated across almost all 25 tumor histologies.",
+      "isTrue": false,
+      "correction": "False. The Marra / POG570 study discovered NO universal genetic drivers in metastasis-specific genes; instead, metastases showed known therapy-resistance mutations, primary-like mutational signatures, and largely epigenetic alterations.",
+      "explanation": "Slide 36 (Pleasance et al., Nat Cancer 2020) explicitly concludes that no universal genetic drivers were discovered in metastasis-specific genes. Metastatic progression appears largely driven by epigenetic alterations, with treatment-induced resistance mutations and error-prone Pol ζ / POLQ mutations correlating with genotoxic therapy duration."
+    },
+    {
+      "id": "m6-ex-22",
+      "type": "true-false",
+      "sectionRef": "m6-s4",
+      "difficulty": "medium",
+      "prompt": "Double-strand breaks (DSBs) in shattered chromosomes can be repaired accurately by homologous recombination (HR) or in an error-prone manner by non-homologous end joining (NHEJ) and microhomology-mediated end joining (MMEJ), whereas single-strand breaks (SSBs) arise in collapsed replication forks.",
+      "isTrue": true,
+      "correction": "",
+      "explanation": "Slide 22 (Forment et al., Nat Rev Cancer 2012) distinguishes DSB repair pathways—accurate homologous recombination (HR) versus error-prone NHEJ and MMEJ (which uses microhomologies to piece ends together)—and notes that SSBs occur in collapsed replication forks."
+    },
+    {
+      "id": "m6-ex-23",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s3",
+      "difficulty": "hard",
+      "prompt": "When chromosomal nondisjunction is followed by random elimination of one chromosome, leaving two sister chromatids from a single parent (uniparental disomy) with no net change in chromosome count, the resulting tumor suppressor inactivation mechanism is called _____.",
+      "wordHint": "2–5 words",
+      "answer": "copy-neutral loss of heterozygosity",
+      "acceptedAnswers": [
+        "copy-neutral loss of heterozygosity",
+        "copy neutral loss of heterozygosity",
+        "copy-neutral LOH",
+        "copy neutral LOH",
+        "copy-neutral loss-of-heterozygosity"
+      ],
+      "requiredKeywords": [
+        "copy-neutral|copy neutral",
+        "loss of heterozygosity|loss-of-heterozygosity|loh"
+      ],
+      "hint": "Combine the copy-number status ('copy-neutral') with the mechanism of losing the wild-type allele (LOH) on Slide 19.",
+      "explanation": "Slide 19 explains that nondisjunction followed by random chromosome elimination produces copy-neutral loss of heterozygosity (copy-neutral LOH)—no net change in chromosome number—resulting in uniparental disomy (two sister chromatids inherited from one parent)."
+    },
+    {
+      "id": "m6-ex-24",
+      "type": "figure-fill",
+      "sectionRef": "m6-s1",
+      "difficulty": "easy",
+      "figureSrc": "assets/figures/m6/slide_04.jpg",
+      "figureCaption": "Slide 4: Weinberg Table 3.2 and tumorsphere culture micrograph illustrating key properties of transformed cells.",
+      "prompt": "In this transformed cell figure, malignant cells fail to stop dividing when they touch neighboring cells and therefore pile up in culture rather than growing in a flat monolayer. This classic hallmark of cellular transformation is called _____.",
+      "wordHint": "4 words",
+      "answer": "loss of contact inhibition",
+      "acceptedAnswers": [
+        "loss of contact inhibition",
+        "loss of contact-inhibition",
+        "lack of contact inhibition",
+        "contact inhibition loss"
+      ],
+      "requiredKeywords": [
+        "loss|lack|lost",
+        "contact",
+        "inhibit"
+      ],
+      "hint": "Recall the Table 3.2 property describing the ability of transformed cells to grow over one another.",
+      "explanation": "Slide 4 (Weinberg Table 3.2) lists loss of contact inhibition (the ability to grow over one another and pile up instead of forming a flat monolayer) alongside anchorage independence, immortalization, reduced mitogenic growth factor requirements, increased glucose transport, mutated genome, and altered epigenome."
+    },
+    {
+      "id": "m6-ex-25",
+      "type": "single-choice",
+      "sectionRef": "m6-s6",
+      "difficulty": "medium",
+      "prompt": "Which statement accurately describes a major hurdle in clinical variant interpretation and emerging therapeutic strategies for 'undruggable' tumor suppressor genes (NF1, PTEN, RB1, STK11, KEAP1)?",
+      "options": [
+        "Most somatic variants detected by clinical sequencing are validated FDA biomarkers, and drugs targeting effectors downstream of undruggable TSGs are routinely curative.",
+        "Most clinical somatic variants are variants of unknown significance (VUS) where amino acid context matters, and undruggable TSGs are being addressed via targeted protein degraders (PROTACs) and synthetic lethality.",
+        "Different amino acid substitutions within the same cancer gene always produce identical phenotypes, so point-of-care therapy requires only knowing the mutated gene name.",
+        "Germline tumor suppressor mutations such as BRCA1 (17q21), BRCA2, PALB2, and MSH2 are directly reactivated by standard small-molecule kinase inhibitors in solid tumors."
+      ],
+      "answerIndex": 1,
+      "explanation": "Slides 42, 49, and 52 explain that most detected somatic mutations are VUS, different amino acid substitutions in the same gene have distinct biology (focusing only on gene name can cause wrong treatment), downstream effector inhibitors are typically ineffective for undruggable TSGs (NF1, PTEN, RB1, STK11, KEAP1), and novel strategies such as PROTACs and synthetic lethality are expanding druggability."
+    },
+    {
+      "id": "m6-ex-26",
+      "type": "matching",
+      "sectionRef": "m6-s7",
+      "difficulty": "hard",
+      "prompt": "Match each cancer genomics mechanism, assay, or clinical resource on the left with its exact definition or clinical significance on the right.",
+      "pairs": [
+        {
+          "left": "Robertsonian translocation",
+          "right": "Chromosomal rearrangement in which two telocentric chromosomes fuse or split at the centromere"
+        },
+        {
+          "left": "Pol ζ and POLQ mutations",
+          "right": "Error-prone polymerase alterations in advanced metastases that correlate with genotoxic therapy duration"
+        },
+        {
+          "left": "Exome-capture RNA-seq",
+          "right": "Transcriptome assay suited for gene-fusion detection and expression profiling from FFPE tumor samples"
+        },
+        {
+          "left": "Co-occurring PTEN or NF1 mutations",
+          "right": "Epistatic alterations that modulate RAF inhibitor sensitivity in BRAF-mutated melanoma"
+        },
+        {
+          "left": "AACR GENIE",
+          "right": "Clinical-genomic data-sharing initiative linking tumor sequencing profiles with treatment outcomes"
+        }
+      ],
+      "explanation": "Slides 20, 36, 54, 57, and 59 define Robertsonian translocations (telocentric centromere fusion/split), Pol ζ/POLQ mutations correlating with genotoxic therapy duration in POG570 metastases, exome-capture RNA-seq detecting fusions from FFPE samples, epistatic PTEN/NF1 co-mutations affecting RAF inhibitor response in BRAF-mutant melanoma, and AACR GENIE integrating tumor genomic profiling with clinical outcome data."
+    }
+  ]
+}

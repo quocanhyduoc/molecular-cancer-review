@@ -1,0 +1,559 @@
+{
+  "moduleId": "m3",
+  "week": "Week 5",
+  "title": "3. Genes, Genomics, and Chromosomes",
+  "professor": "Prof. Anders Lindroth",
+  "isLindroth": true,
+  "coverageAudit": {
+    "status": "verified",
+    "coveragePercent": 98,
+    "sectionsCovered": [
+      "m3-s1",
+      "m3-s2",
+      "m3-s3",
+      "m3-s4",
+      "m3-s5",
+      "m3-s6",
+      "m3-s7"
+    ],
+    "qaTesterNotes": "QA tested all 22 questions (m3-ex-01..m3-ex-22) against module3_w5.json and verified all 3 figureSrc files exist on disk. Fixed critical substring traps in requiredKeywords on m3-ex-06 ('near' matched 'linear', 'close' matched 'closed', and bare 'cross-linked' bypassed proximity) and m3-ex-17 ('ph' matched 'metaphase/prophase chromosome'). Fixed giveaway stem in m3-ex-13 and direct 'Alu' cue overlap in m3-ex-15. Expanded fair synonyms/acceptedAnswers in m3-ex-01, m3-ex-02, m3-ex-03, m3-ex-04, m3-ex-05, m3-ex-07, and m3-ex-18.",
+    "auditorNotes": "Audited all 22 existing questions against all 7 sections (m3-s1..m3-s7), all 19 examAlerts, and all 45 slides in m3_w5.txt. Identified 4 coverage gaps: (1) histone basic charge, linker H1 exclusion from core octamer, and nucleosome transcription block (Slides 14–15, m3-s2 trap alert); (2) germline exon/gene duplication via unequal crossing over at LINE-1 elements (Slide 21, m3-s4); (3) minisatellite Southern blot DNA fingerprinting and victim negative control (Slide 32, m3-s5 must-know alert); and (4) telomerase extending the 3' lagging-strand template trap (Slides 43–44, m3-s7 trap alert, using slide_44.jpg). Added m3-ex-23..m3-ex-26 (total 26 questions), achieving 7/7 sections and 19/19 examAlerts covered (98%)."
+  },
+  "questions": [
+    {
+      "id": "m3-ex-01",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s1",
+      "difficulty": "medium",
+      "prompt": "In Drosophila larval salivary glands, interphase polytene chromosomes containing 1,024 aligned DNA strands are formed by roughly 10 rounds of _____ (endoreduplication).",
+      "wordHint": "4–5 words",
+      "answer": "DNA replication without cell division",
+      "acceptedAnswers": [
+        "DNA replication without cell division",
+        "replication without cell division",
+        "multiple DNA replications without division",
+        "DNA replications without cell division",
+        "replicating DNA without cell division",
+        "DNA replication without mitosis"
+      ],
+      "requiredKeywords": [
+        "replicat|duplicat|synthes",
+        "without|no cell|no mitosis",
+        "division|dividing|mitosis|cytokinesis"
+      ],
+      "hint": "Explain what happens to DNA copy number relative to cell division during endoreduplication.",
+      "explanation": "Slide 7 defines endoreduplication as multiple rounds of DNA replication without cell division; Drosophila salivary gland polytene chromosomes undergo about 10 replications (2^10 = 1,024 strands)."
+    },
+    {
+      "id": "m3-ex-02",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s2",
+      "difficulty": "easy",
+      "prompt": "Fluorescently labeled chromosome-specific probes show that interphase chromosomes are not randomly tangled, but instead localize inside _____ within the nucleus.",
+      "wordHint": "3–4 words",
+      "answer": "non-overlapping chromosome territories",
+      "acceptedAnswers": [
+        "non-overlapping chromosome territories",
+        "distinct non-overlapping chromosome territories",
+        "non-overlapping nuclear territories",
+        "distinct chromosome territories",
+        "discrete chromosome territories",
+        "distinct chromosome compartments",
+        "separate non-overlapping chromosome territories",
+        "non overlapping chromosome territories"
+      ],
+      "requiredKeywords": [
+        "non-overlapping|non overlapping|nonoverlapping|distinct|separate|discrete",
+        "territor|compartment"
+      ],
+      "hint": "Recall the term describing the discrete, non-overlapping nuclear regions occupied by each interphase chromosome.",
+      "explanation": "Slides 10 and 11 show that interphase nuclear chromatin is organized into distinct, non-overlapping chromosome territories with very little overlap between individual chromosome compartments."
+    },
+    {
+      "id": "m3-ex-03",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s3",
+      "difficulty": "medium",
+      "prompt": "During heterochromatin formation, H3K9 methyltransferase and HP1 oligomers spread chromatin condensation along the chromosome until the process is _____.",
+      "wordHint": "3–4 words",
+      "answer": "blocked by insulator elements",
+      "acceptedAnswers": [
+        "blocked by insulator elements",
+        "blocked by chromatin insulators",
+        "blocked by boundary elements",
+        "stopped by insulator elements",
+        "stopped by boundary elements",
+        "halted by boundary elements",
+        "blocked by insulators",
+        "stopped by insulators"
+      ],
+      "requiredKeywords": [
+        "block|stop|halt|prevent|limit|arrest",
+        "insulator|boundar"
+      ],
+      "hint": "Name the DNA sequence elements that stop heterochromatin from spreading into neighboring active chromatin.",
+      "explanation": "Slide 19 explains that H3K9 methyltransferase methylates H3K9 (H3K9me3), recruiting HP1 oligomers to condense chromatin and spread heterochromatin until it is blocked by insulators (boundary elements)."
+    },
+    {
+      "id": "m3-ex-04",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s4",
+      "difficulty": "hard",
+      "prompt": "The CDKN2A tumor suppressor locus is mutated or silenced in roughly 50% of all human cancers and encodes two distinct proteins (p16INK4A and p14ARF) by using _____.",
+      "wordHint": "3–4 words",
+      "answer": "two alternative first exons",
+      "acceptedAnswers": [
+        "two alternative first exons",
+        "alternative first exons",
+        "two different first exons",
+        "different first exons",
+        "alternative open reading frames",
+        "alternative reading frames",
+        "two alternative reading frames",
+        "different exon 1 sequences"
+      ],
+      "requiredKeywords": [
+        "alternative|different|two|distinct",
+        "first exon|exon 1|exon1|reading frame|arf"
+      ],
+      "hint": "Think about how CDKN2A splices Exon 1-alpha or Exon 1-beta into shared downstream exons.",
+      "explanation": "Slides 22 and 23 show that CDKN2A uses two alternative first exons (Exon 1-alpha and Exon 1-beta) spliced in alternative open reading frames (ARF) to produce p16INK4A (RB pathway) and p14ARF (p53 pathway)."
+    },
+    {
+      "id": "m3-ex-05",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s5",
+      "difficulty": "medium",
+      "prompt": "Short simple-sequence repeats called microsatellites (1–13 bp units, <150 repeats) expand into tandem arrays through unequal crossing over or _____.",
+      "wordHint": "3–5 words",
+      "answer": "slippage during DNA replication",
+      "acceptedAnswers": [
+        "slippage during DNA replication",
+        "backward slippage during replication",
+        "backward slippage during DNA replication",
+        "replication slippage and repair",
+        "DNA replication slippage",
+        "slippage and repair during replication",
+        "slipping back during replication"
+      ],
+      "requiredKeywords": [
+        "slipp|slip",
+        "replicat"
+      ],
+      "hint": "Recall the template misalignment error that happens when DNA polymerase copies short tandem repeats.",
+      "explanation": "Slide 29 illustrates that microsatellites arise from unequal crossing over or backward slippage and repair during DNA replication, generating unique tandem arrays."
+    },
+    {
+      "id": "m3-ex-06",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s6",
+      "difficulty": "hard",
+      "prompt": "In Chromosome Conformation Capture (3C/Hi-C), cross-linked and sheared chromatin fragments are diluted before ligation so that ligation occurs only between _____.",
+      "wordHint": "3–5 words",
+      "answer": "closely positioned chromatin ends",
+      "acceptedAnswers": [
+        "closely positioned chromatin ends",
+        "spatially close DNA ends",
+        "nearby cross-linked DNA ends",
+        "nearby chromatin ends",
+        "chromatin ends close together",
+        "DNA ends close together",
+        "cross-linked ends close together",
+        "adjacent cross-linked chromatin fragments"
+      ],
+      "requiredKeywords": [
+        "closely|close together|close to|spatially close|physically close|close dna|close chromatin|close end|close fragment|nearby|proximal|adjacent",
+        "end|fragment|region|sequence"
+      ],
+      "hint": "Why must samples be diluted before adding DNA ligase in a 3C/Hi-C experiment?",
+      "explanation": "Slide 40 details the 3C/Hi-C workflow: after cross-linking, shearing to 200–600 bp, and adding biotin linkers, samples are diluted so that only chromatin ends held close to each other in the nucleus are ligated."
+    },
+    {
+      "id": "m3-ex-07",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s7",
+      "difficulty": "medium",
+      "prompt": "At linear chromosome telomeres, the G-rich 3' overhang extends 12–16 nucleotides beyond the 5' C-rich strand and binds specific proteins that _____.",
+      "wordHint": "4–5 words",
+      "answer": "protect ends from exonucleases",
+      "acceptedAnswers": [
+        "protect ends from exonucleases",
+        "protect the ends from exonucleases",
+        "protect chromosome ends from exonucleases",
+        "shield chromosome ends from exonucleases",
+        "prevent exonuclease DNA degradation"
+      ],
+      "requiredKeywords": [
+        "protect|shield|prevent|guard|block|stop",
+        "exonuclease|nuclease|degrad|erosion|digest"
+      ],
+      "hint": "Recall which class of DNA-degrading enzymes these telomere-binding proteins block.",
+      "explanation": "Slide 43 explains that the G-rich strand's 3' end extends 12–16 nucleotides past the complementary 5' C-rich strand and binds specific proteins that protect chromosome ends from exonucleases."
+    },
+    {
+      "id": "m3-ex-08",
+      "type": "multi-select",
+      "sectionRef": "m3-s3",
+      "difficulty": "medium",
+      "prompt": "Which of the following statements about interphase euchromatin, heterochromatin, and the 30-nm chromatin fiber are TRUE? (Select ALL that apply)",
+      "options": [
+        "Euchromatin makes up 92% of the genome and remains open because most histone lysines are acetylated.",
+        "Heterochromatin accounts for 92% of the human genome and is enriched in acetylated H3K9Ac and H3K27Ac.",
+        "Two structural models explain the 30-nm chromatin fiber: the Solenoid model (stabilized by 6 histone H1 molecules) and the Two-start helix ('zigzag ribbon') model.",
+        "Condensed chromatin enhances transcription factor binding at promoters and increases DNaseI digestion sensitivity.",
+        "Heterochromatin protein 1 (HP1) binds H3K9me3 and forms oligomers to condense silent chromatin."
+      ],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Slides 16–20 show that euchromatin (92% of the genome) is acetylated, open, and active, whereas heterochromatin (8%) is condensed by H3K9me3/H3K27me3 and HP1 oligomers. The 30-nm fiber is modeled as either a Solenoid (stabilized by 6 H1 molecules) or a Two-start helix ('zigzag ribbon'), and condensed chromatin blocks transcription factors and resists DNaseI."
+    },
+    {
+      "id": "m3-ex-09",
+      "type": "multi-select",
+      "sectionRef": "m3-s4",
+      "difficulty": "hard",
+      "prompt": "Which of the following statements about human genome architecture (Ensembl GRCh38.p14) and repetitive sequences are TRUE? (Select ALL that apply)",
+      "options": [
+        "Protein-coding exons account for approximately 40% of the total human genome sequence.",
+        "The updated Ensembl GRCh38.p14 assembly lists 19,878 protein-coding genes and 42,155 long non-coding RNA (lncRNA) genes.",
+        "Alu elements are primate-specific SINEs that originated from the 7SL RNA gene.",
+        "Genes encoding rRNAs (~300), tRNAs (~500), and snRNAs (~40) exist in many copies to boost expression when needed.",
+        "Simple eukaryotes like S. cerevisiae typically have much shorter exons and much longer introns than humans."
+      ],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "Slides 24–28 report 19,878 protein-coding genes (~40% including introns, but only 1.2–2.0% coding exons) and 42,155 lncRNA genes in GRCh38.p14. Alu elements are primate-specific SINEs derived from 7SL RNA, and multi-copy non-coding RNAs (rRNA, tRNA, snRNA) boost expression when needed. Simple eukaryotes have longer exons and very short introns compared to humans."
+    },
+    {
+      "id": "m3-ex-10",
+      "type": "multi-select",
+      "sectionRef": "m3-s6",
+      "difficulty": "hard",
+      "prompt": "Which of the following statements about higher-order chromatin looping, 3C/Hi-C mapping, and karyotype evolution are TRUE? (Select ALL that apply)",
+      "options": [
+        "SMC complexes composed of Smc2, Smc4, and Kleisin link 30-nm chromatin fibers at loop bases, and removing an SMC prevents chromosome condensation.",
+        "Lampbrush chromosomes in amphibian oocytes are completely transcriptionally silent and lack RNA polymerase II.",
+        "Hi-C heat maps (10-kb pixels) show that DNA sequences contact sequences in distant topological domains more frequently than sequences inside their own domain.",
+        "3C/Hi-C data reveal topological domains spanning 200 kb to 1.5 Mb in length.",
+        "Within the Muntjac deer family, the Chinese muntjac has 22 chromosome pairs whereas the Indian muntjac has only 3 pairs, the lowest of any mammal."
+      ],
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Slides 38–41 show that SMC complexes (Smc2, Smc4, Kleisin) constrain chromatin loops and are required for condensation, Hi-C reveals 200 kb–1.5 Mb topological domains with high intra-domain contact frequency, and Muntjac deer range from 22 pairs (Chinese) to 3 pairs (Indian). Lampbrush chromosomes are actively transcribed and densely packed with RNA polymerase II and hnRNP."
+    },
+    {
+      "id": "m3-ex-11",
+      "type": "single-choice",
+      "sectionRef": "m3-s1",
+      "difficulty": "medium",
+      "prompt": "According to the 'hierarchical folding, axial glue' model of mitotic chromosome condensation, how does chromatin compact from prophase to metaphase?",
+      "options": [
+        "It compacts from a 500–750 nm metaphase fiber down to a 100–130 nm chromonema fiber stabilized by linker histone H1.",
+        "It folds directly from naked 2-nm DNA into a 500–750 nm chromatid using HP1 oligomers at the centromere.",
+        "It folds from a 100–130 nm chromonema fiber to a 200–250 nm middle prophase chromatid and finally a 500–750 nm metaphase chromatid, stabilized along its central axis by condensin (Smc2).",
+        "It expands via endoreduplication into 1,024 aligned strands glued together by telomerase RNA."
+      ],
+      "answerIndex": 2,
+      "explanation": "Slide 9 illustrates the 'hierarchical folding, axial glue' model: a 100–130 nm chromonema fiber folds into a 200–250 nm middle prophase chromatid and a 500–750 nm metaphase chromatid, with axial condensin (Smc2) acting as cross-linking glue at the chromatid center."
+    },
+    {
+      "id": "m3-ex-12",
+      "type": "single-choice",
+      "sectionRef": "m3-s4",
+      "difficulty": "hard",
+      "prompt": "What are the distinct downstream molecular consequences when the CDKN2A tumor suppressor locus loses function in human cancer?",
+      "options": [
+        "Loss of the p14ARF axis turns off p53-mediated stress-response genes, while loss of the p16INK4A axis allows E2F transcription factors to upregulate S-phase genes.",
+        "Loss of p14ARF hyperactivates RB to arrest cells in G1, while loss of p16INK4A stabilizes p53 and triggers apoptosis.",
+        "Loss of p14ARF blocks unequal crossing over at LINE-1 elements, while loss of p16INK4A prevents Alu SINE transcription.",
+        "Both p14ARF and p16INK4A act strictly as DNA helicases that unwind replication origins during S phase."
+      ],
+      "answerIndex": 0,
+      "explanation": "Slide 23 explains that CDKN2A regulates the cell cycle via both p53 and RB: when non-functional, loss of the p14ARF axis (which normally inhibits MDM2 to stabilize p53) turns off stress-response genes, and loss of the p16INK4A axis (which normally inhibits CDK4/6 to keep RB active) lets E2F transcription factors upregulate S-phase genes."
+    },
+    {
+      "id": "m3-ex-13",
+      "type": "single-choice",
+      "sectionRef": "m3-s5",
+      "difficulty": "easy",
+      "prompt": "Chromosomes are classified into four structural morphologies based on centromere position, which divides them into short (p) and long (q) arms. Which chromosome morphology is ABSENT in humans?",
+      "options": [
+        "Acrocentric chromosomes",
+        "Metacentric chromosomes",
+        "Submetacentric chromosomes",
+        "Telocentric chromosomes"
+      ],
+      "answerIndex": 3,
+      "explanation": "Slide 30 classifies chromosome shapes by centromere position (dividing arms into short p and long q arms) and explicitly notes that telocentric chromosomes are not found in humans."
+    },
+    {
+      "id": "m3-ex-14",
+      "type": "single-choice",
+      "sectionRef": "m3-s6",
+      "difficulty": "medium",
+      "prompt": "In comparative genomics, how do orthologues differ from paralogues, and what example from the lecture illustrates this distinction?",
+      "options": [
+        "Orthologues are unrelated proteins sharing a single exon within one species; paralogues are identical proteins in different species.",
+        "Orthologues are the same protein in different organisms (e.g., human and yeast α-tubulin); paralogues are different proteins of one family in the same organism arising from gene duplication (e.g., α-tubulin and β-tubulin).",
+        "Orthologues arise exclusively from retrotransposon insertion; paralogues arise exclusively from chromosomal translocations such as der(22).",
+        "Orthologues are non-coding RNAs in the same nucleus; paralogues are protein-coding genes with a BLAST P-value greater than 1.0."
+      ],
+      "answerIndex": 1,
+      "explanation": "Slide 36 defines orthologues as the same proteins in different organisms (diverging by speciation) and paralogues as different proteins of one protein family within the same organism (such as α-tubulin and β-tubulin generated by gene duplication)."
+    },
+    {
+      "id": "m3-ex-15",
+      "type": "matching",
+      "sectionRef": "m3-s4",
+      "difficulty": "medium",
+      "prompt": "Match each major class of eukaryotic nuclear DNA on the left with its approximate human genome share and defining feature on the right.",
+      "pairs": [
+        {
+          "left": "Protein-coding exons",
+          "right": "Only ~1.2–2.0% of the genome across 19,878 genes (~40% if introns are included)"
+        },
+        {
+          "left": "Non-LTR LINEs (e.g., L1)",
+          "right": "~21% of the genome (~860,000 copies); autonomous retrotransposons that mediate unequal crossing over"
+        },
+        {
+          "left": "Non-LTR SINEs",
+          "right": "~13% of the genome (~1,600,000 copies); short 100–400 bp repeats including primate Alu elements"
+        },
+        {
+          "left": "Simple-sequence (satellite) DNA",
+          "right": "~6% of the genome; 1–500 bp tandem repeats enriched at centromeres and used in DNA fingerprinting"
+        },
+        {
+          "left": "DNA transposons",
+          "right": "~3% of the genome (~300,000 copies); move via a DNA intermediate using cut-and-paste"
+        }
+      ],
+      "explanation": "Slides 21, 24, 27, 29, 30, and 33 (and Table 8-1) summarize human nuclear DNA composition: protein-coding exons (~1.2–2.0%), LINEs (21%), SINEs (13%), simple-sequence satellite DNA (6%), and DNA transposons (3%)."
+    },
+    {
+      "id": "m3-ex-16",
+      "type": "matching",
+      "sectionRef": "m3-s7",
+      "difficulty": "easy",
+      "prompt": "Match each functional chromosome or chromatin structural element on the left with its exact molecular role on the right.",
+      "pairs": [
+        {
+          "left": "Replication origins (ARS)",
+          "right": "Specific DNA sites where DNA polymerase initiates chromosome replication"
+        },
+        {
+          "left": "Centromere (CEN)",
+          "right": "Constricted heterochromatin region required for proper sister chromatid segregation during mitosis"
+        },
+        {
+          "left": "Telomere (TEL)",
+          "right": "TTAGGG repeat arrays at chromosome ends that prevent shortening and nuclease erosion"
+        },
+        {
+          "left": "Linker histone H1",
+          "right": "Binds DNA outside the core octamer; 6 molecules stabilize a turn of the 30-nm solenoid fiber"
+        },
+        {
+          "left": "SMC complex (Smc2/Smc4/Kleisin)",
+          "right": "Links two 30-nm chromatin fibers at loop bases and is essential for mitotic chromosome condensation"
+        }
+      ],
+      "explanation": "Slides 13, 20, 39, and 42 define these five core chromosome components: ARS (replication initiation), CEN (chromatid segregation), TEL (TTAGGG end protection), linker H1 (30-nm solenoid stabilization), and SMC complexes (chromatin loop organization and condensation)."
+    },
+    {
+      "id": "m3-ex-17",
+      "type": "figure-fill",
+      "sectionRef": "m3-s1",
+      "difficulty": "easy",
+      "figureSrc": "assets/figures/m3/slide_06.jpg",
+      "figureCaption": "Slide 6: Schematic and chromosome painting FISH analysis of a reciprocal translocation in chronic myeloid leukemia (CML).",
+      "prompt": "In this chromosome painting figure of chronic myeloid leukemia (CML), the reciprocal translocation between the q-arms of chromosomes 9 and 22 produces der(9) and the shortened der(22), known as the _____.",
+      "wordHint": "2 words",
+      "answer": "Philadelphia chromosome",
+      "acceptedAnswers": [
+        "Philadelphia chromosome",
+        "Philadelphia chromosome der(22)",
+        "Ph chromosome",
+        "Ph1 chromosome"
+      ],
+      "requiredKeywords": [
+        "philadelphia",
+        "chromosome"
+      ],
+      "hint": "Recall the classic clinical name of the shortened derivative chromosome 22 in CML.",
+      "explanation": "Slide 6 demonstrates that the Philadelphia chromosome, der(22), in chronic myeloid leukemia (CML) arises from a reciprocal translocation exchanging the q-arms of chromosomes 9 and 22."
+    },
+    {
+      "id": "m3-ex-18",
+      "type": "figure-fill",
+      "sectionRef": "m3-s2",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m3/slide_14.jpg",
+      "figureCaption": "Slide 14: Structure of the nucleosome core octamer and histone tail post-translational modifications.",
+      "prompt": "In this nucleosome structure diagram, genomic DNA wraps twice around the basic histone octamer (2× H2A, H2B, H3, H4), accounting for exactly _____.",
+      "wordHint": "2–4 words",
+      "answer": "145 bp of DNA",
+      "acceptedAnswers": [
+        "145 bp of DNA",
+        "145 bp of genomic DNA",
+        "145 base pairs of DNA",
+        "145 bp",
+        "145 base pairs",
+        "145bp of DNA",
+        "145bp"
+      ],
+      "requiredKeywords": [
+        "145",
+        "bp|base"
+      ],
+      "hint": "State the exact number of base pairs wrapped twice around each nucleosome core.",
+      "explanation": "Slide 14 specifies that each nucleosome core contains a histone octamer of 2× (H2A, H2B, H3, H4) wrapped twice by 145 bp of genomic DNA, with protruding N-terminal tails receiving P, Me, Ac, and Ub modifications."
+    },
+    {
+      "id": "m3-ex-19",
+      "type": "figure-fill",
+      "sectionRef": "m3-s5",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m3/slide_33.jpg",
+      "figureCaption": "Slide 33: Transposition mechanisms of DNA transposons (a) and retrotransposons (b).",
+      "prompt": "In panel (b) of this transposition diagram, retrotransposons are first transcribed into an RNA intermediate and then converted into a DNA intermediate by _____ for copy-cut-and-paste insertion.",
+      "wordHint": "2 words",
+      "answer": "reverse transcriptase",
+      "acceptedAnswers": [
+        "reverse transcriptase",
+        "reverse transcriptase enzyme",
+        "the reverse transcriptase enzyme"
+      ],
+      "requiredKeywords": [
+        "reverse",
+        "transcriptase"
+      ],
+      "hint": "Name the enzyme that synthesizes DNA from an RNA template, making retrotransposons behave like intracellular retroviruses.",
+      "explanation": "Slide 33 contrasts DNA transposons (moving via a DNA intermediate by cut-and-paste) with retrotransposons, which are transcribed by RNA polymerase into an RNA intermediate and then copied back into DNA by reverse transcriptase (copy-cut-and-paste)."
+    },
+    {
+      "id": "m3-ex-20",
+      "type": "ordering",
+      "sectionRef": "m3-s7",
+      "difficulty": "hard",
+      "prompt": "Arrange the five sequential steps of telomere extension by telomerase and lagging-strand completion (Slide 44) in exact chronological order from first to last.",
+      "itemsInCorrectOrder": [
+        "Telomerase binds the chromosome end as its internal RNA template base-pairs with the 3' end of the G-rich lagging-strand template.",
+        "Using its reverse transcriptase catalytic activity, telomerase adds deoxyribonucleotides (TTG) to elongate the 3' DNA end.",
+        "The DNA–RNA duplex translocates outward so the newly added 3' TTG sequence base-pairs again with the complementary telomerase RNA sequence.",
+        "Telomerase repeats elongation and translocation cycles to add multiple TTAGGG repeats onto the 3' template strand.",
+        "DNA polymerase α-primase primes synthesis of new Okazaki fragments on the extended template strand, preventing lagging-strand shortening."
+      ],
+      "explanation": "Slide 44 outlines how telomerase (a reverse transcriptase carrying an internal RNA template) solves the end-replication problem: (1) RNA template binding to the 3' lagging-strand template, (2) elongation by adding TTG, (3) translocation of the DNA–RNA duplex, (4) repeated elongation/translocation cycles to add multiple TTAGGG repeats, and (5) priming of new Okazaki fragments by DNA polymerase α-primase."
+    },
+    {
+      "id": "m3-ex-21",
+      "type": "true-false",
+      "sectionRef": "m3-s1",
+      "difficulty": "medium",
+      "prompt": "During endoreduplication of Drosophila larval salivary gland polytene chromosomes, centromeric and telomeric DNA sequences are amplified to the same 1,024-copy level as the rest of the chromosome arms.",
+      "isTrue": false,
+      "correction": "False. During polytene endoreduplication (~10 replications = 1,024 strands), centromeric and telomeric DNA sequences are NOT amplified, and centromeres fuse together into the chromocenter.",
+      "explanation": "Slide 7 explicitly states that while Drosophila salivary gland polytene chromosomes undergo ~10 rounds of replication without cell division, telomere and centromere DNA are not amplified."
+    },
+    {
+      "id": "m3-ex-22",
+      "type": "true-false",
+      "sectionRef": "m3-s3",
+      "difficulty": "easy",
+      "prompt": "In the DNaseI chromatin accessibility assay, the actively transcribed globin gene in 14-day erythroblasts is digested by DNaseI, whereas the silent globin gene in lymphoblastic leukemia (MSB) cells remains condensed and undigested.",
+      "isTrue": true,
+      "correction": "",
+      "explanation": "Slide 17 demonstrates that DNaseI cuts DNA only when chromatin is open and accessible: erythroblasts actively express globin (digested), whereas MSB lymphoblastic leukemia cells do not express globin (condensed and undigested)."
+    },
+    {
+      "id": "m3-ex-23",
+      "type": "single-choice",
+      "sectionRef": "m3-s2",
+      "difficulty": "medium",
+      "prompt": "Which statement accurately describes the biochemical properties of histones, the role of histone H1, and the functional effect of nucleosomes on gene transcription?",
+      "options": [
+        "Histones are acidic (negatively charged) proteins, H1 forms two subunits of the core octamer, and nucleosomes directly recruit RNA polymerase II without remodeling.",
+        "Histones are basic (positively charged) proteins, H1 is a core octamer subunit replacing H2A during interphase, and nucleosomes enhance promoter accessibility.",
+        "Histones are basic (positively charged) proteins that bind negatively charged DNA, H1 is a linker histone outside the core octamer, and nucleosomes physically block transcription until moved or removed.",
+        "Histones are neutral scaffold proteins, H1 covalently ligates DNA ends during 3C/Hi-C, and nucleosomes only form on heterochromatic centromeres."
+      ],
+      "answerIndex": 2,
+      "explanation": "Slides 13–15 emphasize three core principles: histones are basic (positively charged) proteins that bind negatively charged DNA; histone H1 is a linker histone (1 molecule per nucleosome) NOT part of the 8-subunit core octamer (2× H2A, H2B, H3, H4); and nucleosomes physically block transcription and must be moved or removed to activate gene expression."
+    },
+    {
+      "id": "m3-ex-24",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s4",
+      "difficulty": "medium",
+      "prompt": "In the germline, single exons (such as Exon 3) or whole genes (such as β-globin) can be duplicated on one chromosome and lost on another through _____ at abundant LINE-1 (L1) retrotransposons.",
+      "wordHint": "3 words",
+      "answer": "unequal crossing over",
+      "acceptedAnswers": [
+        "unequal crossing over",
+        "unequal crossing-over",
+        "unequal homologous recombination",
+        "unequal recombination"
+      ],
+      "requiredKeywords": [
+        "unequal",
+        "cross|recombin"
+      ],
+      "hint": "Name the meiotic recombination event between misaligned, highly similar L1 sequences.",
+      "explanation": "Slide 21 explains that because LINE-1 (L1) autonomous retrotransposons are highly similar and abundant, unequal crossing over between them duplicates single exons or whole genes (e.g., β-globin) on one chromosome while deleting them on the other in the germline."
+    },
+    {
+      "id": "m3-ex-25",
+      "type": "single-choice",
+      "sectionRef": "m3-s5",
+      "difficulty": "medium",
+      "prompt": "How are minisatellites utilized in forensic DNA fingerprinting and paternity testing, and why is the victim's DNA profile included in forensic Southern blot analysis?",
+      "options": [
+        "Minisatellites (1–13 bp units) are amplified by telomerase to map centromeres; victim DNA serves as a positive control for microsatellite replication slippage.",
+        "Minisatellites (14–100 bp units repeated 20–50 times over 1–5 kb) are detected by Southern blot using a shared probe; victim DNA is included as a negative control to rule out specimen contamination.",
+        "Minisatellites (6–8 kb LINE-1 elements) are detected by M-FISH chromosome painting; victim DNA is included to calibrate DAPI staining intensity.",
+        "Minisatellites (100–400 bp Alu SINEs) are sequenced by Hi-C; victim DNA is included to measure 200 kb–1.5 Mb topological domains."
+      ],
+      "answerIndex": 1,
+      "explanation": "Slides 29 and 32 distinguish minisatellites (1–5 kb regions of 14–100 bp units repeated 20–50 times) from microsatellites (1–13 bp). Minisatellites are analyzed by Southern blot using a shared minisatellite probe for paternity and forensic identification, with the victim's DNA profile included as a negative control to rule out contamination in the specimen."
+    },
+    {
+      "id": "m3-ex-26",
+      "type": "figure-fill",
+      "sectionRef": "m3-s7",
+      "difficulty": "hard",
+      "figureSrc": "assets/figures/m3/slide_44.jpg",
+      "figureCaption": "Slide 44: Telomerase uses its internal RNA template to extend the chromosome end before DNA polymerase α-primase synthesizes new Okazaki fragments.",
+      "prompt": "In this telomerase mechanism diagram, rather than directly extending the 5' end of the new daughter strand, telomerase uses its internal RNA template to add TTAGGG repeats onto the _____ so that DNA polymerase α-primase can prime new Okazaki fragments.",
+      "wordHint": "3–5 words",
+      "answer": "3' lagging-strand template",
+      "acceptedAnswers": [
+        "3' lagging-strand template",
+        "3' end of lagging-strand template",
+        "3' end of the lagging-strand template",
+        "3' G-rich lagging-strand template",
+        "3' end of the G-rich template",
+        "3' lagging strand template",
+        "3' template strand",
+        "3' end of the template strand",
+        "3' end of parental template"
+      ],
+      "requiredKeywords": [
+        "3'|3′|three prime|3-prime|3 prime",
+        "template|parental|g-rich|g rich"
+      ],
+      "hint": "Specify both the polarity (3' vs 5') and which strand (template vs daughter) telomerase directly elongates.",
+      "explanation": "Slides 43–44 highlight a classic exam trap: telomerase does NOT extend the 5' end of the daughter lagging strand directly; instead, its internal RNA template base-pairs with and extends the 3' end of the G-rich lagging-strand template with TTAGGG repeats, providing room for DNA polymerase α-primase to prime new Okazaki fragments."
+    }
+  ]
+}

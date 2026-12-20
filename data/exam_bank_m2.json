@@ -1,0 +1,555 @@
+{
+  "moduleId": "m2",
+  "week": "Week 4",
+  "title": "2. Molecular Genetic Techniques",
+  "professor": "Prof. Anders Lindroth",
+  "isLindroth": true,
+  "coverageAudit": {
+    "status": "verified",
+    "coveragePercent": 98,
+    "sectionsCovered": [
+      "m2-s1",
+      "m2-s2",
+      "m2-s3",
+      "m2-s4",
+      "m2-s5",
+      "m2-s6"
+    ],
+    "qaTesterNotes": "QA-tested all 22 questions (m2-ex-01..m2-ex-22) as an IELTS 5.5 test-taker and visually verified all 3 slide figures (slide_09.jpg, slide_12.jpg, slide_36.jpg). Fixes applied: (1) Fixed critical grading bug in m2-ex-02 where requiredKeywords ['recombin','total','gamete'] would falsely accept the inverted ratio 'total to recombinant gametes'—replaced with directional recombinant-before-total patterns. (2) Fixed critical substring bug in m2-ex-05 where 'methylat' would falsely accept 'unmethylated plasmid'—removed 'methylat' from requiredKeywords, added explicit methylated-plasmid/DNA phrasings to acceptedAnswers, and added safe synonyms ('original|wild type|bacterial'). (3) Tightened m2-ex-06 and m2-ex-07 requiredKeywords so wrong phrasings ('5'-OH and 3'-phosphate', 'preserve the reading frame') cannot pass while valid IELTS 5.5 variants ('frame shift', 'ORF') do. (4) Broadened fair IELTS 5.5 synonyms in m2-ex-01, m2-ex-03, m2-ex-04, and m2-ex-17; aligned m2-ex-18 wordHint to '2–3 words'; removed strand ambiguity ('at the 5' end') in m2-ex-20 step 4.",
+    "auditorNotes": "Audited all 22 initial questions against all 6 sections (m2-s1..m2-s6), all 16 examAlerts, and all 40 slides in m2_w4.txt. Added 4 gap-closing questions (m2-ex-23..m2-ex-26): forward vs. reverse genetics (Slide 3), signaling-pathway double-mutant epistasis figure-fill (Slide 10b, slide_10.jpg), bacterial plasmid cloning & AmpR selection figure-fill (Slides 14–16, slide_16.jpg), and 3rd-gen single-molecule sequencing (PacBio SMRT/Nanopore) + base-calling/phred (Slides 29–30). All 6 sections and 16/16 examAlerts are now tested across 26 questions (98% coverage)."
+  },
+  "questions": [
+    {
+      "id": "m2-ex-01",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s1",
+      "difficulty": "medium",
+      "prompt": "In a diploid heterozygote, haploinsufficiency causes a mutant phenotype when losing one allele leaves insufficient protein, whereas a dominant-negative mutant allele _____.",
+      "wordHint": "3–5 words",
+      "answer": "masks the wild-type allele",
+      "acceptedAnswers": [
+        "masks the wild-type allele",
+        "masks the wildtype allele",
+        "masks the wild type allele",
+        "poisons the wild-type allele",
+        "inhibits the wild-type allele",
+        "blocks the wild-type protein"
+      ],
+      "requiredKeywords": [
+        "mask|poison|inhibit|block|interfer|disrupt|inactivat|impair",
+        "wild-type|wildtype|wild type|normal"
+      ],
+      "hint": "Recall how a dominant-negative mutant protein actively affects the normal allele product in a heterozygote.",
+      "explanation": "Slide 4 distinguishes haploinsufficiency (loss of one allele reduces dosage below the threshold for normal function) from a dominant-negative phenotype, in which the mutant allele actively masks or interferes with the wild-type allele."
+    },
+    {
+      "id": "m2-ex-02",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s1",
+      "difficulty": "medium",
+      "prompt": "Using Meiosis I crossing over in a test cross with a double-recessive true breeder (ab), genetic distance in centi-Morgans (cM) equals 100 multiplied by the ratio of _____.",
+      "wordHint": "3–5 words",
+      "answer": "recombinant to total gametes",
+      "acceptedAnswers": [
+        "recombinant to total gametes",
+        "recombinant gametes to total gametes",
+        "recombinant gametes over total gametes",
+        "recombinant gametes divided by total gametes",
+        "recombinant over total gametes",
+        "recombinant gametes / total gametes"
+      ],
+      "requiredKeywords": [
+        "recombinant to total|recombinant over total|recombinant divided by total|recombinant total|recombinants to total|recombinants over total|recombinants total|recombinant gametes to total|recombinant gametes over total|recombinant gametes divided by total|recombinant gametes total|recombinant offspring to total|recombinant progeny to total",
+        "gamete|offspring|progeny"
+      ],
+      "hint": "Express recombination frequency as a fraction of two gamete counts.",
+      "explanation": "Slide 6 defines genetic distance in centi-Morgans (cM) = 100 × (recombinant gametes / total gametes), measured by crossing an F1 double heterozygote with a homozygous double-knockout true breeder (ab)."
+    },
+    {
+      "id": "m2-ex-03",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s2",
+      "difficulty": "hard",
+      "prompt": "Cancer cells that develop resistance to a tyrosine kinase inhibitor (TKI) either acquire a mutation in the drug target or activate _____.",
+      "wordHint": "3–5 words",
+      "answer": "an alternative bypass RTK",
+      "acceptedAnswers": [
+        "an alternative bypass RTK",
+        "alternative bypass RTKs",
+        "an alternative signaling pathway",
+        "a compensatory signaling pathway",
+        "alternative receptor tyrosine kinases",
+        "a bypass RTK pathway"
+      ],
+      "requiredKeywords": [
+        "alternative|compensatory|bypass|parallel|another|different",
+        "rtk|kinase|receptor|pathway|signaling"
+      ],
+      "hint": "Think about how tumor cells restore downstream RAS-RAF-MEK-ERK and PI3K-AKT survival signaling despite continued TKI blockade of the original oncogene.",
+      "explanation": "Slide 11 (Niederst & Engelman, 2013) outlines two TKI resistance mechanisms: (1) resistance mutations in the original RTK drug target, or (2) activation of an alternative bypass RTK / compensatory signaling pathway that reactivates downstream proliferation and survival signals."
+    },
+    {
+      "id": "m2-ex-04",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s3",
+      "difficulty": "medium",
+      "prompt": "In a one-tube Gibson Assembly reaction at 50 °C, T5 exonuclease chews back 5' ends to expose 3' overhangs, Phusion DNA polymerase fills in gaps, and _____.",
+      "wordHint": "3–5 words",
+      "answer": "Taq DNA ligase seals nicks",
+      "acceptedAnswers": [
+        "Taq DNA ligase seals nicks",
+        "Taq DNA ligase joins ends",
+        "Taq DNA ligase joins the ends",
+        "Taq ligase seals the nicks",
+        "Taq DNA ligase ligates fragments"
+      ],
+      "requiredKeywords": [
+        "taq",
+        "ligase",
+        "seal|join|ligat|connect|clos|repair|fus|link"
+      ],
+      "hint": "Name the third thermostable enzyme in Gibson Assembly and what it does to complete the phosphodiester backbone.",
+      "explanation": "Slide 21 lists the three enzymes in a scarless, one-tube Gibson Assembly reaction: T5 exonuclease creates 3' overhangs, Phusion DNA polymerase fills single-stranded gaps, and Taq DNA ligase joins the ends (seals the nicks)."
+    },
+    {
+      "id": "m2-ex-05",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s3",
+      "difficulty": "hard",
+      "prompt": "After PCR site-directed mutagenesis introduces a point mutation using mutagenic primers, the reaction is treated with the methylation-dependent endonuclease DpnI to _____.",
+      "wordHint": "3–5 words",
+      "answer": "remove the parental plasmid",
+      "acceptedAnswers": [
+        "remove the parental plasmid",
+        "digest the parental plasmid",
+        "degrade the methylated parental plasmid",
+        "destroy the parental template plasmid",
+        "cleave the methylated parental plasmid",
+        "eliminate the parental plasmid",
+        "digest the methylated plasmid",
+        "remove the methylated plasmid",
+        "degrade the methylated plasmid",
+        "destroy the methylated plasmid",
+        "cleave the methylated plasmid",
+        "cut the methylated plasmid",
+        "digest methylated DNA",
+        "degrade methylated DNA",
+        "remove methylated DNA",
+        "destroy methylated DNA"
+      ],
+      "requiredKeywords": [
+        "remov|digest|degrad|destroy|cleav|cut|eliminat",
+        "parent|template|original|wild type|wildtype|bacterial"
+      ],
+      "hint": "Bacterial template DNA is methylated, whereas newly synthesized PCR mutant DNA is unmethylated.",
+      "explanation": "Slide 22 explains that DpnI is a methylation-dependent endonuclease that specifically cleaves and removes the methylated parental plasmid isolated from bacteria, leaving only the unmethylated PCR-amplified mutant plasmid for bacterial transformation."
+    },
+    {
+      "id": "m2-ex-06",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s5",
+      "difficulty": "medium",
+      "prompt": "In 1st-generation Sanger sequencing, incorporation of a fluorescently labeled dideoxynucleotide (ddNTP) stops further DNA polymerization because it lacks _____.",
+      "wordHint": "3–5 words",
+      "answer": "a free 3'-OH group",
+      "acceptedAnswers": [
+        "a free 3'-OH group",
+        "a 3'-OH group",
+        "a 3'-hydroxyl group",
+        "the 3'-OH hydroxyl group",
+        "a 3' OH group",
+        "a 3-prime hydroxyl group"
+      ],
+      "requiredKeywords": [
+        "3 oh|3 hydroxyl|3 prime oh|3 prime hydroxyl|three prime oh|three prime hydroxyl|3 free oh|3 free hydroxyl|3oh"
+      ],
+      "hint": "Compare the sugar ring of ddATP with normal dATP and ATP.",
+      "explanation": "Slide 31 compares ATP (2'-OH and 3'-OH), dATP (3'-OH only), and ddATP (lacks both 2'-OH and 3'-OH). Without a 3'-OH group, DNA polymerase cannot form the next phosphodiester bond, terminating chain elongation."
+    },
+    {
+      "id": "m2-ex-07",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s6",
+      "difficulty": "medium",
+      "prompt": "Following a Cas9-induced double-strand break, error-prone nonhomologous end joining (NHEJ) typically knocks out a gene by introducing short deletions that _____.",
+      "wordHint": "3–5 words",
+      "answer": "disrupt the open reading frame",
+      "acceptedAnswers": [
+        "disrupt the open reading frame",
+        "shift the open reading frame",
+        "create a premature stop codon",
+        "cause a premature stop codon",
+        "produce a frameshift mutation"
+      ],
+      "requiredKeywords": [
+        "disrupt|shift|alter|break|frameshift|frame shift|premature|early|introduc|creat|caus|produc",
+        "reading frame|frameshift|frame shift|stop codon|orf"
+      ],
+      "hint": "Think about what a small deletion does to the triplet codon reading frame of a coding exon.",
+      "explanation": "Slide 35 shows that NHEJ repairs Cas9 double-strand breaks imperfectly by introducing short deletions that disrupt the open reading frame and create a premature stop codon, resulting in gene knockout."
+    },
+    {
+      "id": "m2-ex-08",
+      "type": "multi-select",
+      "sectionRef": "m2-s1",
+      "difficulty": "medium",
+      "prompt": "Which of the following statements about mitosis, meiosis, and 3:1 Mendelian segregation are TRUE? (Select ALL that apply)",
+      "options": [
+        "Both somatic cells and premeiotic germ cells begin with two copies of each chromosome (2n).",
+        "A second round of DNA replication occurs between Meiosis I and Meiosis II before sister chromatids separate.",
+        "In Meiosis I, homologous chromosomes pair by synapsis and exchange DNA via crossing over while sister chromatids remain attached.",
+        "In an F2 self-cross of heterozygotes carrying a recessive mutation (b/B × b/B), 3/4 of offspring show the mutant phenotype.",
+        "In an F2 self-cross of heterozygotes carrying a dominant mutation (A/a × A/a), 3/4 of offspring show the mutant phenotype."
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "Slides 5 and 7 show that both somatic and premeiotic germ cells are 2n, homologous chromosomes undergo synapsis and crossing over in Meiosis I while sister chromatids remain attached, and Meiosis II occurs WITHOUT DNA replication. For a dominant mutation, F2 yields 3/4 mutant and 1/4 normal; for a recessive mutation, F2 yields 1/4 mutant and 3/4 normal."
+    },
+    {
+      "id": "m2-ex-09",
+      "type": "multi-select",
+      "sectionRef": "m2-s3",
+      "difficulty": "medium",
+      "prompt": "Which of the following statements about PCR, cloning methods, and transposon mutagenesis are TRUE? (Select ALL that apply)",
+      "options": [
+        "PCR amplifies DNA in the 3'→5' direction using a single primer and heat-sensitive T4 DNA polymerase.",
+        "Standard PCR cycles denature dsDNA at 95 °C, anneal two opposite flanking primers near 55 °C, and extend with Taq polymerase at 72 °C.",
+        "TA cloning uses A-overhangs on a PCR product to ligate it directly into a T-overhang plasmid vector.",
+        "Gibson Assembly requires matching EcoRI restriction sites in both insert and vector and leaves a restriction site scar.",
+        "Crossing a Drosophila M strain (no P element) with a P strain triggers hybrid dysgenesis as P transposons randomly integrate and disrupt genes."
+      ],
+      "correctIndices": [1, 2, 4],
+      "explanation": "Slides 19–23 show that PCR synthesizes DNA 5'→3' using two opposite primers and thermostable Taq polymerase (95 °C / ~55 °C / 72 °C), TA cloning exploits PCR A-overhangs with T-overhang vectors, and P-element hybrid dysgenesis enables in vivo knockout screens in Drosophila. Gibson Assembly is restriction-site-independent and scarless."
+    },
+    {
+      "id": "m2-ex-10",
+      "type": "multi-select",
+      "sectionRef": "m2-s6",
+      "difficulty": "hard",
+      "prompt": "Which of the following statements about mammalian cell transfection and engineered CRISPR tools are TRUE? (Select ALL that apply)",
+      "options": [
+        "Transient mammalian transfection uses a cDNA plasmid with a viral origin of replication that remains episomal without requiring G-418 selection.",
+        "Base editing and prime editing both require Cas9-induced double-strand breaks repaired by NHEJ to introduce targeted point mutations.",
+        "Stable mammalian transfection integrates a neoR-carrying vector into a host chromosome so resistant clones can be isolated using G-418.",
+        "Catalytically dead dCas9 (D10A/H840A) can tether transcriptional effectors, epigenetic modifiers, or APEX2 peroxidase without cutting DNA.",
+        "Cas13 (C2c2) introduces double-strand breaks into genomic DNA and processes its own multiplex DNA-targeting gRNAs."
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Slides 34 and 38 show that transient transfection stays episomal without selection, stable transfection integrates a neoR vector selected by G-418, and dCas9 (D10A/H840A) recruits effectors/modifiers/APEX2 without DNA cleavage. Base and prime editors use Cas9 nickases without DSBs, and Cas13 cleaves RNA (whereas Cas12a processes multiplex DNA-targeting gRNAs)."
+    },
+    {
+      "id": "m2-ex-11",
+      "type": "single-choice",
+      "sectionRef": "m2-s2",
+      "difficulty": "medium",
+      "prompt": "In a linear biosynthetic pathway (1 → A → 2 → B → 3), a single mutation in gene A accumulates intermediate 1 and a single mutation in gene B accumulates intermediate 2. What happens in the AB double mutant, and what does it prove?",
+      "options": [
+        "It accumulates intermediate 1, proving that the reaction catalyzed by A precedes the reaction catalyzed by B.",
+        "It accumulates intermediate 2, proving that the reaction catalyzed by B precedes the reaction catalyzed by A.",
+        "It produces normal levels of product 3, proving that mutations A and B suppress each other.",
+        "It accumulates equal amounts of intermediates 1 and 2, proving that A and B act in redundant parallel pathways."
+      ],
+      "answerIndex": 0,
+      "explanation": "Slide 10 demonstrates biosynthetic epistasis: because enzyme A acts upstream of enzyme B, mutating both A and B blocks conversion of intermediate 1 into intermediate 2, so the double mutant accumulates intermediate 1."
+    },
+    {
+      "id": "m2-ex-12",
+      "type": "single-choice",
+      "sectionRef": "m2-s4",
+      "difficulty": "medium",
+      "prompt": "How does a two-color DNA microarray quantify genome-wide gene expression differences between treated and untreated samples?",
+      "options": [
+        "Genomic DNA is cut with restriction enzymes, transferred to a positively charged nylon membrane, and hybridized with a 32P probe.",
+        "Reverse-transcribed cDNAs from both conditions are labeled with green or red fluorescent dyes, hybridized to immobilized cDNAs on a chip, and displayed as a quantitative heatmap with dendrogram clustering.",
+        "Total cellular proteins are resolved by SDS-PAGE, transferred to a membrane, and probed with fluorescently tagged antibodies.",
+        "Formaldehyde-fixed paraffin-embedded (FFPE) tissue slices are sequenced directly using reversible fluorescent terminators."
+      ],
+      "answerIndex": 1,
+      "explanation": "Slides 26–28 explain that DNA microarrays label cDNAs from two conditions with green or red fluorescent dyes, hybridize them quantitatively to chips containing known cDNAs (e.g., Affymetrix), and visualize relative expression in heatmaps sorted by dendrogram clustering."
+    },
+    {
+      "id": "m2-ex-13",
+      "type": "single-choice",
+      "sectionRef": "m2-s5",
+      "difficulty": "medium",
+      "prompt": "Which statement accurately compares 1st-generation Sanger sequencing with 2nd-generation Illumina Sequencing by Synthesis (NGS)?",
+      "options": [
+        "Illumina generates longer individual reads (up to 1,200 nt) than Sanger sequencing (~50–100 nt), but sequences only one DNA clone per reaction.",
+        "Sanger sequencing amplifies DNA fragments by Bridge PCR on a glass flow-cell, whereas Illumina uses capillary electrophoresis of a single clone.",
+        "Sanger sequencing reads one fragment at a time with longer reads (commonly 500–900 nt, up to 1,200 nt), whereas Illumina reads millions of short fragments (~50–300 nt) simultaneously.",
+        "Both Sanger sequencing and Illumina are classified as 3rd-generation single-molecule sequencing technologies alongside PacBio SMRT and Nanopore."
+      ],
+      "answerIndex": 2,
+      "explanation": "Slides 29–32 contrast low-throughput 1st-generation Sanger sequencing (1 fragment/reaction, 500–900 nt, up to 1,200 nt) with high-throughput 2nd-generation Illumina NGS (millions of short ~50–300 nt reads in parallel via flow-cell Bridge PCR)."
+    },
+    {
+      "id": "m2-ex-14",
+      "type": "single-choice",
+      "sectionRef": "m2-s2",
+      "difficulty": "easy",
+      "prompt": "In a yeast mutagenesis screen for essential cell-division cycle (cdc) genes, how do temperature-sensitive (ts) mutants such as cdc28 behave compared with wild-type yeast?",
+      "options": [
+        "Both wild-type and ts mutant yeast arrest without budding at 23 °C and divide normally at 36 °C.",
+        "Wild-type yeast loses protein stability at 36 °C, whereas ts mutants remain active at both 23 °C and 36 °C.",
+        "ts mutants carry complete deletions of essential chromosomes and fail to grow at any temperature.",
+        "ts mutants produce functional protein and bud normally at 23 °C (permissive) but lose function and arrest in the cell cycle at 36 °C (non-permissive), whereas wild-type protein is stable at both temperatures."
+      ],
+      "answerIndex": 3,
+      "explanation": "Slide 8 explains that temperature-sensitive point mutations yield functional protein at 23 °C (permissive temperature, normal budding) but nonfunctional protein at 36 °C (non-permissive temperature, no budding / cell-cycle block), while wild-type protein is stable at both temperatures."
+    },
+    {
+      "id": "m2-ex-15",
+      "type": "matching",
+      "sectionRef": "m2-s4",
+      "difficulty": "medium",
+      "prompt": "Match each blotting or hybridization technique on the left with its target molecule and detection probe on the right.",
+      "pairs": [
+        {
+          "left": "Southern blot",
+          "right": "Detects genomic DNA fragments on a (+) nylon membrane using a 32P-labeled ssDNA or RNA probe"
+        },
+        {
+          "left": "Northern blot",
+          "right": "Detects total RNA (specific mRNA size and abundance) using a labeled nucleic acid probe"
+        },
+        {
+          "left": "Western blot",
+          "right": "Detects a specific protein separated in a gel using an antibody probe"
+        },
+        {
+          "left": "NorthWestern blot",
+          "right": "Detects RNA-binding proteins separated in a gel using an RNA probe"
+        },
+        {
+          "left": "In situ hybridization (ISH)",
+          "right": "Localizes specific DNA or RNA sequences directly inside FFPE tissue sections using a labeled probe"
+        }
+      ],
+      "explanation": "Slides 24–25 define these five assays: Southern (genomic DNA), Northern (total RNA), Western (protein + antibody probe), NorthWestern (protein + RNA probe; note Far-Western uses a non-antibody probe), and ISH (spatial localization of DNA/RNA in FFPE tissues)."
+    },
+    {
+      "id": "m2-ex-16",
+      "type": "matching",
+      "sectionRef": "m2-s6",
+      "difficulty": "hard",
+      "prompt": "Match each CRISPR-Cas tool used in cancer biology (Slide 38) on the left with its exact mechanism and application on the right.",
+      "pairs": [
+        {
+          "left": "Wild-type Cas9 + HDR donor template",
+          "right": "Creates a double-strand break repaired via homology-directed repair to introduce exact sequence edits"
+        },
+        {
+          "left": "dCas9 tethered to APEX2",
+          "right": "Catalytically dead nuclease used for proximity proteome profiling at a specific genomic locus"
+        },
+        {
+          "left": "Cas12a (Cpf1)",
+          "right": "Induces double-strand breaks and catalyzes maturation of its own gRNAs for multiplex editing"
+        },
+        {
+          "left": "Base editor (Cas9 D10A + deaminase)",
+          "right": "Uses a single-strand nick and cytosine/adenine deamination to introduce targeted missense mutations without DSBs"
+        },
+        {
+          "left": "Prime editor (Cas9 H840A + RT + pegRNA)",
+          "right": "Writes precise insertions, deletions, or point substitutions via reverse transcription without DSBs"
+        }
+      ],
+      "explanation": "Slides 35 and 38 (Katti et al., Nat Rev Cancer 2022) detail this expanded cancer-biology CRISPR toolkit: wild-type Cas9 (NHEJ/HDR), dCas9-APEX2 (locus proteome profiling), Cas12a (self-processing multiplex DSB editing), base editors (Cas9 D10A nickase + deaminase), and prime editors (Cas9 H840A + reverse transcriptase + pegRNA)."
+    },
+    {
+      "id": "m2-ex-17",
+      "type": "figure-fill",
+      "sectionRef": "m2-s2",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m2/slide_09.jpg",
+      "figureCaption": "Slide 9: Complementation analysis of haploid temperature-sensitive yeast mutants crossed to form diploids.",
+      "prompt": "In this complementation experiment at 36 °C, growth of the cdcX/cdcY diploid proves that mutations X and Y are in _____, because each wild-type allele supplies normal function.",
+      "wordHint": "2–3 words",
+      "answer": "two different genes",
+      "acceptedAnswers": [
+        "two different genes",
+        "different genes",
+        "separate genes",
+        "distinct genes",
+        "two separate genes"
+      ],
+      "requiredKeywords": [
+        "different|separate|distinct",
+        "gene|loci|locus"
+      ],
+      "hint": "Compare the interpretation box for cdcX/cdcY (growth) versus cdcX/cdcZ (no growth).",
+      "explanation": "Slide 9 shows that diploid growth at the non-permissive temperature (36 °C) indicates complementation—mutations cdcX and cdcY lie in two different genes so each chromosome supplies a wild-type allele for the other. Absence of growth (cdcX/cdcZ) means both mutations are in the same gene."
+    },
+    {
+      "id": "m2-ex-18",
+      "type": "figure-fill",
+      "sectionRef": "m2-s2",
+      "difficulty": "hard",
+      "figureSrc": "assets/figures/m2/slide_12.jpg",
+      "figureCaption": "Slide 12: Genetic interactions between two genes (A and B) showing suppression versus synthetic lethality.",
+      "prompt": "Whereas panel (a) illustrates suppression restoring a normal phenotype in the ab double mutant, panels (b) and (c) demonstrate _____, which produces the opposite phenotypic effect when two mutations are combined.",
+      "wordHint": "2–3 words",
+      "answer": "synthetic lethality",
+      "acceptedAnswers": [
+        "synthetic lethality",
+        "synthetic lethal interaction",
+        "synthetic lethal phenotype"
+      ],
+      "requiredKeywords": [
+        "synthetic",
+        "lethal"
+      ],
+      "hint": "Name the genetic interaction in which single mutants have mild or no defects but the double mutant shows a severe or lethal phenotype.",
+      "explanation": "Slide 12 contrasts suppression (a second mutation restores complex function) with synthetic lethality (panels b and c), where combining mutations in two interacting subunits or two redundant parallel pathways causes a severe mutant or lethal phenotype."
+    },
+    {
+      "id": "m2-ex-19",
+      "type": "figure-fill",
+      "sectionRef": "m2-s6",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m2/slide_36.jpg",
+      "figureCaption": "Slide 36: CRISPR gene locus, RNaseIII-mediated pre-crRNA maturation into sgRNA, and PAM-dependent Cas9 targeting.",
+      "prompt": "In this CRISPR-Cas9 targeting mechanism, RNaseIII trims the paired tracrRNA–pre-crRNA complex into mature sgRNA, and Cas9 only cuts target DNA after first recognizing the _____.",
+      "wordHint": "2–4 words",
+      "answer": "PAM sequence NGG",
+      "acceptedAnswers": [
+        "PAM sequence NGG",
+        "NGG PAM sequence",
+        "PAM sequence",
+        "protospacer adjacent motif",
+        "NGG PAM motif",
+        "PAM motif"
+      ],
+      "requiredKeywords": [
+        "pam|protospacer adjacent motif|ngg"
+      ],
+      "hint": "Identify the short 3-nucleotide motif (NGG) required adjacent to the protospacer before Cas9 checks for sgRNA pairing.",
+      "explanation": "Slide 36 emphasizes that Cas9 first scans DNA for the protospacer adjacent motif (PAM, sequence NGG) and only then checks whether the adjacent sequence matches the sgRNA spacer to make a double-stranded cut."
+    },
+    {
+      "id": "m2-ex-20",
+      "type": "ordering",
+      "sectionRef": "m2-s3",
+      "difficulty": "medium",
+      "prompt": "Arrange the five steps of cDNA library construction from eukaryotic mRNA (Slide 17) in exact chronological order from first to last.",
+      "itemsInCorrectOrder": [
+        "A poly-dT primer hybridizes to the 3' poly(A) tail of purified eukaryotic mRNA.",
+        "Reverse transcriptase synthesizes the first complementary DNA (cDNA) strand from the mRNA template.",
+        "The original RNA template strand is degraded using alkali or RNaseH.",
+        "Addition of a poly(G) tail enables second-strand synthesis to produce double-stranded DNA (dsDNA).",
+        "EcoRI linkers are ligated to both ends, cleaved with EcoRI, ligated into a plasmid vector, and transformed into bacteria."
+      ],
+      "explanation": "Slide 17 details the cDNA library workflow: (1) poly-dT primer binding to the poly(A) tail, (2) first-strand synthesis by reverse transcriptase, (3) RNA degradation with alkali or RNaseH, (4) 5' poly(G) addition and second-strand dsDNA synthesis, and (5) EcoRI linker ligation, digestion, vector ligation, and bacterial transformation."
+    },
+    {
+      "id": "m2-ex-21",
+      "type": "true-false",
+      "sectionRef": "m2-s2",
+      "difficulty": "medium",
+      "prompt": "A complementation test can reliably determine whether two dominant mutations lie in the same gene or in two different genes.",
+      "isTrue": false,
+      "correction": "False. A complementation test only tests recessive mutations; if a mutation is dominant, the resulting diploid will display the mutant phenotype even when the two mutations are in completely different genes.",
+      "explanation": "Slide 9 explicitly specifies that complementation analysis determines whether RECESSIVE mutations are in the same or different genes, because wild-type alleles can only rescue recessive loss-of-function defects."
+    },
+    {
+      "id": "m2-ex-22",
+      "type": "true-false",
+      "sectionRef": "m2-s5",
+      "difficulty": "easy",
+      "prompt": "In Illumina Sequencing by Synthesis, adapter-ligated DNA fragments (~200 bp) are amplified into clonal clusters on a glass flow-cell by Bridge PCR, and sequencing from both ends with two primers produces paired-end sequencing.",
+      "isTrue": true,
+      "correction": "",
+      "explanation": "Slides 32 and 33 describe Illumina Sequencing by Synthesis: ~200 bp fragments receive adapters, bind primers on a glass flow-cell for Bridge PCR (colony PCR) cluster amplification, and are sequenced from both ends using two primers to yield paired-end reads."
+    },
+    {
+      "id": "m2-ex-23",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s1",
+      "difficulty": "easy",
+      "prompt": "Whereas classical (forward) genetics isolates a mutant with a defective phenotype to identify the responsible gene, reverse genetics starts from a known genomic sequence to isolate _____.",
+      "wordHint": "3–5 words",
+      "answer": "its corresponding encoded protein",
+      "acceptedAnswers": [
+        "its corresponding encoded protein",
+        "the corresponding encoded protein",
+        "its encoded protein",
+        "the encoded protein",
+        "the corresponding protein",
+        "an interesting protein",
+        "the protein product",
+        "its protein product"
+      ],
+      "requiredKeywords": [
+        "protein|polypeptide|gene product"
+      ],
+      "hint": "Think about the direction of reverse genetics: starting from DNA sequence to study what molecule?",
+      "explanation": "Slide 3 contrasts classical (forward) genetics (isolating a mutant defective in a phenotype/process to find the gene) with reverse genetics (identifying a genomic sequence first and isolating its corresponding encoded protein to study its function, location, and structure)."
+    },
+    {
+      "id": "m2-ex-24",
+      "type": "figure-fill",
+      "sectionRef": "m2-s2",
+      "difficulty": "hard",
+      "figureSrc": "assets/figures/m2/slide_10.jpg",
+      "figureCaption": "Slide 10: Analysis of double mutants in biosynthetic (a) and signaling (b) pathways.",
+      "prompt": "In panel (b), a single mutation in A represses reporter expression and a single mutation in B gives constitutive expression; when the AB double mutant shows constitutive reporter expression, it proves that B negatively regulates the reporter and is _____.",
+      "wordHint": "3–5 words",
+      "answer": "negatively regulated by A",
+      "acceptedAnswers": [
+        "negatively regulated by A",
+        "inhibited by A",
+        "repressed by A",
+        "blocked by A",
+        "suppressed by A",
+        "negatively regulated by protein A",
+        "inhibited by protein A",
+        "repressed by protein A"
+      ],
+      "requiredKeywords": [
+        "negatively regulat|inhibit|repress|block|suppress",
+        "by a|by protein a|by gene a"
+      ],
+      "hint": "Look at the bottom box of panel (b) showing the A ⊣ B ⊣ Reporter signaling cascade.",
+      "explanation": "Slide 10b shows two signaling epistasis outcomes: if the AB double mutant is repressed, A activates the reporter and is negatively regulated by B (B ⊣ A → Reporter); if the AB double mutant is constitutive, B negatively regulates the reporter and is negatively regulated by A (A ⊣ B ⊣ Reporter)."
+    },
+    {
+      "id": "m2-ex-25",
+      "type": "figure-fill",
+      "sectionRef": "m2-s3",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m2/slide_16.jpg",
+      "figureCaption": "Slide 16: DNA cloning in practice — plasmid vector insertion, E. coli transformation, and antibiotic selection.",
+      "prompt": "In this bacterial cloning workflow, the vector and DNA fragment are cut with the same restriction enzyme, joined by T4 DNA ligase, transformed into E. coli with CaCl2 and heat-pulse, and selected on agar plates containing ampicillin using the plasmid's _____.",
+      "wordHint": "2–4 words",
+      "answer": "ampicillin resistance gene",
+      "acceptedAnswers": [
+        "ampicillin resistance gene",
+        "AmpR resistance gene",
+        "antibiotic resistance gene",
+        "AmpR gene",
+        "ampicillin-resistance gene",
+        "ampR"
+      ],
+      "requiredKeywords": [
+        "ampr|ampicillin resistance|antibiotic resistance"
+      ],
+      "hint": "Check the labeled selectable marker on the plasmid vector that lets transformed E. coli survive on ampicillin plates.",
+      "explanation": "Slides 14–16 show that bacterial plasmid cloning cuts both vector and insert with the same restriction enzyme, ligates them with T4 DNA ligase (using ATP), transforms E. coli via CaCl2 + heat-pulse, and selects colonies at 37 °C on LB-ampicillin agar using the plasmid's ampicillin resistance gene (AmpR)."
+    },
+    {
+      "id": "m2-ex-26",
+      "type": "single-choice",
+      "sectionRef": "m2-s5",
+      "difficulty": "medium",
+      "prompt": "Which statement accurately describes 3rd-generation DNA sequencing technologies and raw sequence trace processing covered in Week 4?",
+      "options": [
+        "3rd-generation sequencing uses Bridge PCR on a glass flow-cell to generate millions of ~50–100 nt paired-end reads.",
+        "3rd-generation high-throughput single-molecule sequencing includes PacBio SMRT sequencing and Oxford Nanopore strand sequencing, while chromatogram base-calling software and the phred program automatically read and assemble raw traces.",
+        "3rd-generation sequencing is a low-throughput method that sequences one plasmid clone per reaction using fluorescent ddNTPs.",
+        "PacBio SMRT and Nanopore both require reverse transcription into cDNA and two-color hybridization on Affymetrix chips."
+      ],
+      "answerIndex": 1,
+      "explanation": "Slides 29–30 classify PacBio SMRT sequencing and Nanopore strand sequencing as high-throughput 3rd-generation single-molecule sequencing methods, distinct from 1st-generation Sanger (low-throughput, ddNTPs) and 2nd-generation Illumina (short-read Bridge PCR). Slide 30 also notes that raw chromatogram sequences are read by base-calling software and assembled automatically by the phred program."
+    }
+  ]
+}

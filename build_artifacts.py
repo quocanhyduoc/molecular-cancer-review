@@ -51,6 +51,16 @@ REQUIRED_SECTION_KEYS = {
 }
 
 VALID_ALERT_TYPES = {"must-know", "trap", "clinical-link"}
+VALID_EXAM_QUESTION_TYPES = {
+    "fill-phrase",
+    "multi-select",
+    "single-choice",
+    "matching",
+    "figure-fill",
+    "ordering",
+    "true-false",
+}
+LINDROTH_MODULE_ORDERS = {1, 2, 3, 6}
 
 
 def esc(val: Any) -> str:
@@ -644,14 +654,272 @@ def load_modules() -> list[dict[str, Any]]:
     return modules
 
 
-def write_bundle_js(modules: list[dict[str, Any]]) -> Path:
+def _infer_exam_order(raw: dict[str, Any], path: Path) -> int:
+    """Infer integer module order (1..8) from exam bank JSON or filename."""
+    for key in ("moduleOrder", "order"):
+        val = raw.get(key)
+        if isinstance(val, int) and not isinstance(val, bool):
+            return val
+    mod_id = str(raw.get("moduleId") or "")
+    m = re.search(r"m(\d+)", mod_id, re.IGNORECASE) or re.search(r"m(\d+)", path.stem, re.IGNORECASE)
+    return int(m.group(1)) if m else 999
+
+
+def normalize_exam_bank(raw: dict[str, Any], path: Path) -> dict[str, Any]:
+    """Normalize minor schema variations across exam_bank_m*.json files."""
+    order = _infer_exam_order(raw, path)
+    mod_id = str(raw.get("moduleId") or (f"m{order}" if order != 999 else path.stem)).strip()
+    if re.fullmatch(r"module\d+", mod_id, re.IGNORECASE):
+        mod_id = "m" + re.sub(r"\D+", "", mod_id)
+
+    lindroth_priority = raw.get("lindrothPriority")
+    if not isinstance(lindroth_priority, bool):
+        prof_str = str(raw.get("professor") or "").lower()
+        lindroth_priority = ("lindroth" in prof_str) or (order in LINDROTH_MODULE_ORDERS)
+
+    norm_questions: list[dict[str, Any]] = []
+    for idx, q in enumerate(raw.get("questions", [])):
+        if not isinstance(q, dict):
+            continue
+        q_type = str(q.get("type") or "").strip()
+        qid = str(q.get("id") or f"{mod_id}_ex_{idx + 1}").strip()
+        prompt = str(q.get("prompt") or q.get("question") or q.get("statement") or "").strip()
+        explanation = str(q.get("explanation") or q.get("rationale") or "").strip()
+
+        item: dict[str, Any] = {
+            "id": qid,
+            "type": q_type,
+            "prompt": prompt,
+            "explanation": explanation,
+        }
+        if q.get("slideRef") or q.get("slide"):
+            item["slideRef"] = str(q.get("slideRef") or q.get("slide")).strip()
+        if q.get("topic"):
+            item["topic"] = str(q["topic"]).strip()
+        if q.get("difficulty"):
+            item["difficulty"] = str(q["difficulty"]).strip()
+        if isinstance(q.get("highYield"), bool):
+            item["highYield"] = q["highYield"]
+
+        if q_type in ("fill-phrase", "figure-fill"):
+            model_ans = str(q.get("modelAnswer") or q.get("answer") or "").strip()
+            acc_raw = q.get("acceptedAnswers") if "acceptedAnswers" in q else q.get("acceptableAnswers")
+            accepted = [str(a).strip() for a in acc_raw if str(a).strip()] if isinstance(acc_raw, list) else []
+            if model_ans and model_ans not in accepted:
+                accepted = [model_ans] + accepted
+            elif not model_ans and accepted:
+                model_ans = accepted[0]
+            req_kw_raw = q.get("requiredKeywords")
+            req_kw = [str(k).strip() for k in req_kw_raw if str(k).strip()] if isinstance(req_kw_raw, list) else []
+
+            item["wordHint"] = str(q.get("wordHint") or "3–5 words").strip()
+            item["modelAnswer"] = model_ans
+            item["acceptedAnswers"] = accepted
+            item["requiredKeywords"] = req_kw
+            if q.get("hint"):
+                item["hint"] = str(q["hint"]).strip()
+
+            if q_type == "figure-fill":
+                item["figureSrc"] = str(q.get("figureSrc") or q.get("src") or "").strip()
+                item["figureCaption"] = str(q.get("figureCaption") or q.get("caption") or "").strip()
+                if q.get("figureSlide"):
+                    item["figureSlide"] = str(q["figureSlide"]).strip()
+
+        elif q_type == "multi-select":
+            opts = [str(o).strip() for o in q.get("options", [])] if isinstance(q.get("options"), list) else []
+            raw_indices = q.get("correctIndices") if "correctIndices" in q else q.get("answerIndices")
+            indices = (
+                [i for i in raw_indices if isinstance(i, int) and not isinstance(i, bool)]
+                if isinstance(raw_indices, list)
+                else []
+            )
+            item["options"] = opts
+            item["correctIndices"] = sorted(set(indices))
+
+        elif q_type == "single-choice":
+            opts = [str(o).strip() for o in q.get("options", [])] if isinstance(q.get("options"), list) else []
+            ans_idx = q["correctIndex"] if "correctIndex" in q else q.get("answerIndex")
+            item["options"] = opts
+            item["correctIndex"] = ans_idx
+
+        elif q_type == "matching":
+            pairs: list[dict[str, str]] = []
+            for p in q.get("pairs", []):
+                if isinstance(p, dict):
+                    pairs.append(
+                        {
+                            "left": str(p.get("left") or "").strip(),
+                            "right": str(p.get("right") or "").strip(),
+                        }
+                    )
+            item["pairs"] = pairs
+
+        elif q_type == "ordering":
+            raw_items = (
+                q.get("itemsInCorrectOrder")
+                if "itemsInCorrectOrder" in q
+                else q.get("correctOrder") or q.get("items")
+            )
+            item["itemsInCorrectOrder"] = (
+                [str(x).strip() for x in raw_items if str(x).strip()] if isinstance(raw_items, list) else []
+            )
+
+        elif q_type == "true-false":
+            raw_ans = (
+                q["correctAnswer"]
+                if "correctAnswer" in q
+                else q["answer"]
+                if "answer" in q
+                else q.get("isTrue")
+            )
+            item["correctAnswer"] = raw_ans
+            if q.get("correction"):
+                item["correction"] = str(q["correction"]).strip()
+
+        norm_questions.append(item)
+
+    bank: dict[str, Any] = {
+        "moduleId": mod_id,
+        "moduleOrder": order,
+        "week": str(raw.get("week") or "").strip(),
+        "title": str(raw.get("title") or "").strip(),
+        "shortTitle": str(raw.get("shortTitle") or "").strip(),
+        "professor": str(raw.get("professor") or "").strip(),
+        "lindrothPriority": lindroth_priority,
+        "coverageAudit": raw.get("coverageAudit") if isinstance(raw.get("coverageAudit"), dict) else None,
+        "questions": norm_questions,
+        "_sourceFile": path.name,
+    }
+    return bank
+
+
+def load_exam_banks() -> list[dict[str, Any]]:
+    """Discover, load, normalize, and sort all data/exam_bank_m*.json files."""
+    files = sorted(DATA_DIR.glob("exam_bank_m*.json"))
+    banks: list[dict[str, Any]] = []
+    for path in files:
+        with path.open("r", encoding="utf-8") as fh:
+            raw = json.load(fh)
+        banks.append(normalize_exam_bank(raw, path))
+    banks.sort(key=lambda b: (b.get("moduleOrder", 999), b.get("_sourceFile", "")))
+    return banks
+
+
+def validate_exam_banks(exam_banks: list[dict[str, Any]]) -> list[str]:
+    """Validate all discovered exam_bank_m*.json payloads."""
+    errors: list[str] = []
+    seen_q_ids: set[str] = set()
+    seen_mod_ids: set[str] = set()
+
+    for b_idx, bank in enumerate(exam_banks):
+        bp = f"ExamBank[{b_idx}] ({bank.get('_sourceFile', bank.get('moduleId', '?'))})"
+        mod_id = bank.get("moduleId", "")
+        if not isinstance(mod_id, str) or not mod_id.strip():
+            errors.append(f"{bp}: missing or empty 'moduleId'.")
+        elif mod_id in seen_mod_ids:
+            errors.append(f"{bp}: duplicate exam bank for moduleId '{mod_id}'.")
+        seen_mod_ids.add(mod_id)
+
+        questions = bank.get("questions")
+        if not isinstance(questions, list) or not questions:
+            errors.append(f"{bp}: 'questions' must be a non-empty list.")
+            continue
+
+        for q_idx, q in enumerate(questions):
+            qp = f"{bp} -> question[{q_idx}] ({q.get('id', '?')})"
+            qid = q.get("id", "")
+            if not isinstance(qid, str) or not qid.strip():
+                errors.append(f"{qp}: missing or empty 'id'.")
+            elif qid in seen_q_ids:
+                errors.append(f"{qp}: duplicate question id '{qid}'.")
+            seen_q_ids.add(qid)
+
+            qtype = q.get("type", "")
+            if qtype not in VALID_EXAM_QUESTION_TYPES:
+                errors.append(
+                    f"{qp}: invalid type '{qtype}', expected one of {sorted(VALID_EXAM_QUESTION_TYPES)}."
+                )
+                continue
+
+            if not q.get("prompt"):
+                errors.append(f"{qp}: missing or empty 'prompt'.")
+            if not q.get("explanation"):
+                errors.append(f"{qp}: missing or empty 'explanation'.")
+
+            if qtype in ("fill-phrase", "figure-fill"):
+                has_ans = bool(q.get("modelAnswer") or q.get("acceptedAnswers") or q.get("requiredKeywords"))
+                if not has_ans:
+                    errors.append(
+                        f"{qp}: must provide at least one of 'modelAnswer', 'acceptedAnswers', or 'requiredKeywords'."
+                    )
+                if qtype == "figure-fill":
+                    fig_src = q.get("figureSrc", "")
+                    if not isinstance(fig_src, str) or not fig_src.strip():
+                        errors.append(f"{qp}: missing or empty 'figureSrc'.")
+                    else:
+                        fig_path = (STUDY_SITE_DIR / fig_src).resolve()
+                        if not fig_path.is_file() or fig_path.stat().st_size == 0:
+                            errors.append(
+                                f"{qp}: missing or empty figure asset '{fig_src}' (expected at {fig_path})."
+                            )
+
+            elif qtype == "multi-select":
+                opts = q.get("options", [])
+                c_idxs = q.get("correctIndices", [])
+                if not isinstance(opts, list) or len(opts) < 2 or any(not o for o in opts):
+                    errors.append(f"{qp}: 'options' must be a list of >= 2 non-empty strings.")
+                if not isinstance(c_idxs, list) or not c_idxs:
+                    errors.append(f"{qp}: 'correctIndices' must be a non-empty list of valid indices.")
+                elif any(not (0 <= i < len(opts)) for i in c_idxs):
+                    errors.append(f"{qp}: 'correctIndices' contains out-of-range index: {c_idxs}.")
+
+            elif qtype == "single-choice":
+                opts = q.get("options", [])
+                c_idx = q.get("correctIndex")
+                if not isinstance(opts, list) or len(opts) < 2 or any(not o for o in opts):
+                    errors.append(f"{qp}: 'options' must be a list of >= 2 non-empty strings.")
+                if (
+                    not isinstance(c_idx, int)
+                    or isinstance(c_idx, bool)
+                    or not (0 <= c_idx < len(opts))
+                ):
+                    errors.append(f"{qp}: 'correctIndex' must be int in [0, {max(0, len(opts) - 1)}], got {c_idx!r}.")
+
+            elif qtype == "matching":
+                pairs = q.get("pairs", [])
+                if not isinstance(pairs, list) or len(pairs) < 2:
+                    errors.append(f"{qp}: 'pairs' must contain at least 2 left/right pairs.")
+                else:
+                    for p_idx, pair in enumerate(pairs):
+                        if not pair.get("left") or not pair.get("right"):
+                            errors.append(f"{qp} -> pair[{p_idx}]: both 'left' and 'right' must be non-empty.")
+
+            elif qtype == "ordering":
+                items = q.get("itemsInCorrectOrder", [])
+                if not isinstance(items, list) or len(items) < 2:
+                    errors.append(f"{qp}: 'itemsInCorrectOrder' must contain at least 2 non-empty items.")
+
+            elif qtype == "true-false":
+                if not isinstance(q.get("correctAnswer"), bool):
+                    errors.append(f"{qp}: 'correctAnswer' must be a boolean, got {q.get('correctAnswer')!r}.")
+
+    return errors
+
+
+def write_bundle_js(modules: list[dict[str, Any]], exam_banks: list[dict[str, Any]] | None = None) -> Path:
     """Write window.STUDY_DATA bundle for offline/file:// and GitHub Pages consumption."""
     bundle_path = DATA_DIR / "bundle.js"
+    clean_banks = []
+    for bank in exam_banks or []:
+        b_copy = {k: v for k, v in bank.items() if not k.startswith("_")}
+        clean_banks.append(b_copy)
+
     payload = {
         "courseCode": "SC5001",
         "courseTitle": "SC5001 Molecular & Cellular Approaches to Human Cancer",
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "modules": modules,
+        "examBank": clean_banks,
     }
     js_content = (
         "// Auto-generated by build_artifacts.py — do not edit manually.\n"
@@ -1562,14 +1830,16 @@ def main() -> int:
     args = parser.parse_args()
 
     modules = load_modules()
+    exam_banks = load_exam_banks()
     errors = validate_modules(modules, expected_count=args.expected_modules)
+    errors.extend(validate_exam_banks(exam_banks))
     if errors:
         print("VALIDATION FAILED:", file=sys.stderr)
         for err in errors:
             print(f"  - {err}", file=sys.stderr)
         return 1
 
-    bundle_path = write_bundle_js(modules)
+    bundle_path = write_bundle_js(modules, exam_banks)
     pdf_source_path = render_pdf_html(modules)
     site_pdf = compile_pdf(pdf_source_path)
     root_pdf = PARENT_DIR / PDF_FILENAME
@@ -1580,6 +1850,7 @@ def main() -> int:
     total_fitb = sum(len(m["fillInTheBlank"]) for m in modules)
     total_mcq = sum(len(m["mcq"]) for m in modules)
     total_fc = sum(len(m["flashcards"]) for m in modules)
+    total_exam_qs = sum(len(b["questions"]) for b in exam_banks)
     pdf_kb = site_pdf.stat().st_size / 1024.0
 
     print("=== SC5001 Build Report ===")
@@ -1590,6 +1861,7 @@ def main() -> int:
     print(f"Fill-in-the-Blank : {total_fitb}")
     print(f"MCQ questions     : {total_mcq}")
     print(f"Bilingual cards   : {total_fc}")
+    print(f"Mock Exam banks   : {len(exam_banks)} modules ({total_exam_qs} questions)")
     print(f"Bundle written    : {bundle_path}")
     print(f"Print HTML written: {pdf_source_path}")
     print(f"PDF (study-site)  : {site_pdf} ({pdf_kb:.1f} KB)")

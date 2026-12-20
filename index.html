@@ -35,6 +35,7 @@
         <button class="nav-tab is-active" type="button" data-view="study">Study Guide</button>
         <button class="nav-tab" type="button" data-view="flashcards">Flashcards (EN/VI)</button>
         <button class="nav-tab" type="button" data-view="quiz">Practice Quiz</button>
+        <button class="nav-tab nav-tab--exam" type="button" data-view="exam">Mock Exam Bank</button>
         <button class="nav-tab" type="button" data-view="cheatsheet">Exam Cheat Sheet</button>
         <a
           class="btn-download-pdf"
@@ -325,6 +326,65 @@
         </div>
 
         <div id="csContainer" class="cheatsheet-grid"></div>
+      </section>
+
+      <!-- VIEW 5: MOCK EXAM BANK (NGÂN HÀNG ĐỀ THI THỬ) -->
+      <section id="view-exam" class="view-panel view" aria-label="Mock Exam Bank" hidden>
+        <div class="panel-header-bar">
+          <div>
+            <span class="eyebrow">NGÂN HÀNG ĐỀ THI THỬ · 7 INTERACTIVE QUESTION FORMATS</span>
+            <h2>Mock Exam Bank</h2>
+          </div>
+
+          <div class="exam-timer-widget" aria-label="Timed mock exam controls">
+            <div id="examTimerDisplay" class="exam-timer-display" aria-live="off">45:00</div>
+            <button id="examTimerToggleBtn" type="button" class="btn-primary btn-sm">Start 45-Min Timer</button>
+            <button id="examTimerResetBtn" type="button" class="btn-ghost btn-sm">Reset Exam</button>
+          </div>
+        </div>
+
+        <div class="toolbar-card exam-toolbar-card">
+          <div class="exam-filter-block">
+            <span class="exam-filter-label">Module Scope</span>
+            <div class="filter-pills" id="examModuleFilter"></div>
+          </div>
+
+          <div class="exam-filter-block">
+            <span class="exam-filter-label">Question Format</span>
+            <div class="filter-pills" id="examTypeFilter">
+              <button type="button" class="pill-btn is-active" data-exam-type="all">All Types</button>
+              <button type="button" class="pill-btn" data-exam-type="fill-phrase">Fill 3–5 Words</button>
+              <button type="button" class="pill-btn" data-exam-type="multi-select">Multi-Select (MCQ)</button>
+              <button type="button" class="pill-btn" data-exam-type="single-choice">Single Choice</button>
+              <button type="button" class="pill-btn" data-exam-type="matching">Matching</button>
+              <button type="button" class="pill-btn" data-exam-type="figure-fill">Figure Fill-in</button>
+              <button type="button" class="pill-btn" data-exam-type="ordering">Ordering</button>
+              <button type="button" class="pill-btn" data-exam-type="true-false">True / False</button>
+            </div>
+          </div>
+
+          <div class="exam-score-bar">
+            <div class="exam-score-left">
+              <div id="examScoreStats" class="quiz-score-stats">Score: 0 / 0</div>
+              <div id="examTypeBreakdown" class="exam-type-breakdown"></div>
+            </div>
+            <div class="quiz-action-btns">
+              <button id="examCheckAllBtn" type="button" class="btn-primary btn-sm">Check All Answered</button>
+              <button id="examShowAllExpBtn" type="button" class="btn-secondary btn-sm">Show All Explanations</button>
+              <button id="examResetFilterBtn" type="button" class="btn-ghost btn-sm">Reset Current Filter</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="examCoverageBanner" class="exam-coverage-banner" hidden></div>
+
+        <div id="examQuestionsContainer" class="exam-questions-container"></div>
+
+        <div id="examBottomActions" class="exam-bottom-actions" hidden>
+          <button type="button" class="btn-primary" data-exam-action="check-all">Check All Answered</button>
+          <button type="button" class="btn-secondary" data-exam-action="toggle-exp">Show All Explanations</button>
+          <button type="button" class="btn-ghost" data-exam-action="reset-filter">Reset Current Filter</button>
+        </div>
       </section>
     </main>
   </div>

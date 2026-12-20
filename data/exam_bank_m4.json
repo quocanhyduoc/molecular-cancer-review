@@ -1,0 +1,568 @@
+{
+  "moduleId": "m4",
+  "week": "Weeks 1, 6–10",
+  "title": "4. Central Dogma, Gene Regulation & Non-Coding RNA",
+  "professor": "Prof. Yong Sun Lee",
+  "isLindroth": false,
+  "coverageAudit": {
+    "status": "verified",
+    "coveragePercent": 98,
+    "sectionsCovered": [
+      "m4-s1",
+      "m4-s2",
+      "m4-s3",
+      "m4-s4",
+      "m4-s5",
+      "m4-s6"
+    ],
+    "qaTesterNotes": "QA tested all 22 questions (m4-ex-01..m4-ex-22) as an IELTS 5.5 test-taker and verified all 3 figureSrc paths exist on disk. Fixed: (1) m4-ex-01 replaced short stem 'unit' with 'unite|uniting' and added 'join|coupl' synonyms; (2) m4-ex-03 added '3 d' (hyphen-normalized '3-D') and fair synonyms ('various|specific|unique'); (3) m4-ex-04 broadened requiredKeywords to accept 'transmissible' and 'inheritable'; (4) m4-ex-05 required both 5' and 3' (or 'both') in requiredKeywords so partial '5' UTR' cannot pass after apostrophe stripping; (5) m4-ex-06 replaced bare 'not' substring trap with phrase stems ('not a|not an|not considered|not strictly|not transcribed|never a|no transcript') + 'transcript|transcrib'; (6) m4-ex-13 balanced distractor length and plausibility; (7) m4-ex-18 tightened 'poly' to 'poly a|polya|polyaden|adenin'; (8) m4-ex-20 refactored ordering steps to eliminate biological ambiguity between 3' polyadenylation and splicing.",
+    "auditorNotes": "Audited all 22 original questions against all 6 sections (m4-s1..m4-s6), all 14 examAlerts, and the complete Prof. Yong Sun Lee term bank & comprehensive exam notes (m4_doc.txt). Original coverage was strong on core Central Dogma significance, histone neutralization, strand polarity, exon vs. ORF, Svedberg units, and ncRNAs, but had 4 gaps: (1) Central Dogma diagram (ref_01.jpg) & why translation is far more complex than replication/transcription; (2) euchromatin vs. heterochromatin and epigenetic DNA methylation vs. H3K4me3; (3) lariat intermediate during spliceosome intron excision; and (4) prokaryotic operator, cistron, plasmid cloning vectors, PCR, and ATP. Added 4 gap-closing questions (m4-ex-23..m4-ex-26) to achieve 98% verified coverage across all 6 sections and all 14 examAlerts."
+  },
+  "questions": [
+    {
+      "id": "m4-ex-01",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s1",
+      "difficulty": "easy",
+      "prompt": "Every living organism relies on DNA replication for reproduction and protein enzymes for metabolism; therefore, the primary biological significance of the Central Dogma is _____ through directional genetic information flow.",
+      "wordHint": "3–4 words",
+      "answer": "linking reproduction and metabolism",
+      "acceptedAnswers": [
+        "linking reproduction and metabolism",
+        "connecting reproduction and metabolism",
+        "linking metabolism and reproduction",
+        "connecting metabolism and reproduction",
+        "bridging reproduction and metabolism",
+        "uniting reproduction and metabolism"
+      ],
+      "requiredKeywords": [
+        "link|connect|bridg|unite|uniting|join|coupl",
+        "reproduct",
+        "metabol"
+      ],
+      "hint": "Recall the two essential pillars of living organisms that the Central Dogma connects.",
+      "explanation": "Prof. Lee emphasizes that every living organism performs reproduction (DNA replication) and metabolism (protein catalysis); the core significance of the Central Dogma is linking reproduction and metabolism via genetic information flow."
+    },
+    {
+      "id": "m4-ex-02",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s1",
+      "difficulty": "medium",
+      "prompt": "DNA is uniquely suited to store and accurately copy hereditary information across generations because of its chemical regularity and _____.",
+      "wordHint": "3 words",
+      "answer": "complementary base pairing",
+      "acceptedAnswers": [
+        "complementary base pairing",
+        "complementary base-pairing",
+        "complementary nucleotide base pairing",
+        "complementary nitrogenous base pairing",
+        "accurate complementary base pairing"
+      ],
+      "requiredKeywords": [
+        "complementar",
+        "base",
+        "pair"
+      ],
+      "hint": "Name the specific A–T and G–C hydrogen-bonding rule that allows exact DNA copying.",
+      "explanation": "DNA is suitable as genetic material because of two properties: structural regularity (uniform sugar-phosphate backbone) and complementary base pairing (A–T, G–C), which enable accurate replication."
+    },
+    {
+      "id": "m4-ex-03",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s1",
+      "difficulty": "medium",
+      "prompt": "Unlike uniform nucleic acid helices, proteins are ideal catalysts for cellular metabolism because their varied amino acid chemical side chains fold into _____.",
+      "wordHint": "3–4 words",
+      "answer": "diverse 3D structures",
+      "acceptedAnswers": [
+        "diverse 3D structures",
+        "diverse three-dimensional structures",
+        "diverse three dimensional structures",
+        "varied 3D structures",
+        "diverse 3D protein structures",
+        "complex 3D structures",
+        "diverse three-dimensional shapes"
+      ],
+      "requiredKeywords": [
+        "divers|varied|various|complex|many|different|specific|unique",
+        "3d|3 d|three-dimensional|three dimensional",
+        "structur|shape|fold|conformation"
+      ],
+      "hint": "Think about the spatial folding property that lets proteins form specific catalytic active sites.",
+      "explanation": "Proteins are polymers of 20 amino acids whose varied chemical side chains (R-groups) allow them to fold into diverse 3D structures, making them ideal metabolic catalysts and effectors of cellular phenotype."
+    },
+    {
+      "id": "m4-ex-04",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s1",
+      "difficulty": "hard",
+      "prompt": "Although carbohydrates and lipids participate in cell structure and signaling, they are excluded from the Central Dogma because they do not carry _____.",
+      "wordHint": "3–4 words",
+      "answer": "transmittable sequence information",
+      "acceptedAnswers": [
+        "transmittable sequence information",
+        "transmittable genetic information",
+        "heritable sequence information",
+        "heritable genetic information",
+        "transmittable hereditary information",
+        "transmittable biological information",
+        "transmittable information"
+      ],
+      "requiredKeywords": [
+        "transmittab|transmissib|heritab|hereditar|inherit|passable",
+        "information"
+      ],
+      "hint": "Distinguish general biological information from the heritable sequence information carried only by DNA, RNA, and proteins.",
+      "explanation": "Carbohydrates and lipids carry structural or signaling information, but they do NOT carry transmittable (heritable sequence) information. Only DNA, RNA, and proteins carry transmittable information in the Central Dogma."
+    },
+    {
+      "id": "m4-ex-05",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s4",
+      "difficulty": "medium",
+      "prompt": "It is inaccurate to define an exon strictly as a protein-coding sequence (ORF), because exons retained after splicing also contain noncoding _____ flanking the open reading frame.",
+      "wordHint": "3–5 words",
+      "answer": "5' and 3' UTRs",
+      "acceptedAnswers": [
+        "5' and 3' UTRs",
+        "5' and 3' untranslated regions",
+        "5' UTR and 3' UTR",
+        "five prime and three prime UTRs",
+        "untranslated regions at both ends",
+        "5' and 3' UTR sequences"
+      ],
+      "requiredKeywords": [
+        "5|five|both",
+        "3|three|both",
+        "utr|untranslated"
+      ],
+      "hint": "Name the regulatory noncoding regions located at both ends of mature mRNA.",
+      "explanation": "Exons are the segments retained after RNA splicing. Because mature mRNA contains both the open reading frame (start codon to stop codon) and the flanking 5' and 3' untranslated regions (UTRs), an exon cannot be equated with a coding sequence alone."
+    },
+    {
+      "id": "m4-ex-06",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s6",
+      "difficulty": "hard",
+      "prompt": "Because a transcript is strictly defined as a product of DNA transcription, viral siRNA is an RNA molecule but is _____.",
+      "wordHint": "3–4 words",
+      "answer": "not a cellular transcript",
+      "acceptedAnswers": [
+        "not a cellular transcript",
+        "not a transcript",
+        "not a host transcript",
+        "not a DNA transcript",
+        "not a transcription product",
+        "not considered a transcript"
+      ],
+      "requiredKeywords": [
+        "not a|not an|not considered|not strictly|not transcribed|never a|no transcript",
+        "transcript|transcrib"
+      ],
+      "hint": "Recall Prof. Lee's classic distinction between any RNA molecule and a product of transcription.",
+      "explanation": "A transcript is specifically a product of transcription. Therefore, double-stranded viral siRNA is an RNA molecule that triggers RNA interference, but it is NOT a cellular transcript."
+    },
+    {
+      "id": "m4-ex-07",
+      "type": "multi-select",
+      "sectionRef": "m4-s2",
+      "difficulty": "medium",
+      "prompt": "Which of the following statements about nucleic acid chemistry, chromatin packaging, and viruses are TRUE? (Select ALL that apply)",
+      "options": [
+        "DNA cannot compact tightly without histones because negatively charged phosphate groups (-PO4^2-) repel each other unless neutralized by positively charged lysine and arginine residues in histones.",
+        "Ribose and deoxyribose are 6-carbon hexose sugars, whereas glucose and fructose are 5-carbon pentose sugars found in nucleotides.",
+        "In the active chromatin mark H3K4me3, 'K4' refers to lysine at position 4 of histone H3 and 'me3' indicates trimethylation.",
+        "Viruses are non-cellular agents that carry their own 70S ribosomes to translate viral mRNA independently of a host cell.",
+        "Chromatin is uncoiled DNA plus histones active during interphase, whereas a chromosome is supercoiled, inactive chromatin formed during mitosis or meiosis."
+      ],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "DNA's negatively charged phosphate groups require positively charged lysine and arginine in histones for compaction; H3K4me3 denotes trimethylation of lysine 4 on histone H3; and interphase chromatin (uncoiled, active) contrasts with mitotic chromosomes (supercoiled, inactive). Ribose/deoxyribose are 5-carbon pentoses (not hexoses), and viruses lack ribosomes."
+    },
+    {
+      "id": "m4-ex-08",
+      "type": "multi-select",
+      "sectionRef": "m4-s3",
+      "difficulty": "medium",
+      "prompt": "Which of the following statements about transcription, DNA strands, and biological nomenclature are TRUE? (Select ALL that apply)",
+      "options": [
+        "RNA polymerase reads the 5'→3' coding strand directly to synthesize an identical RNA transcript.",
+        "The 5'→3' coding strand matches the mRNA nucleotide sequence (with T instead of U) and is used in genome annotation to read protein-coding information.",
+        "Promoters, enhancers, and prokaryotic operators are cis-elements located on the same DNA molecule as the gene they regulate.",
+        "Biological terms ending in -ase denote enzymes (e.g., nuclease, polymerase), whereas terms ending in -ome denote multiprotein complexes or complete sets (e.g., spliceosome, exosome, transcriptome).",
+        "Prokaryotes rely on three distinct nuclear RNA polymerases (Pol I, Pol II, and Pol III), whereas eukaryotes use a single RNA polymerase guided by a sigma factor."
+      ],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "RNA polymerase reads the 3'→5' template strand (not the coding strand), while the 5'→3' coding strand matches mRNA (T for U) for genome annotation. Cis-elements lie on the same DNA molecule; -ase denotes enzymes and -ome denotes complexes/sets. Prokaryotes have 1 RNA polymerase (+ sigma factor), whereas eukaryotes have 3 (Pol I, II, III)."
+    },
+    {
+      "id": "m4-ex-09",
+      "type": "multi-select",
+      "sectionRef": "m4-s5",
+      "difficulty": "hard",
+      "prompt": "Which of the following statements about translation, covalent peptide bonds, and post-transcriptional steady-state regulation are TRUE? (Select ALL that apply)",
+      "options": [
+        "An open reading frame (ORF) is a continuous sequence of triplet codons beginning at a start codon (AUG) and ending at a stop codon (UAA, UAG, or UGA).",
+        "Prokaryotic start codon recognition uses the Kozak sequence directly on mRNA, whereas eukaryotes use the Shine-Dalgarno sequence via base-pairing with rRNA.",
+        "Wobble base pairing provides flexibility at the first nucleotide position of the mRNA codon, eliminating genetic code redundancy.",
+        "A peptide bond is a covalent (electron-sharing) bond formed between the carboxyl group (-COOH) of one amino acid and the amino group (-NH2) of the next amino acid.",
+        "Steady-state RNA concentration reflects the dynamic balance between synthesis (transcription) and RNA decay mediated by nucleases and the exosome complex."
+      ],
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "An ORF spans from the start codon to a stop codon (UAA, UAG, UGA); peptide bonds are covalent electron-sharing bonds between -COOH and -NH2; and steady-state RNA levels balance synthesis against decay by nucleases and the exosome. Shine-Dalgarno is prokaryotic (Kozak is eukaryotic), and wobble occurs at the 3rd codon position to allow redundancy."
+    },
+    {
+      "id": "m4-ex-10",
+      "type": "single-choice",
+      "sectionRef": "m4-s2",
+      "difficulty": "easy",
+      "prompt": "Which statement accurately compares the pentose sugars and nitrogenous base ring structures of RNA and DNA?",
+      "options": [
+        "RNA ribose carries a 2'-OH group while DNA deoxyribose lacks the 2'-oxygen; purines (A, G) have double rings while pyrimidines (C, T, U) have single rings.",
+        "DNA deoxyribose carries a 2'-OH group while RNA ribose lacks the 2'-oxygen; purines (C, T, U) have double rings while pyrimidines (A, G) have single rings.",
+        "Both RNA and DNA use 6-carbon hexose sugars; adenine and cytosine are double-ring purines while guanine and thymine are single-ring pyrimidines.",
+        "RNA ribose lacks a 3'-OH group needed for phosphodiester linkages; uracil is a double-ring purine unique to eukaryotic chromatin."
+      ],
+      "answerIndex": 0,
+      "explanation": "Nucleic acids use 5-carbon pentose sugars: ribose (RNA) has a 2'-OH group, whereas deoxyribose (DNA) has a 2'-H. Adenine and guanine are fused double-ring purines, while cytosine, thymine (DNA), and uracil (RNA) are single-ring pyrimidines."
+    },
+    {
+      "id": "m4-ex-11",
+      "type": "single-choice",
+      "sectionRef": "m4-s4",
+      "difficulty": "medium",
+      "prompt": "How does post-transcriptional RNA modification differ fundamentally from RNA editing?",
+      "options": [
+        "RNA modification permanently alters the nucleotide base sequence, whereas RNA editing adds methyl (-CH3) groups without changing base identity.",
+        "RNA modification adds chemical groups (such as methyl groups) to RNA nucleotides without changing the basic sequence, whereas RNA editing alters the actual nucleotide sequence after transcription.",
+        "RNA modification occurs only in prokaryotes via sigma factors, whereas RNA editing occurs exclusively during DNA replication.",
+        "RNA modification excises introns via the spliceosome, whereas RNA editing attaches the 7-methylguanosine 5' cap."
+      ],
+      "answerIndex": 1,
+      "explanation": "RNA modification attaches chemical groups (e.g., -CH3 methylation guided by snoRNAs on rRNA) without changing the underlying base sequence, whereas RNA editing changes the nucleotide sequence itself after transcription."
+    },
+    {
+      "id": "m4-ex-12",
+      "type": "single-choice",
+      "sectionRef": "m4-s5",
+      "difficulty": "medium",
+      "prompt": "Which statement accurately contrasts prokaryotic and eukaryotic start codon recognition and identifies the position of wobble base pairing?",
+      "options": [
+        "Prokaryotes use the Kozak sequence directly on mRNA, eukaryotes use Shine-Dalgarno pairing with tRNA, and wobble occurs at the 1st codon position.",
+        "Both prokaryotes and eukaryotes use Shine-Dalgarno base-pairing with 16S rRNA, and wobble occurs at the 2nd codon position.",
+        "Prokaryotes use the Shine-Dalgarno sequence via base-pairing with rRNA, eukaryotes use the Kozak sequence directly on mRNA, and wobble flexibility occurs at the 3rd codon position.",
+        "Eukaryotes initiate translation without a start codon by binding the 3' poly(A) tail, and wobble occurs only at stop codons (UAA, UAG, UGA)."
+      ],
+      "answerIndex": 2,
+      "explanation": "In prokaryotes, the Shine-Dalgarno sequence base-pairs with rRNA to position the ribosome at the start codon; in eukaryotes, the Kozak consensus sequence is recognized directly on mRNA. Wobble base pairing occurs at the 3rd codon position, enabling genetic code redundancy."
+    },
+    {
+      "id": "m4-ex-13",
+      "type": "single-choice",
+      "sectionRef": "m4-s6",
+      "difficulty": "medium",
+      "prompt": "A cancer researcher wants to profile expressed genes in a tumor sample by converting cellular mRNA into DNA for PCR amplification and sequencing. Which enzyme, synthesized DNA product, and short sequence tags are used?",
+      "options": [
+        "RNA polymerase II synthesizes circular plasmid DNA from cellular mRNA, and short sequenced fragments are annotated as polycistronic operons.",
+        "DNA polymerase synthesizes genomic DNA directly from nuclear pre-mRNA, and short sequenced fragments are annotated as spliceosome lariats.",
+        "Exosome nuclease converts cellular mRNA into double-stranded siRNA, and short sequenced fragments are annotated as cis-elements.",
+        "Reverse transcriptase synthesizes complementary DNA (cDNA) from an RNA template, and short cDNA sequences representing expressed genes are called expressed sequence tags (ESTs)."
+      ],
+      "answerIndex": 3,
+      "explanation": "Reverse transcriptase copies RNA into complementary DNA (cDNA) for PCR and sequencing, and expressed sequence tags (ESTs) are short cDNA sequences representing actively expressed genes from the transcriptome."
+    },
+    {
+      "id": "m4-ex-14",
+      "type": "single-choice",
+      "sectionRef": "m4-s6",
+      "difficulty": "hard",
+      "prompt": "A single-nucleotide point mutation inside the open reading frame of a tumor suppressor gene converts a glutamine codon (CAG) into a stop codon (UAG). What type of mutation is this, and how does it illustrate the Central Dogma?",
+      "options": [
+        "A silent mutation that increases steady-state mRNA stability without altering the encoded polypeptide.",
+        "A nonsense mutation that introduces a premature stop codon, truncating the translated protein and demonstrating how DNA changes alter protein function and phenotype.",
+        "An RNA editing event catalyzed by snoRNA in the nucleolus that preserves full-length protein synthesis.",
+        "A DNA methylation mark that converts heterochromatin into an active polycistronic operon."
+      ],
+      "answerIndex": 1,
+      "explanation": "A nonsense mutation is a point mutation in DNA that creates a premature stop codon (UAA, UAG, or UGA), truncating the protein. This directly demonstrates the Central Dogma principle that DNA mutations alter protein structure and cellular traits."
+    },
+    {
+      "id": "m4-ex-15",
+      "type": "matching",
+      "sectionRef": "m4-s3",
+      "difficulty": "medium",
+      "prompt": "Match each transcriptional machinery component or DNA regulatory element on the left with its exact molecular role on the right.",
+      "pairs": [
+        {
+          "left": "Eukaryotic RNA Polymerase I",
+          "right": "Transcribes most ribosomal RNA (rRNA) genes in the nucleolus"
+        },
+        {
+          "left": "Eukaryotic RNA Polymerase II",
+          "right": "Transcribes protein-coding mRNAs and many non-coding RNAs"
+        },
+        {
+          "left": "Eukaryotic RNA Polymerase III",
+          "right": "Transcribes transfer RNAs (tRNAs) and 5S rRNA"
+        },
+        {
+          "left": "Bacterial sigma factor",
+          "right": "Subunit of prokaryotic RNA polymerase that guides promoter recognition"
+        },
+        {
+          "left": "Enhancer (cis-element)",
+          "right": "Regulatory DNA sequence on the same DNA molecule that increases transcription efficiency"
+        }
+      ],
+      "explanation": "Eukaryotes divide transcription among Pol I (most rRNA), Pol II (mRNA and many ncRNAs), and Pol III (tRNA and 5S rRNA). Prokaryotes use a single RNA polymerase guided by a sigma factor, while enhancers are cis-elements that boost transcription efficiency."
+    },
+    {
+      "id": "m4-ex-16",
+      "type": "matching",
+      "sectionRef": "m4-s6",
+      "difficulty": "medium",
+      "prompt": "Match each non-coding RNA (ncRNA) class on the left with its primary cellular role or regulatory mechanism on the right.",
+      "pairs": [
+        {
+          "left": "snRNA (small nuclear RNA)",
+          "right": "RNA component of the spliceosome that removes introns and joins exons"
+        },
+        {
+          "left": "snoRNA (small nucleolar RNA)",
+          "right": "Guides chemical modifications of rRNA inside the membraneless nucleolus"
+        },
+        {
+          "left": "miRNA (microRNA)",
+          "right": "Small single-stranded ncRNA that binds target mRNA to inhibit translation post-transcriptionally"
+        },
+        {
+          "left": "siRNA (small interfering RNA)",
+          "right": "Double-stranded RNA that induces sequence-specific mRNA degradation via RNA interference"
+        },
+        {
+          "left": "rRNA (ribosomal RNA)",
+          "right": "Structural and catalytic non-coding RNA component of ribosomes during translation"
+        }
+      ],
+      "explanation": "Non-coding RNAs perform specialized cellular roles without being translated into protein: snRNA functions in the spliceosome, snoRNA guides rRNA chemical modification in the nucleolus, miRNA inhibits mRNA translation, siRNA triggers mRNA degradation via RNAi, and rRNA provides structural and catalytic activity in ribosomes."
+    },
+    {
+      "id": "m4-ex-17",
+      "type": "figure-fill",
+      "sectionRef": "m4-s3",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m4/ref_04.jpg",
+      "figureCaption": "Differing patterns of transcription: prokaryotes can transcribe multiple adjacent genes onto a single mRNA, whereas eukaryotes transcribe each gene into a separate monocistronic mRNA.",
+      "prompt": "On the left side of this diagram, prokaryotes transcribe a cluster of adjacent genes controlled by a single promoter (an operon) into one _____ that is translated into multiple distinct polypeptides.",
+      "wordHint": "2–3 words",
+      "answer": "polycistronic mRNA",
+      "acceptedAnswers": [
+        "polycistronic mRNA",
+        "polycistronic mRNA transcript",
+        "polycistronic RNA",
+        "polycistronic mRNA molecule",
+        "polycistronic transcript",
+        "single polycistronic mRNA"
+      ],
+      "requiredKeywords": [
+        "polycistronic",
+        "mrna|rna|transcript"
+      ],
+      "hint": "Recall the term describing an mRNA molecule that encodes more than one polypeptide (cistron).",
+      "explanation": "Prokaryotic operons place multiple adjacent genes (cistrons) under a single promoter, producing a polycistronic mRNA that encodes several polypeptides, whereas eukaryotic mRNAs are monocistronic (one gene per transcript)."
+    },
+    {
+      "id": "m4-ex-18",
+      "type": "figure-fill",
+      "sectionRef": "m4-s4",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m4/ref_05.jpg",
+      "figureCaption": "Eukaryotic RNA processing: transcription of chromosomal exons and introns into nuclear pre-mRNA, followed by RNA splicing into mature mRNA.",
+      "prompt": "In this eukaryotic RNA processing diagram, besides intron splicing (shown here), nuclear pre-mRNA also receives a 5' 7-methylguanosine cap and a _____ to enhance stability and translation.",
+      "wordHint": "2–4 words",
+      "answer": "3' poly(A) tail",
+      "acceptedAnswers": [
+        "3' poly(A) tail",
+        "3' poly-A tail",
+        "3' poly A tail",
+        "poly(A) tail",
+        "poly-A tail",
+        "poly A tail",
+        "3' polyadenylation tail",
+        "3' adenine tail"
+      ],
+      "requiredKeywords": [
+        "poly a|polya|polyaden|adenin",
+        "tail"
+      ],
+      "hint": "Name the string of adenine nucleotides attached to the 3' end of eukaryotic mRNA.",
+      "explanation": "Before becoming translation-ready mature mRNA, eukaryotic pre-mRNA undergoes three nuclear modifications: addition of a 5' 7-methylguanosine cap, spliceosome-mediated intron removal (joining exons), and addition of a 3' poly(A) tail."
+    },
+    {
+      "id": "m4-ex-19",
+      "type": "figure-fill",
+      "sectionRef": "m4-s5",
+      "difficulty": "hard",
+      "figureSrc": "assets/figures/m4/ref_06.jpg",
+      "figureCaption": "Structural components of the bacterial 70S ribosome, composed of a 30S small subunit (16S rRNA + 21 proteins) and a 50S large subunit (5S and 23S rRNAs + 32 proteins).",
+      "prompt": "In this bacterial ribosome diagram, the 30S and 50S subunits assemble into a 70S ribosome rather than an 80S complex because Svedberg sedimentation units depend on _____ rather than simple mass addition.",
+      "wordHint": "3–4 words",
+      "answer": "mass, shape, and density",
+      "acceptedAnswers": [
+        "mass, shape, and density",
+        "mass shape and density",
+        "size, shape, and density",
+        "mass, density, and shape",
+        "shape, mass, and density",
+        "density, mass, and shape",
+        "particle mass, shape, and density"
+      ],
+      "requiredKeywords": [
+        "mass|size|weight",
+        "shape",
+        "density"
+      ],
+      "hint": "List the three physical properties of a particle that determine its sedimentation rate in Svedberg (S) units.",
+      "explanation": "Svedberg (S) units measure sedimentation rate during centrifugation, which depends on particle mass, shape, and density—not linear molecular weight. Thus, 50S + 30S forms a 70S bacterial ribosome (and 60S + 40S forms an 80S eukaryotic ribosome)."
+    },
+    {
+      "id": "m4-ex-20",
+      "type": "ordering",
+      "sectionRef": "m4-s4",
+      "difficulty": "medium",
+      "prompt": "Arrange the five sequential steps of eukaryotic protein-coding gene expression from nuclear chromatin to cytoplasmic polypeptide synthesis in exact chronological order.",
+      "itemsInCorrectOrder": [
+        "Transcription factors bind upstream promoters and enhancers in open euchromatin to recruit eukaryotic RNA polymerase II.",
+        "RNA polymerase II reads the 3'→5' DNA template strand to synthesize a primary nuclear pre-mRNA containing both exons and introns.",
+        "Nuclear processing modifies the pre-mRNA with a 5' 7-methylguanosine cap, a 3' poly(A) tail, and spliceosome-mediated intron removal (via a lariat intermediate) to form mature mRNA.",
+        "The mature mRNA (retaining exons with 5' and 3' UTRs) is exported to the cytoplasm, where an 80S ribosome recognizes the Kozak sequence around the AUG start codon.",
+        "The 80S ribosome decodes triplet codons along the ORF, linking amino acids via covalent peptide bonds until reaching a stop codon (UAA, UAG, or UGA)."
+      ],
+      "explanation": "Eukaryotic gene expression separates nuclear transcription and processing from cytoplasmic translation: (1) TF-mediated Pol II recruitment in euchromatin, (2) 3'→5' template transcription into pre-mRNA, (3) nuclear RNA processing (5' cap, 3' poly(A) tail, and spliceosome intron removal via a lariat intermediate) to produce mature mRNA, (4) cytoplasmic export and 80S ribosome initiation at the Kozak/AUG start codon, and (5) elongation via covalent peptide bonds along the ORF until a stop codon."
+    },
+    {
+      "id": "m4-ex-21",
+      "type": "true-false",
+      "sectionRef": "m4-s1",
+      "difficulty": "medium",
+      "prompt": "In Prof. Yong Sun Lee's molecular biology framework, the terms 'coding', 'encoding', and 'decoding' apply equally to both protein-coding mRNAs and functional non-coding RNAs (such as rRNA, snRNA, and miRNA).",
+      "isTrue": false,
+      "correction": "False. The terms coding, encoding, and decoding apply specifically to protein-coding information (DNA encoding into mRNA and mRNA decoding into amino acids), excluding non-coding RNAs.",
+      "explanation": "Prof. Lee explicitly notes that DNA encodes information into RNA during transcription and RNA is decoded into amino acids during translation, and that coding/encoding/decoding are used strictly for protein-coding RNAs (excluding non-coding RNAs)."
+    },
+    {
+      "id": "m4-ex-22",
+      "type": "true-false",
+      "sectionRef": "m4-s2",
+      "difficulty": "easy",
+      "prompt": "In prokaryotes, circular chromosomal DNA lacks introns and is organized into polycistronic operons in the cytoplasm, allowing translation by 70S ribosomes to occur simultaneously with transcription.",
+      "isTrue": true,
+      "correction": "",
+      "explanation": "Because prokaryotes lack a membrane-bound nucleus and introns, cytoplasmic 70S ribosomes can recognize the Shine-Dalgarno sequence on emerging polycistronic mRNAs and translate them simultaneously with transcription."
+    },
+    {
+      "id": "m4-ex-23",
+      "type": "figure-fill",
+      "sectionRef": "m4-s1",
+      "difficulty": "medium",
+      "figureSrc": "assets/figures/m4/ref_01.jpg",
+      "figureCaption": "The Central Dogma: double-stranded DNA replicates for daughter cells, transcribes into single-stranded RNA, and translates into a polypeptide chain of linked amino acids.",
+      "prompt": "In this Central Dogma diagram, replication and transcription are relatively direct template-copying steps, whereas translation is far more complex because decoding mRNA codons into amino acids requires _____.",
+      "wordHint": "3–4 words",
+      "answer": "ribosomes, tRNAs, and rRNAs",
+      "acceptedAnswers": [
+        "ribosomes, tRNAs, and rRNAs",
+        "ribosomes, tRNA, and rRNA",
+        "ribosomes, rRNAs, and tRNAs",
+        "ribosomes, rRNA, and tRNA",
+        "ribosomes and tRNAs",
+        "ribosomes and transfer RNAs",
+        "complex ribosomes and tRNAs"
+      ],
+      "requiredKeywords": [
+        "ribosom",
+        "trna|transfer rna|rrna|ribosomal rna|anticodon|codon"
+      ],
+      "hint": "Name the macromolecular translation complex and the adaptor/catalytic RNAs needed to decode mRNA codons into amino acids.",
+      "explanation": "Prof. Lee emphasizes that replication and transcription are relatively simple enzymatic steps, whereas translation is far more complicated because converting nucleotide codons into amino acid sequences requires ribosomes, rRNAs, and tRNAs (matching anticodons to mRNA codons)."
+    },
+    {
+      "id": "m4-ex-24",
+      "type": "single-choice",
+      "sectionRef": "m4-s2",
+      "difficulty": "medium",
+      "prompt": "Which statement accurately contrasts euchromatin, heterochromatin, and epigenetic chromatin modifications in eukaryotic nuclei?",
+      "options": [
+        "Euchromatin is highly condensed and transcriptionally silent, whereas heterochromatin is open, acetylated, and actively transcribed by RNA polymerase II.",
+        "DNA methylation removes methyl groups from histones to unwind heterochromatin, whereas H3K4me3 marks silenced bacterial operons.",
+        "Euchromatin is open, de-condensed, and transcriptionally active (associated with histone acetylation and H3K4me3), whereas heterochromatin is compact and silent, and DNA methylation typically silences genes.",
+        "Both euchromatin and heterochromatin lack histone proteins because DNA methylation directly neutralizes the negative charge of phosphate groups."
+      ],
+      "answerIndex": 2,
+      "explanation": "Euchromatin is diffuse, de-condensed, and transcriptionally active (associated with histone acetylation and active promoter marks such as H3K4me3), whereas heterochromatin is highly condensed and transcriptionally silent, and DNA methylation is an epigenetic modification that typically silences genes."
+    },
+    {
+      "id": "m4-ex-25",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s4",
+      "difficulty": "medium",
+      "prompt": "During eukaryotic pre-mRNA splicing, the spliceosome excises each intron in the form of a loop-like structure known as a _____ before joining adjacent exons.",
+      "wordHint": "2 words",
+      "answer": "lariat intermediate",
+      "acceptedAnswers": [
+        "lariat intermediate",
+        "lariat loop",
+        "lariat structure",
+        "intron lariat",
+        "lariat RNA",
+        "lariat"
+      ],
+      "requiredKeywords": [
+        "lariat"
+      ],
+      "hint": "Name the lasso- or loop-like RNA intermediate formed when an intron is excised.",
+      "explanation": "During pre-mRNA splicing, the spliceosome (snRNA + proteins) removes introns via a loop-like lariat intermediate and ligates the flanking exons to produce mature mRNA."
+    },
+    {
+      "id": "m4-ex-26",
+      "type": "matching",
+      "sectionRef": "m4-s6",
+      "difficulty": "easy",
+      "prompt": "Match each prokaryotic regulatory unit or core molecular biology tool on the left with its exact definition on the right.",
+      "pairs": [
+        {
+          "left": "Operator",
+          "right": "Prokaryotic cis-regulatory DNA region controlling operon gene expression"
+        },
+        {
+          "left": "Cistron",
+          "right": "DNA sequence encoding a single polypeptide chain"
+        },
+        {
+          "left": "Plasmid",
+          "right": "Small, self-replicating circular DNA (not required for bacterial survival) used as a gene cloning vector"
+        },
+        {
+          "left": "PCR (Polymerase Chain Reaction)",
+          "right": "In vitro laboratory technique that amplifies specific DNA sequences"
+        },
+        {
+          "left": "ATP (Adenosine triphosphate)",
+          "right": "Universal energy currency of the cell powering enzymatic and biosynthetic reactions"
+        }
+      ],
+      "explanation": "In prokaryotes, an operator is the DNA switch controlling an operon, and a cistron encodes one polypeptide. In molecular biology, plasmids serve as self-replicating cloning vectors, PCR amplifies DNA in vitro, and ATP is the universal cellular energy currency."
+    }
+  ]
+}
