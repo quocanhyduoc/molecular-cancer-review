@@ -95,15 +95,19 @@
   const LINDROTH_ORDERS = new Set([1, 2, 3, 6]);
   const EXAM_TIMER_DEFAULT_SECONDS = 45 * 60;
 
+  const isMobileViewport = () => typeof window !== 'undefined' && window.innerWidth <= 820;
+
   const state = {
     modules: [],
     professorSeries: [],
     revisionFocusModules: new Set(DEFAULT_REVISION_FOCUS_MODULES),
     examBank: [],
     activeView: 'study',
-    sidebarOpen: true,
+    sidebarOpen: !isMobileViewport(),
     studySearch: '',
     highYieldOnly: false,
+    studySelectedModule: isMobileViewport() ? 'm1' : 'all',
+    studyCardMode: isMobileViewport(),
     completedModules: new Set(),
 
     // Flashcards state
@@ -288,6 +292,18 @@
     $('emptyStateView').hidden = true;
     renderRoadmap();
     renderStudySidebar();
+    if (!state.sidebarOpen) {
+      $('appShell').classList.add('sidebar-collapsed');
+      $('sidebarToggleBtn').setAttribute('aria-expanded', 'false');
+    }
+    if (
+      state.studySelectedModule !== 'all' &&
+      !state.modules.some((m) => m.id === state.studySelectedModule) &&
+      state.modules.length
+    ) {
+      state.studySelectedModule = state.modules[0].id;
+    }
+    renderStudyQuickBar();
     renderStudyModules();
     renderModuleFilterPills();
     renderExamSeriesPills();
@@ -345,6 +361,9 @@
     document.querySelectorAll('.nav-tab').forEach((btn) => {
       btn.classList.toggle('is-active', btn.dataset.view === viewName);
     });
+    document.querySelectorAll('.mobile-nav-btn').forEach((btn) => {
+      btn.classList.toggle('is-active', btn.dataset.view === viewName);
+    });
 
     ['study', 'flashcards', 'quiz', 'exam', 'cheatsheet'].forEach((v) => {
       const panel = $(`view-${v}`);
@@ -372,11 +391,77 @@
   }
 
   function bindGlobalEvents() {
-    // Top navigation tabs
-    document.querySelectorAll('.nav-tab').forEach((btn) => {
+    // Top navigation tabs & Mobile bottom nav
+    document.querySelectorAll('.nav-tab, .mobile-nav-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         setActiveView(btn.dataset.view);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
+    });
+
+    // Quick Study Module Select & Card Mode Toggle
+    const modSelect = $('studyModuleSelect');
+    if (modSelect) {
+      modSelect.addEventListener('change', (e) => {
+        selectStudyModule(e.target.value);
+      });
+    }
+
+    const modPills = $('studyModulePills');
+    if (modPills) {
+      modPills.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-study-mod]');
+        if (!btn) return;
+        selectStudyModule(btn.dataset.studyMod);
+      });
+    }
+
+    const cardModeBtn = $('studyCardModeBtn');
+    if (cardModeBtn) {
+      cardModeBtn.addEventListener('click', () => {
+        state.studyCardMode = !state.studyCardMode;
+        syncStudyQuickBarUI();
+        renderStudyModules();
+      });
+    }
+
+    const mobileHyBtn = $('studyMobileHyBtn');
+    if (mobileHyBtn) {
+      mobileHyBtn.addEventListener('click', () => {
+        state.highYieldOnly = !state.highYieldOnly;
+        $('highYieldToggle').checked = state.highYieldOnly;
+        syncStudyQuickBarUI();
+        renderStudyModules();
+      });
+    }
+
+    // Intercept roadmap & sidebar module links when single-module view is active
+    $('roadmapTrack').addEventListener('click', (e) => {
+      const link = e.target.closest('.roadmap-step');
+      if (!link) return;
+      const href = link.getAttribute('href') || '';
+      const m = href.match(/^#module-(.+)$/);
+      if (m && (isMobileViewport() || state.studySelectedModule !== 'all')) {
+        e.preventDefault();
+        selectStudyModule(m[1]);
+      }
+    });
+
+    $('sidebarModuleList').addEventListener('click', (e) => {
+      const link = e.target.closest('a[href^="#module-"], a[href^="#sec-"]');
+      if (!link) return;
+      const href = link.getAttribute('href') || '';
+      const mMod = href.match(/^#module-([a-z0-9]+)/i);
+      const mSec = href.match(/^#sec-([a-z0-9]+)-/i);
+      const targetModId = mMod ? mMod[1] : mSec ? mSec[1] : null;
+      if (targetModId && state.studySelectedModule !== 'all' && state.studySelectedModule !== targetModId) {
+        selectStudyModule(targetModId);
+      }
+      if (isMobileViewport()) {
+        state.sidebarOpen = false;
+        $('appShell').classList.add('sidebar-collapsed');
+        $('sidebarToggleBtn').setAttribute('aria-expanded', 'false');
+      }
     });
 
     // Sidebar toggle
@@ -394,6 +479,7 @@
 
     $('highYieldToggle').addEventListener('change', (e) => {
       state.highYieldOnly = e.target.checked;
+      syncStudyQuickBarUI();
       renderStudyModules();
     });
 
@@ -690,11 +776,94 @@
     });
   }
 
+  function selectStudyModule(modId) {
+    state.studySelectedModule = modId || 'all';
+    syncStudyQuickBarUI();
+    renderStudyModules();
+    const firstMod = document.querySelector('#studyModulesContainer .module-card');
+    if (firstMod && state.studySelectedModule !== 'all' && isMobileViewport()) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+
+  function renderStudyQuickBar() {
+    const select = $('studyModuleSelect');
+    const pills = $('studyModulePills');
+    if (!select || !pills) return;
+
+    const groups = getModulesGroupedBySeries();
+    const optGroupsHtml = groups
+      .map(({ series, modules }) => {
+        const opts = modules
+          .map((mod) => {
+            const star = isRevisionFocusModule(mod.id) ? ' ★ 23 Dec' : '';
+            return `<option value="${escapeHtml(mod.id)}">M${escapeHtml(mod.order)} (${escapeHtml(
+              mod.week
+            )}) — ${escapeHtml(mod.shortTitle || mod.title)}${star}</option>`;
+          })
+          .join('');
+        return `<optgroup label="${escapeHtml(series.professor)}">${opts}</optgroup>`;
+      })
+      .join('');
+
+    select.innerHTML = `<option value="all">All ${state.modules.length} Modules (Full Course)</option>${optGroupsHtml}`;
+
+    const pillsHtml = [
+      `<button type="button" class="quick-mod-pill" data-study-mod="all">All</button>`,
+      ...state.modules.map((mod) => {
+        const star = isRevisionFocusModule(mod.id) ? ' ★' : '';
+        return `<button type="button" class="quick-mod-pill${
+          isRevisionFocusModule(mod.id) ? ' is-rev' : ''
+        }" data-study-mod="${escapeHtml(mod.id)}">M${escapeHtml(mod.order)} · ${escapeHtml(
+          mod.shortTitle || mod.week
+        )}${star}</button>`;
+      }),
+    ].join('');
+
+    pills.innerHTML = pillsHtml;
+    syncStudyQuickBarUI();
+  }
+
+  function syncStudyQuickBarUI() {
+    const select = $('studyModuleSelect');
+    if (select) select.value = state.studySelectedModule;
+
+    document.querySelectorAll('#studyModulePills .quick-mod-pill').forEach((btn) => {
+      const active = btn.dataset.studyMod === state.studySelectedModule;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-selected', String(active));
+      if (active && typeof btn.scrollIntoView === 'function') {
+        btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      }
+    });
+
+    const cardModeBtn = $('studyCardModeBtn');
+    const cardModeLabel = $('studyCardModeLabel');
+    if (cardModeBtn && cardModeLabel) {
+      cardModeBtn.classList.toggle('is-active', state.studyCardMode);
+      cardModeBtn.setAttribute('aria-pressed', String(state.studyCardMode));
+      cardModeLabel.textContent = state.studyCardMode ? 'Swipe Cards' : 'List View';
+    }
+
+    const hyBtn = $('studyMobileHyBtn');
+    if (hyBtn) {
+      hyBtn.classList.toggle('is-active', state.highYieldOnly);
+      hyBtn.setAttribute('aria-pressed', String(state.highYieldOnly));
+    }
+
+    const roadmap = $('course-roadmap');
+    if (roadmap) {
+      roadmap.hidden = state.studySelectedModule !== 'all';
+    }
+  }
+
   function renderStudyModules() {
     const container = $('studyModulesContainer');
     const banner = $('studyFilterBanner');
     const query = state.studySearch;
     const hyOnly = state.highYieldOnly;
+    const selectedMod = state.studySelectedModule;
+    const cardMode = state.studyCardMode;
 
     if (query || hyOnly) {
       const parts = [];
@@ -710,6 +879,7 @@
         state.highYieldOnly = false;
         $('studySearchInput').value = '';
         $('highYieldToggle').checked = false;
+        syncStudyQuickBarUI();
         renderStudyModules();
       });
     } else {
@@ -717,8 +887,12 @@
     }
 
     const renderedCards = [];
+    const targetModules =
+      selectedMod !== 'all' && !query
+        ? state.modules.filter((m) => m.id === selectedMod)
+        : state.modules;
 
-    state.modules.forEach((mod) => {
+    targetModules.forEach((mod) => {
       const modTextMatches =
         !query ||
         [mod.title, mod.shortTitle, mod.overview, mod.professor, ...(mod.bigPictureFlow || [])]
@@ -726,10 +900,10 @@
           .toLowerCase()
           .includes(query);
 
-      const sectionsHtml = (mod.sections || [])
+      const matchedSections = (mod.sections || [])
         .map((sec) => renderSectionHtml(mod, sec, query, hyOnly, modTextMatches))
-        .filter(Boolean)
-        .join('');
+        .filter(Boolean);
+      const sectionsHtml = matchedSections.join('');
 
       if (!sectionsHtml && query) return;
 
@@ -744,11 +918,34 @@
       const fitbCount = (mod.fillInTheBlank || []).length;
       const mcqCount = (mod.mcq || []).length;
       const fcCount = (mod.flashcards || []).length;
+      const secCount = matchedSections.length;
+
+      const deckNavHtml =
+        cardMode && secCount > 1
+          ? `
+          <div class="card-deck-bar" data-deck-for="${escapeHtml(mod.id)}">
+            <button type="button" class="deck-step-btn" data-deck-step="-1" aria-label="Previous section card">‹ Prev</button>
+            <div class="card-deck-center">
+              <span class="card-deck-counter" data-deck-counter>Card 1 / ${secCount}</span>
+              <div class="card-deck-dots" role="tablist" aria-label="Section cards">
+                ${matchedSections
+                  .map(
+                    (_, i) =>
+                      `<button type="button" class="deck-dot${i === 0 ? ' is-active' : ''}" data-deck-goto="${i}" aria-label="Go to card ${
+                        i + 1
+                      }"></button>`
+                  )
+                  .join('')}
+              </div>
+            </div>
+            <button type="button" class="deck-step-btn" data-deck-step="1" aria-label="Next section card">Next ›</button>
+          </div>`
+          : '';
 
       renderedCards.push(`
         <article
           id="module-${escapeHtml(mod.id)}"
-          class="module-card"
+          class="module-card${cardMode ? ' is-card-mode' : ''}"
           style="--mod-accent: ${escapeHtml(mod.themeColor || '#1d4ed8')}"
         >
           <header class="module-banner">
@@ -757,6 +954,7 @@
                 <div class="module-meta-pills">
                   <span class="mod-week-pill">Module ${escapeHtml(mod.order)} · ${escapeHtml(mod.week)}</span>
                   <span class="mod-prof-pill">${escapeHtml(mod.professor)}</span>
+                  ${isRevisionFocusModule(mod.id) ? '<span class="revision-pill-sm">★ 23 Dec Focus</span>' : ''}
                   <span class="mod-source-pill">${escapeHtml(mod.sourceFile)}</span>
                 </div>
                 <h2 class="module-title">${escapeHtml(mod.title)}</h2>
@@ -774,7 +972,9 @@
             ${flowHtml ? `<div class="flow-strip" aria-label="Module big-picture flow">${flowHtml}</div>` : ''}
           </header>
 
-          <div class="module-sections">
+          ${deckNavHtml}
+
+          <div class="module-sections${cardMode ? ' is-card-deck' : ''}" data-deck-track="${escapeHtml(mod.id)}">
             ${sectionsHtml || '<p class="muted-text">No high-yield items match the active filter in this module.</p>'}
           </div>
 
@@ -798,6 +998,67 @@
     container.innerHTML =
       renderedCards.join('') ||
       `<div class="empty-state-card"><h3>No matching study sections</h3><p class="muted-text">Try clearing your search or toggling off High-Yield Only.</p></div>`;
+
+    // Bind swipeable card deck controls
+    if (cardMode) {
+      container.querySelectorAll('.card-deck-bar').forEach((bar) => {
+        const modId = bar.dataset.deckFor;
+        const track = container.querySelector(`.module-sections[data-deck-track="${modId}"]`);
+        if (!track) return;
+        const cards = Array.from(track.querySelectorAll('.study-section'));
+        if (cards.length < 2) return;
+
+        const counterEl = bar.querySelector('[data-deck-counter]');
+        const dots = Array.from(bar.querySelectorAll('.deck-dot'));
+        let activeIdx = 0;
+
+        const updateIndicator = (idx) => {
+          activeIdx = Math.max(0, Math.min(cards.length - 1, idx));
+          if (counterEl) counterEl.textContent = `Card ${activeIdx + 1} / ${cards.length}`;
+          dots.forEach((d, i) => d.classList.toggle('is-active', i === activeIdx));
+        };
+
+        const scrollToCard = (idx) => {
+          const clamped = Math.max(0, Math.min(cards.length - 1, idx));
+          const card = cards[clamped];
+          if (card) {
+            track.scrollTo({ left: card.offsetLeft - track.offsetLeft, behavior: 'smooth' });
+            updateIndicator(clamped);
+          }
+        };
+
+        bar.querySelectorAll('[data-deck-step]').forEach((btn) => {
+          btn.addEventListener('click', () => scrollToCard(activeIdx + Number(btn.dataset.deckStep)));
+        });
+        dots.forEach((dot) => {
+          dot.addEventListener('click', () => scrollToCard(Number(dot.dataset.deckGoto)));
+        });
+
+        let rafId = null;
+        track.addEventListener(
+          'scroll',
+          () => {
+            if (rafId) return;
+            rafId = window.requestAnimationFrame(() => {
+              rafId = null;
+              const center = track.scrollLeft + track.clientWidth / 2;
+              let bestIdx = 0;
+              let bestDist = Infinity;
+              cards.forEach((c, i) => {
+                const cCenter = c.offsetLeft - track.offsetLeft + c.offsetWidth / 2;
+                const dist = Math.abs(cCenter - center);
+                if (dist < bestDist) {
+                  bestDist = dist;
+                  bestIdx = i;
+                }
+              });
+              updateIndicator(bestIdx);
+            });
+          },
+          { passive: true }
+        );
+      });
+    }
 
     // Bind module checkboxes & jump buttons & figure zoom
     container.querySelectorAll('[data-mod-complete]').forEach((cb) => {

@@ -29,6 +29,14 @@
           <span class="course-code">SC5001 · FINAL EXAM HUB 2026</span>
           <h1 class="site-title">SC5001 Molecular &amp; Cellular Approaches to Human Cancer — Final Exam Hub</h1>
         </div>
+        <a
+          class="btn-download-pdf btn-pdf-mobile"
+          href="Molecular_Cancer_Final_Review_2026.pdf"
+          download="Molecular_Cancer_Final_Review_2026.pdf"
+          title="Download PDF"
+        >
+          <span aria-hidden="true">⬇</span> PDF
+        </a>
       </div>
 
       <nav class="main-nav" aria-label="Primary study views">
@@ -103,6 +111,36 @@
 
       <!-- VIEW 1: STUDY GUIDE -->
       <section id="view-study" class="view-panel is-active" aria-label="Study Guide">
+        <div id="studyQuickBar" class="study-quick-bar">
+          <div class="study-quick-top">
+            <label class="study-select-wrap" for="studyModuleSelect">
+              <span class="study-select-label">Module</span>
+              <select id="studyModuleSelect" class="study-module-select" aria-label="Choose module to view"></select>
+            </label>
+            <div class="study-quick-toggles">
+              <button
+                id="studyCardModeBtn"
+                type="button"
+                class="btn-mode-toggle"
+                aria-pressed="false"
+                title="Switch between Swipeable Cards and Vertical List"
+              >
+                <span aria-hidden="true">▤</span> <span id="studyCardModeLabel">Card View</span>
+              </button>
+              <button
+                id="studyMobileHyBtn"
+                type="button"
+                class="btn-mode-toggle btn-hy-pill"
+                aria-pressed="false"
+                title="Show High-Yield points only"
+              >
+                ★ High-Yield
+              </button>
+            </div>
+          </div>
+          <div id="studyModulePills" class="study-quick-pills" role="tablist" aria-label="Quick module switcher"></div>
+        </div>
+
         <div id="course-roadmap" class="roadmap-card">
           <div class="roadmap-header">
             <div>
@@ -432,6 +470,30 @@
       </div>
     </div>
   </div>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav id="mobileBottomNav" class="mobile-bottom-nav" aria-label="Mobile quick navigation">
+    <button class="mobile-nav-btn is-active" type="button" data-view="study">
+      <span class="mobile-nav-icon" aria-hidden="true">📖</span>
+      <span class="mobile-nav-label">Study</span>
+    </button>
+    <button class="mobile-nav-btn" type="button" data-view="flashcards">
+      <span class="mobile-nav-icon" aria-hidden="true">🗂️</span>
+      <span class="mobile-nav-label">Cards</span>
+    </button>
+    <button class="mobile-nav-btn" type="button" data-view="quiz">
+      <span class="mobile-nav-icon" aria-hidden="true">✍️</span>
+      <span class="mobile-nav-label">Quiz</span>
+    </button>
+    <button class="mobile-nav-btn mobile-nav-btn--exam" type="button" data-view="exam">
+      <span class="mobile-nav-icon" aria-hidden="true">★</span>
+      <span class="mobile-nav-label">Exam</span>
+    </button>
+    <button class="mobile-nav-btn" type="button" data-view="cheatsheet">
+      <span class="mobile-nav-icon" aria-hidden="true">⚡</span>
+      <span class="mobile-nav-label">Cheat</span>
+    </button>
+  </nav>
 
   <script src="data/bundle.js"></script>
   <script src="app.js"></script>
