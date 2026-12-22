@@ -419,7 +419,60 @@ body {
 .sidebar-module-list {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 12px;
+}
+
+.sidebar-series-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-series-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 2px 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sidebar-series-prof {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--series-accent, var(--muted));
+}
+
+.sidebar-series-count {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.revision-pill-sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 4px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #f59e0b;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.pill-btn.is-active .revision-pill-sm {
+  background: #f59e0b;
+  color: #0f172a;
+  border-color: #f59e0b;
 }
 
 .sidebar-mod-group {
@@ -713,8 +766,49 @@ body {
 
 .roadmap-track {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+}
+
+.roadmap-series-group {
+  display: flex;
+  flex-direction: column;
   gap: 10px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--series-accent, var(--primary));
+  background: #fcfdff;
+}
+
+.roadmap-series-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.roadmap-series-prof {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.roadmap-series-subtitle {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.roadmap-series-modules {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .roadmap-step {
@@ -1899,6 +1993,95 @@ kbd {
 
 .exam-toolbar-card {
   gap: 12px;
+}
+
+.exam-revision-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%);
+  border: 1px solid #fcd34d;
+}
+
+.btn-revision-toggle {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: 1.5px solid #d97706;
+  background: #ffffff;
+  color: #92400e;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.16s ease;
+}
+
+.btn-revision-toggle:hover {
+  background: #fef3c7;
+  border-color: #b45309;
+  transform: translateY(-1px);
+}
+
+.btn-revision-toggle.is-active {
+  background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  border-color: #92400e;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(217, 119, 6, 0.32);
+}
+
+.rev-star {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.rev-count-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.btn-revision-toggle.is-active .rev-count-pill {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.exam-revision-hint {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #92400e;
+}
+
+.exam-card.is-revision-focus {
+  border-left: 4px solid #d97706;
+}
+
+.exam-revision-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  color: #92400e;
+  border: 1px solid #f59e0b;
+  white-space: nowrap;
 }
 
 .exam-filter-block {

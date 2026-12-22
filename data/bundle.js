@@ -2,7 +2,92 @@
 window.STUDY_DATA = {
   "courseCode": "SC5001",
   "courseTitle": "SC5001 Molecular & Cellular Approaches to Human Cancer",
-  "generatedAt": "2026-12-20T11:32:56Z",
+  "generatedAt": "2026-12-22T16:07:03Z",
+  "professorSeries": [
+    {
+      "id": "series-lindroth",
+      "professor": "Prof. Anders Lindroth",
+      "shortName": "Prof. Anders Lindroth",
+      "subtitle": "Molecular Biology, Genetics, Chromosomes & Cancer Genomics",
+      "moduleIds": [
+        "m1",
+        "m2",
+        "m3",
+        "m6"
+      ],
+      "revisionFocusModules": [
+        "m2"
+      ],
+      "accentColor": "#1d4ed8"
+    },
+    {
+      "id": "series-yslee",
+      "professor": "Prof. Yong Sun Lee",
+      "shortName": "Prof. Yong Sun Lee",
+      "subtitle": "Central Dogma, Gene Regulation & Non-Coding RNA",
+      "moduleIds": [
+        "m4"
+      ],
+      "revisionFocusModules": [],
+      "accentColor": "#0f766e"
+    },
+    {
+      "id": "series-kylee",
+      "professor": "Prof. Kyung Yong Lee",
+      "shortName": "Prof. Kyung Yong Lee",
+      "subtitle": "Genomic Instability & DNA Damage Response",
+      "moduleIds": [
+        "m5"
+      ],
+      "revisionFocusModules": [
+        "m5"
+      ],
+      "accentColor": "#b45309"
+    },
+    {
+      "id": "series-gwak",
+      "professor": "Prof. Ho-Shin Gwak",
+      "shortName": "Prof. Ho-Shin Gwak",
+      "subtitle": "Cell Cycle Radio-Sensitivity & p53–Mdm2 Regulation",
+      "moduleIds": [
+        "m9"
+      ],
+      "revisionFocusModules": [
+        "m9"
+      ],
+      "accentColor": "#be123c"
+    },
+    {
+      "id": "series-wjlee",
+      "professor": "Prof. WonJae Lee",
+      "shortName": "Prof. WonJae Lee",
+      "subtitle": "Cancer Progression, Metastasis & Immune Paradigm",
+      "moduleIds": [
+        "m7"
+      ],
+      "revisionFocusModules": [],
+      "accentColor": "#7c3aed"
+    },
+    {
+      "id": "series-ywkim",
+      "professor": "Prof. Youngwook Kim",
+      "shortName": "Prof. Youngwook Kim",
+      "subtitle": "Molecular Target Therapy: Rational Drug Design (CML & BCR-ABL)",
+      "moduleIds": [
+        "m8"
+      ],
+      "revisionFocusModules": [
+        "m8"
+      ],
+      "accentColor": "#0369a1"
+    }
+  ],
+  "revisionFocusModules": [
+    "m2",
+    "m5",
+    "m8",
+    "m9"
+  ],
   "modules": [
     {
       "id": "m1",
@@ -12188,6 +12273,884 @@ window.STUDY_DATA = {
           }
         }
       ]
+    },
+    {
+      "id": "m9",
+      "order": 9,
+      "week": "Week 13 (Cell Cycle)",
+      "title": "9. Cell Cycle Radio-Sensitivity & p53–Mdm2 Regulation",
+      "shortTitle": "Cell Cycle & p53",
+      "professor": "Prof. Ho-Shin Gwak",
+      "sourceFile": "Revision_final exam_23Dec26.docx (Prof. Ho-Shin Gwak)",
+      "themeColor": "#ea580c",
+      "overview": "This high-priority final-exam revision module covers Prof. Ho-Shin Gwak's core lecture concepts on cell cycle radio-sensitivity and p53–Mdm2 tumor suppressor regulation. First, you will learn how ionizing radiation survival varies across the cell cycle—peaking in resistance during late S phase and early G1 while becoming maximally sensitive in M and G2 phases—and how G1 and G2/M checkpoints protect cells while they 'check it up.' Next, you will examine why wild-type p53 is kept at a steady-low level through high synthesis and rapid degradation (T1/2 = 20 minutes in cycloheximide experiments) so it remains 'ready-to-rise,' and how to interpret p53, p21, and Mdm2 immunohistochemistry (IHC) to distinguish wild-type (Case 1) from mutant p53 (Case 2). Finally, you will master the p53–Mdm2 regulatory loop and classify five molecular markers into active/functional versus inactive/suppressed p53 status.",
+      "bigPictureFlow": [
+        "Ionizing radiation sensitivity depends on cell cycle position: cells are most radio-sensitive in M and G2 phases ('on action') and most radio-resistant in late S phase and early G1 ('checkin'-it-up').",
+        "DNA damage triggers G1 arrest and G2/M arrest checkpoints so cells can pause and repair lesions before committing to DNA replication or mitosis.",
+        "In normal unstressed cells, wild-type p53 is maintained at a barely detectable, steady-low level via continuous high synthesis balanced by rapid Mdm2-mediated degradation (short T1/2 of 20 min in cycloheximide assays).",
+        "This 'ready-to-rise' design allows stress-induced p53 phosphorylation to block Mdm2 binding immediately, stabilizing nuclear p53 so it transactivates p21 for G1 arrest.",
+        "On tumor IHC, wild-type p53 (Case 1) shows barely detectable p53 with positive nuclear p21, whereas missense mutant p53 (Case 2) shows strong nuclear p53 accumulation with absent p21 because the mutant protein is stabilized yet transcriptionally dead.",
+        "Evaluating p53 pathway status separates active markers (p53 nuclear localization, phosphorylation of p53) from inactive/suppressed markers (p53 mutation, lack of p21 nuclear expression, Mdm2 overexpression)."
+      ],
+      "sections": [
+        {
+          "id": "m9-s1",
+          "heading": "Cell Cycle Checkpoints & Radio-Sensitivity",
+          "slideRange": "Slide 8",
+          "summary": "A cell's survival after ionizing radiation changes dramatically as it progresses through M, G1, S, and G2 phases. Cells are most vulnerable to radiation killing around M phase and in G2 phase (which is about as sensitive as M), whereas radio-resistance is greatest in the latter part of S phase. In cells with a longer G1 phase, an early resistant window is followed by a more sensitive period near the G1/S border. Prof. Gwak summarizes this principle memorably: 'Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action.'",
+          "keyPoints": [
+            {
+              "label": "Most Radio-Sensitive Phases (M and G2)",
+              "detail": "Cells are most sensitive to ionizing radiation around M phase, and G2 phase is approximately as radio-sensitive as M phase because condensed or preparing chromosomes have minimal time for error-free repair before division.",
+              "highYield": true
+            },
+            {
+              "label": "Most Radio-Resistant Phase (Late S Phase)",
+              "detail": "Radio-resistance is usually greatest in the latter part of S phase, when sister chromatids are available as templates for homologous recombination repair and DNA synthesis is nearly complete.",
+              "highYield": true
+            },
+            {
+              "label": "Biphasic Response in Longer G1 Phases",
+              "detail": "For cells with longer G1 phases, early G1 shows relative radio-resistance, which is then followed by a radio-sensitive period approaching the G1/S boundary.",
+              "highYield": true
+            },
+            {
+              "label": "G1 Arrest and G2/M Arrest Checkpoints",
+              "detail": "Radiation-induced DNA damage activates two major cell cycle checkpoints shown on the survival curve: G1 arrest (blocking entry into S phase, dependent on intact p53–p21) and G2/M arrest (blocking entry into mitosis).",
+              "highYield": true
+            },
+            {
+              "label": "DNA Content per Nucleus (2C to 4C)",
+              "detail": "Cellular DNA content remains 2C during G1, increases across S phase to 4C, stays at 4C throughout G2, and drops back to 2C upon completion of M phase.",
+              "highYield": false
+            },
+            {
+              "label": "Prof. Gwak's Core Radiobiology Principle",
+              "detail": "'Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action'—cells survive radiation best while checking and repairing DNA (early G1, late S) and die most easily when actively executing division (G2/M).",
+              "highYield": true
+            }
+          ],
+          "comparisonTable": {
+            "caption": "Cell Cycle Phases, DNA Content, and Radio-Sensitivity (Slide 8)",
+            "headers": [
+              "Cell Cycle Phase",
+              "DNA Content",
+              "Radio-Sensitivity Level",
+              "Checkpoint / Biological State"
+            ],
+            "rows": [
+              [
+                "M phase (Mitosis)",
+                "4C → 2C",
+                "Most radio-sensitive",
+                "'On action' — active chromosome segregation; minimal repair window"
+              ],
+              [
+                "Early G1 (in longer G1)",
+                "2C",
+                "Relatively radio-resistant",
+                "'Checkin'-it-up' — early gap phase prior to S-phase commitment"
+              ],
+              [
+                "Late G1 (near G1/S)",
+                "2C",
+                "Radio-sensitive period",
+                "G1 arrest checkpoint (yellow arrow) prevents damaged DNA from entering S"
+              ],
+              [
+                "Late S phase",
+                "2C → 4C",
+                "Most radio-resistant",
+                "Peak cell survival; sister chromatids support high-fidelity DNA repair"
+              ],
+              [
+                "G2 phase",
+                "4C",
+                "About as sensitive as M",
+                "G2/M arrest checkpoint (red arrow) guards entry into mitosis ('on action')"
+              ]
+            ]
+          },
+          "comparisonTables": [
+            {
+              "caption": "Cell Cycle Phases, DNA Content, and Radio-Sensitivity (Slide 8)",
+              "headers": [
+                "Cell Cycle Phase",
+                "DNA Content",
+                "Radio-Sensitivity Level",
+                "Checkpoint / Biological State"
+              ],
+              "rows": [
+                [
+                  "M phase (Mitosis)",
+                  "4C → 2C",
+                  "Most radio-sensitive",
+                  "'On action' — active chromosome segregation; minimal repair window"
+                ],
+                [
+                  "Early G1 (in longer G1)",
+                  "2C",
+                  "Relatively radio-resistant",
+                  "'Checkin'-it-up' — early gap phase prior to S-phase commitment"
+                ],
+                [
+                  "Late G1 (near G1/S)",
+                  "2C",
+                  "Radio-sensitive period",
+                  "G1 arrest checkpoint (yellow arrow) prevents damaged DNA from entering S"
+                ],
+                [
+                  "Late S phase",
+                  "2C → 4C",
+                  "Most radio-resistant",
+                  "Peak cell survival; sister chromatids support high-fidelity DNA repair"
+                ],
+                [
+                  "G2 phase",
+                  "4C",
+                  "About as sensitive as M",
+                  "G2/M arrest checkpoint (red arrow) guards entry into mitosis ('on action')"
+                ]
+              ]
+            }
+          ],
+          "figures": [
+            {
+              "src": "assets/figures/m9/slide_08.jpg",
+              "caption": "Radio-sensitivity according to cell cycle phase (Prof. Ho-Shin Gwak, Slide 8): survival curve across M, G1, S, and G2 showing G1 arrest (yellow arrow), G2/M arrest (red arrow), DNA content (2C–4C), and the rule 'Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action.'",
+              "slide": "Slide 8"
+            }
+          ],
+          "examAlerts": [
+            {
+              "type": "must-know",
+              "title": "Top 2 Extremes of Cell Cycle Radio-Sensitivity",
+              "content": "Memorize both ends of the survival curve: M phase and G2 phase are the MOST radio-sensitive (G2 is about as sensitive as M), whereas the latter part of S phase (late S) is the MOST radio-resistant."
+            },
+            {
+              "type": "trap",
+              "title": "Do Not Treat All of G1 as Uniformly Resistant",
+              "content": "In cells with longer G1 phases, only EARLY G1 is resistant; it is followed by a SENSITIVE period approaching the G1/S transition where G1 arrest occurs."
+            },
+            {
+              "type": "clinical-link",
+              "title": "Radiotherapy Fractionation & p53-Deficient Tumors",
+              "content": "Because tumor cells in late S phase resist radiation while G2/M cells are killed efficiently, fractionated radiotherapy allows surviving cells to redistribute into sensitive G2/M phases. Tumors with mutant p53 lose G1 arrest and rely heavily on the G2/M checkpoint."
+            }
+          ]
+        },
+        {
+          "id": "m9-s2",
+          "heading": "p53 Short Half-Life & IHC Interpretation (Case 1 vs. Case 2)",
+          "slideRange": "Slide 9",
+          "summary": "In normal unstressed cells, wild-type p53 protein is barely detectable because it has a very short half-life of approximately 20 minutes, as demonstrated by cycloheximide chase experiments. Rather than shutting off p53 gene expression, the cell maintains a steady-low level via continuous high synthesis paired with rapid degradation—keeping p53 'ready-to-rise' the instant DNA damage occurs. On immunohistochemistry (IHC), this rapid turnover creates a classic diagnostic paradox: wild-type p53 (Case 1) stains weakly or negatively for p53 while expressing nuclear p21, whereas mutant p53 (Case 2) accumulates strongly in the nucleus yet fails to induce p21.",
+          "keyPoints": [
+            {
+              "label": "Steady-Low via High Synthesis & Rapid Degradation",
+              "detail": "In a normal cell, p53 is barely detectable at a steady-low level maintained by continuous high synthesis balanced against rapid degradation, creating a 'ready-to-rise' emergency response.",
+              "highYield": true
+            },
+            {
+              "label": "Short Half-Life (T1/2 = 20 min)",
+              "detail": "Cycloheximide experiments (which block new protein synthesis) demonstrate that wild-type p53 protein has a very short half-life (T1/2) of only 20 minutes.",
+              "highYield": true
+            },
+            {
+              "label": "Why 'Ready-to-Rise' Beats Slow Synthesis",
+              "detail": "Because p53 is already being synthesized at a high rate, inhibiting its degradation upon DNA damage causes immediate protein accumulation without waiting for slow transcriptional induction.",
+              "highYield": true
+            },
+            {
+              "label": "Case 1 IHC Pattern (Wild-Type p53)",
+              "detail": "Case 1 shows barely detectable/negative p53 staining (rapid turnover), POSITIVE brown nuclear p21 staining (confirming intact transcriptional activity), and low baseline Mdm2 staining.",
+              "highYield": true
+            },
+            {
+              "label": "Case 2 IHC Pattern (Mutant p53 — Answer to Q2)",
+              "detail": "Case 2 has a MUTANT p53: it displays strong, diffuse dark-brown nuclear p53 accumulation (prolonged half-life) coupled with NEGATIVE p21 staining (loss of transcriptional activation) and altered Mdm2 expression.",
+              "highYield": true
+            },
+            {
+              "label": "The p53 IHC Accumulation Paradox",
+              "detail": "Missense mutant p53 cannot transactivate Mdm2 (breaking the negative feedback loop) and resists degradation, so the non-functional mutant protein piles up in the nucleus and stains intensely positive on IHC.",
+              "highYield": true
+            }
+          ],
+          "comparisonTable": {
+            "caption": "IHC Comparison: Wild-Type p53 (Case 1) vs. Mutant p53 (Case 2) (Slide 9)",
+            "headers": [
+              "Feature / IHC Marker",
+              "Case 1 (Wild-Type p53)",
+              "Case 2 (Mutant p53 — Q2 Answer)"
+            ],
+            "rows": [
+              [
+                "p53 IHC staining",
+                "Barely detectable / negative (rapid degradation)",
+                "Strong, diffuse dark-brown nuclear accumulation"
+              ],
+              [
+                "p21 IHC staining",
+                "Positive nuclear staining (functional p53 target)",
+                "Negative / absent (mutant p53 cannot induce p21)"
+              ],
+              [
+                "Mdm2 IHC staining",
+                "Low / baseline expression",
+                "Altered / patchy staining with disrupted feedback"
+              ],
+              [
+                "p53 protein half-life (T1/2)",
+                "Very short (~20 min in cycloheximide assay)",
+                "Markedly prolonged (stabilized, degradation-resistant)"
+              ],
+              [
+                "Functional status",
+                "Active / intact tumor suppressor (G1 arrest works)",
+                "Inactive / loss-of-function mutant p53"
+              ]
+            ]
+          },
+          "comparisonTables": [
+            {
+              "caption": "IHC Comparison: Wild-Type p53 (Case 1) vs. Mutant p53 (Case 2) (Slide 9)",
+              "headers": [
+                "Feature / IHC Marker",
+                "Case 1 (Wild-Type p53)",
+                "Case 2 (Mutant p53 — Q2 Answer)"
+              ],
+              "rows": [
+                [
+                  "p53 IHC staining",
+                  "Barely detectable / negative (rapid degradation)",
+                  "Strong, diffuse dark-brown nuclear accumulation"
+                ],
+                [
+                  "p21 IHC staining",
+                  "Positive nuclear staining (functional p53 target)",
+                  "Negative / absent (mutant p53 cannot induce p21)"
+                ],
+                [
+                  "Mdm2 IHC staining",
+                  "Low / baseline expression",
+                  "Altered / patchy staining with disrupted feedback"
+                ],
+                [
+                  "p53 protein half-life (T1/2)",
+                  "Very short (~20 min in cycloheximide assay)",
+                  "Markedly prolonged (stabilized, degradation-resistant)"
+                ],
+                [
+                  "Functional status",
+                  "Active / intact tumor suppressor (G1 arrest works)",
+                  "Inactive / loss-of-function mutant p53"
+                ]
+              ]
+            }
+          ],
+          "figures": [
+            {
+              "src": "assets/figures/m9/slide_09.jpg",
+              "caption": "p53 short protein lifetime (T1/2 = 20 min by cycloheximide experiment; high synthesis & rapid degradation => 'ready-to-rise') and Q2 IHC panel comparing Case 1 (wild-type: low p53, positive p21) versus Case 2 (mutant p53: strong nuclear p53 accumulation, negative p21).",
+              "slide": "Slide 9"
+            }
+          ],
+          "examAlerts": [
+            {
+              "type": "must-know",
+              "title": "Exact Numbers & Phrase for Slide 9",
+              "content": "Know three exact facts: (1) Wild-type p53 T1/2 = 20 minutes in a cycloheximide experiment; (2) steady-low via 'high synthesis & rapid degradation => ready-to-rise'; and (3) Q2 answer is Case 2 (strong p53+, p21-)."
+            },
+            {
+              "type": "trap",
+              "title": "Strong p53 IHC Staining Does NOT Mean Active p53!",
+              "content": "A classic exam trap is assuming dark-brown p53 staining (Case 2) means active wild-type p53. Always check p21: strong nuclear p53 + absent p21 = stabilized MUTANT p53, whereas low p53 + positive p21 = functional WILD-TYPE p53."
+            },
+            {
+              "type": "clinical-link",
+              "title": "Diagnostic Pathology Use of p53 + p21 IHC",
+              "content": "Pathologists pair p53 and p21 immunostaining in solid tumors (such as gliomas, colorectal, and ovarian cancers) because missense TP53 mutations cause diffuse nuclear overexpression while abolishing downstream p21 expression."
+            }
+          ]
+        },
+        {
+          "id": "m9-s3",
+          "heading": "p53–Mdm2 Regulation & Active vs. Inactive p53 Status",
+          "slideRange": "Slide 10",
+          "summary": "The E3 ubiquitin ligase Mdm2 is the primary negative regulator of p53, binding p53 to inhibit its transcriptional activity, promote nuclear export, and target it for rapid proteasomal degradation. Under cellular stress or DNA damage, kinases phosphorylate p53, which disrupts Mdm2 binding and stabilizes p53 inside the nucleus so it can activate target genes such as p21. Slide 10 directly tests this pathway with a high-yield exam question asking students to 'Choose two that is different P53 status' from five molecular conditions—separating the two markers of active p53 from three markers of inactive p53.",
+          "keyPoints": [
+            {
+              "label": "p53 Nuclear Localization = Active p53 Status",
+              "detail": "Because p53 functions as a DNA-binding transcription factor, p53 nuclear localization is required for and associated with active, functional p53 tumor suppressor signaling.",
+              "highYield": true
+            },
+            {
+              "label": "Phosphorylation of p53 = Active p53 Status",
+              "detail": "DNA-damage kinases (such as ATM, ATR, Chk1, and Chk2) phosphorylate p53, disrupting the p53–Mdm2 interaction, preventing degradation, and activating p53 transcriptional activity.",
+              "highYield": true
+            },
+            {
+              "label": "p53 Mutation = Inactive p53 Status",
+              "detail": "Mutations in TP53 (typically in the DNA-binding domain) abolish wild-type transcriptional activity, causing loss of p53 tumor suppressor function.",
+              "highYield": true
+            },
+            {
+              "label": "Lack of p21 Nuclear Expression = Inactive p53 Status",
+              "detail": "Because p21 (CDKN1A) is a direct transcriptional target of p53, lack of p21 nuclear expression indicates that the p53 pathway is functionally inactive.",
+              "highYield": true
+            },
+            {
+              "label": "Mdm2 Over-Expression = Inactive p53 Status",
+              "detail": "Mdm2 is the E3 ubiquitin ligase that degrades p53 and blocks its transactivation domain; therefore, Mdm2 over-expression suppresses and inactivates even wild-type p53.",
+              "highYield": true
+            },
+            {
+              "label": "Exact Answer to Slide 10 Question",
+              "detail": "In 'Choose two that is different P53 status,' the TWO correct choices are (1) p53 nuclear localization and (2) Phosphorylation of p53—both indicate ACTIVE p53, whereas the other three indicate INACTIVE p53.",
+              "highYield": true
+            }
+          ],
+          "comparisonTable": {
+            "caption": "Classification of Slide 10 Molecular Markers by p53 Functional Status",
+            "headers": [
+              "Slide 10 Molecular Marker",
+              "p53 Functional Status",
+              "Mechanistic Explanation"
+            ],
+            "rows": [
+              [
+                "p53 nuclear localization",
+                "ACTIVE / Functional (Correct Choice #1)",
+                "p53 must reside in the nucleus to bind DNA response elements and transcribe target genes"
+              ],
+              [
+                "Phosphorylation of p53",
+                "ACTIVE / Functional (Correct Choice #2)",
+                "Stress-induced phosphorylation dissociates Mdm2 from p53, stabilizing and activating p53"
+              ],
+              [
+                "p53 mutation",
+                "INACTIVE / Loss-of-function",
+                "Mutant p53 fails to bind wild-type DNA targets and loses tumor suppressor activity"
+              ],
+              [
+                "Lack of p21 nuclear expression",
+                "INACTIVE / Loss-of-function",
+                "Absence of downstream nuclear p21 confirms failure of p53-mediated transactivation"
+              ],
+              [
+                "Mdm2 over-expression",
+                "INACTIVE / Suppressed",
+                "Excess Mdm2 E3 ligase masks p53, exports it, and drives rapid proteasomal degradation"
+              ]
+            ]
+          },
+          "comparisonTables": [
+            {
+              "caption": "Classification of Slide 10 Molecular Markers by p53 Functional Status",
+              "headers": [
+                "Slide 10 Molecular Marker",
+                "p53 Functional Status",
+                "Mechanistic Explanation"
+              ],
+              "rows": [
+                [
+                  "p53 nuclear localization",
+                  "ACTIVE / Functional (Correct Choice #1)",
+                  "p53 must reside in the nucleus to bind DNA response elements and transcribe target genes"
+                ],
+                [
+                  "Phosphorylation of p53",
+                  "ACTIVE / Functional (Correct Choice #2)",
+                  "Stress-induced phosphorylation dissociates Mdm2 from p53, stabilizing and activating p53"
+                ],
+                [
+                  "p53 mutation",
+                  "INACTIVE / Loss-of-function",
+                  "Mutant p53 fails to bind wild-type DNA targets and loses tumor suppressor activity"
+                ],
+                [
+                  "Lack of p21 nuclear expression",
+                  "INACTIVE / Loss-of-function",
+                  "Absence of downstream nuclear p21 confirms failure of p53-mediated transactivation"
+                ],
+                [
+                  "Mdm2 over-expression",
+                  "INACTIVE / Suppressed",
+                  "Excess Mdm2 E3 ligase masks p53, exports it, and drives rapid proteasomal degradation"
+                ]
+              ]
+            }
+          ],
+          "figures": [
+            {
+              "src": "assets/figures/m9/slide_10.jpg",
+              "caption": "p53–Mdm2 Regulation exam question (Prof. Ho-Shin Gwak, Slide 10): 'Choose two that is different P53 status' — p53 nuclear localization and Phosphorylation of p53 represent ACTIVE p53, whereas p53 mutation, Lack of p21 nuclear expression, and Mdm2 over-expression represent INACTIVE p53.",
+              "slide": "Slide 10"
+            }
+          ],
+          "examAlerts": [
+            {
+              "type": "must-know",
+              "title": "Guaranteed High-Yield Slide 10 Pairing",
+              "content": "Memorize the exact 2 vs. 3 split on Slide 10: ACTIVE p53 = 'p53 nuclear localization' + 'Phosphorylation of p53'. INACTIVE p53 = 'p53 mutation' + 'Lack of p21 nuclear expression' + 'Mdm2 over-expression'."
+            },
+            {
+              "type": "trap",
+              "title": "Mdm2 Over-Expression Acts Like a p53 Mutation",
+              "content": "Students sometimes forget that a tumor with wild-type TP53 can still have an INACTIVE p53 pathway if Mdm2 is amplified or overexpressed, because excess Mdm2 continuously degrades wild-type p53."
+            },
+            {
+              "type": "clinical-link",
+              "title": "Targeting the p53–Mdm2 Interface in Wild-Type p53 Tumors",
+              "content": "In cancers driven by Mdm2 amplification/overexpression (such as sarcomas and some glioblastomas) with intact wild-type TP53, small-molecule Mdm2 inhibitors (e.g., Nutlin-3/idasanutlin) block Mdm2 binding to reactivate p53 and restore p21 expression."
+            }
+          ]
+        }
+      ],
+      "fillInTheBlank": [
+        {
+          "id": "m9-fib-1",
+          "sentence": "According to the cell cycle radio-sensitivity curve, cells are most sensitive to ionizing radiation around _____ phase, and G2 phase is about as sensitive.",
+          "blanks": [
+            "M"
+          ],
+          "acceptedAnswers": [
+            [
+              "M",
+              "M phase",
+              "mitosis",
+              "mitotic"
+            ]
+          ],
+          "hint": "",
+          "explanation": "Slide 8 explicitly states that cells are most sensitive around M phase and that G2 is about as sensitive as M."
+        },
+        {
+          "id": "m9-fib-2",
+          "sentence": "Across the cell cycle, resistance to ionizing radiation is usually greatest in the _____ phase.",
+          "blanks": [
+            "late S"
+          ],
+          "acceptedAnswers": [
+            [
+              "late S",
+              "latter part of S",
+              "late S phase",
+              "latter S"
+            ]
+          ],
+          "hint": "",
+          "explanation": "Slide 8 notes that radio-resistance is usually greatest in the latter part of S phase (late S phase)."
+        },
+        {
+          "id": "m9-fib-3",
+          "sentence": "Prof. Gwak summarizes cell cycle radio-sensitivity with the rule: 'Cells are radio-resistant while checkin'-it-up and become radio-sensitive _____.'",
+          "blanks": [
+            "on action"
+          ],
+          "acceptedAnswers": [
+            [
+              "on action",
+              "in action"
+            ]
+          ],
+          "hint": "",
+          "explanation": "Slide 8 quotes: 'Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action,' contrasting checkpoint/repair stages with active division."
+        },
+        {
+          "id": "m9-fib-4",
+          "sentence": "In normal unstressed cells, wild-type p53 has a very short half-life (T1/2) of _____ as measured by a cycloheximide experiment.",
+          "blanks": [
+            "20 min"
+          ],
+          "acceptedAnswers": [
+            [
+              "20 min",
+              "20 minutes",
+              "20 mins",
+              "twenty minutes"
+            ]
+          ],
+          "hint": "",
+          "explanation": "Slide 9 states that wild-type p53 has a short T1/2 of 20 min according to the cycloheximide experiment."
+        },
+        {
+          "id": "m9-fib-5",
+          "sentence": "Normal cells keep p53 at a barely detectable, steady-low level via high synthesis and _____, keeping the protein 'ready-to-rise.'",
+          "blanks": [
+            "rapid degradation"
+          ],
+          "acceptedAnswers": [
+            [
+              "rapid degradation",
+              "fast degradation",
+              "rapid turnover"
+            ]
+          ],
+          "hint": "",
+          "explanation": "Slide 9 explains that steady-low p53 is maintained by high synthesis & rapid degradation => 'ready-to-rise.'"
+        },
+        {
+          "id": "m9-fib-6",
+          "sentence": "In the Slide 9 IHC panel (Q2), _____ has a mutant p53, as shown by intense nuclear p53 accumulation combined with negative p21 staining.",
+          "blanks": [
+            "Case 2"
+          ],
+          "acceptedAnswers": [
+            [
+              "Case 2",
+              "case 2",
+              "Case II",
+              "2"
+            ]
+          ],
+          "hint": "",
+          "explanation": "Case 2 displays strong nuclear p53 accumulation (stabilized mutant protein) and absent p21 staining (loss of transcriptional function), identifying mutant p53."
+        },
+        {
+          "id": "m9-fib-7",
+          "sentence": "In Case 1 (wild-type p53), positive nuclear staining for _____ confirms that p53 is transcriptionally functional despite barely detectable p53 protein levels.",
+          "blanks": [
+            "p21"
+          ],
+          "acceptedAnswers": [
+            [
+              "p21",
+              "CDKN1A",
+              "p21 protein"
+            ]
+          ],
+          "hint": "",
+          "explanation": "p21 is the direct downstream transcriptional target of functional wild-type p53, so positive nuclear p21 in Case 1 verifies intact p53 activity."
+        },
+        {
+          "id": "m9-fib-8",
+          "sentence": "Over-expression of _____, the E3 ubiquitin ligase that degrades p53, results in an inactive p53 status similar to a TP53 mutation.",
+          "blanks": [
+            "Mdm2"
+          ],
+          "acceptedAnswers": [
+            [
+              "Mdm2",
+              "MDM2",
+              "HDM2"
+            ]
+          ],
+          "hint": "",
+          "explanation": "Slide 10 groups Mdm2 over-expression together with p53 mutation and lack of p21 nuclear expression as indicators of inactive p53 status."
+        }
+      ],
+      "mcq": [
+        {
+          "id": "m9-mcq-1",
+          "question": "Which pairing correctly identifies the MOST radio-sensitive and MOST radio-resistant phases of the cell cycle (Slide 8)?",
+          "options": [
+            "Most sensitive: M and G2 phases; Most resistant: latter part of S phase",
+            "Most sensitive: late S phase; Most resistant: M and G2 phases",
+            "Most sensitive: early G1 phase; Most resistant: G2/M boundary",
+            "Most sensitive: G0 quiescent phase; Most resistant: M phase"
+          ],
+          "answerIndex": 0,
+          "explanation": "Slide 8 shows that cells are most radio-sensitive around M phase (with G2 about as sensitive as M) and most radio-resistant in the latter part of S phase."
+        },
+        {
+          "id": "m9-mcq-2",
+          "question": "How does radio-sensitivity behave in cells that have a longer G1 phase?",
+          "options": [
+            "They remain maximally radio-sensitive throughout the entire G1 phase",
+            "An early radio-resistant period is followed by a radio-sensitive period approaching S phase",
+            "They stay uniformly radio-resistant until the middle of M phase",
+            "They permanently lose the G1 arrest checkpoint and double their DNA to 4C in early G1"
+          ],
+          "answerIndex": 1,
+          "explanation": "Slide 8 specifically states: 'for longer G1 phases, early resistance is followed by sensitive period' near the G1/S border."
+        },
+        {
+          "id": "m9-mcq-3",
+          "question": "What is the biological advantage of maintaining wild-type p53 at a steady-low level via high synthesis and rapid degradation?",
+          "options": [
+            "It prevents p53 from ever entering the nucleus during DNA damage",
+            "It reduces ATP consumption by shutting down p53 mRNA transcription completely",
+            "It keeps p53 'ready-to-rise' immediately as soon as stress blocks its degradation",
+            "It allows mutant p53 to degrade faster than wild-type p53 in normal cells"
+          ],
+          "answerIndex": 2,
+          "explanation": "Because p53 is continuously synthesized at a high rate and rapidly degraded (T1/2 = 20 min), blocking degradation upon DNA damage produces an immediate spike in p53 protein ('ready-to-rise')."
+        },
+        {
+          "id": "m9-mcq-4",
+          "question": "In a cycloheximide experiment measuring protein stability in normal cells, what half-life (T1/2) is observed for wild-type p53?",
+          "options": [
+            "Approximately 20 hours",
+            "Approximately 6 hours",
+            "Approximately 2 minutes",
+            "Approximately 20 minutes"
+          ],
+          "answerIndex": 3,
+          "explanation": "Slide 9 explicitly cites a short T1/2 of 20 min for wild-type p53 according to the cycloheximide experiment."
+        },
+        {
+          "id": "m9-mcq-5",
+          "question": "Why does Case 2 on Slide 9 (mutant p53) show strong dark-brown nuclear p53 staining on IHC while Case 1 (wild-type p53) is barely detectable?",
+          "options": [
+            "Mutant p53 is transcriptionally inactive and stabilized against degradation, causing it to accumulate in the nucleus",
+            "Wild-type p53 cannot enter the nucleus, whereas mutant p53 is actively exported to the cytoplasm",
+            "Mutant p53 strongly induces p21 and Mdm2, which enhances brown IHC staining",
+            "Case 1 cells have completely deleted the TP53 gene and therefore express high levels of p21"
+          ],
+          "answerIndex": 0,
+          "explanation": "Wild-type p53 (Case 1) turns over rapidly (T1/2 = 20 min) so it is barely detectable on IHC while still inducing nuclear p21. Missense mutant p53 (Case 2) is stabilized and accumulates strongly in the nucleus but fails to induce p21."
+        },
+        {
+          "id": "m9-mcq-6",
+          "question": "Which IHC staining profile on Slide 9 confirms a functional, wild-type p53 pathway (Case 1)?",
+          "options": [
+            "Strong diffuse nuclear p53 staining and completely negative p21 staining",
+            "Barely detectable p53 staining combined with positive nuclear p21 staining",
+            "Strong cytoplasmic p53 staining combined with absent p21 and massive Mdm2 overexpression",
+            "Completely negative staining for p53, p21, and Mdm2 after severe DNA damage"
+          ],
+          "answerIndex": 1,
+          "explanation": "Case 1 shows barely detectable p53 (normal rapid turnover) alongside positive brown nuclear p21 staining, confirming intact wild-type p53 transcriptional activity."
+        },
+        {
+          "id": "m9-mcq-7",
+          "question": "In Prof. Gwak's Slide 10 question ('Choose two that is different P53 status'), which pair represents ACTIVE/functional p53 status?",
+          "options": [
+            "p53 mutation and Mdm2 over-expression",
+            "Lack of p21 nuclear expression and p53 mutation",
+            "p53 nuclear localization and phosphorylation of p53",
+            "Mdm2 over-expression and phosphorylation of p53"
+          ],
+          "answerIndex": 2,
+          "explanation": "p53 nuclear localization and phosphorylation of p53 both signify active/functional p53, whereas p53 mutation, lack of p21 nuclear expression, and Mdm2 over-expression signify inactive p53."
+        },
+        {
+          "id": "m9-mcq-8",
+          "question": "How does stress-induced phosphorylation of p53 regulate the p53–Mdm2 interaction?",
+          "options": [
+            "It increases Mdm2 binding so p53 is degraded even faster than 20 minutes",
+            "It permanently traps p53 in the cytoplasm away from the p21 promoter",
+            "It converts wild-type p53 into a missense mutant incapable of binding DNA",
+            "It disrupts Mdm2 binding to p53, stabilizing p53 and activating target gene transcription"
+          ],
+          "answerIndex": 3,
+          "explanation": "Phosphorylation of p53 (e.g., by ATM/ATR/Chk kinases after DNA damage) blocks Mdm2 binding, prevents ubiquitin-proteasome degradation, and activates p53 in the nucleus."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "m9-fc-1",
+          "term": "M and G2 Phase Radio-Sensitivity",
+          "category": "Cell Cycle & Radiation",
+          "en": {
+            "definition": "The two most radio-sensitive phases of the cell cycle; cells are most sensitive around M phase, and G2 is about as sensitive as M.",
+            "example": "Cells in G2/M are 'on action' preparing for or executing division, leaving minimal time to repair radiation-induced DNA breaks."
+          },
+          "vi": {
+            "termVi": "Độ nhạy phóng xạ ở pha M và G2",
+            "definition": "Hai pha nhạy cảm với tia xạ nhất trong chu kỳ tế bào; tế bào nhạy nhất quanh pha M và pha G2 nhạy tương đương pha M.",
+            "example": "Ở pha G2/M, tế bào đang 'hành động' (on action) để phân chia nên ít có thời gian sửa chữa đứt gãy DNA do tia xạ."
+          }
+        },
+        {
+          "id": "m9-fc-2",
+          "term": "Late S Phase Radio-Resistance",
+          "category": "Cell Cycle & Radiation",
+          "en": {
+            "definition": "The cell cycle stage with the highest survival (greatest radio-resistance) after ionizing radiation.",
+            "example": "In the latter part of S phase, duplicated sister chromatids provide templates for high-fidelity homologous recombination repair."
+          },
+          "vi": {
+            "termVi": "Tính kháng phóng xạ ở cuối pha S",
+            "definition": "Giai đoạn trong chu kỳ tế bào có tỷ lệ sống sót cao nhất (kháng tia xạ mạnh nhất) sau chiếu xạ ion hóa.",
+            "example": "Ở phần sau của pha S, các nhiễm sắc tử chị em đã được nhân đôi giúp sửa chữa đứt gãy DNA chính xác bằng tái tổ hợp tương đồng."
+          }
+        },
+        {
+          "id": "m9-fc-3",
+          "term": "Longer G1 Biphasic Radio-Sensitivity",
+          "category": "Cell Cycle & Radiation",
+          "en": {
+            "definition": "In cells with longer G1 phases, an early radio-resistant period is followed by a radio-sensitive period near the G1/S boundary.",
+            "example": "The survival curve drops toward the G1/S transition where the G1 arrest checkpoint operates."
+          },
+          "vi": {
+            "termVi": "Đáp ứng tia xạ hai pha ở G1 kéo dài",
+            "definition": "Ở tế bào có pha G1 dài, giai đoạn đầu G1 kháng tia xạ tương đối, tiếp theo là giai đoạn nhạy cảm gần ranh giới G1/S.",
+            "example": "Đường cong sống sót giảm mạnh về phía chuyển tiếp G1/S nơi điểm kiểm soát ngừng pha G1 hoạt động."
+          }
+        },
+        {
+          "id": "m9-fc-4",
+          "term": "'Checkin'-it-up' vs. 'On Action'",
+          "category": "Cell Cycle & Radiation",
+          "en": {
+            "definition": "Prof. Gwak's summary rule: cells are radio-resistant while checking/repairing DNA (early G1, late S) and become radio-sensitive when actively dividing (G2/M).",
+            "example": "This explains why cell cycle checkpoints (G1 arrest, G2/M arrest) protect cells by delaying entry into 'on action' phases."
+          },
+          "vi": {
+            "termVi": "Quy tắc 'Đang kiểm tra' vs 'Đang hành động'",
+            "definition": "Câu tổng kết của GS. Gwak: tế bào kháng tia xạ khi đang kiểm tra/sửa chữa (đầu G1, cuối S) và trở nên nhạy tia xạ khi đang phân chia (G2/M).",
+            "example": "Quy tắc này giải thích vì sao các điểm kiểm soát G1 và G2/M bảo vệ tế bào bằng cách trì hoãn bước vào pha phân chia."
+          }
+        },
+        {
+          "id": "m9-fc-5",
+          "term": "G1 Arrest & G2/M Arrest",
+          "category": "Cell Cycle & Radiation",
+          "en": {
+            "definition": "The two DNA-damage cell cycle checkpoints highlighted on Slide 8 that halt progression before S phase (G1 arrest) or before mitosis (G2/M arrest).",
+            "example": "p53–p21 is essential for G1 arrest, while p53-mutant tumor cells rely heavily on G2/M arrest to survive radiation."
+          },
+          "vi": {
+            "termVi": "Điểm kiểm soát ngừng G1 và ngừng G2/M",
+            "definition": "Hai điểm kiểm soát tổn thương DNA trên Slide 8 giúp tạm dừng chu kỳ tế bào trước pha S (ngừng G1) hoặc trước nguyên phân (ngừng G2/M).",
+            "example": "Trục p53–p21 thiết yếu cho ngừng G1, trong khi tế bào ung thư đột biến p53 phụ thuộc nhiều vào điểm kiểm soát G2/M."
+          }
+        },
+        {
+          "id": "m9-fc-6",
+          "term": "DNA Content per Nucleus (2C → 4C)",
+          "category": "Cell Cycle & Radiation",
+          "en": {
+            "definition": "Nuclear DNA stays at 2C in G1, doubles across S phase to 4C, remains 4C through G2, and returns to 2C after M phase.",
+            "example": "Flow cytometry uses DNA content (2C vs. 4C) to measure G1 arrest and G2/M arrest after irradiation."
+          },
+          "vi": {
+            "termVi": "Hàm lượng DNA trong nhân (2C → 4C)",
+            "definition": "Hàm lượng DNA giữ mức 2C ở G1, tăng lên 4C trong pha S, duy trì 4C suốt pha G2 và trở về 2C sau khi kết thúc pha M.",
+            "example": "Đo dòng chảy tế bào dựa vào mức DNA (2C hay 4C) để xác định tỷ lệ tế bào bị chặn ở G1 hay G2/M."
+          }
+        },
+        {
+          "id": "m9-fc-7",
+          "term": "p53 'Ready-to-Rise' Steady-Low Mechanism",
+          "category": "p53 Stability",
+          "en": {
+            "definition": "Normal cells keep p53 barely detectable through continuous high synthesis balanced by rapid degradation, allowing instant accumulation upon stress.",
+            "example": "Stopping Mdm2-mediated degradation causes p53 levels to surge within minutes without waiting for new transcription."
+          },
+          "vi": {
+            "termVi": "Cơ chế 'sẵn sàng tăng vọt' (Ready-to-Rise) của p53",
+            "definition": "Tế bào bình thường giữ p53 ở mức thấp ổn định nhờ tổng hợp mạnh liên tục đi kèm phân hủy nhanh, giúp tăng đột ngột ngay khi có stress.",
+            "example": "Chỉ cần chặn quá trình phân hủy do Mdm2, nồng độ p53 lập tức tăng cao mà không cần chờ phiên mã lại từ đầu."
+          }
+        },
+        {
+          "id": "m9-fc-8",
+          "term": "p53 Half-Life (T1/2 = 20 min)",
+          "category": "p53 Stability",
+          "en": {
+            "definition": "The short protein lifetime of wild-type p53 in normal unstressed cells, measured using a cycloheximide chase experiment.",
+            "example": "Cycloheximide halts new protein translation so researchers can observe how rapidly existing wild-type p53 disappears (20 min)."
+          },
+          "vi": {
+            "termVi": "Thời gian bán hủy ngắn của p53 (T1/2 = 20 phút)",
+            "definition": "Thời gian tồn tại rất ngắn của protein p53 kiểu dại trong tế bào bình thường, được xác định bằng thí nghiệm cycloheximide.",
+            "example": "Cycloheximide chặn tổng hợp protein mới, cho thấy p53 kiểu dại bị phân hủy một nửa chỉ sau 20 phút."
+          }
+        },
+        {
+          "id": "m9-fc-9",
+          "term": "Case 1 IHC Profile (Wild-Type p53)",
+          "category": "IHC Interpretation",
+          "en": {
+            "definition": "Barely detectable/negative p53 staining paired with positive nuclear p21 staining and low Mdm2, indicating functional wild-type p53.",
+            "example": "Positive nuclear p21 proves wild-type p53 is active even though p53 itself turns over too fast to stain strongly."
+          },
+          "vi": {
+            "termVi": "Hình ảnh IHC Ca 1 (p53 kiểu dại)",
+            "definition": "Nhuộm p53 âm tính/rất yếu đi kèm p21 dương tính trong nhân và Mdm2 thấp, chứng tỏ p53 kiểu dại hoạt động bình thường.",
+            "example": "p21 dương tính trong nhân xác nhận p53 vẫn kích hoạt phiên mã tốt dù bản thân p53 bị phân hủy quá nhanh để bắt màu đậm."
+          }
+        },
+        {
+          "id": "m9-fc-10",
+          "term": "Case 2 IHC Profile (Mutant p53)",
+          "category": "IHC Interpretation",
+          "en": {
+            "definition": "Strong, diffuse dark-brown nuclear p53 accumulation paired with negative p21 staining, identifying a stabilized loss-of-function mutant p53.",
+            "example": "Case 2 is the answer to Slide 9 Q2 ('Which case has a mutant p53?') because mutant p53 accumulates yet cannot induce p21."
+          },
+          "vi": {
+            "termVi": "Hình ảnh IHC Ca 2 (p53 đột biến)",
+            "definition": "Tích tụ p53 nâu đậm lan tỏa trong nhân kèm theo mất hoàn toàn biểu hiện p21, đặc trưng cho p53 đột biến mất chức năng.",
+            "example": "Ca 2 là đáp án câu Q2 Slide 9 vì protein p53 đột biến bị ổn định hóa tích tụ trong nhân nhưng không thể hoạt hóa gen p21."
+          }
+        },
+        {
+          "id": "m9-fc-11",
+          "term": "p21 (CDKN1A) Nuclear Expression",
+          "category": "p53–Mdm2 Regulation",
+          "en": {
+            "definition": "A CDK inhibitor directly transcribed by active nuclear p53 to enforce G1 arrest; lack of nuclear p21 signals inactive p53 status.",
+            "example": "Comparing p21 staining resolves the p53 IHC paradox between Case 1 (p21+) and Case 2 (p21-)."
+          },
+          "vi": {
+            "termVi": "Biểu hiện p21 trong nhân",
+            "definition": "Protein ức chế CDK được p53 hoạt động trực tiếp phiên mã để gây ngừng pha G1; thiếu p21 trong nhân chứng tỏ p53 bất hoạt.",
+            "example": "Dựa vào nhuộm p21 giúp phân biệt rõ Ca 1 (p21+, p53 kiểu dại) với Ca 2 (p21-, p53 đột biến)."
+          }
+        },
+        {
+          "id": "m9-fc-12",
+          "term": "p53 Nuclear Localization",
+          "category": "p53–Mdm2 Regulation",
+          "en": {
+            "definition": "Localization of p53 inside the cell nucleus, required for DNA binding and transactivation; one of the two ACTIVE p53 status markers on Slide 10.",
+            "example": "Unlike cytoplasmic sequestration or Mdm2-driven nuclear export, nuclear localization enables p53 to transcribe p21."
+          },
+          "vi": {
+            "termVi": "Định vị p53 trong nhân (p53 nuclear localization)",
+            "definition": "Sự hiện diện của p53 trong nhân tế bào, cần thiết để gắn DNA và phiên mã gen đích; là một trong 2 dấu hiệu p53 HOẠT ĐỘNG ở Slide 10.",
+            "example": "Trái với việc bị xuất ra bào tương để phân hủy, định vị trong nhân cho phép p53 kích hoạt gen p21."
+          }
+        },
+        {
+          "id": "m9-fc-13",
+          "term": "Phosphorylation of p53",
+          "category": "p53–Mdm2 Regulation",
+          "en": {
+            "definition": "Post-translational modification by DNA-damage kinases that blocks Mdm2 binding, stabilizes p53, and activates transcription; the second ACTIVE p53 marker on Slide 10.",
+            "example": "Ionizing radiation triggers ATM/Chk2 phosphorylation of p53, releasing it from Mdm2-mediated degradation."
+          },
+          "vi": {
+            "termVi": "Phosphoryl hóa p53 (Phosphorylation of p53)",
+            "definition": "Biến đổi sau dịch mã bởi các kinase đáp ứng tổn thương DNA giúp tách Mdm2, ổn định và hoạt hóa p53; dấu hiệu p53 HOẠT ĐỘNG thứ hai ở Slide 10.",
+            "example": "Tia xạ kích hoạt ATM/Chk2 phosphoryl hóa p53, ngăn Mdm2 gắn vào và kích hoạt ngừng chu kỳ tế bào."
+          }
+        },
+        {
+          "id": "m9-fc-14",
+          "term": "Mdm2 Over-Expression",
+          "category": "p53–Mdm2 Regulation",
+          "en": {
+            "definition": "Excess expression of the Mdm2 E3 ubiquitin ligase, which binds, exports, and rapidly degrades wild-type p53, producing an INACTIVE p53 status.",
+            "example": "On Slide 10, Mdm2 over-expression belongs in the same inactive-p53 group as p53 mutation and lack of p21 nuclear expression."
+          },
+          "vi": {
+            "termVi": "Biểu hiện quá mức Mdm2 (Mdm2 over-expression)",
+            "definition": "Tăng biểu hiện quá mức E3 ubiquitin ligase Mdm2 khiến p53 kiểu dại bị gắn ubiquitin và phân hủy nhanh, dẫn đến trạng thái p53 BẤT HOẠT.",
+            "example": "Ở Slide 10, biểu hiện quá mức Mdm2 nằm cùng nhóm p53 bất hoạt với đột biến p53 và thiếu biểu hiện p21 trong nhân."
+          }
+        },
+        {
+          "id": "m9-fc-15",
+          "term": "p53–Mdm2 Negative Feedback Loop",
+          "category": "p53–Mdm2 Regulation",
+          "en": {
+            "definition": "Wild-type p53 activates transcription of Mdm2, and Mdm2 protein in turn ubiquitinates and degrades p53 to keep p53 levels tightly controlled.",
+            "example": "Missense mutant p53 fails to induce Mdm2, breaking the negative feedback loop and contributing to nuclear p53 accumulation."
+          },
+          "vi": {
+            "termVi": "Vòng điều hòa ngược âm tính p53–Mdm2",
+            "definition": "p53 kiểu dại kích hoạt phiên mã gen Mdm2, ngược lại protein Mdm2 gắn ubiquitin phân hủy p53 để giữ nồng độ p53 luôn được kiểm soát chặt.",
+            "example": "p53 đột biến không kích hoạt được Mdm2 làm đứt vòng điều hòa ngược này và góp phần gây tích tụ p53 trong nhân."
+          }
+        }
+      ]
     }
   ],
   "examBank": [
@@ -12220,6 +13183,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Topoisomerase I relieves torsional stress in underwound, supercoiled circular DNA by _____ so that the helix can unwind.",
           "explanation": "Slide 14 explains that circular double-stranded DNA is underwound and forms supercoils; Topoisomerase I relieves torsional stress by breaking a phosphodiester bond in one strand (nicking the DNA) to allow unwinding.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "nicking one DNA strand",
@@ -12242,6 +13206,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Unlike eukaryotes, bacteria organize genes into polycistronic operons without pre-mRNA processing, which allows translation to occur _____.",
           "explanation": "Slide 19 contrasts prokaryotic and eukaryotic gene expression: bacterial translation can begin while RNA is still being transcribed, whereas eukaryotic pre-mRNA must first be processed in the nucleus.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "while RNA is transcribed",
@@ -12263,6 +13228,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Because hepatocyte fibronectin lacks alternatively spliced exons EIIIA and EIIIB, it does not adhere to fibroblasts and instead circulates in blood to aid _____.",
           "explanation": "Slide 23 shows that fibroblast fibronectin retains exons EIIIA and EIIIB to adhere to the extracellular matrix, whereas hepatocyte fibronectin lacks EIIIA and EIIIB so it circulates in blood and binds fibrin for blood clot formation.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "blood clot formation",
@@ -12283,6 +13249,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "During translation elongation, the peptidyl transferase reaction that forms peptide bonds between amino acids is catalyzed by _____.",
           "explanation": "Slides 7 and 34 emphasize that the peptidyl transferase reaction is catalyzed by the large rRNA of the ribosome—not a ribosomal protein—demonstrating the catalytic role of ribozymes.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "the large ribosomal RNA",
@@ -12305,6 +13272,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "By growing bacteria in heavy 15N medium and then shifting them to light 14N medium, the Meselson–Stahl experiment proved that DNA replication follows _____.",
           "explanation": "Slide 36 presents the Meselson–Stahl 15N/14N density-gradient experiment, which produced hybrid H/L DNA after one generation and equal H/L and L/L bands after two generations, proving semi-conservative replication.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "wordHint": "3–5 words",
           "modelAnswer": "a semi-conservative mechanism",
@@ -12325,6 +13293,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Spontaneous deamination of 5-methylcytosine converts cytosine directly into thymine, generating a C→T transition that represents _____.",
           "explanation": "Slide 41 highlights that spontaneous deamination of 5-methylcytosine produces thymine (which can evade some repair recognition), resulting in C→T transitions—the most common mutation in cancer.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "the most common cancer mutation",
@@ -12346,6 +13315,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "A retroviral virion such as HIV contains an outer lipid envelope enclosing a genome made of _____.",
           "explanation": "Slide 49 states that retroviruses possess an outer envelope and a genome consisting of two identical copies of single-stranded RNA.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "two identical copies of ssRNA",
@@ -12368,6 +13338,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about eukaryotic pre-mRNA processing are TRUE? (Select ALL that apply)",
           "explanation": "Slides 20, 22, and 23 show that eukaryotic pre-mRNA receives a 5' m7Gppp cap (with 2'-OH methylation on bases 1 and 2), a 100–250 nt 3' poly(A) tail via poly(A) polymerase, and spliceosome-mediated splicing (90% of human genes undergo alternative splicing). Transcription begins inside the 5'-UTR and ends in the 3'-UTR.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "A 7-methylguanylate (m7Gppp) cap is added to the 5' end along with 2'-OH methylation on the first two nucleotides.",
@@ -12387,6 +13358,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about the genetic code and tRNA decoding are TRUE? (Select ALL that apply)",
           "explanation": "Slides 26–29 state that 61 codons specify amino acids, 3 are stop codons, UGA/UAG can encode selenocysteine/pyrrolysine (22 proteinogenic amino acids), and tRNAs form a 4-stem/3-loop L-shaped structure with modified bases. Shifting the reading frame by one nucleotide completely changes the downstream amino acid sequence, and large rRNA (not aminoacyl-tRNA synthetase) forms peptide bonds.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "Shifting an mRNA reading frame by one nucleotide leaves the amino acid sequence unchanged due to wobble pairing.",
@@ -12406,6 +13378,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements accurately describe double-strand break (DSB) repair by NHEJ and Homologous Recombination (HR)? (Select ALL that apply)",
           "explanation": "Slides 45–47 contrast error-prone NHEJ (KU80/KU70, DNA-PK, overhang trimming, nucleotide loss, risk of inter-chromosomal fusion) with high-fidelity template-based HR (end resection, RecA/Rad51 strand invasion, Holliday junction X, BRCA1/BRCA2). XP-C/23B and TFIIH belong to NER, not HR.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "options": [
             "In NHEJ, KU80/KU70 and DNA-PK capture broken DNA ends, nucleases trim overhangs, and DNA ligase joins the ends with nucleotide loss.",
@@ -12425,6 +13398,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Under lower hydration conditions, duplexes such as DNA::RNA hybrids and RNA::RNA helices adopt which helical conformation?",
           "explanation": "Slide 10 illustrates the flexibility of double helices: B-DNA is the typical hydrated DNA::DNA form, whereas less water favors the A-form helix adopted by DNA::RNA and RNA::RNA duplexes.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "A-form double helix",
@@ -12439,6 +13413,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which sequence correctly traces the assembly of ribosomal complexes during eukaryotic translation initiation?",
           "explanation": "Slide 32 outlines the 8 steps of eukaryotic translation initiation: tRNAiMet binds 40S (43S preinitiation complex), associates with PABPC-activated mRNA to scan for AUG (48S initiation complex), and then 60S joins with release of eIFs to produce the active 80S initiation complex.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "60S large subunit binds mRNA cap → 40S subunit scans for UAA → eRF1 joins → active 70S complex",
@@ -12453,6 +13428,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which pairing accurately describes the division of labor among eukaryotic DNA polymerases at a bidirectional replication fork?",
           "explanation": "Slide 39 details bidirectional eukaryotic replication: Primase–Pol α makes short primers on both strands, PCNA–RFC–Pol ε extends the leading strands, and PCNA–RFC–Pol δ displaces Primase–Pol α to extend lagging-strand Okazaki fragments.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "PCNA–RFC–Pol α extends the leading strand continuously; Primase–Pol ε synthesizes RNA primers; DNA Pol β ligates Okazaki fragments.",
@@ -12467,6 +13443,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "How can infection by a retrovirus directly trigger cancer in a host cell?",
           "explanation": "Slide 49 explains that retroviruses copy their ssRNA genome into DNA via viral reverse transcriptase, transport this viral DNA into the nucleus, and integrate it into host chromosomal DNA (forming a provirus), which can introduce mutations that trigger cancer.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Retroviral RNA directly replaces human rRNA inside the 80S ribosome and permanently halts translation.",
@@ -12481,6 +13458,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each translation machinery component on the left with its exact molecular role on the right.",
           "explanation": "Slides 28, 33, 34, and 35 define these five core translation components: aminoacyl-tRNA synthetase charges tRNA, EF1α·GTP checks A-site accuracy, large rRNA catalyzes peptide bond formation, eRF1/RF3 mediate termination, and polysomes are multiple ribosomes translating one mRNA.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -12510,6 +13488,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each DNA repair pathway on the left with its target lesion and core protein machinery on the right.",
           "explanation": "Slides 42–47 systematically compare BER (glycosylase + AP lyase + Pol β), MMR (MSH2/MSH6 on daughter strand), NER (XP-C/23B, TFIIH, XP-G/XP-F removing 24–32 nt), NHEJ (KU80/KU70 + DNA-PK), and HR (RecA/Rad51 + BRCA1/2).",
+          "revisionFocus": false,
           "difficulty": "hard",
           "pairs": [
             {
@@ -12539,6 +13518,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this RNA degradation mechanism, nucleophilic attack by the reactive 2'-OH group cleaves the adjacent _____ to form a 2',3'-cyclic monophosphate intermediate.",
           "explanation": "Slide 12 shows the 2'-OH hydroxyl group attacking the phosphorus atom of the adjacent phosphodiester bond, cleaving the RNA backbone into a 2',3'-cyclic monophosphate derivative. DNA lacks 2'-OH and resists this hydrolysis.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "2–3 words",
           "modelAnswer": "phosphodiester bond",
@@ -12560,6 +13540,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In Stage 4 (elongation) shown in this diagram, RNA polymerase advances 3'→5' along the DNA template strand while synthesizing the nascent RNA strand in the _____.",
           "explanation": "Slides 16 and 17 emphasize that RNA polymerase reads the template strand 3'→5' while adding rNTPs to the growing 3' end, synthesizing RNA strictly in the 5'→3' direction.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "2–4 words",
           "modelAnswer": "5' to 3' direction",
@@ -12583,6 +13564,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this replication fork diagram, the Large T-antigen helicase (labeled 1) unwinds the parental double-stranded DNA using energy from _____.",
           "explanation": "Slides 38 and 39 show that helicases (such as Large T-antigen) unwind parental duplex DNA using ATP hydrolysis to generate single-stranded templates stabilized by RPA.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "2–3 words",
           "modelAnswer": "ATP hydrolysis",
@@ -12604,6 +13586,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five stages of transcription (Slide 17) in exact chronological order from first to last.",
           "explanation": "Slide 17 divides transcription into five sequential stages: (1) closed-complex promoter binding, (2) open-complex bubble formation, (3) initial rNTP linkage, (4) elongation along the template, and (5) termination and RNA release.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "itemsInCorrectOrder": [
             "RNA polymerase binds to the promoter sequence in duplex DNA to form a closed complex.",
@@ -12618,6 +13601,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "DNA double helices with a higher A•T base-pair percentage have a higher melting temperature (Tm) than G•C-rich DNA of the same length.",
           "explanation": "Slide 13 defines Tm as the temperature at which half of the base pairs in a duplex have denatured and explicitly states that the greater the G+C percentage, the higher the Tm.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "correctAnswer": false,
           "correction": "False. G•C base pairs form three hydrogen bonds (versus two for A•T) and denature at higher temperatures; therefore, a higher G+C percentage increases Tm."
@@ -12627,6 +13611,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "During DNA replication proofreading, incorporation of an incorrect nucleotide at the 3' end causes melting of the newly formed duplex end and transfers the mismatched base to the polymerase exonuclease (Exo) site.",
           "explanation": "Slide 40 directly describes this proofreading mechanism: a mismatched nucleotide at the 3' end destabilizes and melts the duplex tip, shifting the primer strand into the 3'→5' exonuclease (Exo) site for excision.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "correctAnswer": true
         },
@@ -12635,6 +13620,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "RNA polymerase synthesizes RNA at approximately 1 kilobase pair (kbp) per minute. Approximately how long does it take to transcribe the largest human gene, Dystrophin (DMD, 2 million bp)?",
           "explanation": "Slide 17 notes that RNA polymerase moves at ~1 kbp/min, so transcribing the 2 Mbp (2,000 kbp) Dystrophin (DMD) gene requires ~2,000 minutes, or approximately 33 hours (whereas translating a typical mRNA takes 1–2 minutes, Slide 35).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "About 1–2 minutes",
@@ -12649,6 +13635,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this β-globin pre-mRNA processing diagram, adding the 5' m7Gppp cap (via a 5'→5' linkage) protects the mRNA from enzymatic degradation, recruits translation factors, and assists in _____.",
           "explanation": "Slides 20 and 22 explain that the 5' m7Gppp cap (linked 5'→5' with 2'-OH methylation on bases 1 and 2) protects eukaryotic mRNA from enzymatic degradation, assists in nuclear export to the cytoplasm, and binds a protein factor required to initiate translation.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "export to the cytoplasm",
@@ -12672,6 +13659,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each eukaryotic DNA replication fork component on the left with its specific function on the right.",
           "explanation": "Slides 37–39 detail these replication fork components: helicase (Large T antigen) unwinds dsDNA with ATP hydrolysis, RPA maintains ssDNA, PCNA acts as a sliding clamp for Pol δ/ε, Primase–Pol α makes primers, and exonuclease plus ligase process and join Okazaki fragments.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -12701,6 +13689,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five stages of the retroviral life cycle (Slide 49) in exact chronological order from viral entry to release.",
           "explanation": "Slide 49 outlines the 5-step retroviral life cycle: (1) Fusion, (2) Reverse transcription of ssRNA into viral DNA, (3) Transport to nucleus and integration as a provirus, (4) Transcription of viral RNA and proteins, and (5) Budding of new enveloped virions.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "itemsInCorrectOrder": [
             "Fusion of the enveloped virion with the host plasma membrane releases the nucleocapsid containing two identical ssRNA copies.",
@@ -12709,6 +13698,49 @@ window.STUDY_DATA = {
             "Host transcription of the integrated provirus produces viral genomic RNA and mRNA for retroviral proteins.",
             "Newly assembled retroviral particles acquire an outer envelope by budding from the host cell."
           ]
+        },
+        {
+          "id": "m1-ex-27",
+          "type": "fill-phrase",
+          "prompt": "DNA is far more resistant to alkaline hydrolysis than RNA because deoxyribose lacks the reactive _____ found on the ribose sugar of RNA.",
+          "explanation": "RNA carries a reactive 2'-OH (2'-hydroxyl) group on ribose that can perform intramolecular nucleophilic attack on the adjacent phosphodiester bond, making RNA chemically labile compared with DNA.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "2'-OH group",
+          "acceptedAnswers": [
+            "2'-OH group",
+            "2'-OH",
+            "2' OH",
+            "2'-hydroxyl",
+            "2'-hydroxyl group",
+            "2' hydroxyl",
+            "2' hydroxyl group",
+            "2-OH group",
+            "2-OH"
+          ],
+          "requiredKeywords": [
+            "2 oh|2 hydroxyl|2 prime oh|2 prime hydroxyl"
+          ],
+          "hint": "Look at the chemical difference at carbon 2' between ribose and deoxyribose."
+        },
+        {
+          "id": "m1-ex-28",
+          "type": "fill-phrase",
+          "prompt": "Because DNA polymerases can only synthesize in the 5'→3' direction, the lagging strand at a replication fork is synthesized discontinuously as short _____.",
+          "explanation": "Because DNA synthesis proceeds strictly 5'→3', the lagging strand is made discontinuously in short Okazaki fragments that are later processed by RNA primer removal and sealed by DNA ligase.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–3 words",
+          "modelAnswer": "Okazaki fragments",
+          "acceptedAnswers": [
+            "Okazaki fragments",
+            "Okazaki fragment"
+          ],
+          "requiredKeywords": [
+            "okazaki"
+          ],
+          "hint": "Name the short DNA-RNA primed segments synthesized on the lagging strand before ligation."
         }
       ]
     },
@@ -12740,6 +13772,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In a diploid heterozygote, haploinsufficiency causes a mutant phenotype when losing one allele leaves insufficient protein, whereas a dominant-negative mutant allele _____.",
           "explanation": "Slide 4 distinguishes haploinsufficiency (loss of one allele reduces dosage below the threshold for normal function) from a dominant-negative phenotype, in which the mutant allele actively masks or interferes with the wild-type allele.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "masks the wild-type allele",
@@ -12762,6 +13795,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Using Meiosis I crossing over in a test cross with a double-recessive true breeder (ab), genetic distance in centi-Morgans (cM) equals 100 multiplied by the ratio of _____.",
           "explanation": "Slide 6 defines genetic distance in centi-Morgans (cM) = 100 × (recombinant gametes / total gametes), measured by crossing an F1 double heterozygote with a homozygous double-knockout true breeder (ab).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "recombinant to total gametes",
@@ -12784,6 +13818,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Cancer cells that develop resistance to a tyrosine kinase inhibitor (TKI) either acquire a mutation in the drug target or activate _____.",
           "explanation": "Slide 11 (Niederst & Engelman, 2013) outlines two TKI resistance mechanisms: (1) resistance mutations in the original RTK drug target, or (2) activation of an alternative bypass RTK / compensatory signaling pathway that reactivates downstream proliferation and survival signals.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "an alternative bypass RTK",
@@ -12806,6 +13841,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In a one-tube Gibson Assembly reaction at 50 °C, T5 exonuclease chews back 5' ends to expose 3' overhangs, Phusion DNA polymerase fills in gaps, and _____.",
           "explanation": "Slide 21 lists the three enzymes in a scarless, one-tube Gibson Assembly reaction: T5 exonuclease creates 3' overhangs, Phusion DNA polymerase fills single-stranded gaps, and Taq DNA ligase joins the ends (seals the nicks).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "Taq DNA ligase seals nicks",
@@ -12828,6 +13864,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "After PCR site-directed mutagenesis introduces a point mutation using mutagenic primers, the reaction is treated with the methylation-dependent endonuclease DpnI to _____.",
           "explanation": "Slide 22 explains that DpnI is a methylation-dependent endonuclease that specifically cleaves and removes the methylated parental plasmid isolated from bacteria, leaving only the unmethylated PCR-amplified mutant plasmid for bacterial transformation.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "remove the parental plasmid",
@@ -12860,6 +13897,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In 1st-generation Sanger sequencing, incorporation of a fluorescently labeled dideoxynucleotide (ddNTP) stops further DNA polymerization because it lacks _____.",
           "explanation": "Slide 31 compares ATP (2'-OH and 3'-OH), dATP (3'-OH only), and ddATP (lacks both 2'-OH and 3'-OH). Without a 3'-OH group, DNA polymerase cannot form the next phosphodiester bond, terminating chain elongation.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "a free 3'-OH group",
@@ -12881,6 +13919,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Following a Cas9-induced double-strand break, error-prone nonhomologous end joining (NHEJ) typically knocks out a gene by introducing short deletions that _____.",
           "explanation": "Slide 35 shows that NHEJ repairs Cas9 double-strand breaks imperfectly by introducing short deletions that disrupt the open reading frame and create a premature stop codon, resulting in gene knockout.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "disrupt the open reading frame",
@@ -12902,6 +13941,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about mitosis, meiosis, and 3:1 Mendelian segregation are TRUE? (Select ALL that apply)",
           "explanation": "Slides 5 and 7 show that both somatic and premeiotic germ cells are 2n, homologous chromosomes undergo synapsis and crossing over in Meiosis I while sister chromatids remain attached, and Meiosis II occurs WITHOUT DNA replication. For a dominant mutation, F2 yields 3/4 mutant and 1/4 normal; for a recessive mutation, F2 yields 1/4 mutant and 3/4 normal.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Both somatic cells and premeiotic germ cells begin with two copies of each chromosome (2n).",
@@ -12921,6 +13961,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about PCR, cloning methods, and transposon mutagenesis are TRUE? (Select ALL that apply)",
           "explanation": "Slides 19–23 show that PCR synthesizes DNA 5'→3' using two opposite primers and thermostable Taq polymerase (95 °C / ~55 °C / 72 °C), TA cloning exploits PCR A-overhangs with T-overhang vectors, and P-element hybrid dysgenesis enables in vivo knockout screens in Drosophila. Gibson Assembly is restriction-site-independent and scarless.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "PCR amplifies DNA in the 3'→5' direction using a single primer and heat-sensitive T4 DNA polymerase.",
@@ -12940,6 +13981,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about mammalian cell transfection and engineered CRISPR tools are TRUE? (Select ALL that apply)",
           "explanation": "Slides 34 and 38 show that transient transfection stays episomal without selection, stable transfection integrates a neoR vector selected by G-418, and dCas9 (D10A/H840A) recruits effectors/modifiers/APEX2 without DNA cleavage. Base and prime editors use Cas9 nickases without DSBs, and Cas13 cleaves RNA (whereas Cas12a processes multiplex DNA-targeting gRNAs).",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "Transient mammalian transfection uses a cDNA plasmid with a viral origin of replication that remains episomal without requiring G-418 selection.",
@@ -12959,6 +14001,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "In a linear biosynthetic pathway (1 → A → 2 → B → 3), a single mutation in gene A accumulates intermediate 1 and a single mutation in gene B accumulates intermediate 2. What happens in the AB double mutant, and what does it prove?",
           "explanation": "Slide 10 demonstrates biosynthetic epistasis: because enzyme A acts upstream of enzyme B, mutating both A and B blocks conversion of intermediate 1 into intermediate 2, so the double mutant accumulates intermediate 1.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "It accumulates intermediate 1, proving that the reaction catalyzed by A precedes the reaction catalyzed by B.",
@@ -12973,6 +14016,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "How does a two-color DNA microarray quantify genome-wide gene expression differences between treated and untreated samples?",
           "explanation": "Slides 26–28 explain that DNA microarrays label cDNAs from two conditions with green or red fluorescent dyes, hybridize them quantitatively to chips containing known cDNAs (e.g., Affymetrix), and visualize relative expression in heatmaps sorted by dendrogram clustering.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Genomic DNA is cut with restriction enzymes, transferred to a positively charged nylon membrane, and hybridized with a 32P probe.",
@@ -12987,6 +14031,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately compares 1st-generation Sanger sequencing with 2nd-generation Illumina Sequencing by Synthesis (NGS)?",
           "explanation": "Slides 29–32 contrast low-throughput 1st-generation Sanger sequencing (1 fragment/reaction, 500–900 nt, up to 1,200 nt) with high-throughput 2nd-generation Illumina NGS (millions of short ~50–300 nt reads in parallel via flow-cell Bridge PCR).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Illumina generates longer individual reads (up to 1,200 nt) than Sanger sequencing (~50–100 nt), but sequences only one DNA clone per reaction.",
@@ -13001,6 +14046,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "In a yeast mutagenesis screen for essential cell-division cycle (cdc) genes, how do temperature-sensitive (ts) mutants such as cdc28 behave compared with wild-type yeast?",
           "explanation": "Slide 8 explains that temperature-sensitive point mutations yield functional protein at 23 °C (permissive temperature, normal budding) but nonfunctional protein at 36 °C (non-permissive temperature, no budding / cell-cycle block), while wild-type protein is stable at both temperatures.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "options": [
             "Both wild-type and ts mutant yeast arrest without budding at 23 °C and divide normally at 36 °C.",
@@ -13015,6 +14061,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each blotting or hybridization technique on the left with its target molecule and detection probe on the right.",
           "explanation": "Slides 24–25 define these five assays: Southern (genomic DNA), Northern (total RNA), Western (protein + antibody probe), NorthWestern (protein + RNA probe; note Far-Western uses a non-antibody probe), and ISH (spatial localization of DNA/RNA in FFPE tissues).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -13044,6 +14091,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each CRISPR-Cas tool used in cancer biology (Slide 38) on the left with its exact mechanism and application on the right.",
           "explanation": "Slides 35 and 38 (Katti et al., Nat Rev Cancer 2022) detail this expanded cancer-biology CRISPR toolkit: wild-type Cas9 (NHEJ/HDR), dCas9-APEX2 (locus proteome profiling), Cas12a (self-processing multiplex DSB editing), base editors (Cas9 D10A nickase + deaminase), and prime editors (Cas9 H840A + reverse transcriptase + pegRNA).",
+          "revisionFocus": false,
           "difficulty": "hard",
           "pairs": [
             {
@@ -13073,6 +14121,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this complementation experiment at 36 °C, growth of the cdcX/cdcY diploid proves that mutations X and Y are in _____, because each wild-type allele supplies normal function.",
           "explanation": "Slide 9 shows that diploid growth at the non-permissive temperature (36 °C) indicates complementation—mutations cdcX and cdcY lie in two different genes so each chromosome supplies a wild-type allele for the other. Absence of growth (cdcX/cdcZ) means both mutations are in the same gene.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "2–3 words",
           "modelAnswer": "two different genes",
@@ -13096,6 +14145,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "Whereas panel (a) illustrates suppression restoring a normal phenotype in the ab double mutant, panels (b) and (c) demonstrate _____, which produces the opposite phenotypic effect when two mutations are combined.",
           "explanation": "Slide 12 contrasts suppression (a second mutation restores complex function) with synthetic lethality (panels b and c), where combining mutations in two interacting subunits or two redundant parallel pathways causes a severe mutant or lethal phenotype.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "2–3 words",
           "modelAnswer": "synthetic lethality",
@@ -13117,6 +14167,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this CRISPR-Cas9 targeting mechanism, RNaseIII trims the paired tracrRNA–pre-crRNA complex into mature sgRNA, and Cas9 only cuts target DNA after first recognizing the _____.",
           "explanation": "Slide 36 emphasizes that Cas9 first scans DNA for the protospacer adjacent motif (PAM, sequence NGG) and only then checks whether the adjacent sequence matches the sgRNA spacer to make a double-stranded cut.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "2–4 words",
           "modelAnswer": "PAM sequence NGG",
@@ -13140,6 +14191,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five steps of cDNA library construction from eukaryotic mRNA (Slide 17) in exact chronological order from first to last.",
           "explanation": "Slide 17 details the cDNA library workflow: (1) poly-dT primer binding to the poly(A) tail, (2) first-strand synthesis by reverse transcriptase, (3) RNA degradation with alkali or RNaseH, (4) 5' poly(G) addition and second-strand dsDNA synthesis, and (5) EcoRI linker ligation, digestion, vector ligation, and bacterial transformation.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "itemsInCorrectOrder": [
             "A poly-dT primer hybridizes to the 3' poly(A) tail of purified eukaryotic mRNA.",
@@ -13154,6 +14206,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "A complementation test can reliably determine whether two dominant mutations lie in the same gene or in two different genes.",
           "explanation": "Slide 9 explicitly specifies that complementation analysis determines whether RECESSIVE mutations are in the same or different genes, because wild-type alleles can only rescue recessive loss-of-function defects.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "correctAnswer": false,
           "correction": "False. A complementation test only tests recessive mutations; if a mutation is dominant, the resulting diploid will display the mutant phenotype even when the two mutations are in completely different genes."
@@ -13163,6 +14216,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "In Illumina Sequencing by Synthesis, adapter-ligated DNA fragments (~200 bp) are amplified into clonal clusters on a glass flow-cell by Bridge PCR, and sequencing from both ends with two primers produces paired-end sequencing.",
           "explanation": "Slides 32 and 33 describe Illumina Sequencing by Synthesis: ~200 bp fragments receive adapters, bind primers on a glass flow-cell for Bridge PCR (colony PCR) cluster amplification, and are sequenced from both ends using two primers to yield paired-end reads.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "correctAnswer": true
         },
@@ -13171,6 +14225,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Whereas classical (forward) genetics isolates a mutant with a defective phenotype to identify the responsible gene, reverse genetics starts from a known genomic sequence to isolate _____.",
           "explanation": "Slide 3 contrasts classical (forward) genetics (isolating a mutant defective in a phenotype/process to find the gene) with reverse genetics (identifying a genomic sequence first and isolating its corresponding encoded protein to study its function, location, and structure).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "3–5 words",
           "modelAnswer": "its corresponding encoded protein",
@@ -13194,6 +14249,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In panel (b), a single mutation in A represses reporter expression and a single mutation in B gives constitutive expression; when the AB double mutant shows constitutive reporter expression, it proves that B negatively regulates the reporter and is _____.",
           "explanation": "Slide 10b shows two signaling epistasis outcomes: if the AB double mutant is repressed, A activates the reporter and is negatively regulated by B (B ⊣ A → Reporter); if the AB double mutant is constitutive, B negatively regulates the reporter and is negatively regulated by A (A ⊣ B ⊣ Reporter).",
+          "revisionFocus": true,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "negatively regulated by A",
@@ -13220,6 +14276,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this bacterial cloning workflow, the vector and DNA fragment are cut with the same restriction enzyme, joined by T4 DNA ligase, transformed into E. coli with CaCl2 and heat-pulse, and selected on agar plates containing ampicillin using the plasmid's _____.",
           "explanation": "Slides 14–16 show that bacterial plasmid cloning cuts both vector and insert with the same restriction enzyme, ligates them with T4 DNA ligase (using ATP), transforms E. coli via CaCl2 + heat-pulse, and selects colonies at 37 °C on LB-ampicillin agar using the plasmid's ampicillin resistance gene (AmpR).",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "2–4 words",
           "modelAnswer": "ampicillin resistance gene",
@@ -13243,6 +14300,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately describes 3rd-generation DNA sequencing technologies and raw sequence trace processing covered in Week 4?",
           "explanation": "Slides 29–30 classify PacBio SMRT sequencing and Nanopore strand sequencing as high-throughput 3rd-generation single-molecule sequencing methods, distinct from 1st-generation Sanger (low-throughput, ddNTPs) and 2nd-generation Illumina (short-read Bridge PCR). Slide 30 also notes that raw chromatogram sequences are read by base-calling software and assembled automatically by the phred program.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "3rd-generation sequencing uses Bridge PCR on a glass flow-cell to generate millions of ~50–100 nt paired-end reads.",
@@ -13251,6 +14309,139 @@ window.STUDY_DATA = {
             "PacBio SMRT and Nanopore both require reverse transcription into cDNA and two-color hybridization on Affymetrix chips."
           ],
           "correctIndex": 1
+        },
+        {
+          "id": "m2-ex-27",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec revision slide, the bacterial restriction endonuclease EcoRI (from E. coli, originally a defense against virus DNA) cleaves its palindromic 5'-GAATTC-3' recognition site asymmetrically between G and A to generate _____.",
+          "explanation": "EcoRI is a bacterial restriction endonuclease from E. coli (evolved as a defense against viral DNA) that cuts the palindromic 5'-GAATTC-3' site between G and A on both strands, producing complementary 5' sticky (cohesive) ends.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "sticky ends",
+          "acceptedAnswers": [
+            "sticky ends",
+            "cohesive ends",
+            "5' overhangs",
+            "5' sticky ends",
+            "overhanging ends",
+            "staggered ends",
+            "sticky overhangs"
+          ],
+          "requiredKeywords": [
+            "sticky|cohesive|overhang|staggered"
+          ],
+          "hint": "Name the complementary single-stranded overhangs produced by asymmetric EcoRI cleavage.",
+          "figureSrc": "assets/figures/revision/rev_01.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Anders Lindroth): EcoRI restriction endonuclease recognition site (5'-GAATTC-3') and cleavage pattern."
+        },
+        {
+          "id": "m2-ex-28",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec revision slide showing the three temperature steps of PCR (≥30 cycles), heating to 95 °C denatures double-stranded DNA into single strands, cooling to 55 °C allows _____, and 72 °C drives 5'→3' elongation by Taq polymerase.",
+          "explanation": "Each PCR cycle uses three distinct temperatures: 95 °C for DNA denaturation into single strands, 55 °C for sequence-specific primer annealing, and 72 °C for 5'→3' elongation by thermostable Taq polymerase (repeated ≥30 cycles).",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "primer annealing",
+          "acceptedAnswers": [
+            "primer annealing",
+            "primers to anneal",
+            "primer binding",
+            "primers to bind",
+            "primer hybridization",
+            "annealing of primers",
+            "annealing"
+          ],
+          "requiredKeywords": [
+            "anneal|primer bind|primers bind|primers to bind|hybridiz"
+          ],
+          "hint": "What happens to the forward and reverse oligonucleotide primers when the reaction cools to 55 °C?",
+          "figureSrc": "assets/figures/revision/rev_02.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Anders Lindroth): Purpose of changing temperature across PCR cycles (95 °C, 55 °C, 72 °C)."
+        },
+        {
+          "id": "m2-ex-29",
+          "type": "single-choice",
+          "prompt": "According to the 23 Dec revision slide on the purpose of changing temperature in PCR (≥30 cycles), which temperature-to-function pairing is completely accurate?",
+          "explanation": "The 23 Dec PCR revision slide highlights the exact purpose of each thermal step: 95 °C melts hydrogen bonds (denaturation), 55 °C allows primers to hybridize to complementary target sequences (annealing), and 72 °C is the optimal temperature for Taq polymerase 5'→3' extension.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "options": [
+            "95 °C denatures dsDNA into single strands; 55 °C enables primer annealing; 72 °C drives 5'→3' DNA elongation by thermostable Taq polymerase.",
+            "95 °C activates Taq polymerase; 55 °C denatures the DNA duplex; 72 °C anneals forward and reverse primers.",
+            "72 °C denatures dsDNA; 95 °C elongates primers in the 3'→5' direction; 55 °C ligates newly synthesized fragments.",
+            "55 °C denatures dsDNA; 72 °C anneals primers; 95 °C seals nicks using T4 DNA ligase."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "m2-ex-30",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec revision slide on plasmid cloning, after EcoRI-cut insert and vector DNA base-pair via complementary sticky ends, _____ consumes 2 ATP (releasing 2 AMP + 2 PPi) to covalently seal both phosphodiester nicks.",
+          "explanation": "T4 DNA ligase catalyzes covalent phosphodiester bond formation across both nicked strands of the annealed vector–insert complex, hydrolyzing 2 ATP into 2 AMP + 2 PPi.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–3 words",
+          "modelAnswer": "T4 DNA ligase",
+          "acceptedAnswers": [
+            "T4 DNA ligase",
+            "DNA ligase",
+            "T4 ligase",
+            "ligase"
+          ],
+          "requiredKeywords": [
+            "ligase"
+          ],
+          "hint": "Name the ATP-dependent bacteriophage enzyme that forms phosphodiester bonds between annealed DNA fragments.",
+          "figureSrc": "assets/figures/revision/rev_03.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Anders Lindroth): DNA ligation (T4 DNA ligase, 2 ATP → 2 AMP + 2 PPi) and plasmid cloning vector features."
+        },
+        {
+          "id": "m2-ex-31",
+          "type": "fill-phrase",
+          "prompt": "In a standard bacterial plasmid cloning vector (23 Dec revision slide), besides the origin of replication (ORI) and the ampicillin-resistance marker (amp^r), unique restriction sites for inserting foreign DNA are clustered in the _____.",
+          "explanation": "A standard plasmid cloning vector contains three essential modules: ORI (autonomous replication in E. coli), amp^r (ampicillin resistance for selection), and a polylinker / multiple cloning site (MCS) containing unique restriction sites.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "polylinker",
+          "acceptedAnswers": [
+            "polylinker",
+            "polylinker region",
+            "polylinker site",
+            "multiple cloning site",
+            "MCS",
+            "polylinker (MCS)"
+          ],
+          "requiredKeywords": [
+            "polylinker|multiple cloning|mcs"
+          ],
+          "hint": "Name the short engineered segment containing multiple unique restriction enzyme cleavage sites."
+        },
+        {
+          "id": "m2-ex-32",
+          "type": "figure-fill",
+          "prompt": "In panel (a) of this 23 Dec epistasis revision slide, single mutant A accumulates intermediate 1, single mutant B accumulates intermediate 2, and the AB double mutant accumulates intermediate 1—proving that enzyme _____.",
+          "explanation": "In a linear biosynthetic pathway, the double mutant displays the phenotype of the upstream block: accumulating intermediate 1 proves that A precedes B (1 → A → 2 → B → 3). In signaling pathways (panel b), the downstream gene's phenotype is epistatic (e.g., B ⊣ A →(+) Reporter vs A ⊣ B ⊣ Reporter).",
+          "revisionFocus": true,
+          "difficulty": "hard",
+          "wordHint": "1–3 words",
+          "modelAnswer": "A precedes B",
+          "acceptedAnswers": [
+            "A precedes B",
+            "A acts before B",
+            "A is upstream of B",
+            "A comes before B",
+            "A is before B",
+            "A acts upstream"
+          ],
+          "requiredKeywords": [
+            "a precedes b|a acts before b|a is upstream|a comes before b|a is before b|a acts upstream|a upstream of b"
+          ],
+          "hint": "State the order of enzymes A and B in the linear biosynthetic pathway (which one acts first?).",
+          "figureSrc": "assets/figures/revision/rev_04.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Anders Lindroth): Double-mutant epistasis in biosynthetic and signaling pathways."
         }
       ]
     },
@@ -13283,6 +14474,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In Drosophila larval salivary glands, interphase polytene chromosomes containing 1,024 aligned DNA strands are formed by roughly 10 rounds of _____ (endoreduplication).",
           "explanation": "Slide 7 defines endoreduplication as multiple rounds of DNA replication without cell division; Drosophila salivary gland polytene chromosomes undergo about 10 replications (2^10 = 1,024 strands).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "4–5 words",
           "modelAnswer": "DNA replication without cell division",
@@ -13306,6 +14498,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Fluorescently labeled chromosome-specific probes show that interphase chromosomes are not randomly tangled, but instead localize inside _____ within the nucleus.",
           "explanation": "Slides 10 and 11 show that interphase nuclear chromatin is organized into distinct, non-overlapping chromosome territories with very little overlap between individual chromosome compartments.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "3–4 words",
           "modelAnswer": "non-overlapping chromosome territories",
@@ -13330,6 +14523,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "During heterochromatin formation, H3K9 methyltransferase and HP1 oligomers spread chromatin condensation along the chromosome until the process is _____.",
           "explanation": "Slide 19 explains that H3K9 methyltransferase methylates H3K9 (H3K9me3), recruiting HP1 oligomers to condense chromatin and spread heterochromatin until it is blocked by insulators (boundary elements).",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "blocked by insulator elements",
@@ -13354,6 +14548,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "The CDKN2A tumor suppressor locus is mutated or silenced in roughly 50% of all human cancers and encodes two distinct proteins (p16INK4A and p14ARF) by using _____.",
           "explanation": "Slides 22 and 23 show that CDKN2A uses two alternative first exons (Exon 1-alpha and Exon 1-beta) spliced in alternative open reading frames (ARF) to produce p16INK4A (RB pathway) and p14ARF (p53 pathway).",
+          "revisionFocus": true,
           "difficulty": "hard",
           "wordHint": "3–4 words",
           "modelAnswer": "two alternative first exons",
@@ -13378,6 +14573,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Short simple-sequence repeats called microsatellites (1–13 bp units, <150 repeats) expand into tandem arrays through unequal crossing over or _____.",
           "explanation": "Slide 29 illustrates that microsatellites arise from unequal crossing over or backward slippage and repair during DNA replication, generating unique tandem arrays.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "slippage during DNA replication",
@@ -13401,6 +14597,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In Chromosome Conformation Capture (3C/Hi-C), cross-linked and sheared chromatin fragments are diluted before ligation so that ligation occurs only between _____.",
           "explanation": "Slide 40 details the 3C/Hi-C workflow: after cross-linking, shearing to 200–600 bp, and adding biotin linkers, samples are diluted so that only chromatin ends held close to each other in the nucleus are ligated.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "closely positioned chromatin ends",
@@ -13425,6 +14622,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "At linear chromosome telomeres, the G-rich 3' overhang extends 12–16 nucleotides beyond the 5' C-rich strand and binds specific proteins that _____.",
           "explanation": "Slide 43 explains that the G-rich strand's 3' end extends 12–16 nucleotides past the complementary 5' C-rich strand and binds specific proteins that protect chromosome ends from exonucleases.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "4–5 words",
           "modelAnswer": "protect ends from exonucleases",
@@ -13446,6 +14644,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about interphase euchromatin, heterochromatin, and the 30-nm chromatin fiber are TRUE? (Select ALL that apply)",
           "explanation": "Slides 16–20 show that euchromatin (92% of the genome) is acetylated, open, and active, whereas heterochromatin (8%) is condensed by H3K9me3/H3K27me3 and HP1 oligomers. The 30-nm fiber is modeled as either a Solenoid (stabilized by 6 H1 molecules) or a Two-start helix ('zigzag ribbon'), and condensed chromatin blocks transcription factors and resists DNaseI.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Euchromatin makes up 92% of the genome and remains open because most histone lysines are acetylated.",
@@ -13465,6 +14664,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about human genome architecture (Ensembl GRCh38.p14) and repetitive sequences are TRUE? (Select ALL that apply)",
           "explanation": "Slides 24–28 report 19,878 protein-coding genes (~40% including introns, but only 1.2–2.0% coding exons) and 42,155 lncRNA genes in GRCh38.p14. Alu elements are primate-specific SINEs derived from 7SL RNA, and multi-copy non-coding RNAs (rRNA, tRNA, snRNA) boost expression when needed. Simple eukaryotes have longer exons and very short introns compared to humans.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "Protein-coding exons account for approximately 40% of the total human genome sequence.",
@@ -13484,6 +14684,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about higher-order chromatin looping, 3C/Hi-C mapping, and karyotype evolution are TRUE? (Select ALL that apply)",
           "explanation": "Slides 38–41 show that SMC complexes (Smc2, Smc4, Kleisin) constrain chromatin loops and are required for condensation, Hi-C reveals 200 kb–1.5 Mb topological domains with high intra-domain contact frequency, and Muntjac deer range from 22 pairs (Chinese) to 3 pairs (Indian). Lampbrush chromosomes are actively transcribed and densely packed with RNA polymerase II and hnRNP.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "SMC complexes composed of Smc2, Smc4, and Kleisin link 30-nm chromatin fibers at loop bases, and removing an SMC prevents chromosome condensation.",
@@ -13503,6 +14704,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "According to the 'hierarchical folding, axial glue' model of mitotic chromosome condensation, how does chromatin compact from prophase to metaphase?",
           "explanation": "Slide 9 illustrates the 'hierarchical folding, axial glue' model: a 100–130 nm chromonema fiber folds into a 200–250 nm middle prophase chromatid and a 500–750 nm metaphase chromatid, with axial condensin (Smc2) acting as cross-linking glue at the chromatid center.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "It compacts from a 500–750 nm metaphase fiber down to a 100–130 nm chromonema fiber stabilized by linker histone H1.",
@@ -13517,6 +14719,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "What are the distinct downstream molecular consequences when the CDKN2A tumor suppressor locus loses function in human cancer?",
           "explanation": "Slide 23 explains that CDKN2A regulates the cell cycle via both p53 and RB: when non-functional, loss of the p14ARF axis (which normally inhibits MDM2 to stabilize p53) turns off stress-response genes, and loss of the p16INK4A axis (which normally inhibits CDK4/6 to keep RB active) lets E2F transcription factors upregulate S-phase genes.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "options": [
             "Loss of the p14ARF axis turns off p53-mediated stress-response genes, while loss of the p16INK4A axis allows E2F transcription factors to upregulate S-phase genes.",
@@ -13531,6 +14734,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Chromosomes are classified into four structural morphologies based on centromere position, which divides them into short (p) and long (q) arms. Which chromosome morphology is ABSENT in humans?",
           "explanation": "Slide 30 classifies chromosome shapes by centromere position (dividing arms into short p and long q arms) and explicitly notes that telocentric chromosomes are not found in humans.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "options": [
             "Acrocentric chromosomes",
@@ -13545,6 +14749,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "In comparative genomics, how do orthologues differ from paralogues, and what example from the lecture illustrates this distinction?",
           "explanation": "Slide 36 defines orthologues as the same proteins in different organisms (diverging by speciation) and paralogues as different proteins of one protein family within the same organism (such as α-tubulin and β-tubulin generated by gene duplication).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Orthologues are unrelated proteins sharing a single exon within one species; paralogues are identical proteins in different species.",
@@ -13559,6 +14764,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each major class of eukaryotic nuclear DNA on the left with its approximate human genome share and defining feature on the right.",
           "explanation": "Slides 21, 24, 27, 29, 30, and 33 (and Table 8-1) summarize human nuclear DNA composition: protein-coding exons (~1.2–2.0%), LINEs (21%), SINEs (13%), simple-sequence satellite DNA (6%), and DNA transposons (3%).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -13588,6 +14794,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each functional chromosome or chromatin structural element on the left with its exact molecular role on the right.",
           "explanation": "Slides 13, 20, 39, and 42 define these five core chromosome components: ARS (replication initiation), CEN (chromatid segregation), TEL (TTAGGG end protection), linker H1 (30-nm solenoid stabilization), and SMC complexes (chromatin loop organization and condensation).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "pairs": [
             {
@@ -13617,6 +14824,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this chromosome painting figure of chronic myeloid leukemia (CML), the reciprocal translocation between the q-arms of chromosomes 9 and 22 produces der(9) and the shortened der(22), known as the _____.",
           "explanation": "Slide 6 demonstrates that the Philadelphia chromosome, der(22), in chronic myeloid leukemia (CML) arises from a reciprocal translocation exchanging the q-arms of chromosomes 9 and 22.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "2 words",
           "modelAnswer": "Philadelphia chromosome",
@@ -13639,6 +14847,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this nucleosome structure diagram, genomic DNA wraps twice around the basic histone octamer (2× H2A, H2B, H3, H4), accounting for exactly _____.",
           "explanation": "Slide 14 specifies that each nucleosome core contains a histone octamer of 2× (H2A, H2B, H3, H4) wrapped twice by 145 bp of genomic DNA, with protruding N-terminal tails receiving P, Me, Ac, and Ub modifications.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "2–4 words",
           "modelAnswer": "145 bp of DNA",
@@ -13664,6 +14873,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In panel (b) of this transposition diagram, retrotransposons are first transcribed into an RNA intermediate and then converted into a DNA intermediate by _____ for copy-cut-and-paste insertion.",
           "explanation": "Slide 33 contrasts DNA transposons (moving via a DNA intermediate by cut-and-paste) with retrotransposons, which are transcribed by RNA polymerase into an RNA intermediate and then copied back into DNA by reverse transcriptase (copy-cut-and-paste).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "2 words",
           "modelAnswer": "reverse transcriptase",
@@ -13685,6 +14895,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five sequential steps of telomere extension by telomerase and lagging-strand completion (Slide 44) in exact chronological order from first to last.",
           "explanation": "Slide 44 outlines how telomerase (a reverse transcriptase carrying an internal RNA template) solves the end-replication problem: (1) RNA template binding to the 3' lagging-strand template, (2) elongation by adding TTG, (3) translocation of the DNA–RNA duplex, (4) repeated elongation/translocation cycles to add multiple TTAGGG repeats, and (5) priming of new Okazaki fragments by DNA polymerase α-primase.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "itemsInCorrectOrder": [
             "Telomerase binds the chromosome end as its internal RNA template base-pairs with the 3' end of the G-rich lagging-strand template.",
@@ -13699,6 +14910,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "During endoreduplication of Drosophila larval salivary gland polytene chromosomes, centromeric and telomeric DNA sequences are amplified to the same 1,024-copy level as the rest of the chromosome arms.",
           "explanation": "Slide 7 explicitly states that while Drosophila salivary gland polytene chromosomes undergo ~10 rounds of replication without cell division, telomere and centromere DNA are not amplified.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "correctAnswer": false,
           "correction": "False. During polytene endoreduplication (~10 replications = 1,024 strands), centromeric and telomeric DNA sequences are NOT amplified, and centromeres fuse together into the chromocenter."
@@ -13708,6 +14920,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "In the DNaseI chromatin accessibility assay, the actively transcribed globin gene in 14-day erythroblasts is digested by DNaseI, whereas the silent globin gene in lymphoblastic leukemia (MSB) cells remains condensed and undigested.",
           "explanation": "Slide 17 demonstrates that DNaseI cuts DNA only when chromatin is open and accessible: erythroblasts actively express globin (digested), whereas MSB lymphoblastic leukemia cells do not express globin (condensed and undigested).",
+          "revisionFocus": true,
           "difficulty": "easy",
           "correctAnswer": true
         },
@@ -13716,6 +14929,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately describes the biochemical properties of histones, the role of histone H1, and the functional effect of nucleosomes on gene transcription?",
           "explanation": "Slides 13–15 emphasize three core principles: histones are basic (positively charged) proteins that bind negatively charged DNA; histone H1 is a linker histone (1 molecule per nucleosome) NOT part of the 8-subunit core octamer (2× H2A, H2B, H3, H4); and nucleosomes physically block transcription and must be moved or removed to activate gene expression.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Histones are acidic (negatively charged) proteins, H1 forms two subunits of the core octamer, and nucleosomes directly recruit RNA polymerase II without remodeling.",
@@ -13730,6 +14944,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In the germline, single exons (such as Exon 3) or whole genes (such as β-globin) can be duplicated on one chromosome and lost on another through _____ at abundant LINE-1 (L1) retrotransposons.",
           "explanation": "Slide 21 explains that because LINE-1 (L1) autonomous retrotransposons are highly similar and abundant, unequal crossing over between them duplicates single exons or whole genes (e.g., β-globin) on one chromosome while deleting them on the other in the germline.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3 words",
           "modelAnswer": "unequal crossing over",
@@ -13750,6 +14965,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "How are minisatellites utilized in forensic DNA fingerprinting and paternity testing, and why is the victim's DNA profile included in forensic Southern blot analysis?",
           "explanation": "Slides 29 and 32 distinguish minisatellites (1–5 kb regions of 14–100 bp units repeated 20–50 times) from microsatellites (1–13 bp). Minisatellites are analyzed by Southern blot using a shared minisatellite probe for paternity and forensic identification, with the victim's DNA profile included as a negative control to rule out contamination in the specimen.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Minisatellites (1–13 bp units) are amplified by telomerase to map centromeres; victim DNA serves as a positive control for microsatellite replication slippage.",
@@ -13764,6 +14980,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this telomerase mechanism diagram, rather than directly extending the 5' end of the new daughter strand, telomerase uses its internal RNA template to add TTAGGG repeats onto the _____ so that DNA polymerase α-primase can prime new Okazaki fragments.",
           "explanation": "Slides 43–44 highlight a classic exam trap: telomerase does NOT extend the 5' end of the daughter lagging strand directly; instead, its internal RNA template base-pairs with and extends the 3' end of the G-rich lagging-strand template with TTAGGG repeats, providing room for DNA polymerase α-primase to prime new Okazaki fragments.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "3' lagging-strand template",
@@ -13785,6 +15002,45 @@ window.STUDY_DATA = {
           "hint": "Specify both the polarity (3' vs 5') and which strand (template vs daughter) telomerase directly elongates.",
           "figureSrc": "assets/figures/m3/slide_44.jpg",
           "figureCaption": "Slide 44: Telomerase uses its internal RNA template to extend the chromosome end before DNA polymerase α-primase synthesizes new Okazaki fragments."
+        },
+        {
+          "id": "m3-ex-27",
+          "type": "fill-phrase",
+          "prompt": "In eukaryotic chromatin, each nucleosome core particle wraps ~147 bp of DNA around an octamer of core histones (H2A, H2B, H3, H4), while the linker _____ binds entry/exit DNA to promote 30-nm fiber folding.",
+          "explanation": "Core histones (two copies each of H2A, H2B, H3, and H4) form the nucleosome core octamer, whereas linker histone H1 binds the linker DNA at the entry/exit site to stabilize higher-order chromatin compaction.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "histone H1",
+          "acceptedAnswers": [
+            "histone H1",
+            "H1",
+            "H1 histone",
+            "linker histone H1"
+          ],
+          "requiredKeywords": [
+            "h1"
+          ],
+          "hint": "Name the fifth histone protein that sits outside the core octamer on linker DNA."
+        },
+        {
+          "id": "m3-ex-28",
+          "type": "fill-phrase",
+          "prompt": "To solve the end-replication problem at linear chromosome ends, telomerase uses its integral RNA template to extend the 3' G-rich overhang, functioning enzymatically as a _____.",
+          "explanation": "Telomerase is a ribonucleoprotein reverse transcriptase (RNA-dependent DNA polymerase) that copies its built-in RNA template to extend the parental 3' G-rich overhang, enabling lagging-strand completion.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–3 words",
+          "modelAnswer": "reverse transcriptase",
+          "acceptedAnswers": [
+            "reverse transcriptase",
+            "RNA-dependent DNA polymerase",
+            "ribonucleoprotein reverse transcriptase"
+          ],
+          "requiredKeywords": [
+            "reverse transcriptase|rna dependent dna polymerase"
+          ],
+          "hint": "What class of polymerase synthesizes DNA from an RNA template?"
         }
       ]
     },
@@ -13816,6 +15072,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Every living organism relies on DNA replication for reproduction and protein enzymes for metabolism; therefore, the primary biological significance of the Central Dogma is _____ through directional genetic information flow.",
           "explanation": "Prof. Lee emphasizes that every living organism performs reproduction (DNA replication) and metabolism (protein catalysis); the core significance of the Central Dogma is linking reproduction and metabolism via genetic information flow.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "3–4 words",
           "modelAnswer": "linking reproduction and metabolism",
@@ -13839,6 +15096,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "DNA is uniquely suited to store and accurately copy hereditary information across generations because of its chemical regularity and _____.",
           "explanation": "DNA is suitable as genetic material because of two properties: structural regularity (uniform sugar-phosphate backbone) and complementary base pairing (A–T, G–C), which enable accurate replication.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3 words",
           "modelAnswer": "complementary base pairing",
@@ -13861,6 +15119,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Unlike uniform nucleic acid helices, proteins are ideal catalysts for cellular metabolism because their varied amino acid chemical side chains fold into _____.",
           "explanation": "Proteins are polymers of 20 amino acids whose varied chemical side chains (R-groups) allow them to fold into diverse 3D structures, making them ideal metabolic catalysts and effectors of cellular phenotype.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "diverse 3D structures",
@@ -13885,6 +15144,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Although carbohydrates and lipids participate in cell structure and signaling, they are excluded from the Central Dogma because they do not carry _____.",
           "explanation": "Carbohydrates and lipids carry structural or signaling information, but they do NOT carry transmittable (heritable sequence) information. Only DNA, RNA, and proteins carry transmittable information in the Central Dogma.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–4 words",
           "modelAnswer": "transmittable sequence information",
@@ -13908,6 +15168,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "It is inaccurate to define an exon strictly as a protein-coding sequence (ORF), because exons retained after splicing also contain noncoding _____ flanking the open reading frame.",
           "explanation": "Exons are the segments retained after RNA splicing. Because mature mRNA contains both the open reading frame (start codon to stop codon) and the flanking 5' and 3' untranslated regions (UTRs), an exon cannot be equated with a coding sequence alone.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "5' and 3' UTRs",
@@ -13931,6 +15192,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Because a transcript is strictly defined as a product of DNA transcription, viral siRNA is an RNA molecule but is _____.",
           "explanation": "A transcript is specifically a product of transcription. Therefore, double-stranded viral siRNA is an RNA molecule that triggers RNA interference, but it is NOT a cellular transcript.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–4 words",
           "modelAnswer": "not a cellular transcript",
@@ -13953,6 +15215,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about nucleic acid chemistry, chromatin packaging, and viruses are TRUE? (Select ALL that apply)",
           "explanation": "DNA's negatively charged phosphate groups require positively charged lysine and arginine in histones for compaction; H3K4me3 denotes trimethylation of lysine 4 on histone H3; and interphase chromatin (uncoiled, active) contrasts with mitotic chromosomes (supercoiled, inactive). Ribose/deoxyribose are 5-carbon pentoses (not hexoses), and viruses lack ribosomes.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "DNA cannot compact tightly without histones because negatively charged phosphate groups (-PO4^2-) repel each other unless neutralized by positively charged lysine and arginine residues in histones.",
@@ -13972,6 +15235,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about transcription, DNA strands, and biological nomenclature are TRUE? (Select ALL that apply)",
           "explanation": "RNA polymerase reads the 3'→5' template strand (not the coding strand), while the 5'→3' coding strand matches mRNA (T for U) for genome annotation. Cis-elements lie on the same DNA molecule; -ase denotes enzymes and -ome denotes complexes/sets. Prokaryotes have 1 RNA polymerase (+ sigma factor), whereas eukaryotes have 3 (Pol I, II, III).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "RNA polymerase reads the 5'→3' coding strand directly to synthesize an identical RNA transcript.",
@@ -13991,6 +15255,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about translation, covalent peptide bonds, and post-transcriptional steady-state regulation are TRUE? (Select ALL that apply)",
           "explanation": "An ORF spans from the start codon to a stop codon (UAA, UAG, UGA); peptide bonds are covalent electron-sharing bonds between -COOH and -NH2; and steady-state RNA levels balance synthesis against decay by nucleases and the exosome. Shine-Dalgarno is prokaryotic (Kozak is eukaryotic), and wobble occurs at the 3rd codon position to allow redundancy.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "An open reading frame (ORF) is a continuous sequence of triplet codons beginning at a start codon (AUG) and ending at a stop codon (UAA, UAG, or UGA).",
@@ -14010,6 +15275,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately compares the pentose sugars and nitrogenous base ring structures of RNA and DNA?",
           "explanation": "Nucleic acids use 5-carbon pentose sugars: ribose (RNA) has a 2'-OH group, whereas deoxyribose (DNA) has a 2'-H. Adenine and guanine are fused double-ring purines, while cytosine, thymine (DNA), and uracil (RNA) are single-ring pyrimidines.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "options": [
             "RNA ribose carries a 2'-OH group while DNA deoxyribose lacks the 2'-oxygen; purines (A, G) have double rings while pyrimidines (C, T, U) have single rings.",
@@ -14024,6 +15290,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "How does post-transcriptional RNA modification differ fundamentally from RNA editing?",
           "explanation": "RNA modification attaches chemical groups (e.g., -CH3 methylation guided by snoRNAs on rRNA) without changing the underlying base sequence, whereas RNA editing changes the nucleotide sequence itself after transcription.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "RNA modification permanently alters the nucleotide base sequence, whereas RNA editing adds methyl (-CH3) groups without changing base identity.",
@@ -14038,6 +15305,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately contrasts prokaryotic and eukaryotic start codon recognition and identifies the position of wobble base pairing?",
           "explanation": "In prokaryotes, the Shine-Dalgarno sequence base-pairs with rRNA to position the ribosome at the start codon; in eukaryotes, the Kozak consensus sequence is recognized directly on mRNA. Wobble base pairing occurs at the 3rd codon position, enabling genetic code redundancy.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "Prokaryotes use the Kozak sequence directly on mRNA, eukaryotes use Shine-Dalgarno pairing with tRNA, and wobble occurs at the 1st codon position.",
@@ -14052,6 +15320,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "A cancer researcher wants to profile expressed genes in a tumor sample by converting cellular mRNA into DNA for PCR amplification and sequencing. Which enzyme, synthesized DNA product, and short sequence tags are used?",
           "explanation": "Reverse transcriptase copies RNA into complementary DNA (cDNA) for PCR and sequencing, and expressed sequence tags (ESTs) are short cDNA sequences representing actively expressed genes from the transcriptome.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "RNA polymerase II synthesizes circular plasmid DNA from cellular mRNA, and short sequenced fragments are annotated as polycistronic operons.",
@@ -14066,6 +15335,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "A single-nucleotide point mutation inside the open reading frame of a tumor suppressor gene converts a glutamine codon (CAG) into a stop codon (UAG). What type of mutation is this, and how does it illustrate the Central Dogma?",
           "explanation": "A nonsense mutation is a point mutation in DNA that creates a premature stop codon (UAA, UAG, or UGA), truncating the protein. This directly demonstrates the Central Dogma principle that DNA mutations alter protein structure and cellular traits.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "A silent mutation that increases steady-state mRNA stability without altering the encoded polypeptide.",
@@ -14080,6 +15350,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each transcriptional machinery component or DNA regulatory element on the left with its exact molecular role on the right.",
           "explanation": "Eukaryotes divide transcription among Pol I (most rRNA), Pol II (mRNA and many ncRNAs), and Pol III (tRNA and 5S rRNA). Prokaryotes use a single RNA polymerase guided by a sigma factor, while enhancers are cis-elements that boost transcription efficiency.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -14109,6 +15380,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each non-coding RNA (ncRNA) class on the left with its primary cellular role or regulatory mechanism on the right.",
           "explanation": "Non-coding RNAs perform specialized cellular roles without being translated into protein: snRNA functions in the spliceosome, snoRNA guides rRNA chemical modification in the nucleolus, miRNA inhibits mRNA translation, siRNA triggers mRNA degradation via RNAi, and rRNA provides structural and catalytic activity in ribosomes.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "pairs": [
             {
@@ -14138,6 +15410,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "On the left side of this diagram, prokaryotes transcribe a cluster of adjacent genes controlled by a single promoter (an operon) into one _____ that is translated into multiple distinct polypeptides.",
           "explanation": "Prokaryotic operons place multiple adjacent genes (cistrons) under a single promoter, producing a polycistronic mRNA that encodes several polypeptides, whereas eukaryotic mRNAs are monocistronic (one gene per transcript).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "2–3 words",
           "modelAnswer": "polycistronic mRNA",
@@ -14162,6 +15435,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this eukaryotic RNA processing diagram, besides intron splicing (shown here), nuclear pre-mRNA also receives a 5' 7-methylguanosine cap and a _____ to enhance stability and translation.",
           "explanation": "Before becoming translation-ready mature mRNA, eukaryotic pre-mRNA undergoes three nuclear modifications: addition of a 5' 7-methylguanosine cap, spliceosome-mediated intron removal (joining exons), and addition of a 3' poly(A) tail.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "2–4 words",
           "modelAnswer": "3' poly(A) tail",
@@ -14188,6 +15462,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this bacterial ribosome diagram, the 30S and 50S subunits assemble into a 70S ribosome rather than an 80S complex because Svedberg sedimentation units depend on _____ rather than simple mass addition.",
           "explanation": "Svedberg (S) units measure sedimentation rate during centrifugation, which depends on particle mass, shape, and density—not linear molecular weight. Thus, 50S + 30S forms a 70S bacterial ribosome (and 60S + 40S forms an 80S eukaryotic ribosome).",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–4 words",
           "modelAnswer": "mass, shape, and density",
@@ -14214,6 +15489,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five sequential steps of eukaryotic protein-coding gene expression from nuclear chromatin to cytoplasmic polypeptide synthesis in exact chronological order.",
           "explanation": "Eukaryotic gene expression separates nuclear transcription and processing from cytoplasmic translation: (1) TF-mediated Pol II recruitment in euchromatin, (2) 3'→5' template transcription into pre-mRNA, (3) nuclear RNA processing (5' cap, 3' poly(A) tail, and spliceosome intron removal via a lariat intermediate) to produce mature mRNA, (4) cytoplasmic export and 80S ribosome initiation at the Kozak/AUG start codon, and (5) elongation via covalent peptide bonds along the ORF until a stop codon.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "itemsInCorrectOrder": [
             "Transcription factors bind upstream promoters and enhancers in open euchromatin to recruit eukaryotic RNA polymerase II.",
@@ -14228,6 +15504,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "In Prof. Yong Sun Lee's molecular biology framework, the terms 'coding', 'encoding', and 'decoding' apply equally to both protein-coding mRNAs and functional non-coding RNAs (such as rRNA, snRNA, and miRNA).",
           "explanation": "Prof. Lee explicitly notes that DNA encodes information into RNA during transcription and RNA is decoded into amino acids during translation, and that coding/encoding/decoding are used strictly for protein-coding RNAs (excluding non-coding RNAs).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "correctAnswer": false,
           "correction": "False. The terms coding, encoding, and decoding apply specifically to protein-coding information (DNA encoding into mRNA and mRNA decoding into amino acids), excluding non-coding RNAs."
@@ -14237,6 +15514,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "In prokaryotes, circular chromosomal DNA lacks introns and is organized into polycistronic operons in the cytoplasm, allowing translation by 70S ribosomes to occur simultaneously with transcription.",
           "explanation": "Because prokaryotes lack a membrane-bound nucleus and introns, cytoplasmic 70S ribosomes can recognize the Shine-Dalgarno sequence on emerging polycistronic mRNAs and translate them simultaneously with transcription.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "correctAnswer": true
         },
@@ -14245,6 +15523,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this Central Dogma diagram, replication and transcription are relatively direct template-copying steps, whereas translation is far more complex because decoding mRNA codons into amino acids requires _____.",
           "explanation": "Prof. Lee emphasizes that replication and transcription are relatively simple enzymatic steps, whereas translation is far more complicated because converting nucleotide codons into amino acid sequences requires ribosomes, rRNAs, and tRNAs (matching anticodons to mRNA codons).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "ribosomes, tRNAs, and rRNAs",
@@ -14270,6 +15549,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately contrasts euchromatin, heterochromatin, and epigenetic chromatin modifications in eukaryotic nuclei?",
           "explanation": "Euchromatin is diffuse, de-condensed, and transcriptionally active (associated with histone acetylation and active promoter marks such as H3K4me3), whereas heterochromatin is highly condensed and transcriptionally silent, and DNA methylation is an epigenetic modification that typically silences genes.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Euchromatin is highly condensed and transcriptionally silent, whereas heterochromatin is open, acetylated, and actively transcribed by RNA polymerase II.",
@@ -14284,6 +15564,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "During eukaryotic pre-mRNA splicing, the spliceosome excises each intron in the form of a loop-like structure known as a _____ before joining adjacent exons.",
           "explanation": "During pre-mRNA splicing, the spliceosome (snRNA + proteins) removes introns via a loop-like lariat intermediate and ligates the flanking exons to produce mature mRNA.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "2 words",
           "modelAnswer": "lariat intermediate",
@@ -14305,6 +15586,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each prokaryotic regulatory unit or core molecular biology tool on the left with its exact definition on the right.",
           "explanation": "In prokaryotes, an operator is the DNA switch controlling an operon, and a cistron encodes one polypeptide. In molecular biology, plasmids serve as self-replicating cloning vectors, PCR amplifies DNA in vitro, and ATP is the universal cellular energy currency.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "pairs": [
             {
@@ -14328,6 +15610,48 @@ window.STUDY_DATA = {
               "right": "Universal energy currency of the cell powering enzymatic and biosynthetic reactions"
             }
           ]
+        },
+        {
+          "id": "m4-ex-27",
+          "type": "fill-phrase",
+          "prompt": "Unlike eukaryotic ribosomes that scan from the 5' cap for a Kozak consensus around AUG, bacterial 30S ribosomal subunits recognize an internal purine-rich ribosome-binding site called the _____.",
+          "explanation": "In prokaryotes, the Shine-Dalgarno sequence upstream of the start codon base-pairs directly with the 3' end of 16S rRNA in the 30S subunit, enabling internal initiation on polycistronic mRNAs.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "Shine-Dalgarno sequence",
+          "acceptedAnswers": [
+            "Shine-Dalgarno sequence",
+            "Shine-Dalgarno",
+            "Shine Dalgarno",
+            "Shine Dalgarno sequence",
+            "SD sequence",
+            "Shine-Dalgarno box"
+          ],
+          "requiredKeywords": [
+            "shine|dalgarno|sd sequence"
+          ],
+          "hint": "Name the conserved bacterial mRNA sequence upstream of AUG that base-pairs with 16S rRNA."
+        },
+        {
+          "id": "m4-ex-28",
+          "type": "fill-phrase",
+          "prompt": "In adenosine-to-inosine (A-to-I) RNA editing catalyzed by ADAR enzymes, the resulting inosine (I) base is decoded by the splicing and translation machinery as _____.",
+          "explanation": "Unlike chemical RNA modifications (e.g., m6A) that preserve base identity, ADAR-mediated A-to-I RNA editing converts adenosine to inosine, which base-pairs with cytosine and is read as guanosine (G).",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–3 words",
+          "modelAnswer": "guanosine",
+          "acceptedAnswers": [
+            "guanosine",
+            "guanine",
+            "G",
+            "a G"
+          ],
+          "requiredKeywords": [
+            "guan"
+          ],
+          "hint": "Which standard RNA base does inosine mimic during base-pairing and codon decoding?"
         }
       ]
     },
@@ -14360,6 +15684,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Because thymine is a normal DNA base, spontaneous hydrolytic deamination of 5-methylcytosine (5mC) at methylated CpG islands creates hard-to-repair G:T mismatches that become fixed during replication as _____.",
           "explanation": "Spontaneous deamination turns unmethylated cytosine into uracil (easily excised by UNG), whereas deamination of 5-methylcytosine (5mC) produces thymine directly. Unrepaired G:T mismatches at methylated CpG islands are a major source of C:G to T:A transition mutations.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "C:G to T:A transitions",
@@ -14383,6 +15708,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Unlike the suicide enzyme MGMT, ALKBH2 and ALKBH3 dioxygenases repair 1-methyladenine and 3-methylcytosine via catalytic oxidative demethylation, a cycling reaction that requires _____ as essential cofactors.",
           "explanation": "Direct reversal by MGMT is a stoichiometric suicide reaction that transfers the methyl group from O6-methylguanine onto MGMT itself. In contrast, ALKBH2/3 dioxygenases catalytically demethylate 1-meA and 3-meC using Fe2+, alpha-ketoglutarate (alpha-KG), and O2.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "Fe2+, alpha-KG, and O2",
@@ -14407,6 +15733,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "During the dual incision step of Nucleotide Excision Repair (NER), XPF–ERCC1 cleaves the 5' side and XPG cleaves the 3' side of a helix-distorting lesion, releasing a _____.",
           "explanation": "After TFIIH unwinds the DNA bubble and XPA/RPA verify the lesion, XPF–ERCC1 cuts on the 5' side and XPG cuts on the 3' side, excising a ~24–32 nucleotide fragment containing the bulky adduct or UV dimer.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "4–5 words",
           "modelAnswer": "24 to 32 nucleotide fragment",
@@ -14432,6 +15759,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "During Translesion Synthesis (TLS), when high-fidelity Pol delta or Pol epsilon stalls at a bulky template lesion, the Rad6–Rad18 complex triggers polymerase switching to error-prone TLS polymerases by catalyzing _____.",
           "explanation": "When replicative polymerases stall at an unremoved lesion, the Rad6 (E2)–Rad18 (E3) complex attaches a single ubiquitin to PCNA (monoubiquitination of PCNA), switching binding preference from Pol delta/epsilon to low-fidelity TLS polymerases (Pol eta, iota, kappa, REV1, and extender Pol zeta).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3 words",
           "modelAnswer": "monoubiquitination of PCNA",
@@ -14456,6 +15784,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In Single-Strand Annealing (SSA), extensive end resection exposes flanking direct repeats that are annealed by RAD52, followed by XPF–ERCC1 trimming of non-homologous 3' flaps; this mutagenic pathway always causes _____.",
           "explanation": "SSA repairs double-strand breaks flanked by direct repeats using extensive MRN/CtIP/EXO1/DNA2-BLM resection, RAD52 annealing, and XPF–ERCC1 3'-flap removal. Consequently, it permanently deletes the intervening DNA sequence and one copy of the repeat.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "deletion of intervening DNA",
@@ -14479,6 +15808,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In BRCA1-deficient cancer cells, the 89-amino-acid homodimer LC8 (DYNLL1) preserves PARP inhibitor sensitivity by promoting 53BP1 multimerization for NHEJ and _____ to block homologous recombination.",
           "explanation": "LC8 (DYNLL1) is a critical determinant of PARPi sensitivity in BRCA1-deficient tumors: it promotes 53BP1 multimerization to favor NHEJ and directly suppresses MRE11 dimerization to prevent end resection and HR restoration.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3 words",
           "modelAnswer": "suppressing MRE11 dimerization",
@@ -14502,6 +15832,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about Direct Reversal, Base Excision Repair (BER), and Topoisomerase I–induced SSB repair are TRUE? (Select ALL that apply)",
           "explanation": "OGG1 excises 8-oxoG while MUTYH removes A mispaired with 8-oxoG; short-patch BER uses Pol beta + Lig III (1 nt) while long-patch BER uses Pol delta/epsilon + PCNA + FEN1 + Lig I (2–10 nt); and trapped TOP1-SSBs require PARP1, XRCC1, TDP1, and PNKP. By contrast, 7-meG and 3-meA are removed by AAG/MPG glycosylase in BER (not MGMT), and DNA glycosylases act first to make an AP site before APE1 cleaves the backbone.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "OGG1 removes the oxidized 8-oxoG base itself, whereas MUTYH removes the undamaged adenine mispaired opposite 8-oxoG.",
@@ -14521,6 +15852,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about the DNA Damage Response (DDR) signaling cascade and Double-Strand Break (DSB) repair pathways are TRUE? (Select ALL that apply)",
           "explanation": "TP53-mutant tumors lack the G1 checkpoint and depend on ATR–CHK1–WEE1/PKMYT1; NHEJ uses Ku70/80, DNA-PKcs, Artemis, Pol mu/lambda, and XRCC4–Lig4 (+ XLF/PAXX); and Alt-EJ/MMEJ uses limited MRN/CtIP resection, PARP1, Pol theta (POLQ), and XRCC1–Lig3. Conversely, MRN activates ATM–CHK2 for DSBs while RPA–ATRIP activates ATR–CHK1 for ssDNA/stalled forks, and BOTH NHEJ and HR are downregulated during M phase.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "RPA–ATRIP directly senses blunt double-strand breaks to activate ATM–CHK2, whereas the MRN complex senses ssDNA at stalled forks to activate ATR–CHK1.",
@@ -14540,6 +15872,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about PARP inhibitor (PARPi) mechanisms of action and resistance mechanisms are TRUE? (Select ALL that apply)",
           "explanation": "PARP trapping follows Talazoparib > Niraparib > Olaparib > Veliparib; PARPi kills HRD cells via SSBR blockade, PARP trapping, fork instability (MRE11 degradation), replication gaps, and TRCs (TIMELESS); and resistance occurs via HR restoration, decreased trapping, efflux pumps, or fork stabilization. However, PARG loss preserves auto-PARylation on PARP1, allowing PARP1 to release from DNA and causing PARPi RESISTANCE (not sensitivity), and in EMBRACA talazoparib achieved 62.6% ORR vs 27.2% standard therapy.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "Clinical PARP inhibitors differ in PARP1 trapping potency, following the rank order Talazoparib > Niraparib > Olaparib > Veliparib.",
@@ -14559,6 +15892,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Large, long-lived mammals have vastly more dividing cells than humans yet do not show proportionally higher cancer incidence (Peto's Paradox). Which statement accurately contrasts the two evolutionary cancer-suppression strategies highlighted in this lecture?",
           "explanation": "Peto's Paradox is solved by two distinct strategies: elephants (~5,000 kg, cancer mortality <5%) carry ~20 copies of TP53 to trigger apoptosis and eliminate damaged cells, whereas bowhead whales (>80,000 kg, >200 years) express ~100x higher CIRBP to achieve faster, higher-fidelity NHEJ and HR double-strand break repair.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "options": [
             "Elephants carry ~20 copies of TP53 to eliminate damaged cells by apoptosis, whereas bowhead whales express ~100x higher CIRBP to promote faster, more accurate NHEJ and HR repair of DSBs.",
@@ -14573,6 +15907,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Both Xeroderma Pigmentosum (XP) and Cockayne Syndrome (CS) are caused by defects in Nucleotide Excision Repair (NER), yet their clinical presentations differ sharply. Which explanation best accounts for this distinction?",
           "explanation": "XP (defects in XPA–XPG) leaves UV-induced photoproducts unrepaired across the genome, leading to mutations and extreme early skin/eye cancer risk. CS (mostly CSA/ERCC8 or CSB/ERCC6 defects) disables TC-NER; persistent transcription-blocking lesions stall RNA Pol II, triggering cell death, severe growth failure, neurodevelopmental delay, and progeroid features without strong skin-cancer predisposition.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "XP stems from CSA/CSB defects blocking TC-NER and causing premature aging without skin cancer, whereas CS stems from XPC loss causing extreme UV sensitivity and early skin/eye cancers.",
@@ -14587,6 +15922,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Why would combining a pharmacological Mismatch Repair (MMR) inhibitor with Temozolomide (TMZ) be clinically counterproductive in an MGMT-deficient tumor?",
           "explanation": "When MGMT is absent, TMZ-induced O6-methylguanine persists on the template strand and mispairs during replication. Intact MMR attempts to fix the newly synthesized strand rather than the damaged template, driving futile repair cycles, secondary DSBs, and ATR–CHK1-mediated apoptosis. Thus, MMR-defective tumors tolerate O6-Me-G and become resistant to TMZ and platinum agents.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "MMR directly demethylates O6-methylguanine in a stoichiometric suicide reaction, so inhibiting MMR mimics MGMT overexpression and prevents TMZ cytotoxicity.",
@@ -14601,6 +15937,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "A dividing cell in S/G2 phase suffers a double-strand break (DSB). Which statement accurately matches each DSB repair pathway with its required end resection, template use, and signature protein?",
           "explanation": "DSB repair pathway choice depends on end resection and template availability: NHEJ (no template, minimal resection, Ku70/80–DNA-PKcs–XRCC4/Lig4), HR (sister chromatid, extensive resection, BRCA1/2–PALB2–RAD51), Alt-EJ/MMEJ (2–20 bp microhomology, limited resection, PARP1–Pol theta–XRCC1/Lig3), and SSA (direct repeats, extensive resection, RAD52–XPF/ERCC1).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "NHEJ: extensive resection, sister chromatid (RAD51); HR: no resection, no template (Ku70/80, DNA-PKcs); Alt-EJ: extensive resection, direct repeats (RAD52); SSA: limited resection, microhomology (Pol theta).",
@@ -14615,6 +15952,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Under NCCN guidelines for High-Grade Serous Ovarian Cancer (HGSOC) after debulking surgery and Paclitaxel/Carboplatin chemotherapy, how is first-line maintenance therapy matched to tumor biomarker status?",
           "explanation": "NCCN HGSOC guidelines stratify post-chemotherapy maintenance by biomarker testing: BRCA mutation-positive patients are strongly advised to receive Olaparib maintenance (2 years); HRD+/BRCA- patients receive Niraparib or Olaparib + Bevacizumab; and HRD-/BRCA- patients receive Niraparib or Bevacizumab alone.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "BRCA+ receives Bevacizumab alone; HRD+/BRCA- receives Olaparib for 2 years; HRD-/BRCA- receives Talazoparib plus Temozolomide.",
@@ -14629,6 +15967,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each major DNA repair or damage-tolerance pathway on the left with its primary target lesion, key molecular machinery, and associated human syndrome on the right.",
           "explanation": "Each lesion class recruits a dedicated pathway: BER handles small base damage; NER handles bulky helix-distorting UV/chemical adducts; MMR corrects replication errors (preventing MSI/Lynch syndrome); TLS tolerates fork-blocking lesions (POLH loss = XP variant); and the FA pathway coordinates ICL unhooking with TLS, NER, and HR.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -14658,6 +15997,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each next-wave synthetic lethality drug class or predictive biomarker on the left with its molecular mechanism and target clinical biomarker on the right.",
           "explanation": "Next-wave synthetic lethality matches specific repair dependencies to biomarkers: Saruparib (PARP1-selective -> BRCA1/2, PALB2, HRR), Pol theta inhibitors (Alt-EJ -> HRD/PARPi resistance), WRN inhibitors (TA-repeat unwinding -> dMMR/MSI-H), Camonsertib + Lunresertib (ATR+PKMYT1 -> CCNE1 amp, FBXW7, PPP2R1A), and low TLK1/2 or LC8 (predicts HR restoration and PARPi resistance in BRCA1-mutant cancers).",
+          "revisionFocus": false,
           "difficulty": "hard",
           "pairs": [
             {
@@ -14687,6 +16027,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In the right panel of this diagram, spontaneous depurination removes an adenine base from deoxyribose by hydrolyzing the _____, leaving an apurinic (AP) site that results in deletion of an A-T nucleotide pair after replication.",
           "explanation": "Depurination hydrolyzes the beta-N-glycosidic bond between a purine base (adenine or guanine) and deoxyribose, leaving an intact sugar-phosphate backbone with a hydroxyl (-OH) group at the apurinic (AP) site. Replicating across an unrepaired AP site often deletes a base pair.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "2–3 words",
           "modelAnswer": "beta-N-glycosidic bond",
@@ -14711,6 +16052,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In the right panel of this diagram, a PARP inhibitor locks PARP1 onto DNA as a physical roadblock that suppresses replication fork reversal; in an uninhibited catalytic cycle, PARP1 normally releases from DNA breaks via electrostatic repulsion triggered by _____.",
           "explanation": "In its normal catalytic cycle, PARP1 binds a DNA break and uses NAD+ to synthesize negatively charged PAR chains onto repair targets and itself (auto-PARylation). Electrostatic repulsion releases PARP1 from DNA; PARP inhibitors block auto-PARylation and trap PARP1 on DNA.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "wordHint": "2–4 words",
           "modelAnswer": "auto-PARylation of PARP1",
@@ -14735,6 +16077,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "As shown in this model, low TLK1/2 expression restores HR and predicts worse survival in BRCA1-mutant cancers; conversely, in TCGA BRCA1 wild-type cancers, low TLK1/2 expression is associated with _____ because ASF1a/b-driven nucleosome assembly and NHEJ are reduced.",
           "explanation": "TLK1/2 shows a striking prognostic paradox across TCGA BRCA, OVCA, and UCEC cohorts: low TLK1/2 predicts WORSE prognosis in BRCA1-mutant tumors (by restoring HR and driving PARPi/chemoresistance), but BETTER prognosis in BRCA1 wild-type tumors (where losing TLK1/2 impairs S-phase ASF1a/b chromatin assembly and NHEJ).",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "2–3 words",
           "modelAnswer": "better clinical prognosis",
@@ -14760,6 +16103,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five sequential steps of eukaryotic Nucleotide Excision Repair (NER) from initial bulky lesion detection to final DNA strand restoration in exact mechanistic order.",
           "explanation": "NER follows five conserved steps: (1) lesion recognition (GG-NER via XPC–RAD23B/DDB1–2 or TC-NER via stalled RNA Pol II + CSA/CSB), (2) DNA unwinding by TFIIH (XPB/XPD) and verification by XPA + RPA, (3) dual incision by XPF–ERCC1 (5') and XPG (3') releasing a ~24–32 nt oligomer, (4) gap filling by Pol delta/epsilon + PCNA/RFC, and (5) nick sealing by DNA ligase I.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "itemsInCorrectOrder": [
             "Damage recognition occurs via GG-NER (XPC–RAD23B and DDB1–DDB2) across the genome or via TC-NER (stalled RNA Polymerase II recruiting CSA and CSB) on actively transcribed strands.",
@@ -14774,6 +16118,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "In bisulfite sequencing for single-nucleotide DNA methylation mapping, sodium bisulfite chemically converts 5-methylcytosine (5mC) into uracil while leaving unmethylated cytosine unchanged.",
           "explanation": "Bisulfite sequencing is the gold standard for single-base methylation analysis precisely because bisulfite deaminates unmethylated cytosine to uracil (read as T after PCR), while methylated 5mC is protected and remains C.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "correctAnswer": false,
           "correction": "False. Sodium bisulfite chemically converts unmethylated cytosine into uracil, whereas 5-methylcytosine (5mC) is protected from conversion and remains read as cytosine."
@@ -14783,6 +16128,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "In mammalian cells, NHEJ dominates DSB repair during G1 phase, HR peaks during S phase when a sister chromatid and CDK activity are available, NHEJ and HR compete during G2 phase, and both pathways are downregulated during M phase.",
           "explanation": "Slide 43 shows that DSB repair is tightly regulated across the cell cycle: NHEJ dominates in G1, HR peaks in S phase, NHEJ and HR compete in G2, and both pathways are downregulated during mitosis (M phase) to prevent telomere fusions and chromosomal instability.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "correctAnswer": true
         },
@@ -14791,6 +16137,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Spontaneous hydrolytic deamination alters DNA bases and drives mutagenesis. Which statement accurately lists the deamination products of the four canonical DNA bases?",
           "explanation": "Hydrolytic deamination removes an exocyclic amino group: cytosine becomes uracil, adenine becomes hypoxanthine, and guanine becomes xanthine. Thymine lacks an exocyclic amino group and therefore undergoes no deamination (whereas methylated 5-methylcytosine deaminates directly to thymine).",
+          "revisionFocus": true,
           "difficulty": "easy",
           "options": [
             "Cytosine deaminates to thymine, adenine to xanthine, guanine to hypoxanthine, and thymine to uracil.",
@@ -14805,6 +16152,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "During S-phase interstrand crosslink (ICL) repair, FANCM–FAAP24 senses the stalled replication fork and activates the Fanconi Anemia (FA) core complex to catalyze _____, which recruits unhooking nucleases (SLX4, XPF, MUS81).",
           "explanation": "In S-phase ICL repair, the FA core complex monoubiquitinates the FANCI–FANCD2 (ID2) heterodimer (reversed by USP1–UAF1). Monoubiquitinated FANCI–FANCD2 recruits structure-specific nucleases (SLX4/FANCP, XPF/FANCQ, MUS81–EME1) to unhook the crosslink, followed by TLS, NER, and HR.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3 words",
           "modelAnswer": "monoubiquitination of FANCI-FANCD2",
@@ -14829,6 +16177,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "In eukaryotic Mismatch Repair (MMR), how do the MutS and MutL heterodimers divide lesion recognition and strand processing to prevent microsatellite instability (MSI)?",
           "explanation": "Eukaryotic MMR uses MutSalpha (MSH2–MSH6) for base–base mismatches and small insertion–deletion loops (IDLs) and MutSbeta (MSH2–MSH3) for larger IDLs. Both recruit MutLalpha (MLH1–PMS2) to identify the newly synthesized strand via nicks/PCNA signals, enabling EXO1 excision, Pol delta resynthesis, and DNA ligase I sealing. Germline loss of MLH1, MSH2, MSH6, or PMS2 causes Lynch syndrome (MSI-H).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "MutSalpha (MSH2–MSH6) detects base mismatches and small IDLs, MutSbeta (MSH2–MSH3) detects larger IDLs, and MutLalpha (MLH1–PMS2) discriminates the newly synthesized strand for EXO1 excision.",
@@ -14843,6 +16192,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In the end-resection branch of this schematic (right side), after MRN/CtIP and EXO1 or BLM–DNA2 generate long 3' ssDNA tails coated by RPA, the BRCA1/2–PALB2 complex commits the break to homologous recombination by _____.",
           "explanation": "Following MRN/CtIP and EXO1/BLM–DNA2 end resection, RPA coats the 3' ssDNA overhangs. BRCA1–PALB2–BRCA2 then replace RPA with RAD51 to assemble the presynaptic nucleoprotein filament that invades the sister chromatid (forming a D-loop) for error-free HR.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "replacing RPA with RAD51",
@@ -14862,6 +16212,144 @@ window.STUDY_DATA = {
           "hint": "Name the recombinase loaded onto RPA-coated 3' ssDNA by BRCA1–PALB2–BRCA2 to search for sister-chromatid homology.",
           "figureSrc": "assets/figures/m5/slide_36.jpg",
           "figureCaption": "Four double-strand break (DSB) repair pathways (NHEJ, HR, TMEJ, SSA) and their clinical DDR inhibitor targets."
+        },
+        {
+          "id": "m5-ex-27",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec revision slide comparing DNA deamination lesions, spontaneous deamination of unmodified cytosine yields uracil (easily removed by BER), whereas deamination of 5-methylcytosine (5mC) directly produces _____.",
+          "explanation": "Deamination of unmodified cytosine produces uracil, which is foreign to DNA and efficiently excised by UNG/BER. In contrast, deamination of 5-methylcytosine yields thymine (a normal DNA base), creating a harder-to-repair G:T mismatch that drives C·G → T·A transitions.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "thymine",
+          "acceptedAnswers": [
+            "thymine",
+            "T",
+            "thymine base",
+            "a thymine",
+            "G:T mismatch",
+            "T:G mismatch"
+          ],
+          "requiredKeywords": [
+            "thymine"
+          ],
+          "hint": "Name the canonical DNA base formed when 5-methylcytosine loses its amino group—turning an epigenetic mark into a C·G → T·A mutation hotspot.",
+          "figureSrc": "assets/figures/revision/rev_05.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Kyung Yong Lee): Spontaneous deamination of cytosine versus 5-methylcytosine (5mC)."
+        },
+        {
+          "id": "m5-ex-28",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec revision slide illustrating the 'gold standard' single-nucleotide DNA methylation assay (bisulfite sequencing), sodium bisulfite chemically converts unmethylated cytosine into _____, which is subsequently read as thymine (T) after PCR.",
+          "explanation": "Bisulfite sequencing converts unmethylated cytosine to uracil (amplified and read as T during PCR), whereas 5-methylcytosine is protected from bisulfite conversion and remains C.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "uracil",
+          "acceptedAnswers": [
+            "uracil",
+            "U",
+            "uracil base",
+            "a uracil"
+          ],
+          "requiredKeywords": [
+            "uracil"
+          ],
+          "hint": "What base is formed immediately after bisulfite-induced deamination of an unmethylated cytosine?",
+          "figureSrc": "assets/figures/revision/rev_06.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Kyung Yong Lee): Bisulfite sequencing — the gold-standard single-nucleotide DNA methylation assay."
+        },
+        {
+          "id": "m5-ex-29",
+          "type": "single-choice",
+          "prompt": "In bisulfite sequencing (23 Dec revision slide), a genomic CpG locus has the original sequence 5'-CG-3'. After sodium bisulfite treatment and PCR amplification, what base is read at the cytosine position when the original C is unmethylated versus methylated (5mC)?",
+          "explanation": "In bisulfite sequencing, sodium bisulfite selectively deaminates unmethylated cytosine into uracil (read as T after PCR), while the 5-methyl group protects 5-methylcytosine so it is still sequenced as C.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "options": [
+            "Unmethylated C is converted to U and read as T; methylated 5mC is protected and remains C.",
+            "Unmethylated C is protected and remains C; methylated 5mC is converted to U and read as T.",
+            "Both unmethylated C and methylated 5mC are converted to U and read as T.",
+            "Unmethylated C is converted to A; methylated 5mC is converted to G."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "m5-ex-30",
+          "type": "figure-fill",
+          "prompt": "According to this 23 Dec master repair-failure table ('Repair pathway, when it fails — what happens?'), hereditary defects in Mismatch Repair (MMR) cause microsatellite instability (MSI) and _____.",
+          "explanation": "The 23 Dec master repair-failure table directly pairs Mismatch Repair (MMR) failure with Lynch syndrome and microsatellite instability (MSI).",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–3 words",
+          "modelAnswer": "Lynch syndrome",
+          "acceptedAnswers": [
+            "Lynch syndrome",
+            "HNPCC",
+            "Lynch",
+            "Lynch syndrome / MSI",
+            "hereditary nonpolyposis colorectal cancer"
+          ],
+          "requiredKeywords": [
+            "lynch|hnpcc"
+          ],
+          "hint": "Name the hereditary colorectal/endometrial cancer predisposition syndrome linked to MMR deficiency.",
+          "figureSrc": "assets/figures/revision/rev_07.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Kyung Yong Lee): Master table — 'Repair pathway, when it fails — what happens?'"
+        },
+        {
+          "id": "m5-ex-31",
+          "type": "matching",
+          "prompt": "Match each DNA repair pathway from the 23 Dec master revision table ('Repair pathway, when it fails — what happens?') on the left with its clinical consequence or therapeutic significance on the right.",
+          "explanation": "The 23 Dec master table summarizes clinical failure of every repair pathway: BER → MUTYH polyposis; MGMT → TMZ response; SSB repair (PARP1/XRCC1/Lig3) → PARP inhibitor target; NER → XP / Cockayne syndrome; MMR → Lynch syndrome / MSI; TLS (POLH) → XP variant; FA → Fanconi anemia; DSB (HR/NHEJ) → HBOC (BRCA1/2), A-T.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "pairs": [
+            {
+              "left": "Base Excision Repair (BER)",
+              "right": "MUTYH-associated polyposis (MAP)"
+            },
+            {
+              "left": "Direct reversal (MGMT)",
+              "right": "Temozolomide (TMZ) clinical response"
+            },
+            {
+              "left": "SSB repair (PARP1 / XRCC1 / Lig3)",
+              "right": "PARP inhibitor synthetic lethality target"
+            },
+            {
+              "left": "Nucleotide Excision Repair (NER)",
+              "right": "Xeroderma pigmentosum (XP) / Cockayne syndrome"
+            },
+            {
+              "left": "Translesion Synthesis (TLS / POLH)",
+              "right": "Xeroderma pigmentosum variant (XP-V)"
+            },
+            {
+              "left": "Fanconi Anemia (FA) pathway",
+              "right": "Fanconi anemia (ICL repair failure)"
+            }
+          ]
+        },
+        {
+          "id": "m5-ex-32",
+          "type": "fill-phrase",
+          "prompt": "In the 23 Dec master repair-failure table, loss of Homologous Recombination (BRCA1/2) causes Hereditary Breast and Ovarian Cancer (HBOC), while loss of the DSB sensor kinase ATM causes _____.",
+          "explanation": "In the 23 Dec master table, DSB repair/response failure leads to HBOC (BRCA1/2) and Ataxia-Telangiectasia (A-T, caused by ATM mutations).",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "ataxia-telangiectasia",
+          "acceptedAnswers": [
+            "ataxia-telangiectasia",
+            "ataxia telangiectasia",
+            "A-T",
+            "AT"
+          ],
+          "requiredKeywords": [
+            "ataxia"
+          ],
+          "hint": "Name the autosomal recessive radiosensitivity syndrome abbreviated A-T."
         }
       ]
     },
@@ -14894,6 +16382,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In Barrett's esophagus, a classic premalignant example of metaplasia at an epithelial transition zone, normal squamous epithelium is displaced by _____.",
           "explanation": "Slide 5 illustrates progressive cancer development and uses Barrett's esophagus as the classic example of metaplasia, where normal squamous epithelium is displaced by secretory epithelial cells.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "3 words",
           "modelAnswer": "secretory epithelial cells",
@@ -14914,6 +16403,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Before cancer cells disseminate from a primary epithelial tumor and establish distant metastases, they undergo a dedifferentiation process called _____.",
           "explanation": "Slide 9 explains that cancer stem cells are dedifferentiated and pluripotent, and that epithelial-to-mesenchymal transition (EMT) is a dedifferentiation process occurring prior to dissemination and metastasis.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "epithelial-to-mesenchymal transition",
@@ -14935,6 +16425,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Alkylating chemical carcinogens damage cellular DNA by adding alkyl groups specifically to _____.",
           "explanation": "Slide 13 states that alkylating agents add alkyl groups to guanine at nitrogen 7 (N7), whereas gamma radiation (X-rays) causes chromosomal breakage.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "guanine at nitrogen 7",
@@ -14962,6 +16453,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "According to Tomasetti et al. (Science 2017), after normalizing against cancer incidence across 32 cancer types, 66% of driver gene mutations arise from _____.",
           "explanation": "Slides 24–25 show that when normalized against cancer incidence, random DNA replication errors (R) account for 66% of driver mutations, compared with 29% from Environment (E) and 5% from Heredity (H).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "random DNA replication errors",
@@ -14986,6 +16478,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In the Marra / POG570 advanced cancer study, combining tumor mutational burden (TMB) with _____ predicts patient outcome more effectively than genomics or transcriptomics metrics alone.",
           "explanation": "Slide 37 summarizes that a measure of T-cell receptor (TCR) diversity combined with tumor mutational burden (TMB) predicts outcome better than either genomics or transcriptomics metrics alone.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–4 words",
           "modelAnswer": "T-cell receptor diversity",
@@ -15008,6 +16501,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In tumor suppressor genes, protein-truncating variants (frameshift, nonsense, or splice-site mutations) are generally presumed to be oncogenic because they trigger _____.",
           "explanation": "Slide 42 explains that protein-truncating variants (frameshift, nonsense, or splice-site mutations) in tumor suppressor genes are often presumed to be oncogenic because they promote nonsense-mediated mRNA decay (NMD).",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–4 words",
           "modelAnswer": "nonsense-mediated mRNA decay",
@@ -15031,6 +16525,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "To detect rare (<1% allele frequency) tumor-derived somatic mutations in cell-free DNA (cfDNA) without PCR or sequencing artifacts, individual DNA molecules are tagged with dual-index barcodes called _____.",
           "explanation": "Slide 55 explains that unique molecular indices (UMIs) mark individual DNA molecules with dual-index barcodes, enabling error suppression to distinguish true <1% allele frequency cfDNA variants from PCR and sequencing artifacts.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "3 words",
           "modelAnswer": "unique molecular indices",
@@ -15055,6 +16550,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about transformed cells, tissue origins of tumors, and tumor clonality are TRUE? (Select ALL that apply)",
           "explanation": "Slides 4, 7, 9, and 10 establish that transformed cells pile up without growth factors and carry mutated genomes/epigenomes; carcinomas represent 80% of tumors and arise from all three germ layers (non-epithelial tumors represent ~1% and arise mainly from mesoderm and ectoderm); monoclonality is common in leukemia whereas polyclonality is common in solid tumors; and cancer stem cells are dedifferentiated, pluripotent cells capable of forming teratomas.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Transformed cells pile up in culture rather than growing in a monolayer, continue proliferating when mitogenic growth factors are removed, and carry both a mutated genome and an altered epigenome.",
@@ -15074,6 +16570,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about chemical carcinogens, tumor viruses, and genome protection mechanisms are TRUE? (Select ALL that apply)",
           "explanation": "Slides 12, 14–16, and 28 show that only 40% of carcinogens cause mutations in the Ames test (60% act via other mechanisms); RSV is an RNA retrovirus carrying v-Src hijacked from host c-Src; SV40 TAg perturbs pRB and p53 while HPV causes squamous cell carcinoma; NO retrovirus carrying a proto-oncogene (RAS, MYC, SRC) has been found in the human genome; and ROS are neutralized by SOD, catalase, vitamin E (α-tocopherol), bilirubin, and urate.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "In the Ames test, 100% of chemical carcinogens directly cause DNA mutations, leaving no role for non-mutagenic mechanisms.",
@@ -15093,6 +16590,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about precision oncology, tumor-agnostic biomarkers, and allelic configuration are TRUE? (Select ALL that apply)",
           "explanation": "Slides 48, 49, 53, 56, and 57 establish the three FDA tumor-agnostic biomarkers (NTRK1/2/3 fusions, MSI-H/dMMR, TMB-H ≥10 mut/Mb), the clonal hematopoiesis pitfall in blood controls, and cis double PIK3CA mutations increasing PI3Kα inhibitor sensitivity. NF1, PTEN, RB1, STK11, and KEAP1 are undruggable TSGs (requiring PROTACs or synthetic lethality), and targeting clonal mutations is more effective than targeting subclonal mutations.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "The FDA recognizes three tumor-agnostic biomarkers of drug response: NTRK1/NTRK2/NTRK3 fusions, MSI-H/dMMR, and TMB-H (defined as ≥10 mutations per megabase).",
@@ -15112,6 +16610,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately contrasts oncogenes and tumor suppressor genes (TSGs) in human cancer?",
           "explanation": "Slide 17 contrasts oncogenes (heterozygote, dominant gain-of-function drivers, e.g., SRC, RAS) with tumor suppressor genes (homozygote, recessive loss-of-function traits requiring inactivation of both copies per Knudson's two-hit hypothesis).",
+          "revisionFocus": true,
           "difficulty": "easy",
           "options": [
             "Oncogenes act as dominant gain-of-function drivers (one mutated allele), whereas TSGs act as recessive loss-of-function traits requiring inactivation of both alleles.",
@@ -15126,6 +16625,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "According to Tomasetti et al. (Science 2017), why do cancers occur much more frequently in some human tissues than in others, and what are the four cellular sources of random replication (R) mutations?",
           "explanation": "Slides 24–27 summarize Tomasetti et al. (2017): lifetime cancer risk across 25 tissues strongly correlates with normal stem cell divisions (~3 mutations per division), and R mutations originate from four normal cellular sources—quantum effects on base pairing, polymerase mistakes, hydrolytic deamination of bases, and endogenous ROS/metabolites.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "Lifetime cancer risk across tissues correlates solely with external carcinogen exposure, and R mutations arise from polycyclic aromatic hydrocarbons, alkylating agents, X-ray chromosomal breakage, and oncogenic viral integration.",
@@ -15140,6 +16640,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "What did the Pan-Cancer Analysis of Whole Genomes (PCAWG) and the pancreatic intraepithelial neoplasia (PanIN) progression model demonstrate about driver mutations in human cancer?",
           "explanation": "Slides 32 and 33 show that PCAWG (integrating TCGA and ICGC) found an average of 4.6 recurrent driver events per tumor, and that in pancreatic carcinoma most key alterations accumulate in precursor PanIN lesions before conversion to invasive carcinoma (whereas in colorectal cancer there is no direct evidence all four pathways must be altered).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "PCAWG found an average of 46 recurrent driver events per tumor, and PanIN lesions acquire KRAS, p16INK4A, and TP53 mutations only after invasive metastasis begins.",
@@ -15154,6 +16655,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately reflects clinical tumor genomic profiling, OncoKB actionability, and sequencing platform trade-offs?",
           "explanation": "Slides 43, 47, 52, 54, and 58 show that clinical actionability varies sharply by tumor type (>80% GIST, 64% NSCLC, <10% glioma/pancreatic/mesothelioma), paired tumor-normal profiling avoids ethnic misclassification in tumor-only panels, targeted panels give deeper depth than WGS, OncoKB Level 1/2 are FDA-approved/standard biomarkers (Level 4 is lab evidence only), and trinucleotide context defines 81 SNV mutational signatures.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "Clinical actionability is uniform (~65%) across all solid tumor subtypes, tumor-only panels never misclassify germline variants across ethnic groups, and mutational signatures rely solely on whole-chromosome counts.",
@@ -15168,6 +16670,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each tumor classification category on the left with its tissue/germ-layer origin and lecture examples on the right.",
           "explanation": "Slide 7 classifies human tumors into epithelial carcinomas (80%, all three germ layers), non-epithelial tumors (~1%: mesenchymal sarcomas, leukemias/lymphomas, and neuroectodermal tumors from mesoderm/ectoderm), and other tumors from migratory cells (melanoma) or transdifferentiation (small-cell lung carcinoma).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "pairs": [
             {
@@ -15197,6 +16700,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each precision oncology concept or clinical biomarker on the left with its exact definition or therapeutic impact on the right.",
           "explanation": "Slides 39, 42, 43, 53, and 57 define OncoKB Level 1/2 biomarkers, basket trials, neomorphic mutations, Lynch syndrome dMMR predicting pembrolizumab response, and wild-type BRAF loss increasing vemurafenib sensitivity.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -15226,6 +16730,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this sporadic retinoblastoma diagram, a retinal cell starting with two wild-type RB alleles (RB/RB) acquires a first mutation (RB/rb) and then loses the remaining normal allele via a second mutation or mitotic crossover to form a tumor (rb/rb). This classic biallelic inactivation model is called _____.",
           "explanation": "Slides 17–18 illustrate Knudson's two-hit hypothesis using sporadic retinoblastoma (RB gene, 1 in 20,000 children, 95–98% cure rate), where both chromosomal copies must be inactivated via a second mutation or mitotic crossover.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "wordHint": "3–4 words",
           "modelAnswer": "Knudson's two-hit hypothesis",
@@ -15252,6 +16757,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this chromothripsis figure, one or more chromosomes shatter into many fragments and rejoin in a scrambled order (leaving lost segments and double minutes). Besides tens to hundreds of clustered rearrangements and preservation of heterozygosity, the affected regions characteristically display _____.",
           "explanation": "Slide 21 lists the three hallmarks of chromothripsis (occurring in 3–25% of cancers): (1) tens to hundreds of clustered rearrangements in localized regions, (2) low copy number states (1–2) in affected regions, and (3) preservation of heterozygosity.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "low copy number states",
@@ -15278,6 +16784,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In panel (b) of this figure, tracking the exact number of wild-type versus mutant alleles across copy-number gains and losses (such as 1:19 focal amplification, 0:2 copy-neutral LOH, and 2:2 whole-genome duplication) is termed _____.",
           "explanation": "Slide 56 emphasizes that mutation-centric information alone is insufficient: allelic configuration (the exact number of mutant vs. wild-type alleles across copy-number gains, losses, copy-neutral LOH, or whole-genome duplication) is essential for predicting drug response and prognosis.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "2 words",
           "modelAnswer": "allelic configuration",
@@ -15300,6 +16807,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five progressive histological stages of cancer development after normal epithelium (Slide 5) in exact chronological order from earliest benign change to advanced malignant disease.",
           "explanation": "Slide 5 (Weinberg Chapter 2) depicts the stepwise histological progression of cancer from Normal -> Hyperplastic -> Metaplasia -> Dysplastic -> Neoplastic -> Metastatic as genomic and epigenomic changes accumulate.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "itemsInCorrectOrder": [
             "Hyperplastic: excessive number of cells, but cell numbers remain proportional and normal.",
@@ -15314,6 +16822,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "The POG570 / Marra whole-genome study of 570 advanced metastatic tumors identified a single universal metastasis-specific driver gene mutated across almost all 25 tumor histologies.",
           "explanation": "Slide 36 (Pleasance et al., Nat Cancer 2020) explicitly concludes that no universal genetic drivers were discovered in metastasis-specific genes. Metastatic progression appears largely driven by epigenetic alterations, with treatment-induced resistance mutations and error-prone Pol ζ / POLQ mutations correlating with genotoxic therapy duration.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "correctAnswer": false,
           "correction": "False. The Marra / POG570 study discovered NO universal genetic drivers in metastasis-specific genes; instead, metastases showed known therapy-resistance mutations, primary-like mutational signatures, and largely epigenetic alterations."
@@ -15323,6 +16832,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "Double-strand breaks (DSBs) in shattered chromosomes can be repaired accurately by homologous recombination (HR) or in an error-prone manner by non-homologous end joining (NHEJ) and microhomology-mediated end joining (MMEJ), whereas single-strand breaks (SSBs) arise in collapsed replication forks.",
           "explanation": "Slide 22 (Forment et al., Nat Rev Cancer 2012) distinguishes DSB repair pathways—accurate homologous recombination (HR) versus error-prone NHEJ and MMEJ (which uses microhomologies to piece ends together)—and notes that SSBs occur in collapsed replication forks.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "correctAnswer": true
         },
@@ -15331,6 +16841,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "When chromosomal nondisjunction is followed by random elimination of one chromosome, leaving two sister chromatids from a single parent (uniparental disomy) with no net change in chromosome count, the resulting tumor suppressor inactivation mechanism is called _____.",
           "explanation": "Slide 19 explains that nondisjunction followed by random chromosome elimination produces copy-neutral loss of heterozygosity (copy-neutral LOH)—no net change in chromosome number—resulting in uniparental disomy (two sister chromatids inherited from one parent).",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "2–5 words",
           "modelAnswer": "copy-neutral loss of heterozygosity",
@@ -15352,6 +16863,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this transformed cell figure, malignant cells fail to stop dividing when they touch neighboring cells and therefore pile up in culture rather than growing in a flat monolayer. This classic hallmark of cellular transformation is called _____.",
           "explanation": "Slide 4 (Weinberg Table 3.2) lists loss of contact inhibition (the ability to grow over one another and pile up instead of forming a flat monolayer) alongside anchorage independence, immortalization, reduced mitogenic growth factor requirements, increased glucose transport, mutated genome, and altered epigenome.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "4 words",
           "modelAnswer": "loss of contact inhibition",
@@ -15375,6 +16887,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately describes a major hurdle in clinical variant interpretation and emerging therapeutic strategies for 'undruggable' tumor suppressor genes (NF1, PTEN, RB1, STK11, KEAP1)?",
           "explanation": "Slides 42, 49, and 52 explain that most detected somatic mutations are VUS, different amino acid substitutions in the same gene have distinct biology (focusing only on gene name can cause wrong treatment), downstream effector inhibitors are typically ineffective for undruggable TSGs (NF1, PTEN, RB1, STK11, KEAP1), and novel strategies such as PROTACs and synthetic lethality are expanding druggability.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Most somatic variants detected by clinical sequencing are validated FDA biomarkers, and drugs targeting effectors downstream of undruggable TSGs are routinely curative.",
@@ -15389,6 +16902,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each cancer genomics mechanism, assay, or clinical resource on the left with its exact definition or clinical significance on the right.",
           "explanation": "Slides 20, 36, 54, 57, and 59 define Robertsonian translocations (telocentric centromere fusion/split), Pol ζ/POLQ mutations correlating with genotoxic therapy duration in POG570 metastases, exome-capture RNA-seq detecting fusions from FFPE samples, epistatic PTEN/NF1 co-mutations affecting RAF inhibitor response in BRAF-mutant melanoma, and AACR GENIE integrating tumor genomic profiling with clinical outcome data.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "pairs": [
             {
@@ -15412,6 +16926,50 @@ window.STUDY_DATA = {
               "right": "Clinical-genomic data-sharing initiative linking tumor sequencing profiles with treatment outcomes"
             }
           ]
+        },
+        {
+          "id": "m6-ex-27",
+          "type": "fill-phrase",
+          "prompt": "Unlike dominantly acting oncogenes that require a single activating mutation, classical tumor suppressor genes such as RB1 require biallelic inactivation, a principle formulated as Knudson's _____.",
+          "explanation": "Knudson's two-hit hypothesis explains why both alleles of a classical tumor suppressor gene (like RB1) must be inactivated—either via two somatic hits (sporadic) or one inherited germline hit plus one somatic hit (hereditary).",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "two-hit hypothesis",
+          "acceptedAnswers": [
+            "two-hit hypothesis",
+            "two hit hypothesis",
+            "2-hit hypothesis",
+            "two-hit model",
+            "two hit model",
+            "2-hit model"
+          ],
+          "requiredKeywords": [
+            "two|2",
+            "hit"
+          ],
+          "hint": "Name Alfred Knudson's classic retinoblastoma model for tumor suppressor inactivation."
+        },
+        {
+          "id": "m6-ex-28",
+          "type": "fill-phrase",
+          "prompt": "In cancer genome sequencing, the vast majority of somatic alterations are neutral passenger mutations, whereas the small subset that confer a selective growth advantage and promote tumorigenesis are called _____.",
+          "explanation": "Cancer genomics distinguishes positively selected driver mutations (which confer a clonal growth/survival advantage) from abundant neutral passenger mutations that simply hitchhike during clonal expansion.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–3 words",
+          "modelAnswer": "driver mutations",
+          "acceptedAnswers": [
+            "driver mutations",
+            "drivers",
+            "driver variants",
+            "oncogenic drivers",
+            "cancer drivers"
+          ],
+          "requiredKeywords": [
+            "driver"
+          ],
+          "hint": "What term contrasts with 'passenger mutations' for positively selected cancer-causing alterations?"
         }
       ]
     },
@@ -15444,6 +17002,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "While any abnormal tissue mass is called a tumor (neoplasm), only a malignant neoplasm is classified as cancer because it combines uncontrolled cell growth with invasion of adjacent tissue and _____.",
           "explanation": "Neoplasms divide into benign neoplasms (non-cancerous) and malignant neoplasms (cancer, derived from the Greek/Latin word for 'crab'). Cancer requires three defining properties: uncontrolled cell growth, invasion of adjacent tissue, and spread to distant tissue (metastasis).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "3–5 words",
           "modelAnswer": "spread to distant tissue",
@@ -15469,6 +17028,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Although melanoma and colorectal cancer can carry the exact same BRAF V600E driver mutation, colorectal tumors often fail to respond to single-agent BRAF inhibitors because tissue lineage triggers rapid _____.",
           "explanation": "The same driver mutation does not guarantee the same clinical outcome. In BRAF V600E colorectal cancer (unlike melanoma), blocking BRAF triggers rapid feedback activation of EGFR, illustrating how lineage differences override simple genomic determinism.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "feedback activation of EGFR",
@@ -15493,6 +17053,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Unlike genetic heterogeneity caused by DNA-level copy number variations or secondary mutations, non-genetic heterogeneity reflects transcriptional differences that generate reversible cell states such as EMT-like, stem-like, and _____.",
           "explanation": "Not all heterogeneity is genetic. Non-genetic (cell state) heterogeneity arises from differences in gene expression rather than DNA sequence changes, producing highly proliferative, EMT-like, stem-like, and drug-tolerant persister states that survive therapy without new mutations.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "drug-tolerant persister states",
@@ -15516,6 +17077,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Inflammatory signals, hypoxia, and therapy-induced stress can drive reversible tumor cell state transitions through epigenetic reprogramming rather than clonal selection, proving that tumor evolution can occur _____.",
           "explanation": "Slide 50 highlights non-genetic plasticity: inflammatory signals, hypoxic conditions, and therapy-induced stress induce cell state switching (multistability) through transcriptional and epigenetic reprogramming, proving that evolution can occur without new genetic mutation.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "without new genetic mutations",
@@ -15542,6 +17104,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In 1986, Harold Dvorak emphasized that tumors share persistent inflammation, angiogenesis, and fibroblast-mediated ECM remodeling with tissue injury—yet never resolve—by famously describing tumors as _____.",
           "explanation": "In The Lancet (1986), Harold Dvorak titled his landmark paper 'Tumors: wounds that do not heal.' Unlike normal wound healing, tumors fail to resolve inflammation and instead chronically remodel tissue abnormally through angiogenesis and fibroblast/ECM activation.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "4–5 words",
           "modelAnswer": "wounds that do not heal",
@@ -15567,6 +17130,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Whereas normal immune education produces memory T cells and inflammation resolution, chronic antigen stimulation in cancer drives abnormal immune education marked by _____ and persistent immune tolerance.",
           "explanation": "Normal immune education follows Antigen -> APC -> Activated T cell -> Memory -> Resolution. In cancer, abnormal immune education follows Antigen -> Chronic stimulation -> Exhausted T cell (PD-1 upregulation) -> Persistent immune suppression and Tolerance.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "T-cell exhaustion with elevated PD-1",
@@ -15592,6 +17156,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about the Classical Paradigm of cancer biology (oncogenes, tumor suppressors, Hallmarks of Cancer, and targeted therapy) are TRUE? (Select ALL that apply)",
           "explanation": "Tumor suppressors (RB, p53, APC, BRCA2) prevent uncontrolled growth while mutated proto-oncogenes become oncogenes (KRAS, MYC, HER2/neu, BRAF); the 2011 Hallmarks added 2 emerging hallmarks and 2 enabling characteristics; and oncogene addiction underlies targeted therapies like imatinib and trastuzumab. Conversely, DRIVER mutations (not passenger mutations) confer selective advantage and are actionable, and the cell-autonomous view proposes that cancer cells grow and reprogram metabolism independently of external stromal signals.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Tumor suppressor genes such as RB, p53, APC, and BRCA2 normally restrain cell division, whereas oncogenes such as KRAS, MYC, HER2/neu, and BRAF arise from mutated proto-oncogenes.",
@@ -15611,6 +17176,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about the Tumor Microenvironment (TME) and the systemic ecosystem view of cancer are TRUE? (Select ALL that apply)",
           "explanation": "Fibroblastic stromal cells remodel ECM and mediate TGF-beta signaling; endothelial cells govern angiogenesis/hypoxia while resident cells (e.g., mesothelial cells) mediate adhesion/recruitment; and the systemic ecosystem ('onco-sphere') connects primary, regional, and distal sites via metabolism, immune redistribution, exosomes, and organ conditioning. By contrast, the TME includes cellular, physical (ECM/vasculature), molecular (cytokines/exosomes), and metabolic (ROS/pH) layers, and peripheral tumors actively reprogram host physiology (such as disrupting sleep-wake states in mice).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "The tumor microenvironment consists exclusively of cancer cells and infiltrating lymphocytes, excluding extracellular matrix architecture and metabolic factors such as ROS or pH.",
@@ -15630,6 +17196,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about epigenetic reprogramming, chronic stress, and single-cell versus spatial transcriptomics are TRUE? (Select ALL that apply)",
           "explanation": "Epigenetic reprogramming alters transcriptional states via chromatin remodeling (H3K27me3 loss + H3K27ac/H4K16ac gain on MYC/Cyclin D1), DNA methylation (CDKN2A/MLH1 silencing; MAGE-A1 hypomethylation), and ncRNAs (miR-34a/MET; HOTAIR/PRC2/HOXD10), while chronic stress drives cell fate changes via neuroendocrine, metabolic, and ER stress pathways. In contrast, bulk sequencing produces an averaged signal, and single-cell RNA-seq loses spatial context during tissue dissociation, which is why spatial transcriptomics is required.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "Chromatin remodeling can activate oncogenes such as MYC and Cyclin D1 by removing repressive H3K27me3 (via KDM6/4 UTX/JMJD3) and adding activating H3K27ac/H4K16ac (via CBP/p300 HATs).",
@@ -15649,6 +17216,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Canonical concepts in cancer biology—including tumor invasion, tumor microenvironment, and immune evasion—were largely established from one dominant cancer category. Which statement accurately describes this model bias and how non-epithelial cancers are classified?",
           "explanation": "Slide 6 stresses that canonical concepts (tumor invasion, TME, immune evasion) were built mainly on epithelial carcinoma models (80–90% of human cancers). Non-epithelial cancers require distinct frameworks: sarcomas (tissue-based: soft tissue vs hard tissue/bone), hematolymphoid cancers (lineage-based: myeloid vs lymphoid), and germ cell tumors (differentiated vs undifferentiated).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "options": [
             "Canonical models rely mainly on epithelial carcinomas (80–90% of human cancers), whereas sarcomas use a tissue-based approach (soft vs hard/bone), hematolymphoid cancers use a lineage-based approach (myeloid vs lymphoid), and germ cell tumors use a differentiated vs undifferentiated framework.",
@@ -15663,6 +17231,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "How do the four evolutionary dynamics of cancer—linear, branching, neutral, and punctuated evolution—differ in shaping genetic heterogeneity?",
           "explanation": "Slide 22 contrasts four tumor evolutionary models: linear evolution (stepwise progression), branching evolution (phylogenetic tree of coexisting subclones), neutral evolution (minimal selective pressure), and punctuated evolution (not gradual, but occurring in rapid bursts).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Linear evolution occurs in rapid mutational bursts, branching evolution proceeds under minimal selective pressure without divergence, neutral evolution follows stepwise clonal sweeps, and punctuated evolution forms a gradual phylogenetic tree.",
@@ -15677,6 +17246,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately describes 'hot' versus 'cold' tumor phenotypes and the functional roles of innate immune cells in the tumor microenvironment?",
           "explanation": "Slides 36–39 explain that hot (immune-inflamed) and cold (immune-desert or immune-excluded) tumors are dynamic phases rather than fixed states, neutrophils and macrophages play dual context-dependent roles, and innate immunity acts as (1) a signaling hub, (2) a gatekeeper of immune escape, and (3) a determinant of tumor progression and metastasis.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "Hot and cold tumors are permanently fixed genetic traits established at tumor initiation, and innate immune cells act merely as passive inflammatory bystanders with no role in immune escape.",
@@ -15691,6 +17261,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "In Prof. WonJae Lee's studies of ovarian cancer peritoneal metastasis (J Exp Med 2019; Cancer Cell 2025), how do omental fat-associated lymphoid clusters (FALCs) and Neutrophil Extracellular Traps (NETs) promote metastatic implantation?",
           "explanation": "Omental milky spots (FALCs) contain PNAd+ HEVs through which neutrophils enter in response to ovarian tumor cytokines (IL-8, GROalpha/beta, G-CSF, MCP-1). ROS-driven PAD4 activation releases NETs that trap circulating tumor cells (blocked by PAD4 inhibitors or DNase) and trigger mesothelial CXCL13 -> innate-like B-cell recruitment -> CD22 clustering/ROS/SHP-1-SNO -> IL-10 -> Treg expansion, facilitating implantation.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "options": [
             "Omental FALCs exclude neutrophils via tight endothelial junctions, forcing ovarian cancer cells to secrete DNase to dissolve mesothelial membranes before entering the peritoneal cavity.",
@@ -15705,6 +17276,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "According to Robert Gatenby's adaptive therapy paradigm (Slide 66), why can intentionally reducing drug doses outperform continuous maximum-dose eradication in advanced cancer?",
           "explanation": "Slide 66 quotes Robert Gatenby, M.D.: reducing drug doses avoids wiping out drug-sensitive competitors that naturally suppress resistant clones, improving patient quality of life and aiming to turn cancer into a manageable chronic disease.",
+          "revisionFocus": true,
           "difficulty": "medium",
           "options": [
             "Lowering drug doses reduces harsh clonal selection for resistant cells, maintains sensitive competitors to restrain resistant expansion, and turns cancer into a manageable chronic disease with higher quality of life.",
@@ -15719,6 +17291,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each metastatic target organ on the left with its signature tissue-resident immune cell or specialized gateway structure that shapes organ-specific metastasis (Slides 42–45) on the right.",
           "explanation": "Organotropism reflects tissue-specific immune ecosystems: lung (alveolar macrophages), brain (microglia), liver (Kupffer cells), bone (bone marrow-derived myeloid cells/osteoclasts), and omentum (FALCs/milky spots with PNAd+ HEVs and NETs).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -15748,6 +17321,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each technological era in cancer biology (Slide 58) on the left with the core paradigm shift it unlocked on the right.",
           "explanation": "Technology repeatedly drove paradigm shifts in cancer biology: 1990s Sanger (driver mutations) -> 2000s NGS (cancer genome) -> 2010s Single-cell (intratumoral heterogeneity) -> 2020s Spatial multi-omics (tumor ecosystem) -> Now AI/ML (pattern discovery beyond human intuition).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "pairs": [
             {
@@ -15777,6 +17351,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In the bottom panel of this figure (Acquired drug resistance under Sotorasib/Adagrasib), a homogeneous KRAS G12C tumor population first survives treatment via non-genetic upregulation of ITGB4, CTNNB1, MET, and PXN to form _____, which subsequently acquire secondary genetic mutations.",
           "explanation": "Slide 17 contrasts intrinsic resistance (immediate clonal selection of pre-existing mutant subclones) with acquired resistance (a homogeneous KRAS G12C population enters a non-genetic tolerant cancer cell state via ITGB4, CTNNB1, MET, and PXN upregulation before acquiring secondary mutations in KRAS, EGFR/RTKs, IDH, PI3K, CTNNB1, or KEAP1).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3 words",
           "modelAnswer": "tolerant cancer cells",
@@ -15802,6 +17377,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In panel b (Equilibrium) of this immune editing schematic, adaptive immunity (IL-12, IFN-gamma) restrains residual transformed cells in a state of _____, while immune-mediated selective pressure (Killing -> Selection -> Survival) enriches poorly immunogenic variants that later progress to Escape.",
           "explanation": "Cancer immune editing progresses through Elimination (destruction of immunogenic cells), Equilibrium (tumor dormancy maintained by IL-12/IFN-gamma while selective pressure edits the tumor population), and Escape (tumor progression via TAMs, MDSCs, Tregs, PD-L1/CD47/HLA-G, increased adenosine, and depleted tryptophan).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "2 words",
           "modelAnswer": "tumor dormancy",
@@ -15824,6 +17400,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In the left biochemical cascade of this figure, neutrophil activation and ROS generation activate PAD4 (peptidyl arginine deiminase 4) to convert histone arginine residues into citrulline; this histone citrullination triggers _____ and the release of NETs composed of DNA and citrullinated histones.",
           "explanation": "During NETosis, inflammatory stimuli or microbes trigger ROS generation -> PAD4 activation -> conversion of histone Arginine to Citrulline (histone citrullination) -> chromatin decondensation -> release of NETs (DNA + citrullinated histones). Inhibiting PAD4 or degrading NET DNA with DNase blocks NET-mediated entrapment of ovarian cancer cells.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "wordHint": "2 words",
           "modelAnswer": "chromatin decondensation",
@@ -15847,6 +17424,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five sequential steps of the cancer metastasis cascade (Slide 30) from primary tumor escape to distant organ outgrowth in exact chronological order.",
           "explanation": "Metastasis proceeds in five exact steps where an intrinsic program meets a permissive niche (Slide 30): 1) Invasion -> 2) Intravasation -> 3) Circulation -> 4) Extravasation -> 5) Colonization.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "itemsInCorrectOrder": [
             "Invasion: Cancer cells activate epithelial-to-mesenchymal transition (EMT) and remodel the extracellular matrix (ECM) to breach the local primary tissue boundary.",
@@ -15861,6 +17439,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "Cancer metastasis strictly follows a linear progression model in which tumor cells disseminate only after the primary tumor reaches full size, and distant organ remodeling occurs exclusively after cancer cells arrive and colonize the tissue.",
           "explanation": "Slide 11 emphasizes that 'Metastasis is not linear; it is evolutionary' (contrasting linear vs parallel progression), and Slides 40–41 show that primary tumor-derived factors and myeloid-driven reshaping (Priming -> Licensing -> Initiation -> Progression) condition the pre-metastatic niche prior to tumor cell arrival.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "correctAnswer": false,
           "correction": "False. Metastasis is evolutionary rather than strictly linear: tumor cells can disseminate early and evolve in parallel at distant sites (parallel progression), and primary tumor-derived factors plus myeloid cells reshape the pre-metastatic niche BEFORE tumor cells arrive."
@@ -15870,6 +17449,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "Modern data-driven oncology shifts research from purely hypothesis-driven single-gene testing toward discovery-driven multi-omics integration ('data first -> hypothesis generation'), revealing that cancer resists cure in real time through genetic heterogeneity, cellular plasticity, spatial protection, and immune adaptation.",
           "explanation": "Slides 59 and 65 summarize this modern synthesis: data-driven multi-omics and immune neighborhood modeling uncover patterns beyond human intuition, while cancer's real-time evolution (analogous to viral evolution) is driven by four barriers—genetic heterogeneity, cellular plasticity (drug-tolerant persisters), spatial protection (drug gradients, hypoxia, stromal shielding), and immune adaptation (checkpoint upregulation, T-cell exhaustion).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "correctAnswer": true
         },
@@ -15878,6 +17458,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In the expanded 2011 Hallmarks of Cancer diagram on the right, each hallmark or enabling characteristic is matched to a targeted drug class; whereas PARP inhibitors counter 'Genome instability & mutation', the hallmark 'Resisting cell death' is targeted by _____.",
           "explanation": "Hanahan & Weinberg (Cell 2011) paired all 10 hallmarks/enabling characteristics with therapeutic classes: EGFR inhibitors (proliferative signaling), CDK inhibitors (growth suppressors), anti-CTLA4 mAb (immune destruction), telomerase inhibitors (replicative immortality), selective anti-inflammatory drugs (tumor-promoting inflammation), HGF/c-Met inhibitors (invasion/metastasis), VEGF inhibitors (angiogenesis), PARP inhibitors (genome instability), proapoptotic BH3 mimetics (resisting cell death), and aerobic glycolysis inhibitors (cellular energetics).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3 words",
           "modelAnswer": "proapoptotic BH3 mimetics",
@@ -15902,6 +17483,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each clinical resistance scenario or mechanism (Slides 16, 19, 23–24) on the left with its molecular basis on the right.",
           "explanation": "Drug resistance recurs via multiple distinct mechanisms (Slides 19, 23–24): secondary kinase mutations (BCR-ABL/imatinib), ABC transporter-mediated drug efflux, lineage/co-mutation and bypass resistance in EGFR-mutant NSCLC (TP53, SCC/SCLC transformation, T790M, MET), primary resistance or reversion mutations in BRCA1/2-mutant tumors on PARP inhibitors, and extrinsic TME stromal/cytokine survival signaling.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "pairs": [
             {
@@ -15931,6 +17513,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In 1889, Stephen Paget explained why metastatic cancer cells selectively colonize only certain distant organs with compatible microenvironments by proposing the _____.",
           "explanation": "Stephen Paget's 'Seed and Soil' hypothesis (1889) proposed that metastatic cancer cells ('seeds') only grow in organs with a compatible microenvironment ('soil')—a classic metaphor now explained by pre-metastatic niche conditioning and tissue-specific immune ecosystems.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "3–4 words",
           "modelAnswer": "Seed and Soil hypothesis",
@@ -15955,6 +17538,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "According to Slide 65 ('Why is cancer so difficult to cure?'), which evolutionary chain and set of four barriers accurately explain why cancer evolves in real time like a virus?",
           "explanation": "Slide 65 summarizes why cancer is so hard to cure: Intratumoral heterogeneity -> Drug pressure -> Clonal selection -> Resistant expansion. Four barriers—(1) genetic heterogeneity, (2) cellular plasticity (drug-tolerant persisters), (3) spatial protection (drug gradients, hypoxic niche, stromal shielding), and (4) immune adaptation (checkpoint upregulation, T-cell exhaustion)—allow cancer to evolve in real time like a virus.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Uniform clonal expansion -> Drug pressure -> Spontaneous remission -> Permanent eradication, driven by low mutation rates and loss of cellular plasticity.",
@@ -15963,6 +17547,46 @@ window.STUDY_DATA = {
             "Clonal selection -> Resistant expansion -> Intratumoral heterogeneity -> Drug pressure, driven solely by germline tumor suppressor loss independently of therapeutic selective pressure."
           ],
           "correctIndex": 2
+        },
+        {
+          "id": "m7-ex-27",
+          "type": "fill-phrase",
+          "prompt": "In Schreiber's cancer immunoediting framework, the dynamic interaction between tumors and the immune system proceeds through three phases known as the 'three Es': Elimination, Equilibrium, and _____.",
+          "explanation": "Cancer immunoediting progresses through Elimination (immune destruction), Equilibrium (immune-mediated dormancy/sculpting), and Escape (outgrowth of immune-evasive tumor clones).",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "Escape",
+          "acceptedAnswers": [
+            "Escape",
+            "immune escape",
+            "tumor escape",
+            "escape phase"
+          ],
+          "requiredKeywords": [
+            "escape"
+          ],
+          "hint": "Name the final 'E' phase when edited tumor variants evade immune control and grow out clinically."
+        },
+        {
+          "id": "m7-ex-28",
+          "type": "fill-phrase",
+          "prompt": "In Prof. WonJae Lee's studies of ovarian cancer peritoneal metastasis, activated neutrophils extrude web-like DNA–histone chromatin fibers called _____ that trap circulating tumor cells in the omental pre-metastatic niche.",
+          "explanation": "Prof. WonJae Lee's work demonstrates that tumor-derived signals induce neutrophils in the omentum to release Neutrophil Extracellular Traps (NETs), which physically capture ovarian cancer cells and establish the pre-metastatic niche.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–3 words",
+          "modelAnswer": "NETs",
+          "acceptedAnswers": [
+            "NETs",
+            "NET",
+            "neutrophil extracellular traps",
+            "extracellular traps"
+          ],
+          "requiredKeywords": [
+            "neutrophil extracellular trap|extracellular trap"
+          ],
+          "hint": "Give the acronym or full name of the PAD4-dependent DNA–histone webs released by neutrophils."
         }
       ]
     },
@@ -15994,6 +17618,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In the stable (chronic) phase of CML, white blood cell counts rise to 50–500,000/mm3 while cellular maturation remains normal; in contrast, progression to the advanced phase (blast crisis) occurs when a malignant clone loses _____.",
           "explanation": "Slide 5 defines the Advanced Phase (Blast Crisis) of CML: a malignant clone loses the capacity for terminal differentiation, resulting in disease progression to an acute leukemia (>30% blasts) that is highly refractory to therapy.",
+          "revisionFocus": false,
           "difficulty": "easy",
           "wordHint": "3–5 words",
           "modelAnswer": "capacity for terminal differentiation",
@@ -16018,6 +17643,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "While Nowell and Hungerford first observed the minute Philadelphia chromosome (Ph1) in 1960, Janet Rowley used chromosome banding in 1973 to prove that it is not a simple deletion, but a _____.",
           "explanation": "Janet Rowley's chromosome banding analysis proved that the Philadelphia chromosome (22-) is not a simple terminal deletion, but a reciprocal translocation t(9;22) exchanging material between ABL (9q34.12) and BCR (22q11.21) to form der(9) (9+) and Ph (22-).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "reciprocal translocation t(9;22)",
@@ -16042,6 +17668,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "While working as an M.D. post-doc in Tom Roberts' lab at Dana-Farber, Brian Druker expressed Abl in a baculovirus system and developed a crucial assay reagent for screening tyrosine kinase inhibitors called the _____.",
           "explanation": "Brian Druker generated the 4G10 anti-phosphotyrosine monoclonal antibody in Tom Roberts' lab (Slide 26). It became an essential biochemical tool to measure whether candidate drugs blocked BCR-ABL tyrosine phosphorylation, complementing his M.D. qualification to run patient trials.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "4G10 anti-phosphotyrosine antibody",
@@ -16065,6 +17692,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "In Druker et al.'s landmark 1996 Nature Medicine preclinical study, treating primary CML patient samples with CGP 57148 selectively reduced BCR-ABL-positive colonies by 92–98% without inhibiting _____.",
           "explanation": "In Druker et al. (1996, Nature Medicine), CGP 57148 (imatinib) caused a 92–98% decrease in bcr-abl-positive colonies from CML patients while causing no inhibition of normal colony formation, demonstrating high therapeutic selectivity.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–4 words",
           "modelAnswer": "normal colony formation",
@@ -16096,6 +17724,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Because CrkL is a direct substrate of BCR-ABL (phosphorylated at Y207), the disappearance of P-CRKL at day 5 followed by its reappearance at day 22 in relapsed patients (Gorre et al., 2001) proved _____.",
           "explanation": "Western blots of patient samples (Gorre et al., 2001, Science; Slide 44) showed that P-CRKL disappeared during initial imatinib response (day 5) but returned upon relapse (day 22), proving that relapse was driven by reactivation of the BCR-ABL kinase rather than BCR-ABL-independent bypass.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "3–5 words",
           "modelAnswer": "reactivation of BCR-ABL kinase",
@@ -16119,6 +17748,7 @@ window.STUDY_DATA = {
           "type": "fill-phrase",
           "prompt": "Whereas imatinib relies on 6 rigid hydrogen bonds with ABL, nilotinib maintains only 4 hydrogen bonds and uses lipophilic interactions in the auxiliary binding pocket to allow _____, lowering its susceptibility to point mutations.",
           "explanation": "Imatinib forms 6 hydrogen bonds with ABL (Glu286, Phe317, Thr315, Asp381, plus Ile360 and His361). Nilotinib keeps 4 hydrogen bonds and replaces the Ile360/His361 H-bonds with lipophilic interactions in the auxiliary pocket, allowing greater protein surface flexibility and reducing sensitivity to many point mutations.",
+          "revisionFocus": true,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "greater protein surface flexibility",
@@ -16144,6 +17774,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about CML clinical phases and the molecular discovery of BCR-ABL are TRUE? (Select ALL that apply)",
           "explanation": "Chronic-phase CML exhibits 50–500,000/mm3 WBCs with normal maturation; Ben-Neriah et al. (1986) identified the 8.5-kb bcr/abl mRNA and P210 protein (vs normal P145); and Daley et al. (1990) proved P210 induces CML-like disease in mice. Conversely, the Philadelphia chromosome is shortened chromosome 22- (not 9+), and untreated Chronic Phase lasts 5–6 years (10–15% blasts) whereas Blast Crisis lasts 3–6 months (>30% blasts).",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "In the stable (chronic) phase of CML, white blood cell counts expand to 50–500,000/mm3 (versus normal 5–10,000/mm3), yet cell maturation and function remain normal.",
@@ -16163,6 +17794,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about the rational design of imatinib (STI571) and its clinical trial outcomes are TRUE? (Select ALL that apply)",
           "explanation": "Imatinib optimization (Slide 30) added the ortho H3C group (selectivity vs PKC) and N-methylpiperazine ring (solubility); Phase I dosing at >=300 mg/day gave 98% CHR (96% durable) in chronic phase; and 5-year IRIS survival reached ~90% vs ~60% (interferon) and ~40% (chemotherapy). By contrast, Abl was questioned commercially because CML has only ~5,000 new cases/year, and 4-year relapse rose sharply with stage: Chronic 26%, Accelerated 73%, Blast 95%.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "In 1984, pharmaceutical executives prioritized Abl primarily because CML had the highest annual incidence of all human cancers.",
@@ -16182,6 +17814,7 @@ window.STUDY_DATA = {
           "type": "multi-select",
           "prompt": "Which of the following statements about the CrkL biomarker, ABL structural selectivity, and resistance to BCR-ABL tyrosine kinase inhibitors are TRUE? (Select ALL that apply)",
           "explanation": "CrkL (phosphorylated at Y207) is the most heavily tyrosine-phosphorylated direct BCR-ABL substrate and tracks kinase inhibition/reactivation, and both nilotinib and dasatinib overcome many P-loop/A-loop mutants while remaining blocked by T315I. In contrast, imatinib binds Abl's INACTIVE (DFG-out) conformation much more tightly than c-Src, and P-loop mutations DESTABILIZE the kinked P-loop fold required for imatinib binding.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "CrkL (domains: SH2–SH3N–Y207–SH3C) is the most heavily tyrosine-phosphorylated protein in CML cells, a direct substrate of BCR-ABL, and a pharmacodynamic biomarker of imatinib inhibition.",
@@ -16199,6 +17832,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which set of clinical and hematologic features accurately defines the Accelerated Phase of untreated Chronic Myeloid Leukemia (CML)?",
           "explanation": "Slide 3 defines the three untreated CML phases: Chronic Phase (5–6 years, 10–15% blasts, asymptomatic), Accelerated Phase (6–9 months, >15% and <30% blasts, new cytogenetic abnormalities, tiredness, weight loss, enlarged spleen), and Blast Crisis (3–6 months, >30% blasts, increased genomic instability, extramedullary disease).",
+          "revisionFocus": true,
           "difficulty": "easy",
           "options": [
             "Median duration of 5–6 years, 10–15% blasts, asymptomatic presentation, and normal white blood cell maturation.",
@@ -16213,6 +17847,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "How did the landmark studies by Witte, Dasgupta, and Baltimore (Abelson virus P120) and Hunter and Sefton (Rous sarcoma virus pp60src) reshape cancer biology?",
           "explanation": "Slides 16–19 present Witte, Dasgupta & Baltimore (Nature, showing Abelson murine leukemia virus P120 phosphorylates tyrosine, stimulated by Mn2+/Mg2+ but not Ca2+) and Hunter & Sefton (1980 PNAS, showing RSV pp60src produces Tyr(P) distinct from Ser(P) and Thr(P)), directly linking tyrosine phosphorylation to oncogenesis.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "They proved that viral oncoproteins phosphorylate tyrosine residues (P-Tyr, stimulated by Mn2+/Mg2+ rather than Ca2+), establishing tyrosine kinase activity as an oncogenic driver.",
@@ -16227,6 +17862,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Why was the collaboration between Nick Lydon and Alex Matter (Ciba-Geigy) and Brian Druker (Dana-Farber) decisive in overcoming 1984 skepticism toward rational kinase drug design?",
           "explanation": "In 1984, skeptics feared pan-kinase toxicity and doubted single-kinase selectivity, while CML had only ~5,000 new patients/year. Lydon and Matter (Ciba-Geigy) teamed chemists with biologists across PKC, EGFR, PDGFR, and BCR/ABL, and partnered with Brian Druker (baculovirus Abl expression, 4G10 anti-phosphotyrosine antibody, and M.D. clinical qualification) to translate STI571 into patients.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "They abandoned small-molecule ATP-pocket screening entirely and instead used retroviral gene therapy to delete chromosome 22 from patient bone marrow stem cells.",
@@ -16241,6 +17877,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "In the 2001 Phase I clinical trial of oral imatinib (STI571) reported by Druker et al. (NEJM), what clinical outcome was observed in interferon-failed CML patients treated at 300 mg/day and above?",
           "explanation": "In Druker et al. (2001, NEJM; Slides 35–38), 83 interferon-failed chronic-phase CML patients received 25–1000 mg/day oral STI571. At >=300 mg/day, WBC counts normalized below 10 x 10^3/mm3 within ~30 days with minimal side effects (no MTD reached), producing 98% CHR (96% durable) in chronic phase versus 59% response (18% durable) in blast crisis.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "White blood cell counts required more than 12 months to decline, and severe dose-limiting toxicity prevented dosing above 300 mg/day in chronic-phase patients.",
@@ -16255,6 +17892,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which structural comparison accurately explains both why imatinib selectively inhibits Abl over c-Src and how nilotinib reduces susceptibility to BCR-ABL point mutations?",
           "explanation": "Lin et al. (PNAS 2013, Slide 46) showed Abl readily adopts the inactive (DFG-out) conformation stabilized by Gleevec whereas c-Src resists this conformation. Slide 51 shows imatinib forms 6 H-bonds (Glu286, Phe317, Thr315, Asp381, Ile360, His361), while nilotinib retains 4 H-bonds and replaces Ile360/His361 H-bonds with lipophilic interactions in the auxiliary pocket for greater flexibility.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "options": [
             "Imatinib locks the active DFG-in state of Abl via 4 hydrogen bonds, whereas nilotinib adds 2 extra hydrogen bonds to Ile360 and His361 to stiffen the auxiliary pocket.",
@@ -16269,6 +17907,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each landmark investigator or research team in CML history on the left with their defining discovery on the right.",
           "explanation": "The molecular story of CML progressed from cytogenetics (Nowell & Hungerford 1960; Rowley 1973) to fusion protein identification (Ben-Neriah 1986), causal proof in mice (Daley 1990), and rational clinical translation with 4G10 and STI571 (Druker 1996/2001).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "pairs": [
             {
@@ -16298,6 +17937,7 @@ window.STUDY_DATA = {
           "type": "matching",
           "prompt": "Match each molecular biomarker, resistance mechanism, or BCR-ABL inhibitor on the left with its exact mechanistic role on the right.",
           "explanation": "CrkL (Y207) monitors BCR-ABL inhibition/reactivation; T315I blocks all three drugs via H-bond loss and steric clash; P-loop mutations destabilize the inactive kinked fold; nilotinib optimizes inactive-state binding via 4 H-bonds + lipophilic contacts; and dasatinib binds the active ABL state.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "pairs": [
             {
@@ -16327,6 +17967,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this diagram of the reciprocal t(9;22) translocation, fusing ABL (9q34.12) with BCR (22q11.21) on the shortened 22- chromosome (the Philadelphia chromosome) generates an 8.5-kb hybrid mRNA that encodes the constitutively active _____.",
           "explanation": "The reciprocal translocation t(9;22)(q34.12;q11.21) places ABL next to BCR on the shortened Philadelphia chromosome (22-). This hybrid gene transcribes an 8.5-kb mRNA encoding the constitutively active P210 BCR-ABL tyrosine kinase (compared with normal 145-kDa c-ABL).",
+          "revisionFocus": true,
           "difficulty": "easy",
           "wordHint": "3–4 words",
           "modelAnswer": "P210 BCR-ABL tyrosine kinase",
@@ -16354,6 +17995,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In the top structural model of this figure (Gorre et al., 2001), substituting wild-type Thr315 (blue) with the bulkier gatekeeper residue Ile315 (red) preserves BCR-ABL tyrosine phosphorylation even at 10 µM STI571 by eliminating a critical hydrogen bond and creating _____.",
           "explanation": "The T315I gatekeeper mutation causes imatinib resistance by a dual mechanism (Slide 47): (1) loss of the essential hydrogen bond between Thr315 and STI-571 (dashed line in wild-type), and (2) steric clash/hindrance from the bulkier Ile315 side chain, keeping BCR-ABL phosphorylated up to 10 µM STI571.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "2–4 words",
           "modelAnswer": "steric clash with STI571",
@@ -16381,6 +18023,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In the bottom ribbon structures of this figure comparing first- and second-generation BCR-ABL inhibitors, imatinib and nilotinib lock ABL in its inactive (DFG-out) state with a closed pink activation loop, whereas dasatinib (right) uniquely binds the _____.",
           "explanation": "Slide 50 contrasts the binding modes of the three TKIs: imatinib and nilotinib bind the inactive (DFG-out) conformation of ABL (closed pink A-loop), whereas dasatinib uses a distinct scaffold to bind the active conformation of ABL (extended pink A-loop), overcoming many mutations that destabilize the inactive fold.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "2–4 words",
           "modelAnswer": "active conformation of ABL",
@@ -16420,6 +18063,7 @@ window.STUDY_DATA = {
           "type": "ordering",
           "prompt": "Arrange the five landmark milestones in the history of Chronic Myeloid Leukemia (CML) and rational BCR-ABL targeted therapy in exact chronological order.",
           "explanation": "The rational drug design timeline in CML spans five decades: Ph1 discovery (1960) -> reciprocal t(9;22) translocation (1973) -> P210 fusion identification & mouse causality (1986/1990) -> STI571 optimization & Phase I clinical breakthrough (1996/2001) -> T315I resistance mechanism & second-generation TKIs (2001 onward).",
+          "revisionFocus": false,
           "difficulty": "easy",
           "itemsInCorrectOrder": [
             "Nowell and Hungerford (1960) discover a consistent minute chromosome—the Philadelphia chromosome (Ph1)—in blood cells from CML patients.",
@@ -16434,6 +18078,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "By occupying the ATP-binding site of BCR-ABL, imatinib (STI571) prevents phosphate transfer to tyrosine residues on downstream substrates (such as CrkL, STAT5, and p62Dok), thereby blocking altered cellular adhesion, abnormal proliferation, and inhibition of apoptosis.",
           "explanation": "Slides 27 and 41 show that BCR-ABL binds ATP to phosphorylate tyrosine residues on substrates (CrkL, p62Dok, STAT5), driving altered cellular adhesion, abnormal proliferation, and inhibition of apoptosis. STI571 acts as an ATP-competitive inhibitor that blocks ATP entry and halts all three oncogenic consequences.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "correctAnswer": true
         },
@@ -16442,6 +18087,7 @@ window.STUDY_DATA = {
           "type": "true-false",
           "prompt": "Imatinib relapse in CML occurs primarily because leukemic cells permanently delete BCR-ABL and switch to BCR-ABL-independent pathways, and nilotinib overcomes resistance by forming more hydrogen bonds (8 instead of 6) with the active conformation of ABL.",
           "explanation": "Two classic traps are combined here: (1) P-CRKL return at day 22 (Slide 44) proves BCR-ABL reactivation, not BCR-ABL deletion; and (2) nilotinib binds the inactive (DFG-out) conformation with only 4 H-bonds (losing Ile360/His361 H-bonds in favor of lipophilic auxiliary-pocket contacts for flexibility), whereas dasatinib binds the active conformation.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "correctAnswer": false,
           "correction": "False. Reappearance of P-CRKL at relapse (Gorre et al., 2001) proves that BCR-ABL kinase itself is reactivated (typically via kinase-domain mutations such as T315I or P-loop mutants), and nilotinib binds the INACTIVE conformation using FEWER hydrogen bonds (4 instead of 6) combined with lipophilic interactions in the auxiliary pocket."
@@ -16451,6 +18097,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this stepwise medicinal chemistry optimization (a to d) of imatinib (STI571), chemists started with a 2-phenylaminopyrimidine core (a), introduced an amide linker (b), added a flag-methyl (H3C) group (c) to gain selectivity against PKC, and attached the green tail in step d—the _____—to improve solubility and drug-like properties.",
           "explanation": "Slide 30 illustrates rational medicinal chemistry optimization of imatinib: (a) 2-phenylaminopyrimidine core, (b) amide linker, (c) ortho flag-methyl (H3C) group for selectivity against PKC, and (d) N-methylpiperazine ring to improve water solubility and drug-like pharmacokinetic properties.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "wordHint": "2–3 words",
           "modelAnswer": "N-methylpiperazine ring",
@@ -16482,6 +18129,7 @@ window.STUDY_DATA = {
           "type": "figure-fill",
           "prompt": "In this BCR-ABL kinase domain mutation map, whereas T315I blocks imatinib directly by gatekeeper H-bond loss and steric clash, mutations clustered under the yellow 'P' region (M244V, G250E, Q252H/R, Y253F/H, E255K) confer imatinib resistance by _____.",
           "explanation": "Slide 45 maps resistance mutations across four kinase-domain hotspots: P-loop (M244V–E255K), gatekeeper/hinge (T315I, F317L), C-region (M351T–F359V), and A-loop (V379I–H396R). P-loop mutants (such as Y253F/H and E255K, disrupting Lys247/Asn322 interactions) destabilize the kinked P-loop fold required for imatinib binding and shift ABL toward the active ATP-binding state.",
+          "revisionFocus": false,
           "difficulty": "hard",
           "wordHint": "3–5 words",
           "modelAnswer": "destabilizing the kinked P-loop",
@@ -16512,6 +18160,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which statement accurately summarizes both the 2006 IRIS 5-year overall survival comparison and the 4-year imatinib relapse rates across CML disease phases?",
           "explanation": "Slide 39 (2006 IRIS 5-year follow-up) shows Kaplan-Meier overall survival with Gleevec (~90% at 60–66 months) far surpassed historical Interferon (~60%) and Chemotherapy (~40%). However, Slide 40 demonstrates that 4-year relapse rates escalate sharply with disease stage: 26% in Chronic Phase (IFN failure), 73% in Accelerated Phase, and 95% in Blast Crisis.",
+          "revisionFocus": false,
           "difficulty": "medium",
           "options": [
             "Gleevec achieved ~60% 5-year survival (matching interferon), while 4-year relapse rates were lowest in blast crisis (26%) and highest in chronic phase (95%).",
@@ -16526,6 +18175,7 @@ window.STUDY_DATA = {
           "type": "single-choice",
           "prompt": "Which sequence correctly matches the untreated CML blast percentage cutoffs (Chronic -> Accelerated -> Blast Crisis) and the typical white blood cell (WBC) count in Chronic Phase compared with normal blood?",
           "explanation": "Slides 3–4 define the exact blast cutoffs across untreated CML progression—Chronic Phase (10–15% blasts, 5–6 years), Accelerated Phase (>15% and <30% blasts, 6–9 months), and Blast Crisis (>30% blasts, 3–6 months)—and state that Chronic-phase WBC expands to 50–500,000/mm3 (vs normal 5–10,000/mm3) while white cell maturation and function remain normal.",
+          "revisionFocus": true,
           "difficulty": "easy",
           "options": [
             "Blasts: <5% -> 10–15% -> >15%; Chronic-phase WBC rises to 50–500,000/mm3 (normal 5–10,000/mm3) with complete loss of cell maturation.",
@@ -16534,6 +18184,485 @@ window.STUDY_DATA = {
             "Blasts: >30% -> >15% to <30% -> 10–15%; Chronic-phase WBC rises to 50–500,000/mm3 (normal 5–10,000/mm3) while maturation remains normal."
           ],
           "correctIndex": 1
+        },
+        {
+          "id": "m8-ex-27",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec revision slide comparing the three clinical phases of untreated CML, progression to the terminal phase lasting only 3–6 months with >30% blasts and extramedullary disease is called _____.",
+          "explanation": "Untreated CML progresses through three phases: Chronic (5–6 yrs, 10–15% blasts, asymptomatic), Accelerated (6–9 mos, >15–<30% blasts, enlarged spleen), and Blast Crisis (3–6 mos, >30% blasts, extramedullary disease).",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "blast crisis",
+          "acceptedAnswers": [
+            "blast crisis",
+            "blast phase",
+            "blastic phase",
+            "blastic crisis",
+            "blast crisis phase"
+          ],
+          "requiredKeywords": [
+            "blast"
+          ],
+          "hint": "Name the third and most aggressive phase following the Chronic (5–6 yrs) and Accelerated (6–9 mos) phases.",
+          "figureSrc": "assets/figures/revision/rev_11.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Youngwook Kim): Three clinical phases of untreated Chronic Myeloid Leukemia (CML)."
+        },
+        {
+          "id": "m8-ex-28",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec revision slide of the reciprocal t(9;22) translocation fusing ABL (9q34.12) with BCR (22q11.21), the elongated derivative is labeled 9+ (der(9)) and the shortened 22− derivative carrying the BCR-ABL oncogene is the _____.",
+          "explanation": "Reciprocal translocation between 9q34.12 (ABL) and 22q11.21 (BCR) produces the elongated 9+ (der(9)) chromosome and the shortened 22− Philadelphia chromosome (Ph1) encoding the constitutively active BCR-ABL fusion kinase.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "Philadelphia chromosome",
+          "acceptedAnswers": [
+            "Philadelphia chromosome",
+            "Ph chromosome",
+            "Ph1 chromosome",
+            "Ph1",
+            "Philadelphia"
+          ],
+          "requiredKeywords": [
+            "philadelphia|ph1|ph chromosome"
+          ],
+          "hint": "Name the famous shortened chromosome 22− first discovered by Nowell and Hungerford.",
+          "figureSrc": "assets/figures/revision/rev_12.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Youngwook Kim): Reciprocal t(9;22) translocation forming 9+ (der(9)) and 22− (Philadelphia chromosome)."
+        },
+        {
+          "id": "m8-ex-29",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec revision slide comparing BCR-ABL without drug versus with STI571 (imatinib), STI571 blocks phosphate (PO4) transfer to substrate tyrosine (TYR) residues by competitively occupying the _____.",
+          "explanation": "Without drug, BCR-ABL hydrolyzes ATP to ADP and transfers PO4 to substrate TYR residues. STI571 (imatinib) occupies the ATP binding site, blocking substrate phosphorylation and halting leukemic signaling.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "1–3 words",
+          "modelAnswer": "ATP binding site",
+          "acceptedAnswers": [
+            "ATP binding site",
+            "ATP-binding site",
+            "ATP pocket",
+            "ATP binding pocket",
+            "ATP-binding pocket",
+            "ATP site"
+          ],
+          "requiredKeywords": [
+            "atp",
+            "site|pocket|cleft"
+          ],
+          "hint": "Which pocket on the BCR-ABL kinase domain does STI571 occupy instead of ATP?",
+          "figureSrc": "assets/figures/revision/rev_13.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Youngwook Kim): BCR-ABL signaling without drug versus competitive inhibition by STI571 (imatinib)."
+        },
+        {
+          "id": "m8-ex-30",
+          "type": "single-choice",
+          "prompt": "According to the 23 Dec revision slide ('BCR-ABL Without Drug vs With STI571'), what are the three hallmark cellular consequences driven by unchecked BCR-ABL tyrosine phosphorylation of substrates in CML?",
+          "explanation": "The 23 Dec BCR-ABL mechanism slide explicitly lists the three downstream oncogenic consequences of unchecked substrate TYR phosphorylation: altered adhesion, abnormal proliferation, and inhibition of apoptosis.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "options": [
+            "Altered cell adhesion, abnormal proliferation, and inhibition of apoptosis.",
+            "Enhanced cell adhesion, G1 cell-cycle arrest, and accelerated apoptosis.",
+            "Direct cleavage of TP53, loss of telomerase, and constitutive DNA demethylation.",
+            "Chromosomal nondisjunction, microsatellite instability, and inhibition of angiogenesis."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "m8-ex-31",
+          "type": "figure-fill",
+          "prompt": "In this 23 Dec structural revision slide comparing imatinib and nilotinib, whereas imatinib depends on 6 rigid hydrogen bonds (including gatekeeper Thr315), nilotinib retains 4 hydrogen bonds and gains _____ in the auxiliary binding pocket for greater surface flexibility.",
+          "explanation": "Imatinib relies on 6 hydrogen bonds (Glu286, Phe317, Thr315, Asp381 + Ile360, His361). Nilotinib keeps 4 hydrogen bonds and adds lipophilic interactions in the auxiliary binding pocket, yielding greater protein-surface flexibility and lower susceptibility to most point mutations.",
+          "revisionFocus": true,
+          "difficulty": "hard",
+          "wordHint": "1–3 words",
+          "modelAnswer": "lipophilic interactions",
+          "acceptedAnswers": [
+            "lipophilic interactions",
+            "hydrophobic interactions",
+            "lipophilic contacts",
+            "hydrophobic contacts",
+            "lipophilic binding"
+          ],
+          "requiredKeywords": [
+            "lipophilic|hydrophobic"
+          ],
+          "hint": "What type of non-polar interactions does nilotinib form in the auxiliary binding pocket?",
+          "figureSrc": "assets/figures/revision/rev_14.jpg",
+          "figureCaption": "23 Dec Final Revision Slide (Prof. Youngwook Kim): Structural binding comparison of imatinib (6 H-bonds) versus nilotinib (4 H-bonds + lipophilic auxiliary pocket)."
+        },
+        {
+          "id": "m8-ex-32",
+          "type": "fill-phrase",
+          "prompt": "In the 23 Dec imatinib-binding revision slide, the gatekeeper point mutation in the ABL kinase domain that abolishes the critical Thr315 hydrogen bond with imatinib and causes steric clash is _____.",
+          "explanation": "The T315I gatekeeper mutation replaces threonine-315 with bulky isoleucine, eliminating a key hydrogen bond and sterically blocking imatinib (and nilotinib/dasatinib) from entering the ABL ATP-binding pocket.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–3 words",
+          "modelAnswer": "T315I",
+          "acceptedAnswers": [
+            "T315I",
+            "Thr315Ile",
+            "Thr315 to Ile",
+            "T315I mutation",
+            "Thr315I"
+          ],
+          "requiredKeywords": [
+            "t315i|thr315"
+          ],
+          "hint": "Give the standard amino-acid substitution notation (original residue + position + mutant residue)."
+        }
+      ]
+    },
+    {
+      "moduleId": "m9",
+      "moduleOrder": 9,
+      "week": "Week 13 (Cell Cycle)",
+      "title": "9. Cell Cycle Radio-Sensitivity & p53–Mdm2 Regulation",
+      "shortTitle": "",
+      "professor": "Prof. Ho-Shin Gwak",
+      "lindrothPriority": false,
+      "coverageAudit": {
+        "status": "verified",
+        "coveragePercent": 100,
+        "sectionsCovered": [
+          "m9-s1",
+          "m9-s2",
+          "m9-s3"
+        ],
+        "qaTesterNotes": "QA-verified all 16 professor-curated revision questions (m9-ex-01..m9-ex-16) against module9_gwak.json and visually inspected all 3 slide images (slide_08.jpg, slide_09.jpg, slide_10.jpg). Verified zero polarity/substring loopholes in requiredKeywords (no bare 'active', 'normal', or single-letter tokens), balanced answerIndex distribution (0, 1, 2, 3 across the 4 single-choice items), and 100% revisionFocus tagging.",
+        "auditorNotes": "Audited complete coverage of all 3 Prof. Ho-Shin Gwak 23 Dec Final Exam revision slides: Slide 8 (cell cycle radio-sensitivity curve, M/G2 vs late S, longer G1 biphasic pattern, G1 and G2/M arrest, 2C–4C DNA content, and 'checkin'-it-up' vs 'on action' quote), Slide 9 (steady-low high synthesis & rapid degradation => 'ready-to-rise', T1/2 = 20 min cycloheximide assay, Q2 IHC Case 1 wild-type vs Case 2 mutant p53), and Slide 10 (p53–Mdm2 regulation and exact 2-vs-3 'Choose two that is different P53 status' question)."
+      },
+      "questions": [
+        {
+          "id": "m9-ex-01",
+          "type": "fill-phrase",
+          "prompt": "According to the cell cycle radio-sensitivity curve (Slide 8), cells are most sensitive to ionizing radiation during which two phases? _____",
+          "explanation": "Slide 8 states that cells are most sensitive around M phase and that G2 is about as sensitive as M, making M and G2 the two most radio-sensitive phases of the cell cycle.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "2–3 words",
+          "modelAnswer": "M and G2 phases",
+          "acceptedAnswers": [
+            "M and G2 phases",
+            "G2 and M phases",
+            "M and G2",
+            "G2 and M",
+            "M phase and G2 phase",
+            "G2 phase and M phase",
+            "mitosis and G2",
+            "G2 and mitosis"
+          ],
+          "requiredKeywords": [
+            "m phase|mitos|m and g2|g2 and m",
+            "g2"
+          ],
+          "hint": "Look at the two phases highlighted in red on Prof. Gwak's Slide 8 bullet list."
+        },
+        {
+          "id": "m9-ex-02",
+          "type": "fill-phrase",
+          "prompt": "On the cell cycle survival curve after ionizing radiation, cellular radio-resistance is usually greatest during _____.",
+          "explanation": "Slide 8 explicitly notes that 'resistance is usually greatest in latter part of S phase' (late S phase), when sister chromatids facilitate accurate DNA repair.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "2–3 words",
+          "modelAnswer": "late S phase",
+          "acceptedAnswers": [
+            "late S phase",
+            "latter S phase",
+            "the late S phase",
+            "latter part of S phase",
+            "the latter part of S phase",
+            "late S"
+          ],
+          "requiredKeywords": [
+            "late|latter",
+            "s phase|s-phase|late s|latter s"
+          ],
+          "hint": "Identify the specific part of the DNA synthesis phase where cell survival peaks on Slide 8."
+        },
+        {
+          "id": "m9-ex-03",
+          "type": "fill-phrase",
+          "prompt": "In normal unstressed cells, cycloheximide chase experiments demonstrate that wild-type p53 protein has a very short half-life (T1/2) of _____.",
+          "explanation": "Slide 9 states that wild-type p53 has a short T1/2 of 20 min according to the cycloheximide experiment, reflecting rapid proteasomal turnover.",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "2 words",
+          "modelAnswer": "20 minutes",
+          "acceptedAnswers": [
+            "20 minutes",
+            "20 min",
+            "20 mins",
+            "twenty minutes",
+            "about 20 minutes",
+            "~20 minutes",
+            "~20 min"
+          ],
+          "requiredKeywords": [
+            "20|twenty",
+            "min"
+          ],
+          "hint": "Recall the exact numerical T1/2 value cited on Slide 9 from the cycloheximide experiment."
+        },
+        {
+          "id": "m9-ex-04",
+          "type": "fill-phrase",
+          "prompt": "Normal cells maintain p53 at a barely detectable, steady-low level—yet keep it 'ready-to-rise' upon DNA damage—by pairing continuous high synthesis with _____.",
+          "explanation": "Slide 9 explains that normal cells maintain steady-low p53 via 'high synthesis & rapid degradation => ready-to-rise,' so blocking degradation immediately increases p53 levels.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "2 words",
+          "modelAnswer": "rapid degradation",
+          "acceptedAnswers": [
+            "rapid degradation",
+            "fast degradation",
+            "rapid proteasomal degradation",
+            "rapid turnover",
+            "fast turnover",
+            "rapid breakdown"
+          ],
+          "requiredKeywords": [
+            "rapid|fast|quick|high",
+            "degrad|turnover|breakdown|proteolysis"
+          ],
+          "hint": "Complete Prof. Gwak's exact Slide 9 phrase: 'high synthesis & _____ => ready-to-rise.'"
+        },
+        {
+          "id": "m9-ex-05",
+          "type": "fill-phrase",
+          "prompt": "In the Slide 9 IHC panel, functional wild-type p53 in Case 1 is confirmed by positive nuclear immunostaining for its direct transcriptional target, the CDK inhibitor _____.",
+          "explanation": "p21 (CDKN1A) is the direct transcriptional target of functional p53 that enforces G1 arrest. Positive nuclear p21 in Case 1 confirms wild-type p53, whereas negative p21 in Case 2 confirms mutant p53.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–2 words",
+          "modelAnswer": "p21",
+          "acceptedAnswers": [
+            "p21",
+            "p21 protein",
+            "nuclear p21",
+            "CDKN1A",
+            "p21/WAF1",
+            "p21 (CDKN1A)"
+          ],
+          "requiredKeywords": [
+            "p21|cdkn1a|waf1|cip1"
+          ],
+          "hint": "Name the middle IHC column on Slide 9 that is positive in Case 1 and negative in Case 2."
+        },
+        {
+          "id": "m9-ex-06",
+          "type": "fill-phrase",
+          "prompt": "Even in tumors retaining a wild-type TP53 gene, p53 can be functionally inactivated by over-expression of its primary negative-regulator E3 ubiquitin ligase, _____.",
+          "explanation": "Mdm2 binds p53, inhibits its transactivation domain, promotes nuclear export, and drives proteasomal degradation; therefore, Mdm2 over-expression produces an inactive p53 status.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "1–2 words",
+          "modelAnswer": "Mdm2",
+          "acceptedAnswers": [
+            "Mdm2",
+            "MDM2",
+            "Mdm2 protein",
+            "HDM2",
+            "Mdm2 ligase"
+          ],
+          "requiredKeywords": [
+            "mdm2|hdm2"
+          ],
+          "hint": "Name the negative regulator featured in the title of Slide 10 ('p53–_____ Regulation')."
+        },
+        {
+          "id": "m9-ex-07",
+          "type": "single-choice",
+          "prompt": "Which statement best captures Prof. Gwak's cell cycle radio-sensitivity rule ('Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action')?",
+          "explanation": "Slide 8 shows peak radio-resistance in late S (and early G1 for longer G1 phases — 'checkin'-it-up') and peak radio-sensitivity in M and G2 ('on action').",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "options": [
+            "Cells survive radiation best during checking/repair periods (early G1, late S) and are most easily killed during active division phases (G2 and M).",
+            "Cells survive radiation best during mitosis (M phase) because condensed chromosomes physically shield DNA from ionizing radiation.",
+            "Cells with longer G1 phases are completely radio-sensitive from the very beginning of G1 until the end of late S phase.",
+            "Cells in G2 phase are the most radio-resistant because they have completed DNA replication to 4C and no longer need a G2/M checkpoint."
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "m9-ex-08",
+          "type": "single-choice",
+          "prompt": "Why do normal cells expend energy on continuous high synthesis and rapid degradation of wild-type p53 (T1/2 = 20 min) instead of simply keeping p53 transcription turned off?",
+          "explanation": "Slide 9 highlights 'steady-low level in a way of high synthesis & rapid degradation => ready-to-rise.' Stabilizing the continuously synthesized protein provides a much faster emergency response than starting transcription from zero.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "options": [
+            "High synthesis prevents Mdm2 from binding p53 in normal unstressed tissues.",
+            "Because p53 is already being synthesized rapidly, blocking degradation upon DNA damage allows protein levels to spike immediately ('ready-to-rise').",
+            "Rapid degradation converts wild-type p53 into a permanent nuclear storage complex detectable as dark-brown IHC staining.",
+            "Turning off p53 transcription would permanently lock normal cells into G2/M arrest."
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "m9-ex-09",
+          "type": "single-choice",
+          "prompt": "How is the immunohistochemistry (IHC) paradox in Slide 9 (Case 1 vs. Case 2) explained at the molecular level?",
+          "explanation": "Wild-type p53 (Case 1) has a 20-min half-life so it is barely detectable on IHC while inducing positive nuclear p21. Missense mutant p53 (Case 2) is stabilized (breaking the p53–Mdm2 negative feedback loop) and accumulates strongly in the nucleus, but loses transcriptional activity so p21 is negative.",
+          "revisionFocus": true,
+          "difficulty": "hard",
+          "options": [
+            "Wild-type p53 in Case 1 is permanently trapped in the cytoplasm, whereas mutant p53 in Case 2 actively transcribes high levels of p21.",
+            "Both Case 1 and Case 2 contain mutant p53, but Case 1 lost the p53 antibody epitope while keeping p21 overexpression.",
+            "Wild-type p53 in Case 1 turns over rapidly (barely detectable) yet still transactivates nuclear p21, whereas mutant p53 in Case 2 is stabilized in the nucleus (strong p53+) but cannot transactivate p21 (p21-).",
+            "Mutant p53 in Case 2 has a shorter half-life (5 minutes) than wild-type p53, causing intense nuclear staining and loss of p21."
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "m9-ex-10",
+          "type": "single-choice",
+          "prompt": "What happens to the p53–Mdm2 regulatory complex when ionizing radiation triggers phosphorylation of p53?",
+          "explanation": "Stress-induced phosphorylation of p53 (Slide 10) dissociates Mdm2 from p53, halting rapid degradation and activating nuclear p53 to transcribe p21 and enforce cell cycle arrest.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "options": [
+            "Phosphorylation strengthens Mdm2 binding, accelerating p53 nuclear export and proteasomal degradation.",
+            "Phosphorylation induces TP53 missense mutations that abolish p21 nuclear expression.",
+            "Phosphorylation causes Mdm2 over-expression to permanently silence wild-type p53.",
+            "Phosphorylation disrupts the p53–Mdm2 interaction, stabilizing nuclear p53 so it can transactivate target genes such as p21."
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "m9-ex-11",
+          "type": "multi-select",
+          "prompt": "Prof. Gwak's Slide 10 Exam Question — 'Choose TWO that is different P53 status': Which TWO of the following five molecular features represent an ACTIVE/functional p53 status (different from the other three, which represent inactive p53)?",
+          "explanation": "This is the exact Slide 10 revision question. 'p53 nuclear localization' and 'Phosphorylation of p53' both indicate ACTIVE, functional p53, whereas 'p53 mutation,' 'Lack of p21 nuclear expression,' and 'Mdm2 over-expression' all indicate INACTIVE/suppressed p53 status.",
+          "revisionFocus": true,
+          "difficulty": "hard",
+          "options": [
+            "p53 nuclear localization",
+            "p53 mutation",
+            "Lack of p21 nuclear expression",
+            "Mdm2 over-expression",
+            "Phosphorylation of p53"
+          ],
+          "correctIndices": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "m9-ex-12",
+          "type": "multi-select",
+          "prompt": "Which of the following statements about cell cycle radio-sensitivity, DNA content, and checkpoints on Slide 8 are TRUE? (Select ALL that apply)",
+          "explanation": "Slide 8 confirms that M and G2 are the most radio-sensitive phases, late S is the most radio-resistant, longer G1 shows early resistance followed by sensitivity, and G1 arrest plus G2/M arrest guard the cell cycle. Nuclear DNA content is 2C in G1 and 4C in G2 (not the reverse).",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "options": [
+            "Cells are most radio-sensitive around M phase, and G2 phase is approximately as sensitive as M phase.",
+            "Radio-resistance is usually greatest in the latter part of S phase.",
+            "For cells with longer G1 phases, an early radio-resistant period is followed by a radio-sensitive period near the G1/S boundary.",
+            "Nuclear DNA content is 4C during G1 phase and drops to 2C throughout G2 phase.",
+            "Ionizing radiation activates G1 arrest and G2/M arrest checkpoints to prevent cells from dividing with unrepaired DNA damage."
+          ],
+          "correctIndices": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "id": "m9-ex-13",
+          "type": "figure-fill",
+          "prompt": "In this cell cycle radio-sensitivity diagram (Slide 8), the yellow arrow marks G1 arrest at the G1/S transition; the red arrow at the end of G2 phase marks the checkpoint called _____.",
+          "explanation": "Slide 8 highlights two radiation-induced checkpoints on the survival curve: G1 arrest (yellow arrow near the G1/S border) and G2/M arrest (red arrow at the G2/M transition before mitosis).",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "wordHint": "2 words",
+          "modelAnswer": "G2/M arrest",
+          "acceptedAnswers": [
+            "G2/M arrest",
+            "G2-M arrest",
+            "G2/M checkpoint",
+            "G2-M checkpoint",
+            "G2 arrest"
+          ],
+          "requiredKeywords": [
+            "g2/m|g2-m|g2 m|g2",
+            "arrest|checkpoint|block"
+          ],
+          "hint": "Read the label directly above the red arrow on the right side of the survival curve in Slide 8.",
+          "figureSrc": "assets/figures/m9/slide_08.jpg",
+          "figureCaption": "Cell cycle radio-sensitivity survival curve (Slide 8) displaying M, G1, S, and G2 phases, G1 arrest (yellow arrow), G2/M arrest (red arrow), and DNA content (2C to 4C)."
+        },
+        {
+          "id": "m9-ex-14",
+          "type": "figure-fill",
+          "prompt": "Based on the immunohistochemistry panel in Slide 9 (showing p53, p21, and Mdm2 staining for two tumors), which case harbors a mutant p53? _____",
+          "explanation": "Case 2 has a mutant p53: it exhibits intense nuclear p53 accumulation (prolonged half-life of non-functional mutant protein) and negative p21 staining, whereas Case 1 shows barely detectable p53 with positive nuclear p21 (functional wild-type p53).",
+          "revisionFocus": true,
+          "difficulty": "easy",
+          "wordHint": "2 words",
+          "modelAnswer": "Case 2",
+          "acceptedAnswers": [
+            "Case 2",
+            "case 2",
+            "Case II",
+            "case II",
+            "2",
+            "the second case",
+            "second case"
+          ],
+          "requiredKeywords": [
+            "case 2|case ii|second case"
+          ],
+          "hint": "Look for the row showing strong dark-brown nuclear p53 accumulation paired with completely absent p21 staining.",
+          "figureSrc": "assets/figures/m9/slide_09.jpg",
+          "figureCaption": "Slide 9 IHC comparison of Case 1 and Case 2 stained for p53 (left), p21 (middle), and Mdm2 (right) alongside Q2: 'Which case has a mutant p53?'"
+        },
+        {
+          "id": "m9-ex-15",
+          "type": "matching",
+          "prompt": "Match each radiobiology or p53–Mdm2 concept on the left with its exact biological meaning on the right.",
+          "explanation": "Together, these five links integrate all three Prof. Ho-Shin Gwak revision slides: cell cycle radio-sensitivity (M/G2 vs. late S), wild-type p53 rapid turnover (20 min in cycloheximide assay), IHC interpretation (Case 2 mutant p53), and active p53 status markers (phosphorylation and nuclear localization).",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "pairs": [
+            {
+              "left": "M and G2 phases",
+              "right": "Most radio-sensitive stages of the cell cycle ('on action')"
+            },
+            {
+              "left": "Latter part of S phase",
+              "right": "Peak radio-resistance ('checkin'-it-up') with sister chromatids available for repair"
+            },
+            {
+              "left": "Cycloheximide chase assay",
+              "right": "Blocks new protein synthesis to reveal wild-type p53's short T1/2 of 20 minutes"
+            },
+            {
+              "left": "Case 2 IHC (p53+++ / p21-)",
+              "right": "Stabilized nuclear accumulation of transcriptionally dead mutant p53"
+            },
+            {
+              "left": "Phosphorylation & nuclear localization",
+              "right": "Two markers of active/functional p53 status that dissociate Mdm2 and enable transcription"
+            }
+          ]
+        },
+        {
+          "id": "m9-ex-16",
+          "type": "true-false",
+          "prompt": "On tumor immunohistochemistry (IHC), strong diffuse nuclear p53 immunostaining paired with absent p21 expression proves that the tumor contains highly active wild-type p53.",
+          "explanation": "This is the central IHC trap on Slide 9: wild-type p53 degrades rapidly (T1/2 = 20 min) and stays barely detectable while inducing p21, whereas missense mutant p53 resists degradation, accumulates to high nuclear levels, and fails to induce p21.",
+          "revisionFocus": true,
+          "difficulty": "medium",
+          "correctAnswer": false,
+          "correction": "False. Strong diffuse nuclear p53 staining paired with absent p21 expression (Case 2) indicates a stabilized, transcriptionally INACTIVE MUTANT p53; functional wild-type p53 (Case 1) is barely detectable on IHC due to its 20-minute half-life while producing positive nuclear p21 staining."
         }
       ]
     }

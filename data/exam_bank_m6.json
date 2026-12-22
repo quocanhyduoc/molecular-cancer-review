@@ -61,7 +61,8 @@
         "transition"
       ],
       "hint": "Write out the full academic name of EMT.",
-      "explanation": "Slide 9 explains that cancer stem cells are dedifferentiated and pluripotent, and that epithelial-to-mesenchymal transition (EMT) is a dedifferentiation process occurring prior to dissemination and metastasis."
+      "explanation": "Slide 9 explains that cancer stem cells are dedifferentiated and pluripotent, and that epithelial-to-mesenchymal transition (EMT) is a dedifferentiation process occurring prior to dissemination and metastasis.",
+      "revisionFocus": true
     },
     {
       "id": "m6-ex-03",
@@ -186,7 +187,8 @@
         "indic|index|identif"
       ],
       "hint": "Write out the full name abbreviated as UMIs (Slide 55).",
-      "explanation": "Slide 55 explains that unique molecular indices (UMIs) mark individual DNA molecules with dual-index barcodes, enabling error suppression to distinguish true <1% allele frequency cfDNA variants from PCR and sequencing artifacts."
+      "explanation": "Slide 55 explains that unique molecular indices (UMIs) mark individual DNA molecules with dual-index barcodes, enabling error suppression to distinguish true <1% allele frequency cfDNA variants from PCR and sequencing artifacts.",
+      "revisionFocus": true
     },
     {
       "id": "m6-ex-08",
@@ -261,7 +263,8 @@
         "Oncogenes arise exclusively from Robertsonian translocations between telocentric chromosomes, whereas TSGs are altered only by viral integration."
       ],
       "answerIndex": 0,
-      "explanation": "Slide 17 contrasts oncogenes (heterozygote, dominant gain-of-function drivers, e.g., SRC, RAS) with tumor suppressor genes (homozygote, recessive loss-of-function traits requiring inactivation of both copies per Knudson's two-hit hypothesis)."
+      "explanation": "Slide 17 contrasts oncogenes (heterozygote, dominant gain-of-function drivers, e.g., SRC, RAS) with tumor suppressor genes (homozygote, recessive loss-of-function traits requiring inactivation of both copies per Knudson's two-hit hypothesis).",
+      "revisionFocus": true
     },
     {
       "id": "m6-ex-12",
@@ -276,7 +279,8 @@
         "Lifetime cancer risk across 25 tissues is driven 66% by inherited germline mutations (H), caused by chromosomal nondisjunction, uniparental disomy, Robertsonian translocations, and localized chromothripsis events."
       ],
       "answerIndex": 2,
-      "explanation": "Slides 24–27 summarize Tomasetti et al. (2017): lifetime cancer risk across 25 tissues strongly correlates with normal stem cell divisions (~3 mutations per division), and R mutations originate from four normal cellular sources—quantum effects on base pairing, polymerase mistakes, hydrolytic deamination of bases, and endogenous ROS/metabolites."
+      "explanation": "Slides 24–27 summarize Tomasetti et al. (2017): lifetime cancer risk across 25 tissues strongly correlates with normal stem cell divisions (~3 mutations per division), and R mutations originate from four normal cellular sources—quantum effects on base pairing, polymerase mistakes, hydrolytic deamination of bases, and endogenous ROS/metabolites.",
+      "revisionFocus": true
     },
     {
       "id": "m6-ex-13",
@@ -393,7 +397,8 @@
         "hypothesis|model|theory"
       ],
       "hint": "Recall the eponymous model explaining why both copies of a tumor suppressor gene must be inactivated.",
-      "explanation": "Slides 17–18 illustrate Knudson's two-hit hypothesis using sporadic retinoblastoma (RB gene, 1 in 20,000 children, 95–98% cure rate), where both chromosomal copies must be inactivated via a second mutation or mitotic crossover."
+      "explanation": "Slides 17–18 illustrate Knudson's two-hit hypothesis using sporadic retinoblastoma (RB gene, 1 in 20,000 children, 95–98% cure rate), where both chromosomal copies must be inactivated via a second mutation or mitotic crossover.",
+      "revisionFocus": true
     },
     {
       "id": "m6-ex-18",
@@ -420,7 +425,8 @@
         "number"
       ],
       "hint": "Recall the second hallmark of chromothripsis regarding copy number (1–2) in affected regions.",
-      "explanation": "Slide 21 lists the three hallmarks of chromothripsis (occurring in 3–25% of cancers): (1) tens to hundreds of clustered rearrangements in localized regions, (2) low copy number states (1–2) in affected regions, and (3) preservation of heterozygosity."
+      "explanation": "Slide 21 lists the three hallmarks of chromothripsis (occurring in 3–25% of cancers): (1) tens to hundreds of clustered rearrangements in localized regions, (2) low copy number states (1–2) in affected regions, and (3) preservation of heterozygosity.",
+      "revisionFocus": true
     },
     {
       "id": "m6-ex-19",
@@ -458,7 +464,8 @@
         "Neoplastic: malignant growth with major genomic and epigenomic changes and fast proliferation.",
         "Metastatic: invasive malignant cells disseminate from the primary site to colonize distant organs."
       ],
-      "explanation": "Slide 5 (Weinberg Chapter 2) depicts the stepwise histological progression of cancer from Normal -> Hyperplastic -> Metaplasia -> Dysplastic -> Neoplastic -> Metastatic as genomic and epigenomic changes accumulate."
+      "explanation": "Slide 5 (Weinberg Chapter 2) depicts the stepwise histological progression of cancer from Normal -> Hyperplastic -> Metaplasia -> Dysplastic -> Neoplastic -> Metastatic as genomic and epigenomic changes accumulate.",
+      "revisionFocus": true
     },
     {
       "id": "m6-ex-21",
@@ -570,6 +577,52 @@
         }
       ],
       "explanation": "Slides 20, 36, 54, 57, and 59 define Robertsonian translocations (telocentric centromere fusion/split), Pol ζ/POLQ mutations correlating with genotoxic therapy duration in POG570 metastases, exome-capture RNA-seq detecting fusions from FFPE samples, epistatic PTEN/NF1 co-mutations affecting RAF inhibitor response in BRAF-mutant melanoma, and AACR GENIE integrating tumor genomic profiling with clinical outcome data."
+    },
+    {
+      "id": "m6-ex-27",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s3",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "Unlike dominantly acting oncogenes that require a single activating mutation, classical tumor suppressor genes such as RB1 require biallelic inactivation, a principle formulated as Knudson's _____.",
+      "wordHint": "1–3 words",
+      "answer": "two-hit hypothesis",
+      "acceptedAnswers": [
+        "two-hit hypothesis",
+        "two hit hypothesis",
+        "2-hit hypothesis",
+        "two-hit model",
+        "two hit model",
+        "2-hit model"
+      ],
+      "requiredKeywords": [
+        "two|2",
+        "hit"
+      ],
+      "hint": "Name Alfred Knudson's classic retinoblastoma model for tumor suppressor inactivation.",
+      "explanation": "Knudson's two-hit hypothesis explains why both alleles of a classical tumor suppressor gene (like RB1) must be inactivated—either via two somatic hits (sporadic) or one inherited germline hit plus one somatic hit (hereditary)."
+    },
+    {
+      "id": "m6-ex-28",
+      "type": "fill-phrase",
+      "sectionRef": "m6-s6",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "In cancer genome sequencing, the vast majority of somatic alterations are neutral passenger mutations, whereas the small subset that confer a selective growth advantage and promote tumorigenesis are called _____.",
+      "wordHint": "1–3 words",
+      "answer": "driver mutations",
+      "acceptedAnswers": [
+        "driver mutations",
+        "drivers",
+        "driver variants",
+        "oncogenic drivers",
+        "cancer drivers"
+      ],
+      "requiredKeywords": [
+        "driver"
+      ],
+      "hint": "What term contrasts with 'passenger mutations' for positively selected cancer-causing alterations?",
+      "explanation": "Cancer genomics distinguishes positively selected driver mutations (which confer a clonal growth/survival advantage) from abundant neutral passenger mutations that simply hitchhike during clonal expansion."
     }
   ]
 }

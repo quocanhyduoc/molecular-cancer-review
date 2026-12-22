@@ -61,6 +61,64 @@ VALID_EXAM_QUESTION_TYPES = {
     "true-false",
 }
 LINDROTH_MODULE_ORDERS = {1, 2, 3, 6}
+REVISION_FOCUS_MODULES = {"m2", "m5", "m8", "m9"}
+
+PROFESSOR_SERIES: list[dict[str, Any]] = [
+    {
+        "id": "series-lindroth",
+        "professor": "Prof. Anders Lindroth",
+        "shortName": "Prof. Anders Lindroth",
+        "subtitle": "Molecular Biology, Genetics, Chromosomes & Cancer Genomics",
+        "moduleIds": ["m1", "m2", "m3", "m6"],
+        "revisionFocusModules": ["m2"],
+        "accentColor": "#1d4ed8",
+    },
+    {
+        "id": "series-yslee",
+        "professor": "Prof. Yong Sun Lee",
+        "shortName": "Prof. Yong Sun Lee",
+        "subtitle": "Central Dogma, Gene Regulation & Non-Coding RNA",
+        "moduleIds": ["m4"],
+        "revisionFocusModules": [],
+        "accentColor": "#0f766e",
+    },
+    {
+        "id": "series-kylee",
+        "professor": "Prof. Kyung Yong Lee",
+        "shortName": "Prof. Kyung Yong Lee",
+        "subtitle": "Genomic Instability & DNA Damage Response",
+        "moduleIds": ["m5"],
+        "revisionFocusModules": ["m5"],
+        "accentColor": "#b45309",
+    },
+    {
+        "id": "series-gwak",
+        "professor": "Prof. Ho-Shin Gwak",
+        "shortName": "Prof. Ho-Shin Gwak",
+        "subtitle": "Cell Cycle Radio-Sensitivity & p53–Mdm2 Regulation",
+        "moduleIds": ["m9"],
+        "revisionFocusModules": ["m9"],
+        "accentColor": "#be123c",
+    },
+    {
+        "id": "series-wjlee",
+        "professor": "Prof. WonJae Lee",
+        "shortName": "Prof. WonJae Lee",
+        "subtitle": "Cancer Progression, Metastasis & Immune Paradigm",
+        "moduleIds": ["m7"],
+        "revisionFocusModules": [],
+        "accentColor": "#7c3aed",
+    },
+    {
+        "id": "series-ywkim",
+        "professor": "Prof. Youngwook Kim",
+        "shortName": "Prof. Youngwook Kim",
+        "subtitle": "Molecular Target Therapy: Rational Drug Design (CML & BCR-ABL)",
+        "moduleIds": ["m8"],
+        "revisionFocusModules": ["m8"],
+        "accentColor": "#0369a1",
+    },
+]
 
 
 def esc(val: Any) -> str:
@@ -458,14 +516,16 @@ def _assign_high_yield_tags(mod: dict[str, Any]) -> None:
             kps[idx]["highYield"] = True
 
 
-def validate_modules(modules: list[dict[str, Any]], expected_count: int = 8) -> list[str]:
+def validate_modules(modules: list[dict[str, Any]], expected_count: int | None = None) -> list[str]:
     """Return a list of validation errors across all normalized modules."""
     errors: list[str] = []
 
-    if len(modules) != expected_count:
+    if expected_count is not None and len(modules) != expected_count:
         errors.append(
             f"Expected {expected_count} module JSON files in {DATA_DIR}, found {len(modules)}."
         )
+    elif not modules:
+        errors.append(f"No module*.json files found in {DATA_DIR}.")
 
     seen_ids: set[str] = set()
     seen_orders: set[int] = set()
@@ -655,7 +715,7 @@ def load_modules() -> list[dict[str, Any]]:
 
 
 def _infer_exam_order(raw: dict[str, Any], path: Path) -> int:
-    """Infer integer module order (1..8) from exam bank JSON or filename."""
+    """Infer integer module order (1..9+) from exam bank JSON or filename."""
     for key in ("moduleOrder", "order"):
         val = raw.get(key)
         if isinstance(val, int) and not isinstance(val, bool):
@@ -691,6 +751,7 @@ def normalize_exam_bank(raw: dict[str, Any], path: Path) -> dict[str, Any]:
             "type": q_type,
             "prompt": prompt,
             "explanation": explanation,
+            "revisionFocus": bool(q.get("revisionFocus", False)),
         }
         if q.get("slideRef") or q.get("slide"):
             item["slideRef"] = str(q.get("slideRef") or q.get("slide")).strip()
@@ -918,6 +979,8 @@ def write_bundle_js(modules: list[dict[str, Any]], exam_banks: list[dict[str, An
         "courseCode": "SC5001",
         "courseTitle": "SC5001 Molecular & Cellular Approaches to Human Cancer",
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "professorSeries": PROFESSOR_SERIES,
+        "revisionFocusModules": sorted(REVISION_FOCUS_MODULES),
         "modules": modules,
         "examBank": clean_banks,
     }
@@ -943,15 +1006,68 @@ def render_pdf_html(modules: list[dict[str, Any]]) -> Path:
     total_mcq = sum(len(m["mcq"]) for m in modules)
     total_fc = sum(len(m["flashcards"]) for m in modules)
 
-    roadmap_html = "".join(
-        f"""
-        <div class="roadmap-item" style="border-left-color: {esc(m['themeColor'])};">
-          <div class="roadmap-meta">Module {esc(m['order'])} &middot; {esc(m['week'])}</div>
-          <div class="roadmap-title">{esc(m['shortTitle'])}</div>
-          <div class="roadmap-prof">{esc(m['professor'])}</div>
-        </div>"""
-        for m in modules
-    )
+    mod_by_id = {m["id"]: m for m in modules}
+    assigned_ids: set[str] = set()
+    roadmap_series_parts: list[str] = []
+
+    for series in PROFESSOR_SERIES:
+        series_mods = [mod_by_id[mid] for mid in series["moduleIds"] if mid in mod_by_id]
+        if not series_mods:
+            continue
+        assigned_ids.update(m["id"] for m in series_mods)
+        mod_rows = []
+        for m in series_mods:
+            rev_badge = (
+                '<span class="rev-focus-badge">&#9733; 23 Dec Focus</span>'
+                if m["id"] in REVISION_FOCUS_MODULES
+                else ""
+            )
+            mod_rows.append(
+                f"""
+                <div class="roadmap-mod-row" style="border-left-color: {esc(m['themeColor'])};">
+                  <div class="roadmap-meta">Module {esc(m['order'])} &middot; {esc(m['week'])} {rev_badge}</div>
+                  <div class="roadmap-title">{esc(m['shortTitle'])}</div>
+                </div>"""
+            )
+        roadmap_series_parts.append(
+            f"""
+            <div class="roadmap-series-card" style="border-top-color: {esc(series['accentColor'])};">
+              <div class="roadmap-series-head">
+                <div class="roadmap-series-prof">{esc(series['professor'])}</div>
+                <div class="roadmap-series-sub">{esc(series['subtitle'])}</div>
+              </div>
+              <div class="roadmap-series-mods">{''.join(mod_rows)}</div>
+            </div>"""
+        )
+
+    leftover_mods = [m for m in modules if m["id"] not in assigned_ids]
+    if leftover_mods:
+        mod_rows = []
+        for m in leftover_mods:
+            rev_badge = (
+                '<span class="rev-focus-badge">&#9733; 23 Dec Focus</span>'
+                if m["id"] in REVISION_FOCUS_MODULES
+                else ""
+            )
+            mod_rows.append(
+                f"""
+                <div class="roadmap-mod-row" style="border-left-color: {esc(m['themeColor'])};">
+                  <div class="roadmap-meta">Module {esc(m['order'])} &middot; {esc(m['week'])} {rev_badge}</div>
+                  <div class="roadmap-title">{esc(m['shortTitle'])}</div>
+                </div>"""
+            )
+        roadmap_series_parts.append(
+            f"""
+            <div class="roadmap-series-card" style="border-top-color: #475569;">
+              <div class="roadmap-series-head">
+                <div class="roadmap-series-prof">Additional Modules</div>
+                <div class="roadmap-series-sub">Supplemental Course Lectures</div>
+              </div>
+              <div class="roadmap-series-mods">{''.join(mod_rows)}</div>
+            </div>"""
+        )
+
+    roadmap_html = "".join(roadmap_series_parts)
 
     toc_rows = "".join(
         f"""
@@ -1296,33 +1412,79 @@ def render_pdf_html(modules: list[dict[str, Any]]) -> Path:
     .roadmap-grid {{
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 8pt;
+      gap: 7pt;
     }}
 
-    .roadmap-item {{
-      border: 1px solid #e2e8f0;
-      border-left-width: 4px;
+    .roadmap-series-card {{
+      border: 1px solid #cbd5e1;
+      border-top-width: 3.5px;
       border-radius: 5px;
-      padding: 7pt 9pt;
+      padding: 6pt 8pt;
       background: #fcfdff;
+      break-inside: avoid;
+    }}
+
+    .roadmap-series-head {{
+      margin-bottom: 4pt;
+      padding-bottom: 3pt;
+      border-bottom: 0.5pt solid #e2e8f0;
+    }}
+
+    .roadmap-series-prof {{
+      font-size: 8.8pt;
+      font-weight: 700;
+      color: #0f172a;
+    }}
+
+    .roadmap-series-sub {{
+      font-size: 7.4pt;
+      color: #64748b;
+      line-height: 1.25;
+    }}
+
+    .roadmap-series-mods {{
+      display: flex;
+      flex-direction: column;
+      gap: 3.5pt;
+    }}
+
+    .roadmap-mod-row {{
+      border-left: 3px solid #1d4ed8;
+      padding: 2pt 5pt;
+      background: #f8fafc;
+      border-radius: 3px;
     }}
 
     .roadmap-meta {{
-      font-size: 7.8pt;
+      font-size: 7.3pt;
       font-weight: 700;
       color: #475569;
       text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4pt;
     }}
 
     .roadmap-title {{
-      font-size: 9.5pt;
-      font-weight: 700;
-      margin: 2pt 0;
+      font-size: 8.5pt;
+      font-weight: 600;
+      margin-top: 1pt;
+      color: #0f172a;
+      line-height: 1.25;
     }}
 
-    .roadmap-prof {{
-      font-size: 8.1pt;
-      color: #64748b;
+    .rev-focus-badge {{
+      display: inline-block;
+      font-size: 6.6pt;
+      font-weight: 800;
+      background: #fef3c7;
+      color: #92400e;
+      border: 0.6pt solid #f59e0b;
+      border-radius: 999px;
+      padding: 0.5pt 4.5pt;
+      text-transform: none;
+      letter-spacing: 0.01em;
     }}
 
     .cover-footer {{
@@ -1722,7 +1884,7 @@ def render_pdf_html(modules: list[dict[str, Any]]) -> Path:
         <div class="stat-box"><div class="stat-num">{total_fc}</div><div class="stat-lbl">EN/VI Terms</div></div>
       </div>
 
-      <h3 style="font-size: 11.5pt; margin-bottom: 6pt;">Course Logical Roadmap (Weeks 1&ndash;15)</h3>
+      <h3 style="font-size: 11pt; margin-bottom: 6pt;">Course Logical Roadmap &mdash; {len(modules)} Modules Across {len(PROFESSOR_SERIES)} Professor Series</h3>
       <div class="roadmap-grid">
         {roadmap_html}
       </div>
@@ -1824,8 +1986,8 @@ def main() -> int:
     parser.add_argument(
         "--expected-modules",
         type=int,
-        default=8,
-        help="Expected number of module JSON files (default: 8).",
+        default=None,
+        help="Optional exact number of module JSON files to enforce (default: accept all discovered).",
     )
     args = parser.parse_args()
 

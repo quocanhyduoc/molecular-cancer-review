@@ -92,7 +92,8 @@
         "insulator|boundar"
       ],
       "hint": "Name the DNA sequence elements that stop heterochromatin from spreading into neighboring active chromatin.",
-      "explanation": "Slide 19 explains that H3K9 methyltransferase methylates H3K9 (H3K9me3), recruiting HP1 oligomers to condense chromatin and spread heterochromatin until it is blocked by insulators (boundary elements)."
+      "explanation": "Slide 19 explains that H3K9 methyltransferase methylates H3K9 (H3K9me3), recruiting HP1 oligomers to condense chromatin and spread heterochromatin until it is blocked by insulators (boundary elements).",
+      "revisionFocus": true
     },
     {
       "id": "m3-ex-04",
@@ -117,7 +118,8 @@
         "first exon|exon 1|exon1|reading frame|arf"
       ],
       "hint": "Think about how CDKN2A splices Exon 1-alpha or Exon 1-beta into shared downstream exons.",
-      "explanation": "Slides 22 and 23 show that CDKN2A uses two alternative first exons (Exon 1-alpha and Exon 1-beta) spliced in alternative open reading frames (ARF) to produce p16INK4A (RB pathway) and p14ARF (p53 pathway)."
+      "explanation": "Slides 22 and 23 show that CDKN2A uses two alternative first exons (Exon 1-alpha and Exon 1-beta) spliced in alternative open reading frames (ARF) to produce p16INK4A (RB pathway) and p14ARF (p53 pathway).",
+      "revisionFocus": true
     },
     {
       "id": "m3-ex-05",
@@ -188,7 +190,8 @@
         "exonuclease|nuclease|degrad|erosion|digest"
       ],
       "hint": "Recall which class of DNA-degrading enzymes these telomere-binding proteins block.",
-      "explanation": "Slide 43 explains that the G-rich strand's 3' end extends 12–16 nucleotides past the complementary 5' C-rich strand and binds specific proteins that protect chromosome ends from exonucleases."
+      "explanation": "Slide 43 explains that the G-rich strand's 3' end extends 12–16 nucleotides past the complementary 5' C-rich strand and binds specific proteins that protect chromosome ends from exonucleases.",
+      "revisionFocus": true
     },
     {
       "id": "m3-ex-08",
@@ -278,7 +281,8 @@
         "Both p14ARF and p16INK4A act strictly as DNA helicases that unwind replication origins during S phase."
       ],
       "answerIndex": 0,
-      "explanation": "Slide 23 explains that CDKN2A regulates the cell cycle via both p53 and RB: when non-functional, loss of the p14ARF axis (which normally inhibits MDM2 to stabilize p53) turns off stress-response genes, and loss of the p16INK4A axis (which normally inhibits CDK4/6 to keep RB active) lets E2F transcription factors upregulate S-phase genes."
+      "explanation": "Slide 23 explains that CDKN2A regulates the cell cycle via both p53 and RB: when non-functional, loss of the p14ARF axis (which normally inhibits MDM2 to stabilize p53) turns off stress-response genes, and loss of the p16INK4A axis (which normally inhibits CDK4/6 to keep RB active) lets E2F transcription factors upregulate S-phase genes.",
+      "revisionFocus": true
     },
     {
       "id": "m3-ex-13",
@@ -417,7 +421,8 @@
         "bp|base"
       ],
       "hint": "State the exact number of base pairs wrapped twice around each nucleosome core.",
-      "explanation": "Slide 14 specifies that each nucleosome core contains a histone octamer of 2× (H2A, H2B, H3, H4) wrapped twice by 145 bp of genomic DNA, with protruding N-terminal tails receiving P, Me, Ac, and Ub modifications."
+      "explanation": "Slide 14 specifies that each nucleosome core contains a histone octamer of 2× (H2A, H2B, H3, H4) wrapped twice by 145 bp of genomic DNA, with protruding N-terminal tails receiving P, Me, Ac, and Ub modifications.",
+      "revisionFocus": true
     },
     {
       "id": "m3-ex-19",
@@ -474,7 +479,8 @@
       "prompt": "In the DNaseI chromatin accessibility assay, the actively transcribed globin gene in 14-day erythroblasts is digested by DNaseI, whereas the silent globin gene in lymphoblastic leukemia (MSB) cells remains condensed and undigested.",
       "isTrue": true,
       "correction": "",
-      "explanation": "Slide 17 demonstrates that DNaseI cuts DNA only when chromatin is open and accessible: erythroblasts actively express globin (digested), whereas MSB lymphoblastic leukemia cells do not express globin (condensed and undigested)."
+      "explanation": "Slide 17 demonstrates that DNaseI cuts DNA only when chromatin is open and accessible: erythroblasts actively express globin (digested), whereas MSB lymphoblastic leukemia cells do not express globin (condensed and undigested).",
+      "revisionFocus": true
     },
     {
       "id": "m3-ex-23",
@@ -553,7 +559,49 @@
         "template|parental|g-rich|g rich"
       ],
       "hint": "Specify both the polarity (3' vs 5') and which strand (template vs daughter) telomerase directly elongates.",
-      "explanation": "Slides 43–44 highlight a classic exam trap: telomerase does NOT extend the 5' end of the daughter lagging strand directly; instead, its internal RNA template base-pairs with and extends the 3' end of the G-rich lagging-strand template with TTAGGG repeats, providing room for DNA polymerase α-primase to prime new Okazaki fragments."
+      "explanation": "Slides 43–44 highlight a classic exam trap: telomerase does NOT extend the 5' end of the daughter lagging strand directly; instead, its internal RNA template base-pairs with and extends the 3' end of the G-rich lagging-strand template with TTAGGG repeats, providing room for DNA polymerase α-primase to prime new Okazaki fragments.",
+      "revisionFocus": true
+    },
+    {
+      "id": "m3-ex-27",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s2",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "In eukaryotic chromatin, each nucleosome core particle wraps ~147 bp of DNA around an octamer of core histones (H2A, H2B, H3, H4), while the linker _____ binds entry/exit DNA to promote 30-nm fiber folding.",
+      "wordHint": "1–3 words",
+      "answer": "histone H1",
+      "acceptedAnswers": [
+        "histone H1",
+        "H1",
+        "H1 histone",
+        "linker histone H1"
+      ],
+      "requiredKeywords": [
+        "h1"
+      ],
+      "hint": "Name the fifth histone protein that sits outside the core octamer on linker DNA.",
+      "explanation": "Core histones (two copies each of H2A, H2B, H3, and H4) form the nucleosome core octamer, whereas linker histone H1 binds the linker DNA at the entry/exit site to stabilize higher-order chromatin compaction."
+    },
+    {
+      "id": "m3-ex-28",
+      "type": "fill-phrase",
+      "sectionRef": "m3-s7",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "To solve the end-replication problem at linear chromosome ends, telomerase uses its integral RNA template to extend the 3' G-rich overhang, functioning enzymatically as a _____.",
+      "wordHint": "1–3 words",
+      "answer": "reverse transcriptase",
+      "acceptedAnswers": [
+        "reverse transcriptase",
+        "RNA-dependent DNA polymerase",
+        "ribonucleoprotein reverse transcriptase"
+      ],
+      "requiredKeywords": [
+        "reverse transcriptase|rna dependent dna polymerase"
+      ],
+      "hint": "What class of polymerase synthesizes DNA from an RNA template?",
+      "explanation": "Telomerase is a ribonucleoprotein reverse transcriptase (RNA-dependent DNA polymerase) that copies its built-in RNA template to extend the parental 3' G-rich overhang, enabling lagging-strand completion."
     }
   ]
 }

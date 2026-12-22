@@ -42,7 +42,8 @@
         "transition|mutation|substitution"
       ],
       "hint": "State the specific base-pair substitution (transition mutation) caused when 5mC deaminates to thymine.",
-      "explanation": "Spontaneous deamination turns unmethylated cytosine into uracil (easily excised by UNG), whereas deamination of 5-methylcytosine (5mC) produces thymine directly. Unrepaired G:T mismatches at methylated CpG islands are a major source of C:G to T:A transition mutations."
+      "explanation": "Spontaneous deamination turns unmethylated cytosine into uracil (easily excised by UNG), whereas deamination of 5-methylcytosine (5mC) produces thymine directly. Unrepaired G:T mismatches at methylated CpG islands are a major source of C:G to T:A transition mutations.",
+      "revisionFocus": true
     },
     {
       "id": "m5-ex-02",
@@ -256,7 +257,8 @@
         "XP patients cannot unhook interstrand crosslinks during S phase causing bone-marrow failure, whereas CS patients lack MGMT direct reversal and accumulate O6-methylguanine adducts in UV-exposed skin."
       ],
       "answerIndex": 1,
-      "explanation": "XP (defects in XPA–XPG) leaves UV-induced photoproducts unrepaired across the genome, leading to mutations and extreme early skin/eye cancer risk. CS (mostly CSA/ERCC8 or CSB/ERCC6 defects) disables TC-NER; persistent transcription-blocking lesions stall RNA Pol II, triggering cell death, severe growth failure, neurodevelopmental delay, and progeroid features without strong skin-cancer predisposition."
+      "explanation": "XP (defects in XPA–XPG) leaves UV-induced photoproducts unrepaired across the genome, leading to mutations and extreme early skin/eye cancer risk. CS (mostly CSA/ERCC8 or CSB/ERCC6 defects) disables TC-NER; persistent transcription-blocking lesions stall RNA Pol II, triggering cell death, severe growth failure, neurodevelopmental delay, and progeroid features without strong skin-cancer predisposition.",
+      "revisionFocus": true
     },
     {
       "id": "m5-ex-12",
@@ -411,7 +413,8 @@
         "auto-paryl|autoparyl|auto paryl|self-paryl|self paryl|paryl|par chain|adp ribosyl"
       ],
       "hint": "Name the NAD+-dependent attachment of negatively charged PAR chains onto PARP1 itself.",
-      "explanation": "In its normal catalytic cycle, PARP1 binds a DNA break and uses NAD+ to synthesize negatively charged PAR chains onto repair targets and itself (auto-PARylation). Electrostatic repulsion releases PARP1 from DNA; PARP inhibitors block auto-PARylation and trap PARP1 on DNA."
+      "explanation": "In its normal catalytic cycle, PARP1 binds a DNA break and uses NAD+ to synthesize negatively charged PAR chains onto repair targets and itself (auto-PARylation). Electrostatic repulsion releases PARP1 from DNA; PARP inhibitors block auto-PARylation and trap PARP1 on DNA.",
+      "revisionFocus": true
     },
     {
       "id": "m5-ex-19",
@@ -462,7 +465,8 @@
       "prompt": "In bisulfite sequencing for single-nucleotide DNA methylation mapping, sodium bisulfite chemically converts 5-methylcytosine (5mC) into uracil while leaving unmethylated cytosine unchanged.",
       "isTrue": false,
       "correction": "False. Sodium bisulfite chemically converts unmethylated cytosine into uracil, whereas 5-methylcytosine (5mC) is protected from conversion and remains read as cytosine.",
-      "explanation": "Bisulfite sequencing is the gold standard for single-base methylation analysis precisely because bisulfite deaminates unmethylated cytosine to uracil (read as T after PCR), while methylated 5mC is protected and remains C."
+      "explanation": "Bisulfite sequencing is the gold standard for single-base methylation analysis precisely because bisulfite deaminates unmethylated cytosine to uracil (read as T after PCR), while methylated 5mC is protected and remains C.",
+      "revisionFocus": true
     },
     {
       "id": "m5-ex-22",
@@ -487,7 +491,8 @@
         "Cytosine deaminates to hypoxanthine, adenine to uracil, guanine to thymine, and thymine deaminates to xanthine."
       ],
       "answerIndex": 2,
-      "explanation": "Hydrolytic deamination removes an exocyclic amino group: cytosine becomes uracil, adenine becomes hypoxanthine, and guanine becomes xanthine. Thymine lacks an exocyclic amino group and therefore undergoes no deamination (whereas methylated 5-methylcytosine deaminates directly to thymine)."
+      "explanation": "Hydrolytic deamination removes an exocyclic amino group: cytosine becomes uracil, adenine becomes hypoxanthine, and guanine becomes xanthine. Thymine lacks an exocyclic amino group and therefore undergoes no deamination (whereas methylated 5-methylcytosine deaminates directly to thymine).",
+      "revisionFocus": true
     },
     {
       "id": "m5-ex-24",
@@ -554,6 +559,150 @@
       ],
       "hint": "Name the recombinase loaded onto RPA-coated 3' ssDNA by BRCA1–PALB2–BRCA2 to search for sister-chromatid homology.",
       "explanation": "Following MRN/CtIP and EXO1/BLM–DNA2 end resection, RPA coats the 3' ssDNA overhangs. BRCA1–PALB2–BRCA2 then replace RPA with RAD51 to assemble the presynaptic nucleoprotein filament that invades the sister chromatid (forming a D-loop) for error-free HR."
+    },
+    {
+      "id": "m5-ex-27",
+      "type": "figure-fill",
+      "sectionRef": "m5-s1",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_05.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Kyung Yong Lee): Spontaneous deamination of cytosine versus 5-methylcytosine (5mC).",
+      "prompt": "In this 23 Dec revision slide comparing DNA deamination lesions, spontaneous deamination of unmodified cytosine yields uracil (easily removed by BER), whereas deamination of 5-methylcytosine (5mC) directly produces _____.",
+      "wordHint": "1–3 words",
+      "answer": "thymine",
+      "acceptedAnswers": [
+        "thymine",
+        "T",
+        "thymine base",
+        "a thymine",
+        "G:T mismatch",
+        "T:G mismatch"
+      ],
+      "requiredKeywords": [
+        "thymine"
+      ],
+      "hint": "Name the canonical DNA base formed when 5-methylcytosine loses its amino group—turning an epigenetic mark into a C·G → T·A mutation hotspot.",
+      "explanation": "Deamination of unmodified cytosine produces uracil, which is foreign to DNA and efficiently excised by UNG/BER. In contrast, deamination of 5-methylcytosine yields thymine (a normal DNA base), creating a harder-to-repair G:T mismatch that drives C·G → T·A transitions."
+    },
+    {
+      "id": "m5-ex-28",
+      "type": "figure-fill",
+      "sectionRef": "m5-s1",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_06.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Kyung Yong Lee): Bisulfite sequencing — the gold-standard single-nucleotide DNA methylation assay.",
+      "prompt": "In this 23 Dec revision slide illustrating the 'gold standard' single-nucleotide DNA methylation assay (bisulfite sequencing), sodium bisulfite chemically converts unmethylated cytosine into _____, which is subsequently read as thymine (T) after PCR.",
+      "wordHint": "1–3 words",
+      "answer": "uracil",
+      "acceptedAnswers": [
+        "uracil",
+        "U",
+        "uracil base",
+        "a uracil"
+      ],
+      "requiredKeywords": [
+        "uracil"
+      ],
+      "hint": "What base is formed immediately after bisulfite-induced deamination of an unmethylated cytosine?",
+      "explanation": "Bisulfite sequencing converts unmethylated cytosine to uracil (amplified and read as T during PCR), whereas 5-methylcytosine is protected from bisulfite conversion and remains C."
+    },
+    {
+      "id": "m5-ex-29",
+      "type": "single-choice",
+      "sectionRef": "m5-s1",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "In bisulfite sequencing (23 Dec revision slide), a genomic CpG locus has the original sequence 5'-CG-3'. After sodium bisulfite treatment and PCR amplification, what base is read at the cytosine position when the original C is unmethylated versus methylated (5mC)?",
+      "options": [
+        "Unmethylated C is converted to U and read as T; methylated 5mC is protected and remains C.",
+        "Unmethylated C is protected and remains C; methylated 5mC is converted to U and read as T.",
+        "Both unmethylated C and methylated 5mC are converted to U and read as T.",
+        "Unmethylated C is converted to A; methylated 5mC is converted to G."
+      ],
+      "answerIndex": 0,
+      "explanation": "In bisulfite sequencing, sodium bisulfite selectively deaminates unmethylated cytosine into uracil (read as T after PCR), while the 5-methyl group protects 5-methylcytosine so it is still sequenced as C."
+    },
+    {
+      "id": "m5-ex-30",
+      "type": "figure-fill",
+      "sectionRef": "m5-s4",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_07.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Kyung Yong Lee): Master table — 'Repair pathway, when it fails — what happens?'",
+      "prompt": "According to this 23 Dec master repair-failure table ('Repair pathway, when it fails — what happens?'), hereditary defects in Mismatch Repair (MMR) cause microsatellite instability (MSI) and _____.",
+      "wordHint": "1–3 words",
+      "answer": "Lynch syndrome",
+      "acceptedAnswers": [
+        "Lynch syndrome",
+        "HNPCC",
+        "Lynch",
+        "Lynch syndrome / MSI",
+        "hereditary nonpolyposis colorectal cancer"
+      ],
+      "requiredKeywords": [
+        "lynch|hnpcc"
+      ],
+      "hint": "Name the hereditary colorectal/endometrial cancer predisposition syndrome linked to MMR deficiency.",
+      "explanation": "The 23 Dec master repair-failure table directly pairs Mismatch Repair (MMR) failure with Lynch syndrome and microsatellite instability (MSI)."
+    },
+    {
+      "id": "m5-ex-31",
+      "type": "matching",
+      "sectionRef": "m5-s5",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "Match each DNA repair pathway from the 23 Dec master revision table ('Repair pathway, when it fails — what happens?') on the left with its clinical consequence or therapeutic significance on the right.",
+      "pairs": [
+        {
+          "left": "Base Excision Repair (BER)",
+          "right": "MUTYH-associated polyposis (MAP)"
+        },
+        {
+          "left": "Direct reversal (MGMT)",
+          "right": "Temozolomide (TMZ) clinical response"
+        },
+        {
+          "left": "SSB repair (PARP1 / XRCC1 / Lig3)",
+          "right": "PARP inhibitor synthetic lethality target"
+        },
+        {
+          "left": "Nucleotide Excision Repair (NER)",
+          "right": "Xeroderma pigmentosum (XP) / Cockayne syndrome"
+        },
+        {
+          "left": "Translesion Synthesis (TLS / POLH)",
+          "right": "Xeroderma pigmentosum variant (XP-V)"
+        },
+        {
+          "left": "Fanconi Anemia (FA) pathway",
+          "right": "Fanconi anemia (ICL repair failure)"
+        }
+      ],
+      "explanation": "The 23 Dec master table summarizes clinical failure of every repair pathway: BER → MUTYH polyposis; MGMT → TMZ response; SSB repair (PARP1/XRCC1/Lig3) → PARP inhibitor target; NER → XP / Cockayne syndrome; MMR → Lynch syndrome / MSI; TLS (POLH) → XP variant; FA → Fanconi anemia; DSB (HR/NHEJ) → HBOC (BRCA1/2), A-T."
+    },
+    {
+      "id": "m5-ex-32",
+      "type": "fill-phrase",
+      "sectionRef": "m5-s5",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "In the 23 Dec master repair-failure table, loss of Homologous Recombination (BRCA1/2) causes Hereditary Breast and Ovarian Cancer (HBOC), while loss of the DSB sensor kinase ATM causes _____.",
+      "wordHint": "1–3 words",
+      "answer": "ataxia-telangiectasia",
+      "acceptedAnswers": [
+        "ataxia-telangiectasia",
+        "ataxia telangiectasia",
+        "A-T",
+        "AT"
+      ],
+      "requiredKeywords": [
+        "ataxia"
+      ],
+      "hint": "Name the autosomal recessive radiosensitivity syndrome abbreviated A-T.",
+      "explanation": "In the 23 Dec master table, DSB repair/response failure leads to HBOC (BRCA1/2) and Ataxia-Telangiectasia (A-T, caused by ATM mutations)."
     }
   ]
 }

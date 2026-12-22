@@ -74,7 +74,7 @@
         <div class="sidebar-progress">
           <div class="sidebar-progress-head">
             <span>Course Progress</span>
-            <span id="sidebarProgressText">0 / 8</span>
+            <span id="sidebarProgressText">0 / 9</span>
           </div>
           <div class="progress-bar">
             <div id="sidebarProgressFill" class="progress-fill" style="width: 0%"></div>
@@ -110,7 +110,7 @@
               <h2>From Molecular Foundations to Rational Targeted Therapy</h2>
             </div>
             <p class="roadmap-subtitle">
-              Follow the logical arc across all 8 modules—click any stage to jump directly to its notes.
+              Follow the logical arc across all 9 modules grouped by 6 professor series—click any stage to jump directly to its notes.
             </p>
           </div>
           <div id="roadmapTrack" class="roadmap-track"></div>
@@ -344,6 +344,25 @@
         </div>
 
         <div class="toolbar-card exam-toolbar-card">
+          <div class="exam-revision-bar">
+            <button
+              id="exam-revision-only"
+              type="button"
+              class="btn-revision-toggle"
+              aria-pressed="false"
+            >
+              <span class="rev-star" aria-hidden="true">★</span>
+              <span>23 Dec Final Exam Focus Only</span>
+              <span id="examRevisionCount" class="rev-count-pill">(0)</span>
+            </button>
+            <span class="exam-revision-hint">Filters to ★ 23 Dec high-priority questions (M2 · M5 · M8 · M9)</span>
+          </div>
+
+          <div class="exam-filter-block">
+            <span class="exam-filter-label">Professor Series</span>
+            <div class="filter-pills" id="examSeriesFilter"></div>
+          </div>
+
           <div class="exam-filter-block">
             <span class="exam-filter-label">Module Scope</span>
             <div class="filter-pills" id="examModuleFilter"></div>
@@ -353,7 +372,7 @@
             <span class="exam-filter-label">Question Format</span>
             <div class="filter-pills" id="examTypeFilter">
               <button type="button" class="pill-btn is-active" data-exam-type="all">All Types</button>
-              <button type="button" class="pill-btn" data-exam-type="fill-phrase">Fill 3–5 Words</button>
+              <button type="button" class="pill-btn" data-exam-type="fill-phrase">Fill Phrase</button>
               <button type="button" class="pill-btn" data-exam-type="multi-select">Multi-Select (MCQ)</button>
               <button type="button" class="pill-btn" data-exam-type="single-choice">Single Choice</button>
               <button type="button" class="pill-btn" data-exam-type="matching">Matching</button>

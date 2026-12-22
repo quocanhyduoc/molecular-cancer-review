@@ -1,0 +1,692 @@
+{
+  "id": "m9",
+  "order": 9,
+  "week": "Week 13 (Cell Cycle)",
+  "title": "9. Cell Cycle Radio-Sensitivity & p53–Mdm2 Regulation",
+  "shortTitle": "Cell Cycle & p53",
+  "professor": "Prof. Ho-Shin Gwak",
+  "sourceFile": "Revision_final exam_23Dec26.docx (Prof. Ho-Shin Gwak)",
+  "themeColor": "#ea580c",
+  "overview": "This high-priority final-exam revision module covers Prof. Ho-Shin Gwak's core lecture concepts on cell cycle radio-sensitivity and p53–Mdm2 tumor suppressor regulation. First, you will learn how ionizing radiation survival varies across the cell cycle—peaking in resistance during late S phase and early G1 while becoming maximally sensitive in M and G2 phases—and how G1 and G2/M checkpoints protect cells while they 'check it up.' Next, you will examine why wild-type p53 is kept at a steady-low level through high synthesis and rapid degradation (T1/2 = 20 minutes in cycloheximide experiments) so it remains 'ready-to-rise,' and how to interpret p53, p21, and Mdm2 immunohistochemistry (IHC) to distinguish wild-type (Case 1) from mutant p53 (Case 2). Finally, you will master the p53–Mdm2 regulatory loop and classify five molecular markers into active/functional versus inactive/suppressed p53 status.",
+  "bigPictureFlow": [
+    "Ionizing radiation sensitivity depends on cell cycle position: cells are most radio-sensitive in M and G2 phases ('on action') and most radio-resistant in late S phase and early G1 ('checkin'-it-up').",
+    "DNA damage triggers G1 arrest and G2/M arrest checkpoints so cells can pause and repair lesions before committing to DNA replication or mitosis.",
+    "In normal unstressed cells, wild-type p53 is maintained at a barely detectable, steady-low level via continuous high synthesis balanced by rapid Mdm2-mediated degradation (short T1/2 of 20 min in cycloheximide assays).",
+    "This 'ready-to-rise' design allows stress-induced p53 phosphorylation to block Mdm2 binding immediately, stabilizing nuclear p53 so it transactivates p21 for G1 arrest.",
+    "On tumor IHC, wild-type p53 (Case 1) shows barely detectable p53 with positive nuclear p21, whereas missense mutant p53 (Case 2) shows strong nuclear p53 accumulation with absent p21 because the mutant protein is stabilized yet transcriptionally dead.",
+    "Evaluating p53 pathway status separates active markers (p53 nuclear localization, phosphorylation of p53) from inactive/suppressed markers (p53 mutation, lack of p21 nuclear expression, Mdm2 overexpression)."
+  ],
+  "sections": [
+    {
+      "id": "m9-s1",
+      "heading": "Cell Cycle Checkpoints & Radio-Sensitivity",
+      "slideRange": "Slide 8",
+      "summary": "A cell's survival after ionizing radiation changes dramatically as it progresses through M, G1, S, and G2 phases. Cells are most vulnerable to radiation killing around M phase and in G2 phase (which is about as sensitive as M), whereas radio-resistance is greatest in the latter part of S phase. In cells with a longer G1 phase, an early resistant window is followed by a more sensitive period near the G1/S border. Prof. Gwak summarizes this principle memorably: 'Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action.'",
+      "keyPoints": [
+        {
+          "label": "Most Radio-Sensitive Phases (M and G2)",
+          "detail": "Cells are most sensitive to ionizing radiation around M phase, and G2 phase is approximately as radio-sensitive as M phase because condensed or preparing chromosomes have minimal time for error-free repair before division.",
+          "highYield": true
+        },
+        {
+          "label": "Most Radio-Resistant Phase (Late S Phase)",
+          "detail": "Radio-resistance is usually greatest in the latter part of S phase, when sister chromatids are available as templates for homologous recombination repair and DNA synthesis is nearly complete.",
+          "highYield": true
+        },
+        {
+          "label": "Biphasic Response in Longer G1 Phases",
+          "detail": "For cells with longer G1 phases, early G1 shows relative radio-resistance, which is then followed by a radio-sensitive period approaching the G1/S boundary.",
+          "highYield": true
+        },
+        {
+          "label": "G1 Arrest and G2/M Arrest Checkpoints",
+          "detail": "Radiation-induced DNA damage activates two major cell cycle checkpoints shown on the survival curve: G1 arrest (blocking entry into S phase, dependent on intact p53–p21) and G2/M arrest (blocking entry into mitosis).",
+          "highYield": true
+        },
+        {
+          "label": "DNA Content per Nucleus (2C to 4C)",
+          "detail": "Cellular DNA content remains 2C during G1, increases across S phase to 4C, stays at 4C throughout G2, and drops back to 2C upon completion of M phase.",
+          "highYield": false
+        },
+        {
+          "label": "Prof. Gwak's Core Radiobiology Principle",
+          "detail": "'Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action'—cells survive radiation best while checking and repairing DNA (early G1, late S) and die most easily when actively executing division (G2/M).",
+          "highYield": true
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "Cell Cycle Phases, DNA Content, and Radio-Sensitivity (Slide 8)",
+          "headers": [
+            "Cell Cycle Phase",
+            "DNA Content",
+            "Radio-Sensitivity Level",
+            "Checkpoint / Biological State"
+          ],
+          "rows": [
+            [
+              "M phase (Mitosis)",
+              "4C → 2C",
+              "Most radio-sensitive",
+              "'On action' — active chromosome segregation; minimal repair window"
+            ],
+            [
+              "Early G1 (in longer G1)",
+              "2C",
+              "Relatively radio-resistant",
+              "'Checkin'-it-up' — early gap phase prior to S-phase commitment"
+            ],
+            [
+              "Late G1 (near G1/S)",
+              "2C",
+              "Radio-sensitive period",
+              "G1 arrest checkpoint (yellow arrow) prevents damaged DNA from entering S"
+            ],
+            [
+              "Late S phase",
+              "2C → 4C",
+              "Most radio-resistant",
+              "Peak cell survival; sister chromatids support high-fidelity DNA repair"
+            ],
+            [
+              "G2 phase",
+              "4C",
+              "About as sensitive as M",
+              "G2/M arrest checkpoint (red arrow) guards entry into mitosis ('on action')"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m9/slide_08.jpg",
+          "caption": "Radio-sensitivity according to cell cycle phase (Prof. Ho-Shin Gwak, Slide 8): survival curve across M, G1, S, and G2 showing G1 arrest (yellow arrow), G2/M arrest (red arrow), DNA content (2C–4C), and the rule 'Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action.'",
+          "slide": 8
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Top 2 Extremes of Cell Cycle Radio-Sensitivity",
+          "content": "Memorize both ends of the survival curve: M phase and G2 phase are the MOST radio-sensitive (G2 is about as sensitive as M), whereas the latter part of S phase (late S) is the MOST radio-resistant."
+        },
+        {
+          "type": "trap",
+          "title": "Do Not Treat All of G1 as Uniformly Resistant",
+          "content": "In cells with longer G1 phases, only EARLY G1 is resistant; it is followed by a SENSITIVE period approaching the G1/S transition where G1 arrest occurs."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Radiotherapy Fractionation & p53-Deficient Tumors",
+          "content": "Because tumor cells in late S phase resist radiation while G2/M cells are killed efficiently, fractionated radiotherapy allows surviving cells to redistribute into sensitive G2/M phases. Tumors with mutant p53 lose G1 arrest and rely heavily on the G2/M checkpoint."
+        }
+      ]
+    },
+    {
+      "id": "m9-s2",
+      "heading": "p53 Short Half-Life & IHC Interpretation (Case 1 vs. Case 2)",
+      "slideRange": "Slide 9",
+      "summary": "In normal unstressed cells, wild-type p53 protein is barely detectable because it has a very short half-life of approximately 20 minutes, as demonstrated by cycloheximide chase experiments. Rather than shutting off p53 gene expression, the cell maintains a steady-low level via continuous high synthesis paired with rapid degradation—keeping p53 'ready-to-rise' the instant DNA damage occurs. On immunohistochemistry (IHC), this rapid turnover creates a classic diagnostic paradox: wild-type p53 (Case 1) stains weakly or negatively for p53 while expressing nuclear p21, whereas mutant p53 (Case 2) accumulates strongly in the nucleus yet fails to induce p21.",
+      "keyPoints": [
+        {
+          "label": "Steady-Low via High Synthesis & Rapid Degradation",
+          "detail": "In a normal cell, p53 is barely detectable at a steady-low level maintained by continuous high synthesis balanced against rapid degradation, creating a 'ready-to-rise' emergency response.",
+          "highYield": true
+        },
+        {
+          "label": "Short Half-Life (T1/2 = 20 min)",
+          "detail": "Cycloheximide experiments (which block new protein synthesis) demonstrate that wild-type p53 protein has a very short half-life (T1/2) of only 20 minutes.",
+          "highYield": true
+        },
+        {
+          "label": "Why 'Ready-to-Rise' Beats Slow Synthesis",
+          "detail": "Because p53 is already being synthesized at a high rate, inhibiting its degradation upon DNA damage causes immediate protein accumulation without waiting for slow transcriptional induction.",
+          "highYield": true
+        },
+        {
+          "label": "Case 1 IHC Pattern (Wild-Type p53)",
+          "detail": "Case 1 shows barely detectable/negative p53 staining (rapid turnover), POSITIVE brown nuclear p21 staining (confirming intact transcriptional activity), and low baseline Mdm2 staining.",
+          "highYield": true
+        },
+        {
+          "label": "Case 2 IHC Pattern (Mutant p53 — Answer to Q2)",
+          "detail": "Case 2 has a MUTANT p53: it displays strong, diffuse dark-brown nuclear p53 accumulation (prolonged half-life) coupled with NEGATIVE p21 staining (loss of transcriptional activation) and altered Mdm2 expression.",
+          "highYield": true
+        },
+        {
+          "label": "The p53 IHC Accumulation Paradox",
+          "detail": "Missense mutant p53 cannot transactivate Mdm2 (breaking the negative feedback loop) and resists degradation, so the non-functional mutant protein piles up in the nucleus and stains intensely positive on IHC.",
+          "highYield": true
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "IHC Comparison: Wild-Type p53 (Case 1) vs. Mutant p53 (Case 2) (Slide 9)",
+          "headers": [
+            "Feature / IHC Marker",
+            "Case 1 (Wild-Type p53)",
+            "Case 2 (Mutant p53 — Q2 Answer)"
+          ],
+          "rows": [
+            [
+              "p53 IHC staining",
+              "Barely detectable / negative (rapid degradation)",
+              "Strong, diffuse dark-brown nuclear accumulation"
+            ],
+            [
+              "p21 IHC staining",
+              "Positive nuclear staining (functional p53 target)",
+              "Negative / absent (mutant p53 cannot induce p21)"
+            ],
+            [
+              "Mdm2 IHC staining",
+              "Low / baseline expression",
+              "Altered / patchy staining with disrupted feedback"
+            ],
+            [
+              "p53 protein half-life (T1/2)",
+              "Very short (~20 min in cycloheximide assay)",
+              "Markedly prolonged (stabilized, degradation-resistant)"
+            ],
+            [
+              "Functional status",
+              "Active / intact tumor suppressor (G1 arrest works)",
+              "Inactive / loss-of-function mutant p53"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m9/slide_09.jpg",
+          "caption": "p53 short protein lifetime (T1/2 = 20 min by cycloheximide experiment; high synthesis & rapid degradation => 'ready-to-rise') and Q2 IHC panel comparing Case 1 (wild-type: low p53, positive p21) versus Case 2 (mutant p53: strong nuclear p53 accumulation, negative p21).",
+          "slide": 9
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Exact Numbers & Phrase for Slide 9",
+          "content": "Know three exact facts: (1) Wild-type p53 T1/2 = 20 minutes in a cycloheximide experiment; (2) steady-low via 'high synthesis & rapid degradation => ready-to-rise'; and (3) Q2 answer is Case 2 (strong p53+, p21-)."
+        },
+        {
+          "type": "trap",
+          "title": "Strong p53 IHC Staining Does NOT Mean Active p53!",
+          "content": "A classic exam trap is assuming dark-brown p53 staining (Case 2) means active wild-type p53. Always check p21: strong nuclear p53 + absent p21 = stabilized MUTANT p53, whereas low p53 + positive p21 = functional WILD-TYPE p53."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Diagnostic Pathology Use of p53 + p21 IHC",
+          "content": "Pathologists pair p53 and p21 immunostaining in solid tumors (such as gliomas, colorectal, and ovarian cancers) because missense TP53 mutations cause diffuse nuclear overexpression while abolishing downstream p21 expression."
+        }
+      ]
+    },
+    {
+      "id": "m9-s3",
+      "heading": "p53–Mdm2 Regulation & Active vs. Inactive p53 Status",
+      "slideRange": "Slide 10",
+      "summary": "The E3 ubiquitin ligase Mdm2 is the primary negative regulator of p53, binding p53 to inhibit its transcriptional activity, promote nuclear export, and target it for rapid proteasomal degradation. Under cellular stress or DNA damage, kinases phosphorylate p53, which disrupts Mdm2 binding and stabilizes p53 inside the nucleus so it can activate target genes such as p21. Slide 10 directly tests this pathway with a high-yield exam question asking students to 'Choose two that is different P53 status' from five molecular conditions—separating the two markers of active p53 from three markers of inactive p53.",
+      "keyPoints": [
+        {
+          "label": "p53 Nuclear Localization = Active p53 Status",
+          "detail": "Because p53 functions as a DNA-binding transcription factor, p53 nuclear localization is required for and associated with active, functional p53 tumor suppressor signaling.",
+          "highYield": true
+        },
+        {
+          "label": "Phosphorylation of p53 = Active p53 Status",
+          "detail": "DNA-damage kinases (such as ATM, ATR, Chk1, and Chk2) phosphorylate p53, disrupting the p53–Mdm2 interaction, preventing degradation, and activating p53 transcriptional activity.",
+          "highYield": true
+        },
+        {
+          "label": "p53 Mutation = Inactive p53 Status",
+          "detail": "Mutations in TP53 (typically in the DNA-binding domain) abolish wild-type transcriptional activity, causing loss of p53 tumor suppressor function.",
+          "highYield": true
+        },
+        {
+          "label": "Lack of p21 Nuclear Expression = Inactive p53 Status",
+          "detail": "Because p21 (CDKN1A) is a direct transcriptional target of p53, lack of p21 nuclear expression indicates that the p53 pathway is functionally inactive.",
+          "highYield": true
+        },
+        {
+          "label": "Mdm2 Over-Expression = Inactive p53 Status",
+          "detail": "Mdm2 is the E3 ubiquitin ligase that degrades p53 and blocks its transactivation domain; therefore, Mdm2 over-expression suppresses and inactivates even wild-type p53.",
+          "highYield": true
+        },
+        {
+          "label": "Exact Answer to Slide 10 Question",
+          "detail": "In 'Choose two that is different P53 status,' the TWO correct choices are (1) p53 nuclear localization and (2) Phosphorylation of p53—both indicate ACTIVE p53, whereas the other three indicate INACTIVE p53.",
+          "highYield": true
+        }
+      ],
+      "comparisonTables": [
+        {
+          "title": "Classification of Slide 10 Molecular Markers by p53 Functional Status",
+          "headers": [
+            "Slide 10 Molecular Marker",
+            "p53 Functional Status",
+            "Mechanistic Explanation"
+          ],
+          "rows": [
+            [
+              "p53 nuclear localization",
+              "ACTIVE / Functional (Correct Choice #1)",
+              "p53 must reside in the nucleus to bind DNA response elements and transcribe target genes"
+            ],
+            [
+              "Phosphorylation of p53",
+              "ACTIVE / Functional (Correct Choice #2)",
+              "Stress-induced phosphorylation dissociates Mdm2 from p53, stabilizing and activating p53"
+            ],
+            [
+              "p53 mutation",
+              "INACTIVE / Loss-of-function",
+              "Mutant p53 fails to bind wild-type DNA targets and loses tumor suppressor activity"
+            ],
+            [
+              "Lack of p21 nuclear expression",
+              "INACTIVE / Loss-of-function",
+              "Absence of downstream nuclear p21 confirms failure of p53-mediated transactivation"
+            ],
+            [
+              "Mdm2 over-expression",
+              "INACTIVE / Suppressed",
+              "Excess Mdm2 E3 ligase masks p53, exports it, and drives rapid proteasomal degradation"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/m9/slide_10.jpg",
+          "caption": "p53–Mdm2 Regulation exam question (Prof. Ho-Shin Gwak, Slide 10): 'Choose two that is different P53 status' — p53 nuclear localization and Phosphorylation of p53 represent ACTIVE p53, whereas p53 mutation, Lack of p21 nuclear expression, and Mdm2 over-expression represent INACTIVE p53.",
+          "slide": 10
+        }
+      ],
+      "examAlerts": [
+        {
+          "type": "must-know",
+          "title": "Guaranteed High-Yield Slide 10 Pairing",
+          "content": "Memorize the exact 2 vs. 3 split on Slide 10: ACTIVE p53 = 'p53 nuclear localization' + 'Phosphorylation of p53'. INACTIVE p53 = 'p53 mutation' + 'Lack of p21 nuclear expression' + 'Mdm2 over-expression'."
+        },
+        {
+          "type": "trap",
+          "title": "Mdm2 Over-Expression Acts Like a p53 Mutation",
+          "content": "Students sometimes forget that a tumor with wild-type TP53 can still have an INACTIVE p53 pathway if Mdm2 is amplified or overexpressed, because excess Mdm2 continuously degrades wild-type p53."
+        },
+        {
+          "type": "clinical-link",
+          "title": "Targeting the p53–Mdm2 Interface in Wild-Type p53 Tumors",
+          "content": "In cancers driven by Mdm2 amplification/overexpression (such as sarcomas and some glioblastomas) with intact wild-type TP53, small-molecule Mdm2 inhibitors (e.g., Nutlin-3/idasanutlin) block Mdm2 binding to reactivate p53 and restore p21 expression."
+        }
+      ]
+    }
+  ],
+  "fillInTheBlank": [
+    {
+      "id": "m9-fib-1",
+      "sentence": "According to the cell cycle radio-sensitivity curve, cells are most sensitive to ionizing radiation around _____ phase, and G2 phase is about as sensitive.",
+      "blanks": ["M"],
+      "acceptedAnswers": [["M", "M phase", "mitosis", "mitotic"]],
+      "explanation": "Slide 8 explicitly states that cells are most sensitive around M phase and that G2 is about as sensitive as M."
+    },
+    {
+      "id": "m9-fib-2",
+      "sentence": "Across the cell cycle, resistance to ionizing radiation is usually greatest in the _____ phase.",
+      "blanks": ["late S"],
+      "acceptedAnswers": [["late S", "latter part of S", "late S phase", "latter S"]],
+      "explanation": "Slide 8 notes that radio-resistance is usually greatest in the latter part of S phase (late S phase)."
+    },
+    {
+      "id": "m9-fib-3",
+      "sentence": "Prof. Gwak summarizes cell cycle radio-sensitivity with the rule: 'Cells are radio-resistant while checkin'-it-up and become radio-sensitive _____.'",
+      "blanks": ["on action"],
+      "acceptedAnswers": [["on action", "in action"]],
+      "explanation": "Slide 8 quotes: 'Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action,' contrasting checkpoint/repair stages with active division."
+    },
+    {
+      "id": "m9-fib-4",
+      "sentence": "In normal unstressed cells, wild-type p53 has a very short half-life (T1/2) of _____ as measured by a cycloheximide experiment.",
+      "blanks": ["20 min"],
+      "acceptedAnswers": [["20 min", "20 minutes", "20 mins", "twenty minutes"]],
+      "explanation": "Slide 9 states that wild-type p53 has a short T1/2 of 20 min according to the cycloheximide experiment."
+    },
+    {
+      "id": "m9-fib-5",
+      "sentence": "Normal cells keep p53 at a barely detectable, steady-low level via high synthesis and _____, keeping the protein 'ready-to-rise.'",
+      "blanks": ["rapid degradation"],
+      "acceptedAnswers": [["rapid degradation", "fast degradation", "rapid turnover"]],
+      "explanation": "Slide 9 explains that steady-low p53 is maintained by high synthesis & rapid degradation => 'ready-to-rise.'"
+    },
+    {
+      "id": "m9-fib-6",
+      "sentence": "In the Slide 9 IHC panel (Q2), _____ has a mutant p53, as shown by intense nuclear p53 accumulation combined with negative p21 staining.",
+      "blanks": ["Case 2"],
+      "acceptedAnswers": [["Case 2", "case 2", "Case II", "2"]],
+      "explanation": "Case 2 displays strong nuclear p53 accumulation (stabilized mutant protein) and absent p21 staining (loss of transcriptional function), identifying mutant p53."
+    },
+    {
+      "id": "m9-fib-7",
+      "sentence": "In Case 1 (wild-type p53), positive nuclear staining for _____ confirms that p53 is transcriptionally functional despite barely detectable p53 protein levels.",
+      "blanks": ["p21"],
+      "acceptedAnswers": [["p21", "CDKN1A", "p21 protein"]],
+      "explanation": "p21 is the direct downstream transcriptional target of functional wild-type p53, so positive nuclear p21 in Case 1 verifies intact p53 activity."
+    },
+    {
+      "id": "m9-fib-8",
+      "sentence": "Over-expression of _____, the E3 ubiquitin ligase that degrades p53, results in an inactive p53 status similar to a TP53 mutation.",
+      "blanks": ["Mdm2"],
+      "acceptedAnswers": [["Mdm2", "MDM2", "HDM2"]],
+      "explanation": "Slide 10 groups Mdm2 over-expression together with p53 mutation and lack of p21 nuclear expression as indicators of inactive p53 status."
+    }
+  ],
+  "mcq": [
+    {
+      "id": "m9-mcq-1",
+      "question": "Which pairing correctly identifies the MOST radio-sensitive and MOST radio-resistant phases of the cell cycle (Slide 8)?",
+      "options": [
+        "Most sensitive: M and G2 phases; Most resistant: latter part of S phase",
+        "Most sensitive: late S phase; Most resistant: M and G2 phases",
+        "Most sensitive: early G1 phase; Most resistant: G2/M boundary",
+        "Most sensitive: G0 quiescent phase; Most resistant: M phase"
+      ],
+      "answerIndex": 0,
+      "explanation": "Slide 8 shows that cells are most radio-sensitive around M phase (with G2 about as sensitive as M) and most radio-resistant in the latter part of S phase."
+    },
+    {
+      "id": "m9-mcq-2",
+      "question": "How does radio-sensitivity behave in cells that have a longer G1 phase?",
+      "options": [
+        "They remain maximally radio-sensitive throughout the entire G1 phase",
+        "An early radio-resistant period is followed by a radio-sensitive period approaching S phase",
+        "They stay uniformly radio-resistant until the middle of M phase",
+        "They permanently lose the G1 arrest checkpoint and double their DNA to 4C in early G1"
+      ],
+      "answerIndex": 1,
+      "explanation": "Slide 8 specifically states: 'for longer G1 phases, early resistance is followed by sensitive period' near the G1/S border."
+    },
+    {
+      "id": "m9-mcq-3",
+      "question": "What is the biological advantage of maintaining wild-type p53 at a steady-low level via high synthesis and rapid degradation?",
+      "options": [
+        "It prevents p53 from ever entering the nucleus during DNA damage",
+        "It reduces ATP consumption by shutting down p53 mRNA transcription completely",
+        "It keeps p53 'ready-to-rise' immediately as soon as stress blocks its degradation",
+        "It allows mutant p53 to degrade faster than wild-type p53 in normal cells"
+      ],
+      "answerIndex": 2,
+      "explanation": "Because p53 is continuously synthesized at a high rate and rapidly degraded (T1/2 = 20 min), blocking degradation upon DNA damage produces an immediate spike in p53 protein ('ready-to-rise')."
+    },
+    {
+      "id": "m9-mcq-4",
+      "question": "In a cycloheximide experiment measuring protein stability in normal cells, what half-life (T1/2) is observed for wild-type p53?",
+      "options": [
+        "Approximately 20 hours",
+        "Approximately 6 hours",
+        "Approximately 2 minutes",
+        "Approximately 20 minutes"
+      ],
+      "answerIndex": 3,
+      "explanation": "Slide 9 explicitly cites a short T1/2 of 20 min for wild-type p53 according to the cycloheximide experiment."
+    },
+    {
+      "id": "m9-mcq-5",
+      "question": "Why does Case 2 on Slide 9 (mutant p53) show strong dark-brown nuclear p53 staining on IHC while Case 1 (wild-type p53) is barely detectable?",
+      "options": [
+        "Mutant p53 is transcriptionally inactive and stabilized against degradation, causing it to accumulate in the nucleus",
+        "Wild-type p53 cannot enter the nucleus, whereas mutant p53 is actively exported to the cytoplasm",
+        "Mutant p53 strongly induces p21 and Mdm2, which enhances brown IHC staining",
+        "Case 1 cells have completely deleted the TP53 gene and therefore express high levels of p21"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wild-type p53 (Case 1) turns over rapidly (T1/2 = 20 min) so it is barely detectable on IHC while still inducing nuclear p21. Missense mutant p53 (Case 2) is stabilized and accumulates strongly in the nucleus but fails to induce p21."
+    },
+    {
+      "id": "m9-mcq-6",
+      "question": "Which IHC staining profile on Slide 9 confirms a functional, wild-type p53 pathway (Case 1)?",
+      "options": [
+        "Strong diffuse nuclear p53 staining and completely negative p21 staining",
+        "Barely detectable p53 staining combined with positive nuclear p21 staining",
+        "Strong cytoplasmic p53 staining combined with absent p21 and massive Mdm2 overexpression",
+        "Completely negative staining for p53, p21, and Mdm2 after severe DNA damage"
+      ],
+      "answerIndex": 1,
+      "explanation": "Case 1 shows barely detectable p53 (normal rapid turnover) alongside positive brown nuclear p21 staining, confirming intact wild-type p53 transcriptional activity."
+    },
+    {
+      "id": "m9-mcq-7",
+      "question": "In Prof. Gwak's Slide 10 question ('Choose two that is different P53 status'), which pair represents ACTIVE/functional p53 status?",
+      "options": [
+        "p53 mutation and Mdm2 over-expression",
+        "Lack of p21 nuclear expression and p53 mutation",
+        "p53 nuclear localization and phosphorylation of p53",
+        "Mdm2 over-expression and phosphorylation of p53"
+      ],
+      "answerIndex": 2,
+      "explanation": "p53 nuclear localization and phosphorylation of p53 both signify active/functional p53, whereas p53 mutation, lack of p21 nuclear expression, and Mdm2 over-expression signify inactive p53."
+    },
+    {
+      "id": "m9-mcq-8",
+      "question": "How does stress-induced phosphorylation of p53 regulate the p53–Mdm2 interaction?",
+      "options": [
+        "It increases Mdm2 binding so p53 is degraded even faster than 20 minutes",
+        "It permanently traps p53 in the cytoplasm away from the p21 promoter",
+        "It converts wild-type p53 into a missense mutant incapable of binding DNA",
+        "It disrupts Mdm2 binding to p53, stabilizing p53 and activating target gene transcription"
+      ],
+      "answerIndex": 3,
+      "explanation": "Phosphorylation of p53 (e.g., by ATM/ATR/Chk kinases after DNA damage) blocks Mdm2 binding, prevents ubiquitin-proteasome degradation, and activates p53 in the nucleus."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "m9-fc-1",
+      "term": "M and G2 Phase Radio-Sensitivity",
+      "category": "Cell Cycle & Radiation",
+      "en": {
+        "definition": "The two most radio-sensitive phases of the cell cycle; cells are most sensitive around M phase, and G2 is about as sensitive as M.",
+        "example": "Cells in G2/M are 'on action' preparing for or executing division, leaving minimal time to repair radiation-induced DNA breaks."
+      },
+      "vi": {
+        "termVi": "Độ nhạy phóng xạ ở pha M và G2",
+        "definition": "Hai pha nhạy cảm với tia xạ nhất trong chu kỳ tế bào; tế bào nhạy nhất quanh pha M và pha G2 nhạy tương đương pha M.",
+        "example": "Ở pha G2/M, tế bào đang 'hành động' (on action) để phân chia nên ít có thời gian sửa chữa đứt gãy DNA do tia xạ."
+      }
+    },
+    {
+      "id": "m9-fc-2",
+      "term": "Late S Phase Radio-Resistance",
+      "category": "Cell Cycle & Radiation",
+      "en": {
+        "definition": "The cell cycle stage with the highest survival (greatest radio-resistance) after ionizing radiation.",
+        "example": "In the latter part of S phase, duplicated sister chromatids provide templates for high-fidelity homologous recombination repair."
+      },
+      "vi": {
+        "termVi": "Tính kháng phóng xạ ở cuối pha S",
+        "definition": "Giai đoạn trong chu kỳ tế bào có tỷ lệ sống sót cao nhất (kháng tia xạ mạnh nhất) sau chiếu xạ ion hóa.",
+        "example": "Ở phần sau của pha S, các nhiễm sắc tử chị em đã được nhân đôi giúp sửa chữa đứt gãy DNA chính xác bằng tái tổ hợp tương đồng."
+      }
+    },
+    {
+      "id": "m9-fc-3",
+      "term": "Longer G1 Biphasic Radio-Sensitivity",
+      "category": "Cell Cycle & Radiation",
+      "en": {
+        "definition": "In cells with longer G1 phases, an early radio-resistant period is followed by a radio-sensitive period near the G1/S boundary.",
+        "example": "The survival curve drops toward the G1/S transition where the G1 arrest checkpoint operates."
+      },
+      "vi": {
+        "termVi": "Đáp ứng tia xạ hai pha ở G1 kéo dài",
+        "definition": "Ở tế bào có pha G1 dài, giai đoạn đầu G1 kháng tia xạ tương đối, tiếp theo là giai đoạn nhạy cảm gần ranh giới G1/S.",
+        "example": "Đường cong sống sót giảm mạnh về phía chuyển tiếp G1/S nơi điểm kiểm soát ngừng pha G1 hoạt động."
+      }
+    },
+    {
+      "id": "m9-fc-4",
+      "term": "'Checkin'-it-up' vs. 'On Action'",
+      "category": "Cell Cycle & Radiation",
+      "en": {
+        "definition": "Prof. Gwak's summary rule: cells are radio-resistant while checking/repairing DNA (early G1, late S) and become radio-sensitive when actively dividing (G2/M).",
+        "example": "This explains why cell cycle checkpoints (G1 arrest, G2/M arrest) protect cells by delaying entry into 'on action' phases."
+      },
+      "vi": {
+        "termVi": "Quy tắc 'Đang kiểm tra' vs 'Đang hành động'",
+        "definition": "Câu tổng kết của GS. Gwak: tế bào kháng tia xạ khi đang kiểm tra/sửa chữa (đầu G1, cuối S) và trở nên nhạy tia xạ khi đang phân chia (G2/M).",
+        "example": "Quy tắc này giải thích vì sao các điểm kiểm soát G1 và G2/M bảo vệ tế bào bằng cách trì hoãn bước vào pha phân chia."
+      }
+    },
+    {
+      "id": "m9-fc-5",
+      "term": "G1 Arrest & G2/M Arrest",
+      "category": "Cell Cycle & Radiation",
+      "en": {
+        "definition": "The two DNA-damage cell cycle checkpoints highlighted on Slide 8 that halt progression before S phase (G1 arrest) or before mitosis (G2/M arrest).",
+        "example": "p53–p21 is essential for G1 arrest, while p53-mutant tumor cells rely heavily on G2/M arrest to survive radiation."
+      },
+      "vi": {
+        "termVi": "Điểm kiểm soát ngừng G1 và ngừng G2/M",
+        "definition": "Hai điểm kiểm soát tổn thương DNA trên Slide 8 giúp tạm dừng chu kỳ tế bào trước pha S (ngừng G1) hoặc trước nguyên phân (ngừng G2/M).",
+        "example": "Trục p53–p21 thiết yếu cho ngừng G1, trong khi tế bào ung thư đột biến p53 phụ thuộc nhiều vào điểm kiểm soát G2/M."
+      }
+    },
+    {
+      "id": "m9-fc-6",
+      "term": "DNA Content per Nucleus (2C → 4C)",
+      "category": "Cell Cycle & Radiation",
+      "en": {
+        "definition": "Nuclear DNA stays at 2C in G1, doubles across S phase to 4C, remains 4C through G2, and returns to 2C after M phase.",
+        "example": "Flow cytometry uses DNA content (2C vs. 4C) to measure G1 arrest and G2/M arrest after irradiation."
+      },
+      "vi": {
+        "termVi": "Hàm lượng DNA trong nhân (2C → 4C)",
+        "definition": "Hàm lượng DNA giữ mức 2C ở G1, tăng lên 4C trong pha S, duy trì 4C suốt pha G2 và trở về 2C sau khi kết thúc pha M.",
+        "example": "Đo dòng chảy tế bào dựa vào mức DNA (2C hay 4C) để xác định tỷ lệ tế bào bị chặn ở G1 hay G2/M."
+      }
+    },
+    {
+      "id": "m9-fc-7",
+      "term": "p53 'Ready-to-Rise' Steady-Low Mechanism",
+      "category": "p53 Stability",
+      "en": {
+        "definition": "Normal cells keep p53 barely detectable through continuous high synthesis balanced by rapid degradation, allowing instant accumulation upon stress.",
+        "example": "Stopping Mdm2-mediated degradation causes p53 levels to surge within minutes without waiting for new transcription."
+      },
+      "vi": {
+        "termVi": "Cơ chế 'sẵn sàng tăng vọt' (Ready-to-Rise) của p53",
+        "definition": "Tế bào bình thường giữ p53 ở mức thấp ổn định nhờ tổng hợp mạnh liên tục đi kèm phân hủy nhanh, giúp tăng đột ngột ngay khi có stress.",
+        "example": "Chỉ cần chặn quá trình phân hủy do Mdm2, nồng độ p53 lập tức tăng cao mà không cần chờ phiên mã lại từ đầu."
+      }
+    },
+    {
+      "id": "m9-fc-8",
+      "term": "p53 Half-Life (T1/2 = 20 min)",
+      "category": "p53 Stability",
+      "en": {
+        "definition": "The short protein lifetime of wild-type p53 in normal unstressed cells, measured using a cycloheximide chase experiment.",
+        "example": "Cycloheximide halts new protein translation so researchers can observe how rapidly existing wild-type p53 disappears (20 min)."
+      },
+      "vi": {
+        "termVi": "Thời gian bán hủy ngắn của p53 (T1/2 = 20 phút)",
+        "definition": "Thời gian tồn tại rất ngắn của protein p53 kiểu dại trong tế bào bình thường, được xác định bằng thí nghiệm cycloheximide.",
+        "example": "Cycloheximide chặn tổng hợp protein mới, cho thấy p53 kiểu dại bị phân hủy một nửa chỉ sau 20 phút."
+      }
+    },
+    {
+      "id": "m9-fc-9",
+      "term": "Case 1 IHC Profile (Wild-Type p53)",
+      "category": "IHC Interpretation",
+      "en": {
+        "definition": "Barely detectable/negative p53 staining paired with positive nuclear p21 staining and low Mdm2, indicating functional wild-type p53.",
+        "example": "Positive nuclear p21 proves wild-type p53 is active even though p53 itself turns over too fast to stain strongly."
+      },
+      "vi": {
+        "termVi": "Hình ảnh IHC Ca 1 (p53 kiểu dại)",
+        "definition": "Nhuộm p53 âm tính/rất yếu đi kèm p21 dương tính trong nhân và Mdm2 thấp, chứng tỏ p53 kiểu dại hoạt động bình thường.",
+        "example": "p21 dương tính trong nhân xác nhận p53 vẫn kích hoạt phiên mã tốt dù bản thân p53 bị phân hủy quá nhanh để bắt màu đậm."
+      }
+    },
+    {
+      "id": "m9-fc-10",
+      "term": "Case 2 IHC Profile (Mutant p53)",
+      "category": "IHC Interpretation",
+      "en": {
+        "definition": "Strong, diffuse dark-brown nuclear p53 accumulation paired with negative p21 staining, identifying a stabilized loss-of-function mutant p53.",
+        "example": "Case 2 is the answer to Slide 9 Q2 ('Which case has a mutant p53?') because mutant p53 accumulates yet cannot induce p21."
+      },
+      "vi": {
+        "termVi": "Hình ảnh IHC Ca 2 (p53 đột biến)",
+        "definition": "Tích tụ p53 nâu đậm lan tỏa trong nhân kèm theo mất hoàn toàn biểu hiện p21, đặc trưng cho p53 đột biến mất chức năng.",
+        "example": "Ca 2 là đáp án câu Q2 Slide 9 vì protein p53 đột biến bị ổn định hóa tích tụ trong nhân nhưng không thể hoạt hóa gen p21."
+      }
+    },
+    {
+      "id": "m9-fc-11",
+      "term": "p21 (CDKN1A) Nuclear Expression",
+      "category": "p53–Mdm2 Regulation",
+      "en": {
+        "definition": "A CDK inhibitor directly transcribed by active nuclear p53 to enforce G1 arrest; lack of nuclear p21 signals inactive p53 status.",
+        "example": "Comparing p21 staining resolves the p53 IHC paradox between Case 1 (p21+) and Case 2 (p21-)."
+      },
+      "vi": {
+        "termVi": "Biểu hiện p21 trong nhân",
+        "definition": "Protein ức chế CDK được p53 hoạt động trực tiếp phiên mã để gây ngừng pha G1; thiếu p21 trong nhân chứng tỏ p53 bất hoạt.",
+        "example": "Dựa vào nhuộm p21 giúp phân biệt rõ Ca 1 (p21+, p53 kiểu dại) với Ca 2 (p21-, p53 đột biến)."
+      }
+    },
+    {
+      "id": "m9-fc-12",
+      "term": "p53 Nuclear Localization",
+      "category": "p53–Mdm2 Regulation",
+      "en": {
+        "definition": "Localization of p53 inside the cell nucleus, required for DNA binding and transactivation; one of the two ACTIVE p53 status markers on Slide 10.",
+        "example": "Unlike cytoplasmic sequestration or Mdm2-driven nuclear export, nuclear localization enables p53 to transcribe p21."
+      },
+      "vi": {
+        "termVi": "Định vị p53 trong nhân (p53 nuclear localization)",
+        "definition": "Sự hiện diện của p53 trong nhân tế bào, cần thiết để gắn DNA và phiên mã gen đích; là một trong 2 dấu hiệu p53 HOẠT ĐỘNG ở Slide 10.",
+        "example": "Trái với việc bị xuất ra bào tương để phân hủy, định vị trong nhân cho phép p53 kích hoạt gen p21."
+      }
+    },
+    {
+      "id": "m9-fc-13",
+      "term": "Phosphorylation of p53",
+      "category": "p53–Mdm2 Regulation",
+      "en": {
+        "definition": "Post-translational modification by DNA-damage kinases that blocks Mdm2 binding, stabilizes p53, and activates transcription; the second ACTIVE p53 marker on Slide 10.",
+        "example": "Ionizing radiation triggers ATM/Chk2 phosphorylation of p53, releasing it from Mdm2-mediated degradation."
+      },
+      "vi": {
+        "termVi": "Phosphoryl hóa p53 (Phosphorylation of p53)",
+        "definition": "Biến đổi sau dịch mã bởi các kinase đáp ứng tổn thương DNA giúp tách Mdm2, ổn định và hoạt hóa p53; dấu hiệu p53 HOẠT ĐỘNG thứ hai ở Slide 10.",
+        "example": "Tia xạ kích hoạt ATM/Chk2 phosphoryl hóa p53, ngăn Mdm2 gắn vào và kích hoạt ngừng chu kỳ tế bào."
+      }
+    },
+    {
+      "id": "m9-fc-14",
+      "term": "Mdm2 Over-Expression",
+      "category": "p53–Mdm2 Regulation",
+      "en": {
+        "definition": "Excess expression of the Mdm2 E3 ubiquitin ligase, which binds, exports, and rapidly degrades wild-type p53, producing an INACTIVE p53 status.",
+        "example": "On Slide 10, Mdm2 over-expression belongs in the same inactive-p53 group as p53 mutation and lack of p21 nuclear expression."
+      },
+      "vi": {
+        "termVi": "Biểu hiện quá mức Mdm2 (Mdm2 over-expression)",
+        "definition": "Tăng biểu hiện quá mức E3 ubiquitin ligase Mdm2 khiến p53 kiểu dại bị gắn ubiquitin và phân hủy nhanh, dẫn đến trạng thái p53 BẤT HOẠT.",
+        "example": "Ở Slide 10, biểu hiện quá mức Mdm2 nằm cùng nhóm p53 bất hoạt với đột biến p53 và thiếu biểu hiện p21 trong nhân."
+      }
+    },
+    {
+      "id": "m9-fc-15",
+      "term": "p53–Mdm2 Negative Feedback Loop",
+      "category": "p53–Mdm2 Regulation",
+      "en": {
+        "definition": "Wild-type p53 activates transcription of Mdm2, and Mdm2 protein in turn ubiquitinates and degrades p53 to keep p53 levels tightly controlled.",
+        "example": "Missense mutant p53 fails to induce Mdm2, breaking the negative feedback loop and contributing to nuclear p53 accumulation."
+      },
+      "vi": {
+        "termVi": "Vòng điều hòa ngược âm tính p53–Mdm2",
+        "definition": "p53 kiểu dại kích hoạt phiên mã gen Mdm2, ngược lại protein Mdm2 gắn ubiquitin phân hủy p53 để giữ nồng độ p53 luôn được kiểm soát chặt.",
+        "example": "p53 đột biến không kích hoạt được Mdm2 làm đứt vòng điều hòa ngược này và góp phần gây tích tụ p53 trong nhân."
+      }
+    }
+  ]
+}

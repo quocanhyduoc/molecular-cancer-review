@@ -69,7 +69,8 @@
         "egfr|epidermal growth factor receptor"
       ],
       "hint": "Name the compensatory receptor tyrosine kinase activation that causes primary resistance to BRAF inhibition in colorectal cancer (Slide 19).",
-      "explanation": "The same driver mutation does not guarantee the same clinical outcome. In BRAF V600E colorectal cancer (unlike melanoma), blocking BRAF triggers rapid feedback activation of EGFR, illustrating how lineage differences override simple genomic determinism."
+      "explanation": "The same driver mutation does not guarantee the same clinical outcome. In BRAF V600E colorectal cancer (unlike melanoma), blocking BRAF triggers rapid feedback activation of EGFR, illustrating how lineage differences override simple genomic determinism.",
+      "revisionFocus": true
     },
     {
       "id": "m7-ex-03",
@@ -172,7 +173,8 @@
         "pd-1|pd1"
       ],
       "hint": "State the dysfunctional T-cell fate and the upregulated inhibitory receptor shown on Slide 64.",
-      "explanation": "Normal immune education follows Antigen -> APC -> Activated T cell -> Memory -> Resolution. In cancer, abnormal immune education follows Antigen -> Chronic stimulation -> Exhausted T cell (PD-1 upregulation) -> Persistent immune suppression and Tolerance."
+      "explanation": "Normal immune education follows Antigen -> APC -> Activated T cell -> Memory -> Resolution. In cancer, abnormal immune education follows Antigen -> Chronic stimulation -> Exhausted T cell (PD-1 upregulation) -> Persistent immune suppression and Tolerance.",
+      "revisionFocus": true
     },
     {
       "id": "m7-ex-07",
@@ -277,7 +279,8 @@
         "Hot (immune-inflamed) and cold (immune-desert or immune-excluded) tumors are dynamic phases shifting across space and time, while innate immune cells act as signaling hubs, gatekeepers of immune escape, and determinants of metastasis."
       ],
       "answerIndex": 3,
-      "explanation": "Slides 36–39 explain that hot (immune-inflamed) and cold (immune-desert or immune-excluded) tumors are dynamic phases rather than fixed states, neutrophils and macrophages play dual context-dependent roles, and innate immunity acts as (1) a signaling hub, (2) a gatekeeper of immune escape, and (3) a determinant of tumor progression and metastasis."
+      "explanation": "Slides 36–39 explain that hot (immune-inflamed) and cold (immune-desert or immune-excluded) tumors are dynamic phases rather than fixed states, neutrophils and macrophages play dual context-dependent roles, and innate immunity acts as (1) a signaling hub, (2) a gatekeeper of immune escape, and (3) a determinant of tumor progression and metastasis.",
+      "revisionFocus": true
     },
     {
       "id": "m7-ex-13",
@@ -292,7 +295,8 @@
         "Primary ovarian tumors block IL-8 and G-CSF secretion so that neutrophils remain sequestered in bone marrow, preventing chromatin decondensation and enabling macrophage-mediated tumor clearance."
       ],
       "answerIndex": 1,
-      "explanation": "Omental milky spots (FALCs) contain PNAd+ HEVs through which neutrophils enter in response to ovarian tumor cytokines (IL-8, GROalpha/beta, G-CSF, MCP-1). ROS-driven PAD4 activation releases NETs that trap circulating tumor cells (blocked by PAD4 inhibitors or DNase) and trigger mesothelial CXCL13 -> innate-like B-cell recruitment -> CD22 clustering/ROS/SHP-1-SNO -> IL-10 -> Treg expansion, facilitating implantation."
+      "explanation": "Omental milky spots (FALCs) contain PNAd+ HEVs through which neutrophils enter in response to ovarian tumor cytokines (IL-8, GROalpha/beta, G-CSF, MCP-1). ROS-driven PAD4 activation releases NETs that trap circulating tumor cells (blocked by PAD4 inhibitors or DNase) and trigger mesothelial CXCL13 -> innate-like B-cell recruitment -> CD22 clustering/ROS/SHP-1-SNO -> IL-10 -> Treg expansion, facilitating implantation.",
+      "revisionFocus": true
     },
     {
       "id": "m7-ex-14",
@@ -307,7 +311,8 @@
         "Lowering drug doses converts all cold immune-desert tumors into permanent immune-inflamed tumors by directly blocking PD-1 transcription on exhausted T cells without evolutionary competition."
       ],
       "answerIndex": 0,
-      "explanation": "Slide 66 quotes Robert Gatenby, M.D.: reducing drug doses avoids wiping out drug-sensitive competitors that naturally suppress resistant clones, improving patient quality of life and aiming to turn cancer into a manageable chronic disease."
+      "explanation": "Slide 66 quotes Robert Gatenby, M.D.: reducing drug doses avoids wiping out drug-sensitive competitors that naturally suppress resistant clones, improving patient quality of life and aiming to turn cancer into a manageable chronic disease.",
+      "revisionFocus": true
     },
     {
       "id": "m7-ex-15",
@@ -440,7 +445,8 @@
         "decondens|unfold|relax"
       ],
       "hint": "Name the nuclear structural event shown immediately between histone citrullination and NET release on the left side of Slide 46.",
-      "explanation": "During NETosis, inflammatory stimuli or microbes trigger ROS generation -> PAD4 activation -> conversion of histone Arginine to Citrulline (histone citrullination) -> chromatin decondensation -> release of NETs (DNA + citrullinated histones). Inhibiting PAD4 or degrading NET DNA with DNase blocks NET-mediated entrapment of ovarian cancer cells."
+      "explanation": "During NETosis, inflammatory stimuli or microbes trigger ROS generation -> PAD4 activation -> conversion of histone Arginine to Citrulline (histone citrullination) -> chromatin decondensation -> release of NETs (DNA + citrullinated histones). Inhibiting PAD4 or degrading NET DNA with DNase blocks NET-mediated entrapment of ovarian cancer cells.",
+      "revisionFocus": true
     },
     {
       "id": "m7-ex-20",
@@ -455,7 +461,8 @@
         "Extravasation: Circulating tumor cells arrest in distant capillaries and cross the endothelial barrier (e.g., via ATP/P2Y2 signaling) into the target organ.",
         "Colonization: Disseminated tumor cells undergo mesenchymal-to-epithelial transition (MET) and grow within a permissive pre-metastatic niche conditioned by systemic exosomes and VEGFR1+ bone marrow-derived cells."
       ],
-      "explanation": "Metastasis proceeds in five exact steps where an intrinsic program meets a permissive niche (Slide 30): 1) Invasion -> 2) Intravasation -> 3) Circulation -> 4) Extravasation -> 5) Colonization."
+      "explanation": "Metastasis proceeds in five exact steps where an intrinsic program meets a permissive niche (Slide 30): 1) Invasion -> 2) Intravasation -> 3) Circulation -> 4) Extravasation -> 5) Colonization.",
+      "revisionFocus": true
     },
     {
       "id": "m7-ex-21",
@@ -571,6 +578,48 @@
       ],
       "answerIndex": 2,
       "explanation": "Slide 65 summarizes why cancer is so hard to cure: Intratumoral heterogeneity -> Drug pressure -> Clonal selection -> Resistant expansion. Four barriers—(1) genetic heterogeneity, (2) cellular plasticity (drug-tolerant persisters), (3) spatial protection (drug gradients, hypoxic niche, stromal shielding), and (4) immune adaptation (checkpoint upregulation, T-cell exhaustion)—allow cancer to evolve in real time like a virus."
+    },
+    {
+      "id": "m7-ex-27",
+      "type": "fill-phrase",
+      "sectionRef": "m7-s5",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "In Schreiber's cancer immunoediting framework, the dynamic interaction between tumors and the immune system proceeds through three phases known as the 'three Es': Elimination, Equilibrium, and _____.",
+      "wordHint": "1–3 words",
+      "answer": "Escape",
+      "acceptedAnswers": [
+        "Escape",
+        "immune escape",
+        "tumor escape",
+        "escape phase"
+      ],
+      "requiredKeywords": [
+        "escape"
+      ],
+      "hint": "Name the final 'E' phase when edited tumor variants evade immune control and grow out clinically.",
+      "explanation": "Cancer immunoediting progresses through Elimination (immune destruction), Equilibrium (immune-mediated dormancy/sculpting), and Escape (outgrowth of immune-evasive tumor clones)."
+    },
+    {
+      "id": "m7-ex-28",
+      "type": "fill-phrase",
+      "sectionRef": "m7-s5",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "In Prof. WonJae Lee's studies of ovarian cancer peritoneal metastasis, activated neutrophils extrude web-like DNA–histone chromatin fibers called _____ that trap circulating tumor cells in the omental pre-metastatic niche.",
+      "wordHint": "1–3 words",
+      "answer": "NETs",
+      "acceptedAnswers": [
+        "NETs",
+        "NET",
+        "neutrophil extracellular traps",
+        "extracellular traps"
+      ],
+      "requiredKeywords": [
+        "neutrophil extracellular trap|extracellular trap"
+      ],
+      "hint": "Give the acronym or full name of the PAD4-dependent DNA–histone webs released by neutrophils.",
+      "explanation": "Prof. WonJae Lee's work demonstrates that tumor-derived signals induce neutrophils in the omentum to release Neutrophil Extracellular Traps (NETs), which physically capture ovarian cancer cells and establish the pre-metastatic niche."
     }
   ]
 }

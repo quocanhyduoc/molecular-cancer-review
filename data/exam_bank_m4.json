@@ -137,7 +137,8 @@
         "utr|untranslated"
       ],
       "hint": "Name the regulatory noncoding regions located at both ends of mature mRNA.",
-      "explanation": "Exons are the segments retained after RNA splicing. Because mature mRNA contains both the open reading frame (start codon to stop codon) and the flanking 5' and 3' untranslated regions (UTRs), an exon cannot be equated with a coding sequence alone."
+      "explanation": "Exons are the segments retained after RNA splicing. Because mature mRNA contains both the open reading frame (start codon to stop codon) and the flanking 5' and 3' untranslated regions (UTRs), an exon cannot be equated with a coding sequence alone.",
+      "revisionFocus": true
     },
     {
       "id": "m4-ex-06",
@@ -235,7 +236,8 @@
         "RNA ribose lacks a 3'-OH group needed for phosphodiester linkages; uracil is a double-ring purine unique to eukaryotic chromatin."
       ],
       "answerIndex": 0,
-      "explanation": "Nucleic acids use 5-carbon pentose sugars: ribose (RNA) has a 2'-OH group, whereas deoxyribose (DNA) has a 2'-H. Adenine and guanine are fused double-ring purines, while cytosine, thymine (DNA), and uracil (RNA) are single-ring pyrimidines."
+      "explanation": "Nucleic acids use 5-carbon pentose sugars: ribose (RNA) has a 2'-OH group, whereas deoxyribose (DNA) has a 2'-H. Adenine and guanine are fused double-ring purines, while cytosine, thymine (DNA), and uracil (RNA) are single-ring pyrimidines.",
+      "revisionFocus": true
     },
     {
       "id": "m4-ex-11",
@@ -250,7 +252,8 @@
         "RNA modification excises introns via the spliceosome, whereas RNA editing attaches the 7-methylguanosine 5' cap."
       ],
       "answerIndex": 1,
-      "explanation": "RNA modification attaches chemical groups (e.g., -CH3 methylation guided by snoRNAs on rRNA) without changing the underlying base sequence, whereas RNA editing changes the nucleotide sequence itself after transcription."
+      "explanation": "RNA modification attaches chemical groups (e.g., -CH3 methylation guided by snoRNAs on rRNA) without changing the underlying base sequence, whereas RNA editing changes the nucleotide sequence itself after transcription.",
+      "revisionFocus": true
     },
     {
       "id": "m4-ex-12",
@@ -265,7 +268,8 @@
         "Eukaryotes initiate translation without a start codon by binding the 3' poly(A) tail, and wobble occurs only at stop codons (UAA, UAG, UGA)."
       ],
       "answerIndex": 2,
-      "explanation": "In prokaryotes, the Shine-Dalgarno sequence base-pairs with rRNA to position the ribosome at the start codon; in eukaryotes, the Kozak consensus sequence is recognized directly on mRNA. Wobble base pairing occurs at the 3rd codon position, enabling genetic code redundancy."
+      "explanation": "In prokaryotes, the Shine-Dalgarno sequence base-pairs with rRNA to position the ribosome at the start codon; in eukaryotes, the Kozak consensus sequence is recognized directly on mRNA. Wobble base pairing occurs at the 3rd codon position, enabling genetic code redundancy.",
+      "revisionFocus": true
     },
     {
       "id": "m4-ex-13",
@@ -355,7 +359,8 @@
           "right": "Structural and catalytic non-coding RNA component of ribosomes during translation"
         }
       ],
-      "explanation": "Non-coding RNAs perform specialized cellular roles without being translated into protein: snRNA functions in the spliceosome, snoRNA guides rRNA chemical modification in the nucleolus, miRNA inhibits mRNA translation, siRNA triggers mRNA degradation via RNAi, and rRNA provides structural and catalytic activity in ribosomes."
+      "explanation": "Non-coding RNAs perform specialized cellular roles without being translated into protein: snRNA functions in the spliceosome, snoRNA guides rRNA chemical modification in the nucleolus, miRNA inhibits mRNA translation, siRNA triggers mRNA degradation via RNAi, and rRNA provides structural and catalytic activity in ribosomes.",
+      "revisionFocus": true
     },
     {
       "id": "m4-ex-17",
@@ -407,7 +412,8 @@
         "tail"
       ],
       "hint": "Name the string of adenine nucleotides attached to the 3' end of eukaryotic mRNA.",
-      "explanation": "Before becoming translation-ready mature mRNA, eukaryotic pre-mRNA undergoes three nuclear modifications: addition of a 5' 7-methylguanosine cap, spliceosome-mediated intron removal (joining exons), and addition of a 3' poly(A) tail."
+      "explanation": "Before becoming translation-ready mature mRNA, eukaryotic pre-mRNA undergoes three nuclear modifications: addition of a 5' 7-methylguanosine cap, spliceosome-mediated intron removal (joining exons), and addition of a 3' poly(A) tail.",
+      "revisionFocus": true
     },
     {
       "id": "m4-ex-19",
@@ -532,7 +538,8 @@
         "lariat"
       ],
       "hint": "Name the lasso- or loop-like RNA intermediate formed when an intron is excised.",
-      "explanation": "During pre-mRNA splicing, the spliceosome (snRNA + proteins) removes introns via a loop-like lariat intermediate and ligates the flanking exons to produce mature mRNA."
+      "explanation": "During pre-mRNA splicing, the spliceosome (snRNA + proteins) removes introns via a loop-like lariat intermediate and ligates the flanking exons to produce mature mRNA.",
+      "revisionFocus": true
     },
     {
       "id": "m4-ex-26",
@@ -563,6 +570,50 @@
         }
       ],
       "explanation": "In prokaryotes, an operator is the DNA switch controlling an operon, and a cistron encodes one polypeptide. In molecular biology, plasmids serve as self-replicating cloning vectors, PCR amplifies DNA in vitro, and ATP is the universal cellular energy currency."
+    },
+    {
+      "id": "m4-ex-27",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s5",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "Unlike eukaryotic ribosomes that scan from the 5' cap for a Kozak consensus around AUG, bacterial 30S ribosomal subunits recognize an internal purine-rich ribosome-binding site called the _____.",
+      "wordHint": "1–3 words",
+      "answer": "Shine-Dalgarno sequence",
+      "acceptedAnswers": [
+        "Shine-Dalgarno sequence",
+        "Shine-Dalgarno",
+        "Shine Dalgarno",
+        "Shine Dalgarno sequence",
+        "SD sequence",
+        "Shine-Dalgarno box"
+      ],
+      "requiredKeywords": [
+        "shine|dalgarno|sd sequence"
+      ],
+      "hint": "Name the conserved bacterial mRNA sequence upstream of AUG that base-pairs with 16S rRNA.",
+      "explanation": "In prokaryotes, the Shine-Dalgarno sequence upstream of the start codon base-pairs directly with the 3' end of 16S rRNA in the 30S subunit, enabling internal initiation on polycistronic mRNAs."
+    },
+    {
+      "id": "m4-ex-28",
+      "type": "fill-phrase",
+      "sectionRef": "m4-s4",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "In adenosine-to-inosine (A-to-I) RNA editing catalyzed by ADAR enzymes, the resulting inosine (I) base is decoded by the splicing and translation machinery as _____.",
+      "wordHint": "1–3 words",
+      "answer": "guanosine",
+      "acceptedAnswers": [
+        "guanosine",
+        "guanine",
+        "G",
+        "a G"
+      ],
+      "requiredKeywords": [
+        "guan"
+      ],
+      "hint": "Which standard RNA base does inosine mimic during base-pairing and codon decoding?",
+      "explanation": "Unlike chemical RNA modifications (e.g., m6A) that preserve base identity, ADAR-mediated A-to-I RNA editing converts adenosine to inosine, which base-pairs with cytosine and is read as guanosine (G)."
     }
   ]
 }

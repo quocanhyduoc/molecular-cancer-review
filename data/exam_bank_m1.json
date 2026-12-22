@@ -107,7 +107,8 @@
         "rrna|rna"
       ],
       "hint": "The ribosome acts as a ribozyme; identify the exact catalytic nucleic acid component.",
-      "explanation": "Slides 7 and 34 emphasize that the peptidyl transferase reaction is catalyzed by the large rRNA of the ribosome—not a ribosomal protein—demonstrating the catalytic role of ribozymes."
+      "explanation": "Slides 7 and 34 emphasize that the peptidyl transferase reaction is catalyzed by the large rRNA of the ribosome—not a ribosomal protein—demonstrating the catalytic role of ribozymes.",
+      "revisionFocus": true
     },
     {
       "id": "m1-ex-05",
@@ -128,7 +129,8 @@
         "semi-conservative|semiconservative|semi conservative"
       ],
       "hint": "Each daughter duplex retains one parental strand and one newly synthesized strand.",
-      "explanation": "Slide 36 presents the Meselson–Stahl 15N/14N density-gradient experiment, which produced hybrid H/L DNA after one generation and equal H/L and L/L bands after two generations, proving semi-conservative replication."
+      "explanation": "Slide 36 presents the Meselson–Stahl 15N/14N density-gradient experiment, which produced hybrid H/L DNA after one generation and equal H/L and L/L bands after two generations, proving semi-conservative replication.",
+      "revisionFocus": true
     },
     {
       "id": "m1-ex-06",
@@ -150,7 +152,8 @@
         "mutation"
       ],
       "hint": "Think about the clinical prevalence of C→T transitions across human tumors.",
-      "explanation": "Slide 41 highlights that spontaneous deamination of 5-methylcytosine produces thymine (which can evade some repair recognition), resulting in C→T transitions—the most common mutation in cancer."
+      "explanation": "Slide 41 highlights that spontaneous deamination of 5-methylcytosine produces thymine (which can evade some repair recognition), resulting in C→T transitions—the most common mutation in cancer.",
+      "revisionFocus": true
     },
     {
       "id": "m1-ex-07",
@@ -188,7 +191,11 @@
         "Transcription of eukaryotic protein-coding genes starts downstream of the 5'-UTR and terminates upstream of the 3'-UTR.",
         "Approximately 90% of human genes are expressed as alternatively spliced mRNA isoforms."
       ],
-      "correctIndices": [0, 2, 4],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
       "explanation": "Slides 20, 22, and 23 show that eukaryotic pre-mRNA receives a 5' m7Gppp cap (with 2'-OH methylation on bases 1 and 2), a 100–250 nt 3' poly(A) tail via poly(A) polymerase, and spliceosome-mediated splicing (90% of human genes undergo alternative splicing). Transcription begins inside the 5'-UTR and ends in the 3'-UTR."
     },
     {
@@ -204,7 +211,11 @@
         "Aminoacyl-tRNA synthetase catalyzes peptide bond formation inside the ribosomal P site.",
         "All tRNAs contain four base-paired stems, three loops, modified bases, and an L-shaped 3D fold."
       ],
-      "correctIndices": [1, 2, 4],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
       "explanation": "Slides 26–29 state that 61 codons specify amino acids, 3 are stop codons, UGA/UAG can encode selenocysteine/pyrrolysine (22 proteinogenic amino acids), and tRNAs form a 4-stem/3-loop L-shaped structure with modified bases. Shifting the reading frame by one nucleotide completely changes the downstream amino acid sequence, and large rRNA (not aminoacyl-tRNA synthetase) forms peptide bonds."
     },
     {
@@ -220,8 +231,13 @@
         "Homologous recombination uses an undamaged homologous copy as a template and relies on BRCA1, BRCA2, and RecA/Rad51.",
         "Homologous recombination uses XP-C/23B and TFIIH to excise a 24–32 nt oligonucleotide around the break."
       ],
-      "correctIndices": [0, 2, 3],
-      "explanation": "Slides 45–47 contrast error-prone NHEJ (KU80/KU70, DNA-PK, overhang trimming, nucleotide loss, risk of inter-chromosomal fusion) with high-fidelity template-based HR (end resection, RecA/Rad51 strand invasion, Holliday junction X, BRCA1/BRCA2). XP-C/23B and TFIIH belong to NER, not HR."
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Slides 45–47 contrast error-prone NHEJ (KU80/KU70, DNA-PK, overhang trimming, nucleotide loss, risk of inter-chromosomal fusion) with high-fidelity template-based HR (end resection, RecA/Rad51 strand invasion, Holliday junction X, BRCA1/BRCA2). XP-C/23B and TFIIH belong to NER, not HR.",
+      "revisionFocus": true
     },
     {
       "id": "m1-ex-11",
@@ -266,7 +282,8 @@
         "DNA Pol β extends both leading and lagging strands while RPA removes 5' RNA primers."
       ],
       "answerIndex": 1,
-      "explanation": "Slide 39 details bidirectional eukaryotic replication: Primase–Pol α makes short primers on both strands, PCNA–RFC–Pol ε extends the leading strands, and PCNA–RFC–Pol δ displaces Primase–Pol α to extend lagging-strand Okazaki fragments."
+      "explanation": "Slide 39 details bidirectional eukaryotic replication: Primase–Pol α makes short primers on both strands, PCNA–RFC–Pol ε extends the leading strands, and PCNA–RFC–Pol δ displaces Primase–Pol α to extend lagging-strand Okazaki fragments.",
+      "revisionFocus": true
     },
     {
       "id": "m1-ex-14",
@@ -363,7 +380,8 @@
         "phosphodiester|backbone|phosphate bond"
       ],
       "hint": "Name the covalent bond joining adjacent nucleotides in a nucleic acid strand.",
-      "explanation": "Slide 12 shows the 2'-OH hydroxyl group attacking the phosphorus atom of the adjacent phosphodiester bond, cleaving the RNA backbone into a 2',3'-cyclic monophosphate derivative. DNA lacks 2'-OH and resists this hydrolysis."
+      "explanation": "Slide 12 shows the 2'-OH hydroxyl group attacking the phosphorus atom of the adjacent phosphodiester bond, cleaving the RNA backbone into a 2',3'-cyclic monophosphate derivative. DNA lacks 2'-OH and resists this hydrolysis.",
+      "revisionFocus": true
     },
     {
       "id": "m1-ex-18",
@@ -434,7 +452,8 @@
       "prompt": "DNA double helices with a higher A•T base-pair percentage have a higher melting temperature (Tm) than G•C-rich DNA of the same length.",
       "isTrue": false,
       "correction": "False. G•C base pairs form three hydrogen bonds (versus two for A•T) and denature at higher temperatures; therefore, a higher G+C percentage increases Tm.",
-      "explanation": "Slide 13 defines Tm as the temperature at which half of the base pairs in a duplex have denatured and explicitly states that the greater the G+C percentage, the higher the Tm."
+      "explanation": "Slide 13 defines Tm as the temperature at which half of the base pairs in a duplex have denatured and explicitly states that the greater the G+C percentage, the higher the Tm.",
+      "revisionFocus": true
     },
     {
       "id": "m1-ex-22",
@@ -529,6 +548,51 @@
         "Newly assembled retroviral particles acquire an outer envelope by budding from the host cell."
       ],
       "explanation": "Slide 49 outlines the 5-step retroviral life cycle: (1) Fusion, (2) Reverse transcription of ssRNA into viral DNA, (3) Transport to nucleus and integration as a provirus, (4) Transcription of viral RNA and proteins, and (5) Budding of new enveloped virions."
+    },
+    {
+      "id": "m1-ex-27",
+      "type": "fill-phrase",
+      "sectionRef": "m1-s1",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "DNA is far more resistant to alkaline hydrolysis than RNA because deoxyribose lacks the reactive _____ found on the ribose sugar of RNA.",
+      "wordHint": "1–3 words",
+      "answer": "2'-OH group",
+      "acceptedAnswers": [
+        "2'-OH group",
+        "2'-OH",
+        "2' OH",
+        "2'-hydroxyl",
+        "2'-hydroxyl group",
+        "2' hydroxyl",
+        "2' hydroxyl group",
+        "2-OH group",
+        "2-OH"
+      ],
+      "requiredKeywords": [
+        "2 oh|2 hydroxyl|2 prime oh|2 prime hydroxyl"
+      ],
+      "hint": "Look at the chemical difference at carbon 2' between ribose and deoxyribose.",
+      "explanation": "RNA carries a reactive 2'-OH (2'-hydroxyl) group on ribose that can perform intramolecular nucleophilic attack on the adjacent phosphodiester bond, making RNA chemically labile compared with DNA."
+    },
+    {
+      "id": "m1-ex-28",
+      "type": "fill-phrase",
+      "sectionRef": "m1-s5",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "Because DNA polymerases can only synthesize in the 5'→3' direction, the lagging strand at a replication fork is synthesized discontinuously as short _____.",
+      "wordHint": "1–3 words",
+      "answer": "Okazaki fragments",
+      "acceptedAnswers": [
+        "Okazaki fragments",
+        "Okazaki fragment"
+      ],
+      "requiredKeywords": [
+        "okazaki"
+      ],
+      "hint": "Name the short DNA-RNA primed segments synthesized on the lagging strand before ligation.",
+      "explanation": "Because DNA synthesis proceeds strictly 5'→3', the lagging strand is made discontinuously in short Okazaki fragments that are later processed by RNA primer removal and sealed by DNA ligase."
     }
   ]
 }

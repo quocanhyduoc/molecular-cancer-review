@@ -14,7 +14,7 @@
   };
 
   const EXAM_TYPE_META = {
-    'fill-phrase': { label: 'Fill 3–5 Words', short: 'Fill 3–5' },
+    'fill-phrase': { label: 'Fill Phrase', short: 'Fill Phrase' },
     'multi-select': { label: 'Multi-Select (MCQ)', short: 'Multi-Select' },
     'single-choice': { label: 'Single Choice', short: 'Single Choice' },
     matching: { label: 'Matching', short: 'Matching' },
@@ -22,6 +22,65 @@
     ordering: { label: 'Ordering', short: 'Ordering' },
     'true-false': { label: 'True / False', short: 'True/False' },
   };
+
+  const DEFAULT_PROFESSOR_SERIES = [
+    {
+      id: 'series-lindroth',
+      professor: 'Prof. Anders Lindroth',
+      shortName: 'Prof. Anders Lindroth',
+      subtitle: 'Molecular Biology, Genetics, Chromosomes & Cancer Genomics',
+      moduleIds: ['m1', 'm2', 'm3', 'm6'],
+      revisionFocusModules: ['m2'],
+      accentColor: '#1d4ed8',
+    },
+    {
+      id: 'series-yslee',
+      professor: 'Prof. Yong Sun Lee',
+      shortName: 'Prof. Yong Sun Lee',
+      subtitle: 'Central Dogma, Gene Regulation & Non-Coding RNA',
+      moduleIds: ['m4'],
+      revisionFocusModules: [],
+      accentColor: '#0f766e',
+    },
+    {
+      id: 'series-kylee',
+      professor: 'Prof. Kyung Yong Lee',
+      shortName: 'Prof. Kyung Yong Lee',
+      subtitle: 'Genomic Instability & DNA Damage Response',
+      moduleIds: ['m5'],
+      revisionFocusModules: ['m5'],
+      accentColor: '#b45309',
+    },
+    {
+      id: 'series-gwak',
+      professor: 'Prof. Ho-Shin Gwak',
+      shortName: 'Prof. Ho-Shin Gwak',
+      subtitle: 'Cell Cycle Radio-Sensitivity & p53–Mdm2 Regulation',
+      moduleIds: ['m9'],
+      revisionFocusModules: ['m9'],
+      accentColor: '#be123c',
+    },
+    {
+      id: 'series-wjlee',
+      professor: 'Prof. WonJae Lee',
+      shortName: 'Prof. WonJae Lee',
+      subtitle: 'Cancer Progression, Metastasis & Immune Paradigm',
+      moduleIds: ['m7'],
+      revisionFocusModules: [],
+      accentColor: '#7c3aed',
+    },
+    {
+      id: 'series-ywkim',
+      professor: 'Prof. Youngwook Kim',
+      shortName: 'Prof. Youngwook Kim',
+      subtitle: 'Molecular Target Therapy: Rational Drug Design (CML & BCR-ABL)',
+      moduleIds: ['m8'],
+      revisionFocusModules: ['m8'],
+      accentColor: '#0369a1',
+    },
+  ];
+
+  const DEFAULT_REVISION_FOCUS_MODULES = new Set(['m2', 'm5', 'm8', 'm9']);
 
   const EXAM_TYPE_ORDER = [
     'fill-phrase',
@@ -38,6 +97,8 @@
 
   const state = {
     modules: [],
+    professorSeries: [],
+    revisionFocusModules: new Set(DEFAULT_REVISION_FOCUS_MODULES),
     examBank: [],
     activeView: 'study',
     sidebarOpen: true,
@@ -72,8 +133,10 @@
     csSearch: '',
 
     // Mock Exam Bank state
+    examSeriesFilter: 'all',
     examModuleFilter: 'all',
     examTypeFilter: 'all',
+    examRevisionOnly: false,
     examShowAllExplanations: false,
     examResults: {},
     examTimerSeconds: EXAM_TIMER_DEFAULT_SECONDS,
@@ -143,12 +206,66 @@
     return `M${mod.order} · ${mod.week}`;
   }
 
+  function isRevisionFocusModule(modId) {
+    return state.revisionFocusModules.has(modId);
+  }
+
+  function getProfessorSeriesList() {
+    return state.professorSeries.length > 0 ? state.professorSeries : DEFAULT_PROFESSOR_SERIES;
+  }
+
+  function getModulesGroupedBySeries() {
+    const modById = new Map(state.modules.map((m) => [m.id, m]));
+    const assigned = new Set();
+    const groups = [];
+
+    getProfessorSeriesList().forEach((series) => {
+      const mods = (series.moduleIds || []).map((id) => modById.get(id)).filter(Boolean);
+      if (mods.length > 0) {
+        mods.forEach((m) => assigned.add(m.id));
+        groups.push({ series, modules: mods });
+      }
+    });
+
+    const leftover = state.modules.filter((m) => !assigned.has(m.id));
+    if (leftover.length > 0) {
+      groups.push({
+        series: {
+          id: 'series-other',
+          professor: 'Additional Modules',
+          shortName: 'Additional',
+          subtitle: 'Supplemental Course Lectures',
+          moduleIds: leftover.map((m) => m.id),
+          revisionFocusModules: [],
+          accentColor: '#475569',
+        },
+        modules: leftover,
+      });
+    }
+
+    return groups;
+  }
+
+  function getSeriesModuleIdSet(seriesId) {
+    if (!seriesId || seriesId === 'all') return null;
+    const found = getProfessorSeriesList().find((s) => s.id === seriesId);
+    return found ? new Set(found.moduleIds || []) : null;
+  }
+
   /* ---------- Initialization ---------- */
 
   function init() {
     const rawData = window.STUDY_DATA;
     const modules = rawData && Array.isArray(rawData.modules) ? rawData.modules : [];
     state.modules = modules.slice().sort((a, b) => (a.order || 0) - (b.order || 0));
+    state.professorSeries =
+      rawData && Array.isArray(rawData.professorSeries) && rawData.professorSeries.length > 0
+        ? rawData.professorSeries
+        : DEFAULT_PROFESSOR_SERIES;
+    state.revisionFocusModules =
+      rawData && Array.isArray(rawData.revisionFocusModules) && rawData.revisionFocusModules.length > 0
+        ? new Set(rawData.revisionFocusModules)
+        : new Set(DEFAULT_REVISION_FOCUS_MODULES);
     const examBanks = rawData && Array.isArray(rawData.examBank) ? rawData.examBank : [];
     state.examBank = examBanks.slice().sort((a, b) => (a.moduleOrder || 999) - (b.moduleOrder || 999));
 
@@ -173,6 +290,7 @@
     renderStudySidebar();
     renderStudyModules();
     renderModuleFilterPills();
+    renderExamSeriesPills();
     renderExamModulePills();
     syncGlobalLangButtons();
     rebuildFlashcardDeck(false);
@@ -445,55 +563,91 @@
 
   function renderRoadmap() {
     const track = $('roadmapTrack');
-    track.innerHTML = state.modules
-      .map(
-        (mod) => `
-      <a class="roadmap-step" href="#module-${escapeHtml(mod.id)}" style="--mod-accent: ${escapeHtml(mod.themeColor || '#1d4ed8')}">
-        <div class="roadmap-step-top">
-          <span>Module ${escapeHtml(mod.order)}</span>
-          <span>${escapeHtml(mod.week)}</span>
-        </div>
-        <div class="roadmap-step-title">${escapeHtml(mod.shortTitle || mod.title)}</div>
-        <div class="roadmap-step-prof">${escapeHtml(mod.professor)}</div>
-      </a>`
-      )
+    const groups = getModulesGroupedBySeries();
+    track.innerHTML = groups
+      .map(({ series, modules }) => {
+        const modSteps = modules
+          .map((mod) => {
+            const revBadge = isRevisionFocusModule(mod.id)
+              ? '<span class="revision-pill-sm">★ 23 Dec</span>'
+              : '';
+            return `
+            <a class="roadmap-step" href="#module-${escapeHtml(mod.id)}" style="--mod-accent: ${escapeHtml(
+              mod.themeColor || series.accentColor || '#1d4ed8'
+            )}">
+              <div class="roadmap-step-top">
+                <span>Module ${escapeHtml(mod.order)}${revBadge}</span>
+                <span>${escapeHtml(mod.week)}</span>
+              </div>
+              <div class="roadmap-step-title">${escapeHtml(mod.shortTitle || mod.title)}</div>
+            </a>`;
+          })
+          .join('');
+        return `
+        <div class="roadmap-series-group" style="--series-accent: ${escapeHtml(series.accentColor || '#1d4ed8')}">
+          <div class="roadmap-series-head">
+            <div class="roadmap-series-prof">
+              <span>${escapeHtml(series.professor)}</span>
+              <span class="sidebar-series-count">${modules.length} ${modules.length === 1 ? 'Module' : 'Modules'}</span>
+            </div>
+            <div class="roadmap-series-subtitle">${escapeHtml(series.subtitle || '')}</div>
+          </div>
+          <div class="roadmap-series-modules">${modSteps}</div>
+        </div>`;
+      })
       .join('');
   }
 
   function renderStudySidebar() {
     const list = $('sidebarModuleList');
-    list.innerHTML = state.modules
-      .map((mod) => {
-        const checked = state.completedModules.has(mod.id) ? 'checked' : '';
-        const secLinks = (mod.sections || [])
-          .map(
-            (sec) =>
-              `<a class="sidebar-sec-link" href="#sec-${escapeHtml(mod.id)}-${escapeHtml(sec.id)}">${escapeHtml(
-                sec.heading
-              )}</a>`
-          )
+    const groups = getModulesGroupedBySeries();
+    list.innerHTML = groups
+      .map(({ series, modules }) => {
+        const modsHtml = modules
+          .map((mod) => {
+            const checked = state.completedModules.has(mod.id) ? 'checked' : '';
+            const revBadge = isRevisionFocusModule(mod.id)
+              ? '<span class="revision-pill-sm">★ 23 Dec</span>'
+              : '';
+            const secLinks = (mod.sections || [])
+              .map(
+                (sec) =>
+                  `<a class="sidebar-sec-link" href="#sec-${escapeHtml(mod.id)}-${escapeHtml(sec.id)}">${escapeHtml(
+                    sec.heading
+                  )}</a>`
+              )
+              .join('');
+            return `
+            <div class="sidebar-mod-group" style="--mod-accent: ${escapeHtml(mod.themeColor || '#1d4ed8')}">
+              <div class="sidebar-mod-head">
+                <input
+                  type="checkbox"
+                  class="sidebar-mod-check"
+                  data-mod-complete="${escapeHtml(mod.id)}"
+                  aria-label="Mark ${escapeHtml(mod.shortTitle)} completed"
+                  ${checked}
+                />
+                <a class="sidebar-mod-link" href="#module-${escapeHtml(mod.id)}">
+                  <span class="sidebar-mod-meta">${escapeHtml(getModuleLabel(mod))}${revBadge}</span>
+                  <span class="sidebar-mod-title">${escapeHtml(mod.shortTitle || mod.title)}</span>
+                </a>
+                <button type="button" class="sidebar-mod-toggle" aria-label="Toggle sections" data-sec-toggle="${escapeHtml(
+                  mod.id
+                )}">▾</button>
+              </div>
+              <div class="sidebar-sections" id="sidebar-secs-${escapeHtml(mod.id)}">
+                ${secLinks}
+              </div>
+            </div>`;
+          })
           .join('');
         return `
-        <div class="sidebar-mod-group" style="--mod-accent: ${escapeHtml(mod.themeColor || '#1d4ed8')}">
-          <div class="sidebar-mod-head">
-            <input
-              type="checkbox"
-              class="sidebar-mod-check"
-              data-mod-complete="${escapeHtml(mod.id)}"
-              aria-label="Mark ${escapeHtml(mod.shortTitle)} completed"
-              ${checked}
-            />
-            <a class="sidebar-mod-link" href="#module-${escapeHtml(mod.id)}">
-              <span class="sidebar-mod-meta">${escapeHtml(getModuleLabel(mod))}</span>
-              <span class="sidebar-mod-title">${escapeHtml(mod.shortTitle || mod.title)}</span>
-            </a>
-            <button type="button" class="sidebar-mod-toggle" aria-label="Toggle sections" data-sec-toggle="${escapeHtml(
-              mod.id
-            )}">▾</button>
+        <div class="sidebar-series-group" style="--series-accent: ${escapeHtml(series.accentColor || '#1d4ed8')}">
+          <div class="sidebar-series-heading" title="${escapeHtml(series.subtitle || '')}">
+            <span class="sidebar-series-prof">${escapeHtml(series.professor)}</span>
+            <span class="sidebar-series-count">${modules.length}M</span>
           </div>
-          <div class="sidebar-sections" id="sidebar-secs-${escapeHtml(mod.id)}">
-            ${secLinks}
-          </div>
+          ${modsHtml}
         </div>`;
       })
       .join('');
@@ -1602,9 +1756,12 @@
     return list;
   }
 
-  function getScopedExamQuestions(includeTypeFilter) {
+  function getScopedExamQuestions(includeTypeFilter, ignoreRevisionFilter) {
+    const seriesSet = getSeriesModuleIdSet(state.examSeriesFilter);
     return getAllExamQuestionsWithMeta().filter((q) => {
+      if (seriesSet && !seriesSet.has(q.moduleId)) return false;
       if (state.examModuleFilter !== 'all' && q.moduleId !== state.examModuleFilter) return false;
+      if (!ignoreRevisionFilter && state.examRevisionOnly && !q.revisionFocus) return false;
       if (includeTypeFilter && state.examTypeFilter !== 'all' && q.type !== state.examTypeFilter) return false;
       return true;
     });
@@ -1696,32 +1853,94 @@
     return false;
   }
 
+  function renderExamSeriesPills() {
+    const container = $('examSeriesFilter');
+    if (!container) return;
+
+    const allQs = getAllExamQuestionsWithMeta();
+    const filteredAll = state.examRevisionOnly ? allQs.filter((q) => q.revisionFocus) : allQs;
+
+    const pills = [
+      `<button type="button" class="pill-btn ${
+        state.examSeriesFilter === 'all' ? 'is-active' : ''
+      }" data-series-id="all">All Professors <span class="pill-count">(${filteredAll.length})</span></button>`,
+    ];
+
+    getProfessorSeriesList().forEach((series) => {
+      const modSet = new Set(series.moduleIds || []);
+      const count = filteredAll.filter((q) => modSet.has(q.moduleId)).length;
+      const hasRevFocus = (series.revisionFocusModules || []).length > 0;
+      pills.push(
+        `<button type="button" class="pill-btn ${
+          state.examSeriesFilter === series.id ? 'is-active' : ''
+        }" data-series-id="${escapeHtml(series.id)}">${escapeHtml(series.professor)}${
+          hasRevFocus ? '<span class="revision-pill-sm">★ 23 Dec</span>' : ''
+        } <span class="pill-count">(${count})</span></button>`
+      );
+    });
+
+    container.innerHTML = pills.join('');
+  }
+
+  function updateExamRevisionToggleUI() {
+    const btn = $('exam-revision-only');
+    const countEl = $('examRevisionCount');
+    if (!btn) return;
+    btn.classList.toggle('is-active', state.examRevisionOnly);
+    btn.setAttribute('aria-pressed', String(state.examRevisionOnly));
+    if (countEl) {
+      const inScopeNoRev = getScopedExamQuestions(false, true);
+      const revCount = inScopeNoRev.filter((q) => q.revisionFocus).length;
+      countEl.textContent = `(${revCount})`;
+    }
+  }
+
   function renderExamModulePills() {
     const container = $('examModuleFilter');
     if (!container) return;
 
-    const totalQs = getAllExamQuestionsWithMeta().length;
+    const seriesSet = getSeriesModuleIdSet(state.examSeriesFilter);
+    const visibleMods = seriesSet ? state.modules.filter((m) => seriesSet.has(m.id)) : state.modules;
+    const allQs = getAllExamQuestionsWithMeta();
+    const scopeQs = allQs.filter((q) => {
+      if (seriesSet && !seriesSet.has(q.moduleId)) return false;
+      if (state.examRevisionOnly && !q.revisionFocus) return false;
+      return true;
+    });
+
+    const activeSeries =
+      state.examSeriesFilter !== 'all'
+        ? getProfessorSeriesList().find((s) => s.id === state.examSeriesFilter)
+        : null;
+    const allLabel = activeSeries
+      ? `All ${activeSeries.professor} (${visibleMods.length} ${visibleMods.length === 1 ? 'Module' : 'Modules'})`
+      : `All ${state.modules.length} Modules (Full Mock Exam)`;
+
     const pills = [
-      `<button type="button" class="pill-btn ${state.examModuleFilter === 'all' ? 'is-active' : ''}" data-mod-id="all">All 8 Modules (Full Mock Exam)${
-        totalQs ? ` <span class="pill-count">(${totalQs})</span>` : ''
+      `<button type="button" class="pill-btn ${
+        state.examModuleFilter === 'all' ? 'is-active' : ''
+      }" data-mod-id="all">${escapeHtml(allLabel)}${
+        scopeQs.length ? ` <span class="pill-count">(${scopeQs.length})</span>` : ''
       }</button>`,
     ];
 
-    state.modules.forEach((mod) => {
+    visibleMods.forEach((mod) => {
       const bank = getExamBankForModule(mod);
-      const qCount = bank && Array.isArray(bank.questions) ? bank.questions.length : 0;
+      const bankQs = bank && Array.isArray(bank.questions) ? bank.questions : [];
+      const qCount = state.examRevisionOnly ? bankQs.filter((q) => q.revisionFocus).length : bankQs.length;
       const isLindroth =
         bank && typeof bank.lindrothPriority === 'boolean'
           ? bank.lindrothPriority
           : LINDROTH_ORDERS.has(mod.order);
+      const isRev = isRevisionFocusModule(mod.id);
       const shortWeek = getCompactWeekLabel(mod.week);
       const label = `M${mod.order} (${shortWeek}${isLindroth ? ' · Lindroth' : ''})`;
       pills.push(
         `<button type="button" class="pill-btn ${
           state.examModuleFilter === mod.id ? 'is-active' : ''
         }" data-mod-id="${escapeHtml(mod.id)}">${escapeHtml(label)}${
-          isLindroth ? '<span class="lindroth-badge">Lindroth Priority</span>' : ''
-        }${qCount ? ` <span class="pill-count">(${qCount})</span>` : ''}</button>`
+          isRev ? '<span class="revision-pill-sm">★ 23 Dec</span>' : ''
+        }${isLindroth && !isRev ? '<span class="lindroth-badge">Lindroth</span>' : ''} <span class="pill-count">(${qCount})</span></button>`
       );
     });
 
@@ -1796,13 +2015,17 @@
       return;
     }
 
-    const auditedBanks = state.examBank.filter((b) => b.coverageAudit);
+    const seriesSet = getSeriesModuleIdSet(state.examSeriesFilter);
+    const scopedBanks = seriesSet
+      ? state.examBank.filter((b) => seriesSet.has(b.moduleId))
+      : state.examBank;
+    const auditedBanks = scopedBanks.filter((b) => b.coverageAudit);
     if (auditedBanks.length === 0) {
       banner.hidden = true;
       return;
     }
 
-    const totalQs = getAllExamQuestionsWithMeta().length;
+    const totalQs = getScopedExamQuestions(false).length;
     const modSummary = auditedBanks
       .map((b) => {
         const ord = b.moduleOrder || '';
@@ -1814,8 +2037,8 @@
     banner.hidden = false;
     banner.innerHTML = `
       <div class="exam-coverage-head">
-        <span class="exam-coverage-badge">✓ Coverage: 100% Verified (${auditedBanks.length} / ${state.examBank.length} Exam Banks Audited)</span>
-        <span>${totalQs} Total Mock Questions Across ${state.examBank.length} Modules</span>
+        <span class="exam-coverage-badge">✓ Coverage: 100% Verified (${auditedBanks.length} / ${scopedBanks.length} Exam Banks Audited)</span>
+        <span>${totalQs} Matching Questions Across ${scopedBanks.length} ${scopedBanks.length === 1 ? 'Module' : 'Modules'}</span>
       </div>
       <div class="exam-coverage-notes">
         <div><strong>Verified Modules:</strong> ${escapeHtml(modSummary)} — select any individual module above to inspect detailed QA Tester &amp; Auditor notes.</div>
@@ -2256,12 +2479,16 @@
       `;
     }
 
+    const revisionCls = q.revisionFocus ? 'is-revision-focus' : '';
+    const revisionBadge = q.revisionFocus ? '<span class="exam-revision-badge">★ 23 Dec Focus</span>' : '';
+
     return `
-      <article class="exam-card ${cardStateCls}" data-exam-card="${escapeHtml(q.id)}">
+      <article class="exam-card ${cardStateCls} ${revisionCls}" data-exam-card="${escapeHtml(q.id)}">
         <div class="exam-card-head">
           <div class="exam-card-head-left">
             <span class="quiz-q-num">Q${idx + 1}</span>
             <span class="exam-type-badge exam-type-badge--${escapeHtml(q.type)}">${escapeHtml(meta.label)}</span>
+            ${revisionBadge}
             ${headerExtra}
           </div>
           <div class="exam-card-meta-right">
@@ -2279,6 +2506,9 @@
     const bottomActions = $('examBottomActions');
     if (!container) return;
 
+    updateExamRevisionToggleUI();
+    renderExamSeriesPills();
+    renderExamModulePills();
     updateExamTypePillCounts();
     renderExamCoverageBanner();
 
@@ -2412,13 +2642,31 @@
   }
 
   function bindMockExamEvents() {
+    const revToggle = $('exam-revision-only');
+    if (revToggle) {
+      revToggle.addEventListener('click', () => {
+        state.examRevisionOnly = !state.examRevisionOnly;
+        renderMockExam();
+      });
+    }
+
+    const seriesFilter = $('examSeriesFilter');
+    if (seriesFilter) {
+      seriesFilter.addEventListener('click', (e) => {
+        const btn = e.target.closest('.pill-btn');
+        if (!btn) return;
+        state.examSeriesFilter = btn.dataset.seriesId || 'all';
+        state.examModuleFilter = 'all';
+        renderMockExam();
+      });
+    }
+
     const modFilter = $('examModuleFilter');
     if (modFilter) {
       modFilter.addEventListener('click', (e) => {
         const btn = e.target.closest('.pill-btn');
         if (!btn) return;
         state.examModuleFilter = btn.dataset.modId;
-        syncPillGroup('examModuleFilter', state.examModuleFilter);
         renderMockExam();
       });
     }

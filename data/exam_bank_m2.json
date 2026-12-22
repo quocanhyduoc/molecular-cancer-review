@@ -201,7 +201,11 @@
         "In an F2 self-cross of heterozygotes carrying a recessive mutation (b/B × b/B), 3/4 of offspring show the mutant phenotype.",
         "In an F2 self-cross of heterozygotes carrying a dominant mutation (A/a × A/a), 3/4 of offspring show the mutant phenotype."
       ],
-      "correctIndices": [0, 2, 4],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
       "explanation": "Slides 5 and 7 show that both somatic and premeiotic germ cells are 2n, homologous chromosomes undergo synapsis and crossing over in Meiosis I while sister chromatids remain attached, and Meiosis II occurs WITHOUT DNA replication. For a dominant mutation, F2 yields 3/4 mutant and 1/4 normal; for a recessive mutation, F2 yields 1/4 mutant and 3/4 normal."
     },
     {
@@ -217,8 +221,13 @@
         "Gibson Assembly requires matching EcoRI restriction sites in both insert and vector and leaves a restriction site scar.",
         "Crossing a Drosophila M strain (no P element) with a P strain triggers hybrid dysgenesis as P transposons randomly integrate and disrupt genes."
       ],
-      "correctIndices": [1, 2, 4],
-      "explanation": "Slides 19–23 show that PCR synthesizes DNA 5'→3' using two opposite primers and thermostable Taq polymerase (95 °C / ~55 °C / 72 °C), TA cloning exploits PCR A-overhangs with T-overhang vectors, and P-element hybrid dysgenesis enables in vivo knockout screens in Drosophila. Gibson Assembly is restriction-site-independent and scarless."
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Slides 19–23 show that PCR synthesizes DNA 5'→3' using two opposite primers and thermostable Taq polymerase (95 °C / ~55 °C / 72 °C), TA cloning exploits PCR A-overhangs with T-overhang vectors, and P-element hybrid dysgenesis enables in vivo knockout screens in Drosophila. Gibson Assembly is restriction-site-independent and scarless.",
+      "revisionFocus": true
     },
     {
       "id": "m2-ex-10",
@@ -233,7 +242,11 @@
         "Catalytically dead dCas9 (D10A/H840A) can tether transcriptional effectors, epigenetic modifiers, or APEX2 peroxidase without cutting DNA.",
         "Cas13 (C2c2) introduces double-strand breaks into genomic DNA and processes its own multiplex DNA-targeting gRNAs."
       ],
-      "correctIndices": [0, 2, 3],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
       "explanation": "Slides 34 and 38 show that transient transfection stays episomal without selection, stable transfection integrates a neoR vector selected by G-418, and dCas9 (D10A/H840A) recruits effectors/modifiers/APEX2 without DNA cleavage. Base and prime editors use Cas9 nickases without DSBs, and Cas13 cleaves RNA (whereas Cas12a processes multiplex DNA-targeting gRNAs)."
     },
     {
@@ -249,7 +262,8 @@
         "It accumulates equal amounts of intermediates 1 and 2, proving that A and B act in redundant parallel pathways."
       ],
       "answerIndex": 0,
-      "explanation": "Slide 10 demonstrates biosynthetic epistasis: because enzyme A acts upstream of enzyme B, mutating both A and B blocks conversion of intermediate 1 into intermediate 2, so the double mutant accumulates intermediate 1."
+      "explanation": "Slide 10 demonstrates biosynthetic epistasis: because enzyme A acts upstream of enzyme B, mutating both A and B blocks conversion of intermediate 1 into intermediate 2, so the double mutant accumulates intermediate 1.",
+      "revisionFocus": true
     },
     {
       "id": "m2-ex-12",
@@ -378,7 +392,8 @@
         "gene|loci|locus"
       ],
       "hint": "Compare the interpretation box for cdcX/cdcY (growth) versus cdcX/cdcZ (no growth).",
-      "explanation": "Slide 9 shows that diploid growth at the non-permissive temperature (36 °C) indicates complementation—mutations cdcX and cdcY lie in two different genes so each chromosome supplies a wild-type allele for the other. Absence of growth (cdcX/cdcZ) means both mutations are in the same gene."
+      "explanation": "Slide 9 shows that diploid growth at the non-permissive temperature (36 °C) indicates complementation—mutations cdcX and cdcY lie in two different genes so each chromosome supplies a wild-type allele for the other. Absence of growth (cdcX/cdcZ) means both mutations are in the same gene.",
+      "revisionFocus": true
     },
     {
       "id": "m2-ex-18",
@@ -510,7 +525,8 @@
         "by a|by protein a|by gene a"
       ],
       "hint": "Look at the bottom box of panel (b) showing the A ⊣ B ⊣ Reporter signaling cascade.",
-      "explanation": "Slide 10b shows two signaling epistasis outcomes: if the AB double mutant is repressed, A activates the reporter and is negatively regulated by B (B ⊣ A → Reporter); if the AB double mutant is constitutive, B negatively regulates the reporter and is negatively regulated by A (A ⊣ B ⊣ Reporter)."
+      "explanation": "Slide 10b shows two signaling epistasis outcomes: if the AB double mutant is repressed, A activates the reporter and is negatively regulated by B (B ⊣ A → Reporter); if the AB double mutant is constitutive, B negatively regulates the reporter and is negatively regulated by A (A ⊣ B ⊣ Reporter).",
+      "revisionFocus": true
     },
     {
       "id": "m2-ex-25",
@@ -534,7 +550,8 @@
         "ampr|ampicillin resistance|antibiotic resistance"
       ],
       "hint": "Check the labeled selectable marker on the plasmid vector that lets transformed E. coli survive on ampicillin plates.",
-      "explanation": "Slides 14–16 show that bacterial plasmid cloning cuts both vector and insert with the same restriction enzyme, ligates them with T4 DNA ligase (using ATP), transforms E. coli via CaCl2 + heat-pulse, and selects colonies at 37 °C on LB-ampicillin agar using the plasmid's ampicillin resistance gene (AmpR)."
+      "explanation": "Slides 14–16 show that bacterial plasmid cloning cuts both vector and insert with the same restriction enzyme, ligates them with T4 DNA ligase (using ATP), transforms E. coli via CaCl2 + heat-pulse, and selects colonies at 37 °C on LB-ampicillin agar using the plasmid's ampicillin resistance gene (AmpR).",
+      "revisionFocus": true
     },
     {
       "id": "m2-ex-26",
@@ -550,6 +567,145 @@
       ],
       "answerIndex": 1,
       "explanation": "Slides 29–30 classify PacBio SMRT sequencing and Nanopore strand sequencing as high-throughput 3rd-generation single-molecule sequencing methods, distinct from 1st-generation Sanger (low-throughput, ddNTPs) and 2nd-generation Illumina (short-read Bridge PCR). Slide 30 also notes that raw chromatogram sequences are read by base-calling software and assembled automatically by the phred program."
+    },
+    {
+      "id": "m2-ex-27",
+      "type": "figure-fill",
+      "sectionRef": "m2-s3",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_01.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Anders Lindroth): EcoRI restriction endonuclease recognition site (5'-GAATTC-3') and cleavage pattern.",
+      "prompt": "In this 23 Dec revision slide, the bacterial restriction endonuclease EcoRI (from E. coli, originally a defense against virus DNA) cleaves its palindromic 5'-GAATTC-3' recognition site asymmetrically between G and A to generate _____.",
+      "wordHint": "1–3 words",
+      "answer": "sticky ends",
+      "acceptedAnswers": [
+        "sticky ends",
+        "cohesive ends",
+        "5' overhangs",
+        "5' sticky ends",
+        "overhanging ends",
+        "staggered ends",
+        "sticky overhangs"
+      ],
+      "requiredKeywords": [
+        "sticky|cohesive|overhang|staggered"
+      ],
+      "hint": "Name the complementary single-stranded overhangs produced by asymmetric EcoRI cleavage.",
+      "explanation": "EcoRI is a bacterial restriction endonuclease from E. coli (evolved as a defense against viral DNA) that cuts the palindromic 5'-GAATTC-3' site between G and A on both strands, producing complementary 5' sticky (cohesive) ends."
+    },
+    {
+      "id": "m2-ex-28",
+      "type": "figure-fill",
+      "sectionRef": "m2-s3",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_02.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Anders Lindroth): Purpose of changing temperature across PCR cycles (95 °C, 55 °C, 72 °C).",
+      "prompt": "In this 23 Dec revision slide showing the three temperature steps of PCR (≥30 cycles), heating to 95 °C denatures double-stranded DNA into single strands, cooling to 55 °C allows _____, and 72 °C drives 5'→3' elongation by Taq polymerase.",
+      "wordHint": "1–3 words",
+      "answer": "primer annealing",
+      "acceptedAnswers": [
+        "primer annealing",
+        "primers to anneal",
+        "primer binding",
+        "primers to bind",
+        "primer hybridization",
+        "annealing of primers",
+        "annealing"
+      ],
+      "requiredKeywords": [
+        "anneal|primer bind|primers bind|primers to bind|hybridiz"
+      ],
+      "hint": "What happens to the forward and reverse oligonucleotide primers when the reaction cools to 55 °C?",
+      "explanation": "Each PCR cycle uses three distinct temperatures: 95 °C for DNA denaturation into single strands, 55 °C for sequence-specific primer annealing, and 72 °C for 5'→3' elongation by thermostable Taq polymerase (repeated ≥30 cycles)."
+    },
+    {
+      "id": "m2-ex-29",
+      "type": "single-choice",
+      "sectionRef": "m2-s3",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "According to the 23 Dec revision slide on the purpose of changing temperature in PCR (≥30 cycles), which temperature-to-function pairing is completely accurate?",
+      "options": [
+        "95 °C denatures dsDNA into single strands; 55 °C enables primer annealing; 72 °C drives 5'→3' DNA elongation by thermostable Taq polymerase.",
+        "95 °C activates Taq polymerase; 55 °C denatures the DNA duplex; 72 °C anneals forward and reverse primers.",
+        "72 °C denatures dsDNA; 95 °C elongates primers in the 3'→5' direction; 55 °C ligates newly synthesized fragments.",
+        "55 °C denatures dsDNA; 72 °C anneals primers; 95 °C seals nicks using T4 DNA ligase."
+      ],
+      "answerIndex": 0,
+      "explanation": "The 23 Dec PCR revision slide highlights the exact purpose of each thermal step: 95 °C melts hydrogen bonds (denaturation), 55 °C allows primers to hybridize to complementary target sequences (annealing), and 72 °C is the optimal temperature for Taq polymerase 5'→3' extension."
+    },
+    {
+      "id": "m2-ex-30",
+      "type": "figure-fill",
+      "sectionRef": "m2-s3",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_03.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Anders Lindroth): DNA ligation (T4 DNA ligase, 2 ATP → 2 AMP + 2 PPi) and plasmid cloning vector features.",
+      "prompt": "In this 23 Dec revision slide on plasmid cloning, after EcoRI-cut insert and vector DNA base-pair via complementary sticky ends, _____ consumes 2 ATP (releasing 2 AMP + 2 PPi) to covalently seal both phosphodiester nicks.",
+      "wordHint": "1–3 words",
+      "answer": "T4 DNA ligase",
+      "acceptedAnswers": [
+        "T4 DNA ligase",
+        "DNA ligase",
+        "T4 ligase",
+        "ligase"
+      ],
+      "requiredKeywords": [
+        "ligase"
+      ],
+      "hint": "Name the ATP-dependent bacteriophage enzyme that forms phosphodiester bonds between annealed DNA fragments.",
+      "explanation": "T4 DNA ligase catalyzes covalent phosphodiester bond formation across both nicked strands of the annealed vector–insert complex, hydrolyzing 2 ATP into 2 AMP + 2 PPi."
+    },
+    {
+      "id": "m2-ex-31",
+      "type": "fill-phrase",
+      "sectionRef": "m2-s3",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "In a standard bacterial plasmid cloning vector (23 Dec revision slide), besides the origin of replication (ORI) and the ampicillin-resistance marker (amp^r), unique restriction sites for inserting foreign DNA are clustered in the _____.",
+      "wordHint": "1–3 words",
+      "answer": "polylinker",
+      "acceptedAnswers": [
+        "polylinker",
+        "polylinker region",
+        "polylinker site",
+        "multiple cloning site",
+        "MCS",
+        "polylinker (MCS)"
+      ],
+      "requiredKeywords": [
+        "polylinker|multiple cloning|mcs"
+      ],
+      "hint": "Name the short engineered segment containing multiple unique restriction enzyme cleavage sites.",
+      "explanation": "A standard plasmid cloning vector contains three essential modules: ORI (autonomous replication in E. coli), amp^r (ampicillin resistance for selection), and a polylinker / multiple cloning site (MCS) containing unique restriction sites."
+    },
+    {
+      "id": "m2-ex-32",
+      "type": "figure-fill",
+      "sectionRef": "m2-s2",
+      "difficulty": "hard",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_04.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Anders Lindroth): Double-mutant epistasis in biosynthetic and signaling pathways.",
+      "prompt": "In panel (a) of this 23 Dec epistasis revision slide, single mutant A accumulates intermediate 1, single mutant B accumulates intermediate 2, and the AB double mutant accumulates intermediate 1—proving that enzyme _____.",
+      "wordHint": "1–3 words",
+      "answer": "A precedes B",
+      "acceptedAnswers": [
+        "A precedes B",
+        "A acts before B",
+        "A is upstream of B",
+        "A comes before B",
+        "A is before B",
+        "A acts upstream"
+      ],
+      "requiredKeywords": [
+        "a precedes b|a acts before b|a is upstream|a comes before b|a is before b|a acts upstream|a upstream of b"
+      ],
+      "hint": "State the order of enzymes A and B in the linear biosynthetic pathway (which one acts first?).",
+      "explanation": "In a linear biosynthetic pathway, the double mutant displays the phenotype of the upstream block: accumulating intermediate 1 proves that A precedes B (1 → A → 2 → B → 3). In signaling pathways (panel b), the downstream gene's phenotype is epistatic (e.g., B ⊣ A →(+) Reporter vs A ⊣ B ⊣ Reporter)."
     }
   ]
 }

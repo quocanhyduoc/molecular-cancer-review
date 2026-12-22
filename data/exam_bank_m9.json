@@ -1,0 +1,363 @@
+{
+  "moduleId": "m9",
+  "week": "Week 13 (Cell Cycle)",
+  "title": "9. Cell Cycle Radio-Sensitivity & p53–Mdm2 Regulation",
+  "professor": "Prof. Ho-Shin Gwak",
+  "isLindroth": false,
+  "coverageAudit": {
+    "status": "verified",
+    "coveragePercent": 100,
+    "sectionsCovered": [
+      "m9-s1",
+      "m9-s2",
+      "m9-s3"
+    ],
+    "qaTesterNotes": "QA-verified all 16 professor-curated revision questions (m9-ex-01..m9-ex-16) against module9_gwak.json and visually inspected all 3 slide images (slide_08.jpg, slide_09.jpg, slide_10.jpg). Verified zero polarity/substring loopholes in requiredKeywords (no bare 'active', 'normal', or single-letter tokens), balanced answerIndex distribution (0, 1, 2, 3 across the 4 single-choice items), and 100% revisionFocus tagging.",
+    "auditorNotes": "Audited complete coverage of all 3 Prof. Ho-Shin Gwak 23 Dec Final Exam revision slides: Slide 8 (cell cycle radio-sensitivity curve, M/G2 vs late S, longer G1 biphasic pattern, G1 and G2/M arrest, 2C–4C DNA content, and 'checkin'-it-up' vs 'on action' quote), Slide 9 (steady-low high synthesis & rapid degradation => 'ready-to-rise', T1/2 = 20 min cycloheximide assay, Q2 IHC Case 1 wild-type vs Case 2 mutant p53), and Slide 10 (p53–Mdm2 regulation and exact 2-vs-3 'Choose two that is different P53 status' question)."
+  },
+  "questions": [
+    {
+      "id": "m9-ex-01",
+      "type": "fill-phrase",
+      "sectionRef": "m9-s1",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "According to the cell cycle radio-sensitivity curve (Slide 8), cells are most sensitive to ionizing radiation during which two phases? _____",
+      "wordHint": "2–3 words",
+      "answer": "M and G2 phases",
+      "acceptedAnswers": [
+        "M and G2 phases",
+        "G2 and M phases",
+        "M and G2",
+        "G2 and M",
+        "M phase and G2 phase",
+        "G2 phase and M phase",
+        "mitosis and G2",
+        "G2 and mitosis"
+      ],
+      "requiredKeywords": [
+        "m phase|mitos|m and g2|g2 and m",
+        "g2"
+      ],
+      "hint": "Look at the two phases highlighted in red on Prof. Gwak's Slide 8 bullet list.",
+      "explanation": "Slide 8 states that cells are most sensitive around M phase and that G2 is about as sensitive as M, making M and G2 the two most radio-sensitive phases of the cell cycle."
+    },
+    {
+      "id": "m9-ex-02",
+      "type": "fill-phrase",
+      "sectionRef": "m9-s1",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "On the cell cycle survival curve after ionizing radiation, cellular radio-resistance is usually greatest during _____.",
+      "wordHint": "2–3 words",
+      "answer": "late S phase",
+      "acceptedAnswers": [
+        "late S phase",
+        "latter S phase",
+        "the late S phase",
+        "latter part of S phase",
+        "the latter part of S phase",
+        "late S"
+      ],
+      "requiredKeywords": [
+        "late|latter",
+        "s phase|s-phase|late s|latter s"
+      ],
+      "hint": "Identify the specific part of the DNA synthesis phase where cell survival peaks on Slide 8.",
+      "explanation": "Slide 8 explicitly notes that 'resistance is usually greatest in latter part of S phase' (late S phase), when sister chromatids facilitate accurate DNA repair."
+    },
+    {
+      "id": "m9-ex-03",
+      "type": "fill-phrase",
+      "sectionRef": "m9-s2",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "In normal unstressed cells, cycloheximide chase experiments demonstrate that wild-type p53 protein has a very short half-life (T1/2) of _____.",
+      "wordHint": "2 words",
+      "answer": "20 minutes",
+      "acceptedAnswers": [
+        "20 minutes",
+        "20 min",
+        "20 mins",
+        "twenty minutes",
+        "about 20 minutes",
+        "~20 minutes",
+        "~20 min"
+      ],
+      "requiredKeywords": [
+        "20|twenty",
+        "min"
+      ],
+      "hint": "Recall the exact numerical T1/2 value cited on Slide 9 from the cycloheximide experiment.",
+      "explanation": "Slide 9 states that wild-type p53 has a short T1/2 of 20 min according to the cycloheximide experiment, reflecting rapid proteasomal turnover."
+    },
+    {
+      "id": "m9-ex-04",
+      "type": "fill-phrase",
+      "sectionRef": "m9-s2",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "Normal cells maintain p53 at a barely detectable, steady-low level—yet keep it 'ready-to-rise' upon DNA damage—by pairing continuous high synthesis with _____.",
+      "wordHint": "2 words",
+      "answer": "rapid degradation",
+      "acceptedAnswers": [
+        "rapid degradation",
+        "fast degradation",
+        "rapid proteasomal degradation",
+        "rapid turnover",
+        "fast turnover",
+        "rapid breakdown"
+      ],
+      "requiredKeywords": [
+        "rapid|fast|quick|high",
+        "degrad|turnover|breakdown|proteolysis"
+      ],
+      "hint": "Complete Prof. Gwak's exact Slide 9 phrase: 'high synthesis & _____ => ready-to-rise.'",
+      "explanation": "Slide 9 explains that normal cells maintain steady-low p53 via 'high synthesis & rapid degradation => ready-to-rise,' so blocking degradation immediately increases p53 levels."
+    },
+    {
+      "id": "m9-ex-05",
+      "type": "fill-phrase",
+      "sectionRef": "m9-s2",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "In the Slide 9 IHC panel, functional wild-type p53 in Case 1 is confirmed by positive nuclear immunostaining for its direct transcriptional target, the CDK inhibitor _____.",
+      "wordHint": "1–2 words",
+      "answer": "p21",
+      "acceptedAnswers": [
+        "p21",
+        "p21 protein",
+        "nuclear p21",
+        "CDKN1A",
+        "p21/WAF1",
+        "p21 (CDKN1A)"
+      ],
+      "requiredKeywords": [
+        "p21|cdkn1a|waf1|cip1"
+      ],
+      "hint": "Name the middle IHC column on Slide 9 that is positive in Case 1 and negative in Case 2.",
+      "explanation": "p21 (CDKN1A) is the direct transcriptional target of functional p53 that enforces G1 arrest. Positive nuclear p21 in Case 1 confirms wild-type p53, whereas negative p21 in Case 2 confirms mutant p53."
+    },
+    {
+      "id": "m9-ex-06",
+      "type": "fill-phrase",
+      "sectionRef": "m9-s3",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "Even in tumors retaining a wild-type TP53 gene, p53 can be functionally inactivated by over-expression of its primary negative-regulator E3 ubiquitin ligase, _____.",
+      "wordHint": "1–2 words",
+      "answer": "Mdm2",
+      "acceptedAnswers": [
+        "Mdm2",
+        "MDM2",
+        "Mdm2 protein",
+        "HDM2",
+        "Mdm2 ligase"
+      ],
+      "requiredKeywords": [
+        "mdm2|hdm2"
+      ],
+      "hint": "Name the negative regulator featured in the title of Slide 10 ('p53–_____ Regulation').",
+      "explanation": "Mdm2 binds p53, inhibits its transactivation domain, promotes nuclear export, and drives proteasomal degradation; therefore, Mdm2 over-expression produces an inactive p53 status."
+    },
+    {
+      "id": "m9-ex-07",
+      "type": "single-choice",
+      "sectionRef": "m9-s1",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "prompt": "Which statement best captures Prof. Gwak's cell cycle radio-sensitivity rule ('Cells are radio-resistant while checkin'-it-up and become radio-sensitive on action')?",
+      "options": [
+        "Cells survive radiation best during checking/repair periods (early G1, late S) and are most easily killed during active division phases (G2 and M).",
+        "Cells survive radiation best during mitosis (M phase) because condensed chromosomes physically shield DNA from ionizing radiation.",
+        "Cells with longer G1 phases are completely radio-sensitive from the very beginning of G1 until the end of late S phase.",
+        "Cells in G2 phase are the most radio-resistant because they have completed DNA replication to 4C and no longer need a G2/M checkpoint."
+      ],
+      "answerIndex": 0,
+      "explanation": "Slide 8 shows peak radio-resistance in late S (and early G1 for longer G1 phases — 'checkin'-it-up') and peak radio-sensitivity in M and G2 ('on action')."
+    },
+    {
+      "id": "m9-ex-08",
+      "type": "single-choice",
+      "sectionRef": "m9-s2",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "Why do normal cells expend energy on continuous high synthesis and rapid degradation of wild-type p53 (T1/2 = 20 min) instead of simply keeping p53 transcription turned off?",
+      "options": [
+        "High synthesis prevents Mdm2 from binding p53 in normal unstressed tissues.",
+        "Because p53 is already being synthesized rapidly, blocking degradation upon DNA damage allows protein levels to spike immediately ('ready-to-rise').",
+        "Rapid degradation converts wild-type p53 into a permanent nuclear storage complex detectable as dark-brown IHC staining.",
+        "Turning off p53 transcription would permanently lock normal cells into G2/M arrest."
+      ],
+      "answerIndex": 1,
+      "explanation": "Slide 9 highlights 'steady-low level in a way of high synthesis & rapid degradation => ready-to-rise.' Stabilizing the continuously synthesized protein provides a much faster emergency response than starting transcription from zero."
+    },
+    {
+      "id": "m9-ex-09",
+      "type": "single-choice",
+      "sectionRef": "m9-s2",
+      "difficulty": "hard",
+      "revisionFocus": true,
+      "prompt": "How is the immunohistochemistry (IHC) paradox in Slide 9 (Case 1 vs. Case 2) explained at the molecular level?",
+      "options": [
+        "Wild-type p53 in Case 1 is permanently trapped in the cytoplasm, whereas mutant p53 in Case 2 actively transcribes high levels of p21.",
+        "Both Case 1 and Case 2 contain mutant p53, but Case 1 lost the p53 antibody epitope while keeping p21 overexpression.",
+        "Wild-type p53 in Case 1 turns over rapidly (barely detectable) yet still transactivates nuclear p21, whereas mutant p53 in Case 2 is stabilized in the nucleus (strong p53+) but cannot transactivate p21 (p21-).",
+        "Mutant p53 in Case 2 has a shorter half-life (5 minutes) than wild-type p53, causing intense nuclear staining and loss of p21."
+      ],
+      "answerIndex": 2,
+      "explanation": "Wild-type p53 (Case 1) has a 20-min half-life so it is barely detectable on IHC while inducing positive nuclear p21. Missense mutant p53 (Case 2) is stabilized (breaking the p53–Mdm2 negative feedback loop) and accumulates strongly in the nucleus, but loses transcriptional activity so p21 is negative."
+    },
+    {
+      "id": "m9-ex-10",
+      "type": "single-choice",
+      "sectionRef": "m9-s3",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "What happens to the p53–Mdm2 regulatory complex when ionizing radiation triggers phosphorylation of p53?",
+      "options": [
+        "Phosphorylation strengthens Mdm2 binding, accelerating p53 nuclear export and proteasomal degradation.",
+        "Phosphorylation induces TP53 missense mutations that abolish p21 nuclear expression.",
+        "Phosphorylation causes Mdm2 over-expression to permanently silence wild-type p53.",
+        "Phosphorylation disrupts the p53–Mdm2 interaction, stabilizing nuclear p53 so it can transactivate target genes such as p21."
+      ],
+      "answerIndex": 3,
+      "explanation": "Stress-induced phosphorylation of p53 (Slide 10) dissociates Mdm2 from p53, halting rapid degradation and activating nuclear p53 to transcribe p21 and enforce cell cycle arrest."
+    },
+    {
+      "id": "m9-ex-11",
+      "type": "multi-select",
+      "sectionRef": "m9-s3",
+      "difficulty": "hard",
+      "revisionFocus": true,
+      "prompt": "Prof. Gwak's Slide 10 Exam Question — 'Choose TWO that is different P53 status': Which TWO of the following five molecular features represent an ACTIVE/functional p53 status (different from the other three, which represent inactive p53)?",
+      "options": [
+        "p53 nuclear localization",
+        "p53 mutation",
+        "Lack of p21 nuclear expression",
+        "Mdm2 over-expression",
+        "Phosphorylation of p53"
+      ],
+      "correctIndices": [
+        0,
+        4
+      ],
+      "explanation": "This is the exact Slide 10 revision question. 'p53 nuclear localization' and 'Phosphorylation of p53' both indicate ACTIVE, functional p53, whereas 'p53 mutation,' 'Lack of p21 nuclear expression,' and 'Mdm2 over-expression' all indicate INACTIVE/suppressed p53 status."
+    },
+    {
+      "id": "m9-ex-12",
+      "type": "multi-select",
+      "sectionRef": "m9-s1",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "Which of the following statements about cell cycle radio-sensitivity, DNA content, and checkpoints on Slide 8 are TRUE? (Select ALL that apply)",
+      "options": [
+        "Cells are most radio-sensitive around M phase, and G2 phase is approximately as sensitive as M phase.",
+        "Radio-resistance is usually greatest in the latter part of S phase.",
+        "For cells with longer G1 phases, an early radio-resistant period is followed by a radio-sensitive period near the G1/S boundary.",
+        "Nuclear DNA content is 4C during G1 phase and drops to 2C throughout G2 phase.",
+        "Ionizing radiation activates G1 arrest and G2/M arrest checkpoints to prevent cells from dividing with unrepaired DNA damage."
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Slide 8 confirms that M and G2 are the most radio-sensitive phases, late S is the most radio-resistant, longer G1 shows early resistance followed by sensitivity, and G1 arrest plus G2/M arrest guard the cell cycle. Nuclear DNA content is 2C in G1 and 4C in G2 (not the reverse)."
+    },
+    {
+      "id": "m9-ex-13",
+      "type": "figure-fill",
+      "sectionRef": "m9-s1",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/m9/slide_08.jpg",
+      "figureCaption": "Cell cycle radio-sensitivity survival curve (Slide 8) displaying M, G1, S, and G2 phases, G1 arrest (yellow arrow), G2/M arrest (red arrow), and DNA content (2C to 4C).",
+      "prompt": "In this cell cycle radio-sensitivity diagram (Slide 8), the yellow arrow marks G1 arrest at the G1/S transition; the red arrow at the end of G2 phase marks the checkpoint called _____.",
+      "wordHint": "2 words",
+      "answer": "G2/M arrest",
+      "acceptedAnswers": [
+        "G2/M arrest",
+        "G2-M arrest",
+        "G2/M checkpoint",
+        "G2-M checkpoint",
+        "G2 arrest"
+      ],
+      "requiredKeywords": [
+        "g2/m|g2-m|g2 m|g2",
+        "arrest|checkpoint|block"
+      ],
+      "hint": "Read the label directly above the red arrow on the right side of the survival curve in Slide 8.",
+      "explanation": "Slide 8 highlights two radiation-induced checkpoints on the survival curve: G1 arrest (yellow arrow near the G1/S border) and G2/M arrest (red arrow at the G2/M transition before mitosis)."
+    },
+    {
+      "id": "m9-ex-14",
+      "type": "figure-fill",
+      "sectionRef": "m9-s2",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/m9/slide_09.jpg",
+      "figureCaption": "Slide 9 IHC comparison of Case 1 and Case 2 stained for p53 (left), p21 (middle), and Mdm2 (right) alongside Q2: 'Which case has a mutant p53?'",
+      "prompt": "Based on the immunohistochemistry panel in Slide 9 (showing p53, p21, and Mdm2 staining for two tumors), which case harbors a mutant p53? _____",
+      "wordHint": "2 words",
+      "answer": "Case 2",
+      "acceptedAnswers": [
+        "Case 2",
+        "case 2",
+        "Case II",
+        "case II",
+        "2",
+        "the second case",
+        "second case"
+      ],
+      "requiredKeywords": [
+        "case 2|case ii|second case"
+      ],
+      "hint": "Look for the row showing strong dark-brown nuclear p53 accumulation paired with completely absent p21 staining.",
+      "explanation": "Case 2 has a mutant p53: it exhibits intense nuclear p53 accumulation (prolonged half-life of non-functional mutant protein) and negative p21 staining, whereas Case 1 shows barely detectable p53 with positive nuclear p21 (functional wild-type p53)."
+    },
+    {
+      "id": "m9-ex-15",
+      "type": "matching",
+      "sectionRef": "m9-s3",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "Match each radiobiology or p53–Mdm2 concept on the left with its exact biological meaning on the right.",
+      "pairs": [
+        {
+          "left": "M and G2 phases",
+          "right": "Most radio-sensitive stages of the cell cycle ('on action')"
+        },
+        {
+          "left": "Latter part of S phase",
+          "right": "Peak radio-resistance ('checkin'-it-up') with sister chromatids available for repair"
+        },
+        {
+          "left": "Cycloheximide chase assay",
+          "right": "Blocks new protein synthesis to reveal wild-type p53's short T1/2 of 20 minutes"
+        },
+        {
+          "left": "Case 2 IHC (p53+++ / p21-)",
+          "right": "Stabilized nuclear accumulation of transcriptionally dead mutant p53"
+        },
+        {
+          "left": "Phosphorylation & nuclear localization",
+          "right": "Two markers of active/functional p53 status that dissociate Mdm2 and enable transcription"
+        }
+      ],
+      "explanation": "Together, these five links integrate all three Prof. Ho-Shin Gwak revision slides: cell cycle radio-sensitivity (M/G2 vs. late S), wild-type p53 rapid turnover (20 min in cycloheximide assay), IHC interpretation (Case 2 mutant p53), and active p53 status markers (phosphorylation and nuclear localization)."
+    },
+    {
+      "id": "m9-ex-16",
+      "type": "true-false",
+      "sectionRef": "m9-s2",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "On tumor immunohistochemistry (IHC), strong diffuse nuclear p53 immunostaining paired with absent p21 expression proves that the tumor contains highly active wild-type p53.",
+      "isTrue": false,
+      "correction": "False. Strong diffuse nuclear p53 staining paired with absent p21 expression (Case 2) indicates a stabilized, transcriptionally INACTIVE MUTANT p53; functional wild-type p53 (Case 1) is barely detectable on IHC due to its 20-minute half-life while producing positive nuclear p21 staining.",
+      "explanation": "This is the central IHC trap on Slide 9: wild-type p53 degrades rapidly (T1/2 = 20 min) and stays barely detectable while inducing p21, whereas missense mutant p53 resists degradation, accumulates to high nuclear levels, and fails to induce p21."
+    }
+  ]
+}

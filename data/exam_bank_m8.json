@@ -173,7 +173,8 @@
         "flexib"
       ],
       "hint": "Identify the structural advantage gained when nilotinib replaces the Ile360/His361 hydrogen bonds with lipophilic contacts (Slide 51).",
-      "explanation": "Imatinib forms 6 hydrogen bonds with ABL (Glu286, Phe317, Thr315, Asp381, plus Ile360 and His361). Nilotinib keeps 4 hydrogen bonds and replaces the Ile360/His361 H-bonds with lipophilic interactions in the auxiliary pocket, allowing greater protein surface flexibility and reducing sensitivity to many point mutations."
+      "explanation": "Imatinib forms 6 hydrogen bonds with ABL (Glu286, Phe317, Thr315, Asp381, plus Ile360 and His361). Nilotinib keeps 4 hydrogen bonds and replaces the Ile360/His361 H-bonds with lipophilic interactions in the auxiliary pocket, allowing greater protein surface flexibility and reducing sensitivity to many point mutations.",
+      "revisionFocus": true
     },
     {
       "id": "m8-ex-07",
@@ -246,7 +247,8 @@
         "Median duration of 1–2 years, <5% blasts, disappearance of the Philadelphia chromosome, and spontaneous hematologic remission."
       ],
       "answerIndex": 2,
-      "explanation": "Slide 3 defines the three untreated CML phases: Chronic Phase (5–6 years, 10–15% blasts, asymptomatic), Accelerated Phase (6–9 months, >15% and <30% blasts, new cytogenetic abnormalities, tiredness, weight loss, enlarged spleen), and Blast Crisis (3–6 months, >30% blasts, increased genomic instability, extramedullary disease)."
+      "explanation": "Slide 3 defines the three untreated CML phases: Chronic Phase (5–6 years, 10–15% blasts, asymptomatic), Accelerated Phase (6–9 months, >15% and <30% blasts, new cytogenetic abnormalities, tiredness, weight loss, enlarged spleen), and Blast Crisis (3–6 months, >30% blasts, increased genomic instability, extramedullary disease).",
+      "revisionFocus": true
     },
     {
       "id": "m8-ex-11",
@@ -394,7 +396,8 @@
         "kinase|protein|enzyme"
       ],
       "hint": "Name the 210-kDa constitutively active fusion enzyme encoded by the BCR-ABL translocation shown on chromosome 22- (Slides 13–15).",
-      "explanation": "The reciprocal translocation t(9;22)(q34.12;q11.21) places ABL next to BCR on the shortened Philadelphia chromosome (22-). This hybrid gene transcribes an 8.5-kb mRNA encoding the constitutively active P210 BCR-ABL tyrosine kinase (compared with normal 145-kDa c-ABL)."
+      "explanation": "The reciprocal translocation t(9;22)(q34.12;q11.21) places ABL next to BCR on the shortened Philadelphia chromosome (22-). This hybrid gene transcribes an 8.5-kb mRNA encoding the constitutively active P210 BCR-ABL tyrosine kinase (compared with normal 145-kDa c-ABL).",
+      "revisionFocus": true
     },
     {
       "id": "m8-ex-18",
@@ -487,7 +490,8 @@
       "prompt": "By occupying the ATP-binding site of BCR-ABL, imatinib (STI571) prevents phosphate transfer to tyrosine residues on downstream substrates (such as CrkL, STAT5, and p62Dok), thereby blocking altered cellular adhesion, abnormal proliferation, and inhibition of apoptosis.",
       "isTrue": true,
       "correction": "",
-      "explanation": "Slides 27 and 41 show that BCR-ABL binds ATP to phosphorylate tyrosine residues on substrates (CrkL, p62Dok, STAT5), driving altered cellular adhesion, abnormal proliferation, and inhibition of apoptosis. STI571 acts as an ATP-competitive inhibitor that blocks ATP entry and halts all three oncogenic consequences."
+      "explanation": "Slides 27 and 41 show that BCR-ABL binds ATP to phosphorylate tyrosine residues on substrates (CrkL, p62Dok, STAT5), driving altered cellular adhesion, abnormal proliferation, and inhibition of apoptosis. STI571 acts as an ATP-competitive inhibitor that blocks ATP entry and halts all three oncogenic consequences.",
+      "revisionFocus": true
     },
     {
       "id": "m8-ex-22",
@@ -590,7 +594,144 @@
         "Blasts: >30% -> >15% to <30% -> 10–15%; Chronic-phase WBC rises to 50–500,000/mm3 (normal 5–10,000/mm3) while maturation remains normal."
       ],
       "answerIndex": 1,
-      "explanation": "Slides 3–4 define the exact blast cutoffs across untreated CML progression—Chronic Phase (10–15% blasts, 5–6 years), Accelerated Phase (>15% and <30% blasts, 6–9 months), and Blast Crisis (>30% blasts, 3–6 months)—and state that Chronic-phase WBC expands to 50–500,000/mm3 (vs normal 5–10,000/mm3) while white cell maturation and function remain normal."
+      "explanation": "Slides 3–4 define the exact blast cutoffs across untreated CML progression—Chronic Phase (10–15% blasts, 5–6 years), Accelerated Phase (>15% and <30% blasts, 6–9 months), and Blast Crisis (>30% blasts, 3–6 months)—and state that Chronic-phase WBC expands to 50–500,000/mm3 (vs normal 5–10,000/mm3) while white cell maturation and function remain normal.",
+      "revisionFocus": true
+    },
+    {
+      "id": "m8-ex-27",
+      "type": "figure-fill",
+      "sectionRef": "m8-s1",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_11.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Youngwook Kim): Three clinical phases of untreated Chronic Myeloid Leukemia (CML).",
+      "prompt": "In this 23 Dec revision slide comparing the three clinical phases of untreated CML, progression to the terminal phase lasting only 3–6 months with >30% blasts and extramedullary disease is called _____.",
+      "wordHint": "1–3 words",
+      "answer": "blast crisis",
+      "acceptedAnswers": [
+        "blast crisis",
+        "blast phase",
+        "blastic phase",
+        "blastic crisis",
+        "blast crisis phase"
+      ],
+      "requiredKeywords": [
+        "blast"
+      ],
+      "hint": "Name the third and most aggressive phase following the Chronic (5–6 yrs) and Accelerated (6–9 mos) phases.",
+      "explanation": "Untreated CML progresses through three phases: Chronic (5–6 yrs, 10–15% blasts, asymptomatic), Accelerated (6–9 mos, >15–<30% blasts, enlarged spleen), and Blast Crisis (3–6 mos, >30% blasts, extramedullary disease)."
+    },
+    {
+      "id": "m8-ex-28",
+      "type": "figure-fill",
+      "sectionRef": "m8-s2",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_12.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Youngwook Kim): Reciprocal t(9;22) translocation forming 9+ (der(9)) and 22− (Philadelphia chromosome).",
+      "prompt": "In this 23 Dec revision slide of the reciprocal t(9;22) translocation fusing ABL (9q34.12) with BCR (22q11.21), the elongated derivative is labeled 9+ (der(9)) and the shortened 22− derivative carrying the BCR-ABL oncogene is the _____.",
+      "wordHint": "1–3 words",
+      "answer": "Philadelphia chromosome",
+      "acceptedAnswers": [
+        "Philadelphia chromosome",
+        "Ph chromosome",
+        "Ph1 chromosome",
+        "Ph1",
+        "Philadelphia"
+      ],
+      "requiredKeywords": [
+        "philadelphia|ph1|ph chromosome"
+      ],
+      "hint": "Name the famous shortened chromosome 22− first discovered by Nowell and Hungerford.",
+      "explanation": "Reciprocal translocation between 9q34.12 (ABL) and 22q11.21 (BCR) produces the elongated 9+ (der(9)) chromosome and the shortened 22− Philadelphia chromosome (Ph1) encoding the constitutively active BCR-ABL fusion kinase."
+    },
+    {
+      "id": "m8-ex-29",
+      "type": "figure-fill",
+      "sectionRef": "m8-s3",
+      "difficulty": "easy",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_13.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Youngwook Kim): BCR-ABL signaling without drug versus competitive inhibition by STI571 (imatinib).",
+      "prompt": "In this 23 Dec revision slide comparing BCR-ABL without drug versus with STI571 (imatinib), STI571 blocks phosphate (PO4) transfer to substrate tyrosine (TYR) residues by competitively occupying the _____.",
+      "wordHint": "1–3 words",
+      "answer": "ATP binding site",
+      "acceptedAnswers": [
+        "ATP binding site",
+        "ATP-binding site",
+        "ATP pocket",
+        "ATP binding pocket",
+        "ATP-binding pocket",
+        "ATP site"
+      ],
+      "requiredKeywords": [
+        "atp",
+        "site|pocket|cleft"
+      ],
+      "hint": "Which pocket on the BCR-ABL kinase domain does STI571 occupy instead of ATP?",
+      "explanation": "Without drug, BCR-ABL hydrolyzes ATP to ADP and transfers PO4 to substrate TYR residues. STI571 (imatinib) occupies the ATP binding site, blocking substrate phosphorylation and halting leukemic signaling."
+    },
+    {
+      "id": "m8-ex-30",
+      "type": "single-choice",
+      "sectionRef": "m8-s3",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "According to the 23 Dec revision slide ('BCR-ABL Without Drug vs With STI571'), what are the three hallmark cellular consequences driven by unchecked BCR-ABL tyrosine phosphorylation of substrates in CML?",
+      "options": [
+        "Altered cell adhesion, abnormal proliferation, and inhibition of apoptosis.",
+        "Enhanced cell adhesion, G1 cell-cycle arrest, and accelerated apoptosis.",
+        "Direct cleavage of TP53, loss of telomerase, and constitutive DNA demethylation.",
+        "Chromosomal nondisjunction, microsatellite instability, and inhibition of angiogenesis."
+      ],
+      "answerIndex": 0,
+      "explanation": "The 23 Dec BCR-ABL mechanism slide explicitly lists the three downstream oncogenic consequences of unchecked substrate TYR phosphorylation: altered adhesion, abnormal proliferation, and inhibition of apoptosis."
+    },
+    {
+      "id": "m8-ex-31",
+      "type": "figure-fill",
+      "sectionRef": "m8-s6",
+      "difficulty": "hard",
+      "revisionFocus": true,
+      "figureSrc": "assets/figures/revision/rev_14.jpg",
+      "figureCaption": "23 Dec Final Revision Slide (Prof. Youngwook Kim): Structural binding comparison of imatinib (6 H-bonds) versus nilotinib (4 H-bonds + lipophilic auxiliary pocket).",
+      "prompt": "In this 23 Dec structural revision slide comparing imatinib and nilotinib, whereas imatinib depends on 6 rigid hydrogen bonds (including gatekeeper Thr315), nilotinib retains 4 hydrogen bonds and gains _____ in the auxiliary binding pocket for greater surface flexibility.",
+      "wordHint": "1–3 words",
+      "answer": "lipophilic interactions",
+      "acceptedAnswers": [
+        "lipophilic interactions",
+        "hydrophobic interactions",
+        "lipophilic contacts",
+        "hydrophobic contacts",
+        "lipophilic binding"
+      ],
+      "requiredKeywords": [
+        "lipophilic|hydrophobic"
+      ],
+      "hint": "What type of non-polar interactions does nilotinib form in the auxiliary binding pocket?",
+      "explanation": "Imatinib relies on 6 hydrogen bonds (Glu286, Phe317, Thr315, Asp381 + Ile360, His361). Nilotinib keeps 4 hydrogen bonds and adds lipophilic interactions in the auxiliary binding pocket, yielding greater protein-surface flexibility and lower susceptibility to most point mutations."
+    },
+    {
+      "id": "m8-ex-32",
+      "type": "fill-phrase",
+      "sectionRef": "m8-s5",
+      "difficulty": "medium",
+      "revisionFocus": true,
+      "prompt": "In the 23 Dec imatinib-binding revision slide, the gatekeeper point mutation in the ABL kinase domain that abolishes the critical Thr315 hydrogen bond with imatinib and causes steric clash is _____.",
+      "wordHint": "1–3 words",
+      "answer": "T315I",
+      "acceptedAnswers": [
+        "T315I",
+        "Thr315Ile",
+        "Thr315 to Ile",
+        "T315I mutation",
+        "Thr315I"
+      ],
+      "requiredKeywords": [
+        "t315i|thr315"
+      ],
+      "hint": "Give the standard amino-acid substitution notation (original residue + position + mutant residue).",
+      "explanation": "The T315I gatekeeper mutation replaces threonine-315 with bulky isoleucine, eliminating a key hydrogen bond and sterically blocking imatinib (and nilotinib/dasatinib) from entering the ABL ATP-binding pocket."
     }
   ]
 }
